@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "dementia_patients": "dementia_patient",
+  "cicero_view": "cicero_views"
+ },
+ "refused": [
+  "heart_attacks -> heart_attack: not both constants of these statements, or one is also a predicate name",
+  "nineteenth_century -> before_20th_century: the names differ in a number",
+  "twentieth_century -> before_20th_century: the names differ in a number",
+  "mental_loss_not_inevitable -> not_inevitable: the check did not confirm they are the same thing (the full claim versus only its 'not inevitable' part, and the merge would change the arity of held_view)"
+ ]
+}

@@ -1,0 +1,46 @@
+[project]
+name = "aspmed"
+version = "0.1.0"
+description = "Medical knowledge from Wikipedia encoded as an Answer Set Program, queried by a chatbot"
+license = "MIT-0"
+requires-python = ">=3.11"
+dependencies = [
+    "clingo>=5.7",
+    "requests>=2.32",
+    "beautifulsoup4>=4.12",
+    "nltk>=3.9",
+]
+
+[project.scripts]
+aspmed-page = "aspmed.medicine:main"
+
+[project.optional-dependencies]
+web = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "pyjwt[crypto]>=2.9",
+    "boto3>=1.35",
+    "httpx>=0.27",
+]
+# The default sentence splitter (Segment any Text). Only the page-fetch step needs it.
+split = [
+    "wtpsplit>=2.2",
+    "torch>=2.2",
+]
+
+[dependency-groups]
+dev = ["pip-audit==2.10.1", "pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aspmed"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

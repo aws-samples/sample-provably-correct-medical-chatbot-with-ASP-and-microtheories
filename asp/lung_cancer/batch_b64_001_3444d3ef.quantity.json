@@ -1,0 +1,19 @@
+{
+ "key": "c99fea24d37c",
+ "findings": [
+  {
+   "sid": 76,
+   "stmt": "aggressiveness(micropapillary_adenocarcinoma,most).",
+   "verdict": "none",
+   "sentence_counts": "no count; 'most' is a superlative degree of aggressiveness, not a quantity",
+   "statement_counts": "degree of aggressiveness of micropapillary adenocarcinoma, not a count"
+  },
+  {
+   "sid": 76,
+   "stmt": "aggressiveness(solid_pattern_adenocarcinoma,most).",
+   "verdict": "none",
+   "sentence_counts": "no count; 'most' is a superlative degree of aggressiveness, not a quantity",
+   "statement_counts": "degree of aggressiveness of solid pattern adenocarcinoma, not a count"
+  }
+ ]
+}

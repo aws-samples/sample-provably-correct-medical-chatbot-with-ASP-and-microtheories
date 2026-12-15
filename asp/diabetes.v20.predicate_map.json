@@ -1,0 +1,15 @@
+{
+ "abbreviation/2": "alias",
+ "also_termed/2": "alias",
+ "complication_long_term/2": "complication",
+ "example/2": "example_of",
+ "greater_rate/3": "greater_risk",
+ "improves_after_delivery/1": "disappears_after_delivery",
+ "increases_risk/2": "increased_risk",
+ "known_as/2": "name_for",
+ "most_common_type/2": "major_type",
+ "proportion_of_cases/4": "share_of_cases",
+ "proportion_of_cases/6": "share_of_cases",
+ "result_in/2": "results_in",
+ "salt/2": "salty"
+}

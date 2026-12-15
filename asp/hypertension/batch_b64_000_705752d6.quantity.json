@@ -1,0 +1,12 @@
+{
+ "key": "ad61ad24ecb8",
+ "findings": [
+  {
+   "sid": 58,
+   "stmt": "proportion(genetic_variants,rare,some).",
+   "verdict": "different",
+   "sentence_counts": "rare genetic variants",
+   "statement_counts": "genetic variants (the group, of which some are rare)"
+  }
+ ]
+}

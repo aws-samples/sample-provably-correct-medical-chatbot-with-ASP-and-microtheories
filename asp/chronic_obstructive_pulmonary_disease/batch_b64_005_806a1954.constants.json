@@ -1,0 +1,25 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "copd_flare_up": "copd_exacerbation",
+  "cor_pulmonale": "pulmonary_heart_disease",
+  "airflow_limitation_degree": "airflow_obstruction_degree"
+ },
+ "refused": [
+  "copd_exacerbation -> during_exacerbation: the check did not confirm they are the same thing (general 'during exacerbation' vs specific COPD exacerbation context; not clearly identical)",
+  "hospitalization -> exacerbation_hospitalization: the check did not confirm they are the same thing (hospitalization vs exacerbation leading to hospitalization)",
+  "spirometry_screening -> spirometry_confirmation: the check did not confirm they are the same thing (screening vs diagnostic confirmation)",
+  "breathing_in_less_comfortable -> breathing_in: the check did not confirm they are the same thing (a claim about breathing in vs the breathing_in activity)",
+  "exercise_hyperinflation_linked_dyspnea -> exercise_hyperinflation: the check did not confirm they are the same thing (linked-dyspnea association vs hyperinflation from exercise)",
+  "static_lung_hyperinflation -> hyperinflation: the check did not confirm they are the same thing (static hyperinflation is a specific kind of hyperinflation)",
+  "gold_guidelines -> gold_report_new_definition: the check did not confirm they are the same thing (guidelines vs a specific report's new definition)",
+  "nice_guidelines -> gold_guidelines: the check did not confirm they are the same thing (NICE and GOLD are different guidelines)",
+  "regular_inhaled_corticosteroid -> inhaled_corticosteroid: the check did not confirm they are the same thing (regular use vs inhaled corticosteroid generally)",
+  "symptoms -> other_symptoms: the check did not confirm they are the same thing (symptoms in general vs other current symptoms)",
+  "airflow_limitation_severity -> airflow_obstruction_degree: the check did not confirm they are the same thing (severity of limitation vs degree of obstruction measured; differing statements)",
+  "blood_carbon_dioxide -> high_blood_carbon_dioxide: the check did not confirm they are the same thing (blood CO2 in general vs high CO2)",
+  "prolonged_low_blood_oxygen -> low_blood_oxygen: the check did not confirm they are the same thing (prolonged low oxygen vs low oxygen; differ in duration)",
+  "exacerbation_history -> exacerbation_independent_risk_factor: the check did not confirm they are the same thing (history of exacerbations vs exacerbation as independent risk factor)",
+  "reversible_airflow_limitation -> not_fully_reversible: the check did not confirm they are the same thing (fully reversible vs not fully reversible)"
+ ]
+}

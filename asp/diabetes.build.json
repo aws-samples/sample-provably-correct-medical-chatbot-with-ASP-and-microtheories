@@ -1,0 +1,39 @@
+{
+ "id": "diabetes",
+ "title": "Diabetes",
+ "topic": "Diabetes",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Diabetes",
+ "wikiproject": "Template:WikiProject Medicine",
+ "costs": {
+  "kiro_credits": 0.0,
+  "kiro_usd": 0.0,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ },
+ "stages": [
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:51:29.843405+00:00",
+   "success": false,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:59:22.698130+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ]
+}

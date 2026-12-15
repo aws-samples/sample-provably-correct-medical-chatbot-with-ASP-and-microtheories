@@ -1,0 +1,210 @@
+{"sid": 64, "stmt": "recommended_for(rosier,stroke_recognition)."}
+{"sid": 64, "stmt": "is_a(rosier,scoring_system)."}
+{"sid": 64, "stmt": "based_on(rosier,medical_history_feature)."}
+{"sid": 64, "stmt": "based_on(rosier,physical_examination_feature)."}
+{"sid": 65, "stmt": "more_frequent_in(loss_of_consciousness,hemorrhagic_stroke,thrombosis) :- not -more_frequent_in(loss_of_consciousness,hemorrhagic_stroke,thrombosis)."}
+{"sid": 65, "stmt": "more_frequent_in(headache,hemorrhagic_stroke,thrombosis) :- not -more_frequent_in(headache,hemorrhagic_stroke,thrombosis)."}
+{"sid": 65, "stmt": "more_frequent_in(vomiting,hemorrhagic_stroke,thrombosis) :- not -more_frequent_in(vomiting,hemorrhagic_stroke,thrombosis)."}
+{"sid": 65, "stmt": "caused_by(increased_intracranial_pressure,leaking_blood_compressing_brain)."}
+{"sid": 66, "stmt": "more_likely_cause(stroke,subarachnoid_hemorrhage) :- symptom_onset(stroke,maximal)."}
+{"sid": 66, "stmt": "more_likely_cause(stroke,embolic_stroke) :- symptom_onset(stroke,maximal)."}
+{"sid": 67, "stmt": "{ symptom_of(stroke,symptom_list) } :- affected_area(stroke,spinothalamic_tract)."}
+{"sid": 67, "stmt": "{ symptom_of(stroke,symptom_list) } :- affected_area(stroke,corticospinal_tract)."}
+{"sid": 67, "stmt": "central_nervous_system_pathway(spinothalamic_tract)."}
+{"sid": 67, "stmt": "central_nervous_system_pathway(corticospinal_tract)."}
+{"sid": 68, "stmt": "proportion(stroke,symptoms_unilateral,most)."}
+{"sid": 69, "stmt": "location(brain_defect,opposite_side_from_symptoms) :- caused_by(brain_defect,stroke), not -location(brain_defect,opposite_side_from_symptoms)."}
+{"sid": 70, "stmt": "travels_in(spinothalamic_tract,spinal_cord)."}
+{"sid": 70, "stmt": "travels_in(corticospinal_tract,spinal_cord)."}
+{"sid": 70, "stmt": "{ produces(spinal_cord_lesion,pathway_symptoms) }."}
+{"sid": 70, "stmt": "-necessarily_indicates(pathway_symptom,stroke)."}
+{"sid": 71, "stmt": "gives_rise_to(brainstem,cranial_nerve,most)."}
+{"sid": 71, "stmt": "has_many(brainstem,cranial_nerve,twelve)."}
+{"sid": 72, "stmt": "{ produces(brainstem_stroke,cranial_nerve_deficit_symptoms) }."}
+{"sid": 72, "stmt": "affects(brainstem_stroke,brainstem)."}
+{"sid": 72, "stmt": "affects(brainstem_stroke,brain)."}
+{"sid": 73, "stmt": "{ affected(central_nervous_system_pathway,stroke) } :- involved_in(cerebral_cortex,stroke)."}
+{"sid": 73, "stmt": "{ produces(stroke,cortical_symptoms) } :- involved_in(cerebral_cortex,stroke)."}
+{"sid": 74, "stmt": "{ present(ataxia,stroke) } :- involved_in(cerebellum,stroke)."}
+{"sid": 74, "stmt": "includes(ataxia,ataxia_feature)."}
+{"sid": 75, "stmt": "time_before_stroke(sentinel_headache,7,days,generally)."}
+{"sid": 75, "stmt": "time_before_stroke(sentinel_headache,1,days,even)."}
+{"sid": 75, "stmt": "proportion(stroke_patient,sentinel_headache,considerable)."}
+{"sid": 75, "stmt": "is_a(sentinel_headache,headache)."}
+{"sid": 75, "stmt": "severity(sentinel_headache,severe)."}
+{"sid": 75, "stmt": "unusual(sentinel_headache)."}
+{"sid": 75, "stmt": "indicates(sentinel_headache,problem)."}
+{"sid": 76, "stmt": "advisable(seek_medical_review) :- appears(sentinel_headache)."}
+{"sid": 76, "stmt": "advisable(consider_stroke_prevention) :- appears(sentinel_headache)."}
+{"sid": 77, "stmt": "is_a(silent_stroke,stroke)."}
+{"sid": 77, "stmt": "-has(silent_stroke,outward_symptom)."}
+{"sid": 77, "stmt": "unaware_of(person,silent_stroke) :- not -unaware_of(person,silent_stroke)."}
+{"sid": 78, "stmt": "-causes(silent_stroke,identifiable_symptom)."}
+{"sid": 78, "stmt": "damages(silent_stroke,brain)."}
+{"sid": 78, "stmt": "increased_risk(person_with_silent_stroke,transient_ischemic_attack)."}
+{"sid": 78, "stmt": "increased_risk(person_with_silent_stroke,major_stroke)."}
+{"sid": 79, "stmt": "at_risk_of(person_with_major_stroke,silent_stroke)."}
+{"sid": 80, "stmt": "estimated_stroke_cases(united_states,1998,above,11,million)."}
+{"sid": 80, "stmt": "study_year(broad_study,1998)."}
+{"sid": 81, "stmt": "symptomatic_stroke_cases(united_states,770000)."}
+{"sid": 81, "stmt": "first_ever_silent_infarct_or_hemorrhage_cases(united_states,11,million)."}
+{"sid": 81, "stmt": "approximately(symptomatic_stroke_cases)."}
+{"sid": 82, "stmt": "causes(silent_stroke,lesion) :- not -causes(silent_stroke,lesion)."}
+{"sid": 82, "stmt": "detectable_via(lesion,neuroimaging)."}
+{"sid": 82, "stmt": "example_of(mri,neuroimaging)."}
+{"sid": 83, "stmt": "rate_ratio(silent_stroke,symptomatic_stroke,5)."}
+{"sid": 83, "stmt": "estimated(rate_ratio)."}
+{"sid": 84, "stmt": "risk_increases_with(silent_stroke,age)."}
+{"sid": 84, "stmt": "{ affects(silent_stroke,younger_adult) }."}
+{"sid": 84, "stmt": "{ affects(silent_stroke,child) }."}
+{"sid": 84, "stmt": "especially_in(silent_stroke,acute_anemia)."}
+{"sid": 85, "stmt": "forms_around(thrombus,atherosclerotic_plaque) :- thrombotic_stroke(stroke), not -forms_around(thrombus,atherosclerotic_plaque)."}
+{"sid": 85, "stmt": "synonym(thrombus,blood_clot)."}
+{"sid": 86, "stmt": "gradual(blockage,thrombotic_stroke)."}
+{"sid": 86, "stmt": "slower_onset(symptomatic_thrombotic_stroke,hemorrhagic_stroke)."}
+{"sid": 86, "stmt": "reason_for(gradual_blockage,slower_onset)."}
+{"sid": 87, "stmt": "leads_to(thrombus,embolic_stroke) :- breaks_off(thrombus); travels_in_bloodstream(thrombus)."}
+{"sid": 87, "stmt": "called(thrombus,embolus) :- travels_in_bloodstream(thrombus)."}
+{"sid": 87, "stmt": "{ leads_to(thrombus,embolic_stroke) } :- -blocks_completely(thrombus,blood_vessel)."}
+{"sid": 88, "stmt": "causes(thrombosis,stroke)."}
+{"sid": 88, "stmt": "has_many(thrombosis,type,two)."}
+{"sid": 89, "stmt": "causes(anemia,blood_flow,increased)."}
+{"sid": 90, "stmt": "causes(increased_blood_flow,endothelial_cell_expression,adhesion_factor)."}
+{"sid": 90, "stmt": "caused_by(increased_blood_flow,anemia)."}
+{"sid": 90, "stmt": "encourages(adhesion_factor,blood_clotting)."}
+{"sid": 90, "stmt": "encourages(adhesion_factor,thrombus_formation)."}
+{"sid": 91, "stmt": "{ causes(sickle_cell_anemia,blood_cell_clumping) }."}
+{"sid": 91, "stmt": "{ blocks(blood_cell_clumping,blood_vessel) }."}
+{"sid": 91, "stmt": "{ leads_to(sickle_cell_anemia,stroke) }."}
+{"sid": 92, "stmt": "leading_cause_of_death(stroke,sickle_cell_anemia_patient,second)."}
+{"sid": 92, "stmt": "age(sickle_cell_anemia_patient,below,20,years)."}
+{"sid": 93, "stmt": "refers_to(embolic_stroke,arterial_embolism)."}
+{"sid": 93, "stmt": "is_a(arterial_embolism,artery_blockage)."}
+{"sid": 93, "stmt": "caused_by(arterial_embolism,embolus)."}
+{"sid": 93, "stmt": "is_a(embolus,traveling_particle_or_debris)."}
+{"sid": 93, "stmt": "located_in(embolus,arterial_bloodstream)."}
+{"sid": 93, "stmt": "originates_from(embolus,elsewhere)."}
+{"sid": 94, "stmt": "is_a(embolus,thrombus) :- not -is_a(embolus,thrombus)."}
+{"sid": 94, "stmt": "{ is_a(embolus,fat) }."}
+{"sid": 94, "stmt": "{ is_a(embolus,air) }."}
+{"sid": 94, "stmt": "{ is_a(embolus,cancer_cell) }."}
+{"sid": 94, "stmt": "{ is_a(embolus,bacteria_clump) }."}
+{"sid": 94, "stmt": "source_of(bone_marrow,fat)."}
+{"sid": 94, "stmt": "source_of(infectious_endocarditis,bacteria_clump) :- not -source_of(infectious_endocarditis,bacteria_clump)."}
+{"sid": 95, "stmt": "solves_only_temporarily(local_therapy,embolic_stroke)."}
+{"sid": 96, "stmt": "must_be_identified(embolus_source,embolic_stroke)."}
+{"sid": 97, "stmt": "symptom_onset(embolic_stroke,maximal) :- not -symptom_onset(embolic_stroke,maximal)."}
+{"sid": 97, "stmt": "sudden_onset(embolic_blockage)."}
+{"sid": 97, "stmt": "reason_for(sudden_onset,maximal_symptoms_at_start)."}
+{"sid": 98, "stmt": "{ transient(embolic_stroke_symptom) }."}
+{"sid": 98, "stmt": "reason_for(embolus_partially_resorbed,transient_symptoms)."}
+{"sid": 98, "stmt": "{ moves_to_different_location(embolus) }."}
+{"sid": 98, "stmt": "{ dissipates(embolus) }."}
+{"sid": 99, "stmt": "arises_from(embolus,heart) :- not -arises_from(embolus,heart)."}
+{"sid": 99, "stmt": "especially_in(embolus_from_heart,atrial_fibrillation)."}
+{"sid": 99, "stmt": "{ arises_from(embolus,arterial_tree) }."}
+{"sid": 100, "stmt": "embolizes_through(deep_vein_thrombosis,septal_defect,paradoxical_embolism)."}
+{"sid": 100, "stmt": "goes_to(deep_vein_thrombosis_embolus,brain)."}
+{"sid": 100, "stmt": "location(septal_defect,atrium)."}
+{"sid": 100, "stmt": "location(septal_defect,ventricle)."}
+{"sid": 100, "stmt": "located_in(septal_defect,heart)."}
+{"sid": 101, "stmt": "distinguished_between(heart_related_stroke_cause,high_risk,low_risk)."}
+{"sid": 102, "stmt": "annual_risk(stroke_same_side,carotid_artery_complete_blockage,1,percent,yearly)."}
+{"sid": 103, "stmt": "is_a(esus,embolic_stroke)."}
+{"sid": 103, "stmt": "special_form(esus)."}
+{"sid": 104, "stmt": "is_a(esus,cryptogenic_stroke)."}
+{"sid": 104, "stmt": "subset_of(esus,cryptogenic_stroke)."}
+{"sid": 104, "stmt": "defined_as(esus,non_lacunar_brain_infarct)."}
+{"sid": 104, "stmt": "-has(esus,proximal_arterial_stenosis)."}
+{"sid": 104, "stmt": "-has(esus,cardioembolic_source)."}
+{"sid": 105, "stmt": "ratio(ischemic_stroke,esus,1,6)."}
+{"sid": 105, "stmt": "approximately(ratio_esus)."}
+{"sid": 106, "stmt": "reduces(cerebral_hypoperfusion,blood_flow,all_brain_parts)."}
+{"sid": 107, "stmt": "{ reduces(cerebral_hypoperfusion,blood_flow,particular_brain_part) }."}
+{"sid": 107, "stmt": "depends_on(affected_brain_part,cause)."}
+{"sid": 108, "stmt": "caused_by(cerebral_hypoperfusion,heart_failure) :- not -caused_by(cerebral_hypoperfusion,heart_failure)."}
+{"sid": 108, "stmt": "caused_by(heart_failure,cardiac_arrest)."}
+{"sid": 108, "stmt": "caused_by(heart_failure,arrhythmia)."}
+{"sid": 108, "stmt": "caused_by(cerebral_hypoperfusion,reduced_cardiac_output) :- not -caused_by(cerebral_hypoperfusion,reduced_cardiac_output)."}
+{"sid": 108, "stmt": "caused_by(reduced_cardiac_output,myocardial_infarction)."}
+{"sid": 108, "stmt": "caused_by(reduced_cardiac_output,pulmonary_embolism)."}
+{"sid": 108, "stmt": "caused_by(reduced_cardiac_output,pericardial_effusion)."}
+{"sid": 108, "stmt": "caused_by(reduced_cardiac_output,bleeding)."}
+{"sid": 109, "stmt": "{ precipitates(hypoxemia,cerebral_hypoperfusion) }."}
+{"sid": 109, "stmt": "synonym(hypoxemia,low_blood_oxygen_content)."}
+{"sid": 110, "stmt": "global(blood_flow_reduction,cerebral_hypoperfusion)."}
+{"sid": 110, "stmt": "{ affects(cerebral_hypoperfusion,all_brain_parts) }."}
+{"sid": 110, "stmt": "especially_vulnerable(watershed_area)."}
+{"sid": 110, "stmt": "is_a(watershed_area,border_zone_region)."}
+{"sid": 110, "stmt": "supplied_by(watershed_area,major_cerebral_artery)."}
+{"sid": 110, "stmt": "reason_for(global_blood_flow_reduction,all_parts_affected)."}
+{"sid": 111, "stmt": "refers_to(watershed_stroke,compromised_blood_supply)."}
+{"sid": 111, "stmt": "affects(watershed_stroke,watershed_area)."}
+{"sid": 112, "stmt": "-necessarily_stops(blood_flow,watershed_area)."}
+{"sid": 112, "stmt": "{ lessens(blood_flow,watershed_area) }."}
+{"sid": 112, "stmt": "{ causes(blood_flow_lessening,brain_damage) }."}
+{"sid": 113, "stmt": "leads_to(cerebral_venous_sinus_thrombosis,stroke)."}
+{"sid": 113, "stmt": "caused_by(stroke,increased_venous_pressure)."}
+{"sid": 113, "stmt": "exceeds(venous_pressure,arterial_pressure)."}
+{"sid": 113, "stmt": "local(increased_venous_pressure)."}
+{"sid": 114, "stmt": "more_likely(infarct,hemorrhagic_transformation,other_ischemic_stroke)."}
+{"sid": 115, "stmt": "generally(occurs_in(intracerebral_hemorrhage,small_artery))."}
+{"sid": 115, "stmt": "generally(occurs_in(intracerebral_hemorrhage,arteriole))."}
+{"sid": 115, "stmt": "caused_by(intracerebral_hemorrhage,hypertension) :- not -caused_by(intracerebral_hemorrhage,hypertension)."}
+{"sid": 115, "stmt": "caused_by(intracerebral_hemorrhage,intracranial_vascular_malformation) :- not -caused_by(intracerebral_hemorrhage,intracranial_vascular_malformation)."}
+{"sid": 115, "stmt": "includes(intracranial_vascular_malformation,cavernous_angioma)."}
+{"sid": 115, "stmt": "includes(intracranial_vascular_malformation,arteriovenous_malformation)."}
+{"sid": 115, "stmt": "caused_by(intracerebral_hemorrhage,cerebral_amyloid_angiopathy) :- not -caused_by(intracerebral_hemorrhage,cerebral_amyloid_angiopathy)."}
+{"sid": 115, "stmt": "caused_by(intracerebral_hemorrhage,infarct_with_secondary_hemorrhage) :- not -caused_by(intracerebral_hemorrhage,infarct_with_secondary_hemorrhage)."}
+{"sid": 116, "stmt": "{ caused_by(intracerebral_hemorrhage,trauma) }."}
+{"sid": 116, "stmt": "{ caused_by(intracerebral_hemorrhage,bleeding_disorder) }."}
+{"sid": 116, "stmt": "{ caused_by(intracerebral_hemorrhage,amyloid_angiopathy) }."}
+{"sid": 116, "stmt": "{ caused_by(intracerebral_hemorrhage,illicit_drug_use) }."}
+{"sid": 116, "stmt": "example_of(amphetamine,illicit_drug)."}
+{"sid": 116, "stmt": "example_of(cocaine,illicit_drug)."}
+{"sid": 117, "stmt": "enlarges(hematoma,until,pressure_from_surrounding_tissue)."}
+{"sid": 117, "stmt": "enlarges(hematoma,until,decompression_into_ventricular_system)."}
+{"sid": 117, "stmt": "enlarges(hematoma,until,decompression_into_csf)."}
+{"sid": 117, "stmt": "enlarges(hematoma,until,decompression_into_pial_surface)."}
+{"sid": 118, "stmt": "ratio(intracerebral_bleed,ventricle,1,3)."}
+{"sid": 119, "stmt": "mortality_rate(intracerebral_hemorrhage,44,percent,30,days)."}
+{"sid": 119, "stmt": "higher_than(mortality_intracerebral_hemorrhage,mortality_ischemic_stroke)."}
+{"sid": 119, "stmt": "higher_than(mortality_intracerebral_hemorrhage,mortality_subarachnoid_hemorrhage)."}
+{"sid": 119, "stmt": "{ is_a(subarachnoid_hemorrhage,stroke) }."}
+{"sid": 120, "stmt": "{ caused_by(intracerebral_hemorrhage,artery_spasm) }."}
+{"sid": 121, "stmt": "{ caused_by(artery_spasm,cocaine) }."}
+{"sid": 122, "stmt": "{ causes(cancer,stroke) }."}
+{"sid": 122, "stmt": "well_recognized(cancer_as_stroke_cause)."}
+{"sid": 123, "stmt": "{ increases_risk(malignancy,stroke) }."}
+{"sid": 123, "stmt": "associated_with(pancreatic_cancer,higher_thromboembolism_risk) :- not -associated_with(pancreatic_cancer,higher_thromboembolism_risk)."}
+{"sid": 123, "stmt": "associated_with(lung_cancer,higher_thromboembolism_risk) :- not -associated_with(lung_cancer,higher_thromboembolism_risk)."}
+{"sid": 123, "stmt": "associated_with(gastric_cancer,higher_thromboembolism_risk) :- not -associated_with(gastric_cancer,higher_thromboembolism_risk)."}
+{"sid": 124, "stmt": "mechanism(cancer,increased_stroke_risk,acquired_hypercoagulability)."}
+{"sid": 125, "stmt": "responsible_for(air_pollution,stroke_death,27,percent,worldwide)."}
+{"sid": 125, "stmt": "approximately(air_pollution_share)."}
+{"sid": 126, "stmt": "initiates(loss_of_blood_supply,ischemic_cascade)."}
+{"sid": 127, "stmt": "{ narrows(atherosclerosis,blood_vessel_lumen) }."}
+{"sid": 127, "stmt": "{ reduces(lumen_narrowing,blood_flow) }."}
+{"sid": 127, "stmt": "{ causes(atherosclerosis,blood_clot_formation) }."}
+{"sid": 127, "stmt": "{ releases(atherosclerotic_plaque_disintegration,small_emboli) }."}
+{"sid": 64, "stmt": "stands_for(rosier,recognition_of_stroke)."}
+{"sid": 64, "stmt": "setting(rosier,emergency_room)."}
+{"sid": 65, "stmt": "reason_for(increased_intracranial_pressure,symptom_frequency)."}
+{"sid": 65, "stmt": "more_frequent_in(symptom,hemorrhagic_stroke,thrombosis)."}
+{"sid": 67, "stmt": "{ symptom_of(stroke,symptom_list) } :- affected_area(stroke,dorsal_column_pathway)."}
+{"sid": 67, "stmt": "central_nervous_system_pathway(dorsal_column_pathway)."}
+{"sid": 67, "stmt": "alias(dorsal_column_pathway,medial_lemniscus_pathway)."}
+{"sid": 70, "stmt": "travels_in(dorsal_column_pathway,spinal_cord)."}
+{"sid": 72, "stmt": "gives_rise_to(brainstem,cranial_nerve)."}
+{"sid": 72, "stmt": "reason_for(brainstem_origin,cranial_nerve_deficit)."}
+{"sid": 95, "stmt": "reason_for(embolus_origin_elsewhere,temporary_effect)."}
+{"sid": 95, "stmt": "effect_of(temporary_effect,local_therapy)."}
+{"sid": 114, "stmt": "defined_as(hemorrhagic_transformation,blood_leak)."}
+{"sid": 114, "stmt": "location(blood_leak,damaged_area)."}
+{"sid": 124, "stmt": "thought(mechanism,cancer_stroke_risk)."}
+{"sid": 124, "stmt": "secondary_to(cancer_stroke_risk,acquired_hypercoagulability)."}
+{"sid": 125, "stmt": "source(air_pollution_share,global_burden_study)."}
+{"sid": 126, "stmt": "caused_by(ischemic_stroke,blood_supply_loss)."}
+{"sid": 126, "stmt": "location(blood_supply_loss,brain_part)."}
+{"sid": 127, "stmt": "{ disrupts(atherosclerosis,blood_supply) }."}
+{"sid": 127, "stmt": "location(blood_supply,brain_part)."}

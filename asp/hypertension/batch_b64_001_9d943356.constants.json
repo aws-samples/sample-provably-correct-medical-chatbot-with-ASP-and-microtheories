@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "borderline_hypertension": "prehypertension",
+  "syndrome_x": "metabolic_syndrome",
+  "primary_hypertension": "essential_hypertension",
+  "increased_pulse_pressure": "high_pulse_pressure"
+ },
+ "refused": [
+  "increased_pulse_pressure_condition -> isolated_systolic_hypertension: the check did not confirm they are the same thing (increased pulse pressure is a finding, and isolated systolic hypertension is the condition it signals)",
+  "ambulatory_blood_pressure_measurement -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (measurement versus monitoring, and it is unclear whether they are the same)"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "worldwide": "globally",
+  "essential_hypertension": "primary_hypertension",
+  "reduced_dietary_salt_intake": "decreased_salt_intake",
+  "exercise_training": "physical_exercise",
+  "people_with_hypertension": "hypertensive_people"
+ },
+ "refused": []
+}

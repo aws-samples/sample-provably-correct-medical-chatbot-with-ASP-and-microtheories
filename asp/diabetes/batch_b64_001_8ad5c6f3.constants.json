@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "lifestyle_factors": "lifestyle_factor",
+  "breakdown_of_glycogen": "glycogen_breakdown"
+ },
+ "refused": [
+  "malnutrition_related_diabetes -> type_5_diabetes: the names differ in a number",
+  "latent_autoimmune_diabetes -> lada: the check did not confirm they are the same thing (DROP is the full-name argument of lada, which has its own statements. Merging would turn full_name(lada,lada,adults).)",
+  "maturity_onset_diabetes -> mody: the check did not confirm they are the same thing (DROP is the full-name argument of mody, which has its own statements. Merging would turn full_name(mody,mody,young).)",
+  "high_birth_weight -> macrosomia: the check did not confirm they are the same thing (macrosomia is the condition and high_birth_weight is its synonym. Merging would make synonym(macrosomia,macrosomia).)"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "behavioral_change": "behavior_change",
+  "early_onset_dementia": "young_onset_dementia",
+  "language_difficulty": "language_problem",
+  "impulsive_behavior": "impulsivity",
+  "parkinsonism_main_feature": "parkinsonism_feature"
+ },
+ "refused": [
+  "early_grey_matter_atrophy -> grey_matter_atrophy: the check did not confirm they are the same thing (early atrophy is a stage or subset of grey matter atrophy)"
+ ]
+}

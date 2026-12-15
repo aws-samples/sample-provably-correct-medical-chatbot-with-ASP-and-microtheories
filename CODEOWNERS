@@ -1,0 +1,6 @@
+# Review ownership hints. CodeCommit approval rules enforce the actual main-branch review gate.
+* @project-maintainers
+/cdk/ @security-maintainers @project-maintainers
+/cdk/buildspec.deploy.yml @security-maintainers @project-maintainers
+/cdk/docker/Dockerfile @security-maintainers @project-maintainers
+/.github/ @security-maintainers @project-maintainers

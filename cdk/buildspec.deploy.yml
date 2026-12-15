@@ -1,0 +1,39 @@
+# Deploys the stack from AWS CodeBuild. The project needs privileged mode (it builds the image)
+# and a service role that may assume the CDK bootstrap roles.
+#
+# Options for one account go in the project's CDK_EXTRA_ARGS environment variable, not here:
+#   -c publicAccessExclusion=true     the account has VPC Block Public Access in block-ingress mode
+#   -c bedrockModelId=<id>            another model or inference profile
+#   -c enableWaf=true                 paid WAF rate/common controls
+#   -c enableBotControl=true          optional paid Bot Control; requires enableWaf
+#   -c enableOriginProtection=true    paid Secrets Manager origin-header control
+#   -c enableThreatProtection=true    paid Cognito Plus threat protection
+#   -c enableOperationalTelemetry=true paid VPC/ECS/ALB/CloudFront telemetry and DynamoDB PITR
+#   -c enableSecurityAlarms=true      paid CloudWatch custom metrics and alarms
+# ASPMED_ALARM_EMAIL supplies the account-admin SNS subscription address without storing it here.
+# ASPMED_CALLBACK_URL is the exact HTTPS managed-login callback/logout URL.
+# ASPMED_COGNITO_DOMAIN_PREFIX is the globally unique Cognito managed-login domain prefix.
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 20
+    commands:
+      - 'pip install --disable-pip-version-check --only-binary=:all: --require-hashes -r cdk/uv-bootstrap-requirements.txt'
+      - uv sync --frozen --dev
+      - uv run --frozen pip-audit
+      - uv run --frozen python scripts/verify_source_metadata.py
+      - cd cdk && npm ci
+      - npm audit --omit=dev --audit-level=high
+  pre_build:
+    commands:
+      # The image is ARM64. On an x86 build host, register QEMU so that Docker can run it.
+      - |
+        if [ "$(uname -m)" != "aarch64" ]; then
+          docker run --privileged --rm tonistiigi/binfmt@sha256:400a4873b838d1b89194d982c45e5fb3cda4593fbfd7e08a02e76b03b21166f0 --install arm64
+        fi
+  build:
+    commands:
+      # CodeBuild keeps the working directory between commands, so this runs in cdk/ already.
+      - npx cdk deploy AspmedStack --require-approval never ${CDK_EXTRA_ARGS:-}

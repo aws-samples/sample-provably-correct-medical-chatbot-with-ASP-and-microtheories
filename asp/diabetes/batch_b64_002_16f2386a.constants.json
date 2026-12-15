@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "poor_cell_response": "insulin_resistance",
+  "glucose_in_urine": "glycosuria",
+  "increased_urine_production": "polyuria",
+  "increased_thirst": "polydipsia",
+  "excessive_food_intake": "polyphagia",
+  "high_blood_pressure": "hypertension"
+ },
+ "refused": [
+  "education -> diabetes_education: the check did not confirm they are the same thing (general education of diabetic children and treatment vs. diabetes education; scope differs)"
+ ]
+}

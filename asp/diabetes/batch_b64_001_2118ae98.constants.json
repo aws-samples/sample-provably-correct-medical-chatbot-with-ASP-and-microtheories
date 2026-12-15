@@ -1,0 +1,33 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "pregnant_women": "all_pregnant_women",
+  "glycogen_breakdown": "breakdown_of_glycogen",
+  "latent_autoimmune_diabetes": "lada",
+  "maturity_onset_diabetes": "mody"
+ },
+ "refused": [
+  "malnutrition_related_diabetes -> type_5_diabetes: the names differ in a number",
+  "malnutrition -> type_5_diabetes: the names differ in a number",
+  "lack_of_physical_activity -> physical_inactivity: not both constants of these statements, or one is also a predicate name",
+  "insulin_receptor_defects -> insulin_receptor: the check did not confirm they are the same thing (defects are a subset/aspect of the receptor)",
+  "glucose_storage_as_glycogen -> storage: the check did not confirm they are the same thing (glycogen storage is one specific kind of storage)",
+  "macrosomia_injury_risk -> injury_associated_with_macrosomia: the check did not confirm they are the same thing (risk of injury vs the injury itself (shoulder dystocia is an example))",
+  "increased_fetal_insulin -> fetal_insulin: the check did not confirm they are the same thing (increased level vs insulin itself)",
+  "insulin_antagonist_hormone_increase -> excess_insulin_antagonistic_hormones: the check did not confirm they are the same thing (hormone level increase in pregnancy vs excess hormones from disease)",
+  "insulin_deficiency -> insulin_receptor_insensitivity: the check did not confirm they are the same thing (insulin deficiency vs receptor insensitivity)",
+  "lifestyle_factors -> lifestyle_changes: the check did not confirm they are the same thing (cause factors vs interventions)",
+  "normal_insulin_level -> normal: the check did not confirm they are the same thing (specific insulin level condition vs generic normal)",
+  "glucose_from_noncarbohydrates -> gluconeogenesis: the check did not confirm they are the same thing (the process (gluconeogenesis) and its definition/description are not the same entity)",
+  "single_gene_mutations -> defective_gene: the check did not confirm they are the same thing (single-gene mutations (cause) vs. defective gene; the number and kind differ)",
+  "insulin_secretion -> reduced_insulin_secretion: the check did not confirm they are the same thing (insulin secretion in general vs. reduced secretion; degree differs)",
+  "insulin_responsiveness -> tissue_insulin_responsiveness: the check did not confirm they are the same thing (general insulin responsiveness vs. tissue responsiveness in type 2 diabetes; scope differs)",
+  "slower_onset -> slower: the check did not confirm they are the same thing (the slower onset feature vs. the adjective 'slower'; the term's reason is not the onset speed)",
+  "body_cells -> most_body_cells: the check did not confirm they are the same thing (body cells (about two-thirds) vs. most body cells; the quantity differs)",
+  "abnormal_insulin_action -> genetically_determined_insulin_action: the check did not confirm they are the same thing (abnormal insulin action vs. its genetically determined form; the claim differs)",
+  "type_1_diabetes_patient -> type_1_diabetes: the check did not confirm they are the same thing (the disease vs. the patient)",
+  "type_2_diabetes_patient -> type_2_diabetes: the check did not confirm they are the same thing (patients (people) vs the disease itself)",
+  "fetus -> mother: the check did not confirm they are the same thing (fetus and mother are distinct entities)",
+  "pregnancies -> pregnant_women: the check did not confirm they are the same thing (pregnancies (events) vs pregnant women (people))"
+ ]
+}

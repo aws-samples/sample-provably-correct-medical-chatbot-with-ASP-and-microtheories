@@ -1,0 +1,29 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "obesity_with_type_2_diabetes -> obesity: the names differ in a number",
+  "adults_type_2 -> adults: the names differ in a number",
+  "deaths_in_year_2012 -> deaths: the names differ in a number",
+  "general_practitioner_system_country -> general_practitioner_system: the check did not confirm they are the same thing (a country using the system vs the system itself)",
+  "lowers_blood_sugar -> lowering_blood_sugar: the check did not confirm they are the same thing (property of medication vs the action of lowering; different roles)",
+  "glp_1_agonist -> glp_1: the check did not confirm they are the same thing (GLP-1 agonist drug vs GLP-1 hormone/class example of incretin)",
+  "decreases_mortality -> mortality: the check did not confirm they are the same thing (mortality is a thing; decreases_mortality is a claim about it)",
+  "roman_diet -> roman_lifestyle: the check did not confirm they are the same thing (diet is only part of lifestyle)",
+  "asia_and_africa -> asia: the check did not confirm they are the same thing (Asia and Africa combined vs Asia alone)",
+  "prevalence_adults -> adults: the check did not confirm they are the same thing (a prevalence value vs the adult group)",
+  "prevalence_1980 -> adults_1980: the check did not confirm they are the same thing (a prevalence value vs the 1980 adult group)",
+  "general_practitioners -> specialists: the check did not confirm they are the same thing (general practitioners and specialists are distinct groups)",
+  "modeling -> idf: the check did not confirm they are the same thing (a method vs the organization IDF)",
+  "high_blood_glucose -> blood_sugar_control: the check did not confirm they are the same thing (high glucose vs. its control)",
+  "peripheral_nerves_to_compression -> attributable_to_nerve_compression: the check did not confirm they are the same thing (nerves compressed vs. symptoms attributable to compression)",
+  "live_in_africa -> africa: the check did not confirm they are the same thing (living in Africa vs. the place Africa)",
+  "live_in_asia -> asia: the check did not confirm they are the same thing (living in Asia vs. the place Asia)",
+  "kidney_failure -> kidney_problems: the check did not confirm they are the same thing (kidney failure is a kind of kidney problem, not the same)",
+  "urine_lacks_salt_taste -> salt_taste: the check did not confirm they are the same thing (a state of lacking salt taste vs. the taste itself)",
+  "honey_urine -> urine: the check did not confirm they are the same thing (honey urine is a kind of urine)",
+  "sedentary_lifestyle -> lifestyle_changes: the check did not confirm they are the same thing (one lifestyle change vs. changes in general)",
+  "increased_cardiovascular_risk -> high_blood_pressure: the check did not confirm they are the same thing (cardiovascular risk vs. blood pressure)",
+  "severe_type_2_diabetes -> type_2_diabetes_patient: the check did not confirm they are the same thing (severe cases are a subgroup of patients)"
+ ]
+}

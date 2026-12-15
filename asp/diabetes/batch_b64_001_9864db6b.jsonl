@@ -1,0 +1,274 @@
+{"sid": 64, "stmt": "{ occurs_at_age(type_1_diabetes,any_age) }."}
+{"sid": 64, "stmt": "proportion(type_1_diabetes_cases,diagnosed_in_adulthood,significant)."}
+{"sid": 65, "stmt": "diagnostic_term(lada,type_1_diabetes_in_adults)."}
+{"sid": 65, "stmt": "onset(lada,slower)."}
+{"sid": 65, "stmt": "slower_onset_than(lada,type_1_diabetes_in_children)."}
+{"sid": 66, "stmt": "unofficial_term(type_1_5_diabetes,lada)."}
+{"sid": 66, "stmt": "used_by(type_1_5_diabetes,some)."}
+{"sid": 67, "stmt": "misdiagnosed_as(lada,type_2_diabetes) :- not -misdiagnosed_as(lada,type_2_diabetes)."}
+{"sid": 67, "stmt": "basis_of_misdiagnosis(lada,type_2_diabetes,age)."}
+{"sid": 67, "stmt": "-basis_of_misdiagnosis(lada,type_2_diabetes,cause)."}
+{"sid": 68, "stmt": "insulin_production(lada,higher_than_type_1)."}
+{"sid": 68, "stmt": "-sufficient(insulin_production,lada,healthy_blood_sugar)."}
+{"sid": 69, "stmt": "characterized_by(type_2_diabetes,insulin_resistance)."}
+{"sid": 69, "stmt": "{ combined_with(insulin_resistance,reduced_insulin_secretion,type_2_diabetes) }."}
+{"sid": 69, "stmt": "degree(reduced_insulin_secretion,relatively)."}
+{"sid": 72, "stmt": "classified_separately(D) :- cause_known_defect(D)."}
+{"sid": 73, "stmt": "most_common_type(type_2_diabetes,diabetes_mellitus)."}
+{"sid": 73, "stmt": "percentage_of(type_2_diabetes,diabetes_mellitus,95,percent)."}
+{"sid": 74, "stmt": "proportion(type_2_diabetes_patient,prediabetes_before_diagnosis,many)."}
+{"sid": 74, "stmt": "includes(prediabetes,impaired_fasting_glucose)."}
+{"sid": 74, "stmt": "includes(prediabetes,impaired_glucose_tolerance)."}
+{"sid": 74, "stmt": "precedes(prediabetes,type_2_diabetes)."}
+{"sid": 75, "stmt": "{ slowed_by(progression_prediabetes_to_type_2,lifestyle_changes) }."}
+{"sid": 75, "stmt": "{ reversed_by(progression_prediabetes_to_type_2,lifestyle_changes) }."}
+{"sid": 75, "stmt": "{ slowed_by(progression_prediabetes_to_type_2,insulin_sensitizing_medication) }."}
+{"sid": 75, "stmt": "{ reversed_by(progression_prediabetes_to_type_2,insulin_sensitizing_medication) }."}
+{"sid": 75, "stmt": "{ slowed_by(progression_prediabetes_to_type_2,liver_glucose_reducing_medication) }."}
+{"sid": 75, "stmt": "{ reversed_by(progression_prediabetes_to_type_2,liver_glucose_reducing_medication) }."}
+{"sid": 75, "stmt": "mechanism(insulin_sensitizing_medication,improve_insulin_sensitivity)."}
+{"sid": 75, "stmt": "mechanism(liver_glucose_reducing_medication,reduce_liver_glucose_production)."}
+{"sid": 76, "stmt": "primary_cause(type_2_diabetes,lifestyle_factors)."}
+{"sid": 76, "stmt": "primary_cause(type_2_diabetes,genetics)."}
+{"sid": 77, "stmt": "important_for_development(obesity,type_2_diabetes)."}
+{"sid": 77, "stmt": "important_for_development(physical_inactivity,type_2_diabetes)."}
+{"sid": 77, "stmt": "important_for_development(poor_diet,type_2_diabetes)."}
+{"sid": 77, "stmt": "important_for_development(stress,type_2_diabetes)."}
+{"sid": 77, "stmt": "defined_as(obesity,body_mass_index_above,30)."}
+{"sid": 77, "stmt": "example_of(western_pattern_diet,poor_diet)."}
+{"sid": 77, "stmt": "proportion(lifestyle_factors,important_for_type_2_diabetes,number)."}
+{"sid": 78, "stmt": "percentage_cases_with_excess_body_fat(type_2_diabetes,chinese_and_japanese_descent,30,percent)."}
+{"sid": 78, "stmt": "percentage_cases_with_excess_body_fat_range(type_2_diabetes,european_and_african_descent,60,80,percent)."}
+{"sid": 78, "stmt": "percentage_cases_with_excess_body_fat(type_2_diabetes,pima_indians,100,percent)."}
+{"sid": 78, "stmt": "percentage_cases_with_excess_body_fat(type_2_diabetes,pacific_islanders,100,percent)."}
+{"sid": 79, "stmt": "{ waist_hip_ratio(non_obese_people,high) }."}
+{"sid": 80, "stmt": "increased_risk(sugar_sweetened_drinks,type_2_diabetes)."}
+{"sid": 81, "stmt": "important_for_risk(dietary_fat_type,type_2_diabetes)."}
+{"sid": 81, "stmt": "increased_risk(saturated_fat,type_2_diabetes)."}
+{"sid": 81, "stmt": "increased_risk(trans_fat,type_2_diabetes)."}
+{"sid": 81, "stmt": "decreased_risk(polyunsaturated_fat,type_2_diabetes)."}
+{"sid": 81, "stmt": "decreased_risk(monounsaturated_fat,type_2_diabetes)."}
+{"sid": 82, "stmt": "{ increased_risk(excessive_white_rice,diabetes_mellitus) }."}
+{"sid": 82, "stmt": "stronger_effect_in(excessive_white_rice,chinese_people) :- not -stronger_effect_in(excessive_white_rice,chinese_people)."}
+{"sid": 82, "stmt": "stronger_effect_in(excessive_white_rice,japanese_people) :- not -stronger_effect_in(excessive_white_rice,japanese_people)."}
+{"sid": 83, "stmt": "increased_likelihood(adverse_childhood_experiences,type_2_diabetes,32,percent)."}
+{"sid": 83, "stmt": "includes(adverse_childhood_experiences,abuse)."}
+{"sid": 83, "stmt": "includes(adverse_childhood_experiences,neglect)."}
+{"sid": 83, "stmt": "includes(adverse_childhood_experiences,household_difficulties)."}
+{"sid": 83, "stmt": "strongest_effect(neglect,adverse_childhood_experiences)."}
+{"sid": 83, "stmt": "timing(adverse_childhood_experiences,type_2_diabetes,later_in_life)."}
+{"sid": 84, "stmt": "{ risk_factor(antipsychotic_medication_side_effects,type_2_diabetes) }."}
+{"sid": 84, "stmt": "{ risk_factor(ssri_side_effects,type_2_diabetes) }."}
+{"sid": 84, "stmt": "{ risk_factor(snri_side_effects,type_2_diabetes) }."}
+{"sid": 84, "stmt": "side_effect(antipsychotic_medication,metabolic_abnormalities)."}
+{"sid": 84, "stmt": "side_effect(antipsychotic_medication,dyslipidemia)."}
+{"sid": 84, "stmt": "side_effect(antipsychotic_medication,weight_gain)."}
+{"sid": 84, "stmt": "side_effect(ssri,metabolic_abnormalities)."}
+{"sid": 84, "stmt": "side_effect(ssri,dyslipidemia)."}
+{"sid": 84, "stmt": "side_effect(ssri,weight_gain)."}
+{"sid": 84, "stmt": "side_effect(snri,metabolic_abnormalities)."}
+{"sid": 84, "stmt": "side_effect(snri,dyslipidemia)."}
+{"sid": 84, "stmt": "side_effect(snri,weight_gain)."}
+{"sid": 85, "stmt": "resembles(gestational_diabetes,type_2_diabetes)."}
+{"sid": 85, "stmt": "involves(gestational_diabetes,inadequate_insulin_secretion)."}
+{"sid": 85, "stmt": "involves(gestational_diabetes,inadequate_insulin_responsiveness)."}
+{"sid": 85, "stmt": "degree(inadequate_insulin_secretion,relatively)."}
+{"sid": 86, "stmt": "percentage_range_of(gestational_diabetes,pregnancies,2,10,percent)."}
+{"sid": 86, "stmt": "{ improves_after(gestational_diabetes,delivery) }."}
+{"sid": 86, "stmt": "{ disappears_after(gestational_diabetes,delivery) }."}
+{"sid": 87, "stmt": "recommended_test(pregnant_women,gestational_diabetes)."}
+{"sid": 87, "stmt": "recommended_test_start_range(pregnant_women,gestational_diabetes,24,28,weeks_gestation)."}
+{"sid": 88, "stmt": "diagnosed_in(gestational_diabetes,second_trimester) :- not -diagnosed_in(gestational_diabetes,second_trimester)."}
+{"sid": 88, "stmt": "diagnosed_in(gestational_diabetes,third_trimester) :- not -diagnosed_in(gestational_diabetes,third_trimester)."}
+{"sid": 89, "stmt": "form_found(women_with_gestational_diabetes,type_2_diabetes) :- not -form_found(women_with_gestational_diabetes,type_2_diabetes)."}
+{"sid": 90, "stmt": "treatable(gestational_diabetes,fully)."}
+{"sid": 90, "stmt": "requires(gestational_diabetes,medical_supervision,careful)."}
+{"sid": 90, "stmt": "duration(medical_supervision,throughout_pregnancy)."}
+{"sid": 91, "stmt": "{ management(gestational_diabetes,dietary_changes) }."}
+{"sid": 91, "stmt": "{ management(gestational_diabetes,blood_glucose_monitoring) }."}
+{"sid": 91, "stmt": "{ management(gestational_diabetes,insulin) }."}
+{"sid": 91, "stmt": "proportion(gestational_diabetes_patient,requires_insulin,some)."}
+{"sid": 92, "stmt": "{ transient(gestational_diabetes) }."}
+{"sid": 92, "stmt": "{ damages_health(untreated_gestational_diabetes,fetus) }."}
+{"sid": 92, "stmt": "{ damages_health(untreated_gestational_diabetes,mother) }."}
+{"sid": 93, "stmt": "risk_to_baby(untreated_gestational_diabetes,macrosomia)."}
+{"sid": 93, "stmt": "risk_to_baby(untreated_gestational_diabetes,congenital_heart_abnormalities)."}
+{"sid": 93, "stmt": "risk_to_baby(untreated_gestational_diabetes,central_nervous_system_abnormalities)."}
+{"sid": 93, "stmt": "risk_to_baby(untreated_gestational_diabetes,skeletal_muscle_malformations)."}
+{"sid": 93, "stmt": "definition(macrosomia,high_birth_weight)."}
+{"sid": 94, "stmt": "{ inhibits(increased_fetal_insulin,fetal_surfactant_production) }."}
+{"sid": 94, "stmt": "{ causes(increased_fetal_insulin,infant_respiratory_distress_syndrome) }."}
+{"sid": 95, "stmt": "{ results_in(red_blood_cell_destruction,high_blood_bilirubin) }."}
+{"sid": 96, "stmt": "{ occurs_in(perinatal_death,severe_gestational_diabetes) }."}
+{"sid": 96, "stmt": "cause(poor_placental_perfusion,perinatal_death) :- not -cause(poor_placental_perfusion,perinatal_death)."}
+{"sid": 96, "stmt": "due_to(poor_placental_perfusion,vascular_impairment)."}
+{"sid": 97, "stmt": "{ indicated(labor_induction,decreased_placental_function) }."}
+{"sid": 98, "stmt": "{ performed(caesarean_section,marked_fetal_distress) }."}
+{"sid": 98, "stmt": "example_of(shoulder_dystocia,injury_from_macrosomia)."}
+{"sid": 99, "stmt": "{ involves(postpartum_screening,dietary_interventions) }."}
+{"sid": 99, "stmt": "{ involves(postpartum_screening,lifestyle_interventions) }."}
+{"sid": 99, "stmt": "{ involves(postpartum_screening,drug_interventions) }."}
+{"sid": 99, "stmt": "used_to(postpartum_interventions,prevent_type_2_diabetes)."}
+{"sid": 99, "stmt": "used_to(postpartum_interventions,delay_type_2_diabetes_progression)."}
+{"sid": 100, "stmt": "rarity(mody,rare)."}
+{"sid": 100, "stmt": "inheritance(mody,autosomal_dominant)."}
+{"sid": 100, "stmt": "form_of(mody,diabetes_mellitus)."}
+{"sid": 100, "stmt": "due_to(mody,single_gene_mutations)."}
+{"sid": 100, "stmt": "proportion(mody_mutations,several_genes,several)."}
+{"sid": 100, "stmt": "causes(single_gene_mutations,defective_insulin_production)."}
+{"sid": 101, "stmt": "less_common_than(mody,three_main_types)."}
+{"sid": 101, "stmt": "percentage_range_of(mody,diabetes_cases,1,2,percent)."}
+{"sid": 102, "stmt": "name_refers_to(mody,early_hypotheses)."}
+{"sid": 103, "stmt": "due_to(mody,defective_gene)."}
+{"sid": 103, "stmt": "varies_with(mody,age_at_presentation,specific_gene_defect)."}
+{"sid": 103, "stmt": "varies_with(mody,severity,specific_gene_defect)."}
+{"sid": 103, "stmt": "subtypes_at_least(mody,14)."}
+{"sid": 104, "stmt": "controllable_without(mody,insulin) :- not -controllable_without(mody,insulin)."}
+{"sid": 105, "stmt": "also_termed(malnutrition_related_diabetes,type_5_diabetes)."}
+{"sid": 105, "stmt": "involves(type_5_diabetes,decreased_insulin_production)."}
+{"sid": 105, "stmt": "similar_to(type_5_diabetes,type_1_diabetes)."}
+{"sid": 105, "stmt": "primarily_related_to(type_5_diabetes,malnutrition)."}
+{"sid": 105, "stmt": "-primarily_related_to(type_5_diabetes,autoimmune_beta_cell_damage)."}
+{"sid": 106, "stmt": "-develops(type_5_diabetes_patient,ketonuria)."}
+{"sid": 106, "stmt": "-develops(type_5_diabetes_patient,ketosis)."}
+{"sid": 106, "stmt": "develops(type_1_diabetes_patient,ketosis)."}
+{"sid": 106, "stmt": "develops(type_1_diabetes_patient,ketonuria)."}
+{"sid": 107, "stmt": "icd_10_entity(malnutrition_related_diabetes_mellitus,e12)."}
+{"sid": 107, "stmt": "icd_10_year(1992)."}
+{"sid": 107, "stmt": "deprecated_by(malnutrition_related_diabetes_mellitus,who)."}
+{"sid": 107, "stmt": "taxonomy_introduced_year(current_taxonomy,1999)."}
+{"sid": 107, "stmt": "deprecated_at_year(malnutrition_related_diabetes_mellitus,1999)."}
+{"sid": 108, "stmt": "normal(insulin_levels,receptor_nonresponse_diabetes)."}
+{"sid": 108, "stmt": "distinguishes(normal_insulin_levels,receptor_nonresponse_diabetes,type_2_diabetes)."}
+{"sid": 108, "stmt": "rarity(receptor_nonresponse_diabetes,very_uncommon)."}
+{"sid": 109, "stmt": "{ leads_to(genetic_mutations,beta_cell_function_defects) }."}
+{"sid": 109, "stmt": "type_of(genetic_mutations,autosomal)."}
+{"sid": 109, "stmt": "type_of(genetic_mutations,mitochondrial)."}
+{"sid": 110, "stmt": "{ genetically_determined(abnormal_insulin_action) }."}
+{"sid": 111, "stmt": "{ leads_to(extensive_pancreas_damage,diabetes_mellitus) }."}
+{"sid": 111, "stmt": "example_of(chronic_pancreatitis,extensive_pancreas_damage)."}
+{"sid": 111, "stmt": "example_of(cystic_fibrosis,extensive_pancreas_damage)."}
+{"sid": 112, "stmt": "{ causes(excess_insulin_antagonist_hormones,diabetes_mellitus) }."}
+{"sid": 112, "stmt": "resolved_when(diabetes_mellitus,hormone_excess_removed) :- not -resolved_when(diabetes_mellitus,hormone_excess_removed)."}
+{"sid": 113, "stmt": "proportion(drugs,impair_insulin_secretion,many)."}
+{"sid": 113, "stmt": "proportion(toxins,damage_beta_cells,some)."}
+{"sid": 113, "stmt": "{ increases_insulin_resistance(glucocorticoids) }."}
+{"sid": 113, "stmt": "{ provokes(glucocorticoids,steroid_diabetes) }."}
+{"sid": 113, "stmt": "increases_insulin_resistance(other_toxins)."}
+{"sid": 114, "stmt": "{ develops(people,double_diabetes) }."}
+{"sid": 115, "stmt": "hallmark(insulin_resistance,type_2_diabetes)."}
+{"sid": 116, "stmt": "discovered_in_year(double_diabetes,1990)."}
+{"sid": 116, "stmt": "discovered_in_year(double_diabetes,1991)."}
+{"sid": 117, "stmt": "{ increases_risk(listed_disorders,diabetes_mellitus) }."}
+{"sid": 118, "stmt": "caused_by(brain_insulin_resistance,alzheimers_disease)."}
+{"sid": 118, "stmt": "proportion(researchers,use_term_type_3_diabetes,some)."}
+{"sid": 118, "stmt": "proportion(researchers,reject_term_type_3_diabetes,some)."}
+{"sid": 119, "stmt": "used_to_describe(type_4_diabetes,age_related_insulin_resistance)."}
+{"sid": 119, "stmt": "subject(type_4_diabetes,lean_mice)."}
+{"sid": 120, "stmt": "-commonly_used(type_3_diabetes,human_health_care)."}
+{"sid": 120, "stmt": "-commonly_used(type_4_diabetes,human_health_care)."}
+{"sid": 121, "stmt": "principal_hormone(insulin,glucose_uptake_regulation)."}
+{"sid": 121, "stmt": "regulates_uptake(insulin,glucose,liver)."}
+{"sid": 121, "stmt": "regulates_uptake(insulin,glucose,adipose_tissue)."}
+{"sid": 121, "stmt": "regulates_uptake(insulin,glucose,muscle)."}
+{"sid": 121, "stmt": "-regulates_uptake_via_insulin(smooth_muscle)."}
+{"sid": 121, "stmt": "acts_via(insulin,igf_1,smooth_muscle)."}
+{"sid": 121, "stmt": "direction(glucose_uptake,blood_to_cells)."}
+{"sid": 122, "stmt": "because(central_role,insulin_regulates_glucose_uptake)."}
+{"sid": 123, "stmt": "source_of_glucose(body,intestinal_absorption_of_food)."}
+{"sid": 123, "stmt": "source_of_glucose(body,glycogenolysis)."}
+{"sid": 123, "stmt": "source_of_glucose(body,gluconeogenesis)."}
+{"sid": 123, "stmt": "definition(glycogenolysis,breakdown_of_glycogen)."}
+{"sid": 123, "stmt": "storage_form_of(glycogen,glucose)."}
+{"sid": 123, "stmt": "found_in(glycogen,liver)."}
+{"sid": 123, "stmt": "number_of_sources(glucose,3)."}
+{"sid": 124, "stmt": "role(insulin,regulating_glucose_levels,critical)."}
+{"sid": 125, "stmt": "{ inhibits(insulin,glycogenolysis) }."}
+{"sid": 125, "stmt": "{ inhibits(insulin,gluconeogenesis) }."}
+{"sid": 125, "stmt": "{ stimulates(insulin,glucose_storage_as_glycogen) }."}
+{"sid": 126, "stmt": "released_by(insulin,beta_cells)."}
+{"sid": 126, "stmt": "found_in(beta_cells,islets_of_langerhans)."}
+{"sid": 126, "stmt": "located_in(islets_of_langerhans,pancreas)."}
+{"sid": 126, "stmt": "response_to(insulin_release,rising_blood_glucose)."}
+{"sid": 126, "stmt": "follows(rising_blood_glucose,eating) :- not -follows(rising_blood_glucose,eating)."}
+{"sid": 127, "stmt": "used_for(glucose_absorbed,fuel)."}
+{"sid": 127, "stmt": "used_for(glucose_absorbed,conversion_to_other_molecules)."}
+{"sid": 127, "stmt": "used_for(glucose_absorbed,storage)."}
+{"sid": 65, "stmt": "full_name(lada,latent_autoimmune_diabetes)."}
+{"sid": 65, "stmt": "full_name_qualifier(lada,of_adults)."}
+{"sid": 66, "stmt": "reason_for_term(type_1_5_diabetes,lada_onset_slower)."}
+{"sid": 66, "stmt": "onset_speed(lada,slower)."}
+{"sid": 66, "stmt": "compared_with(lada,type_1_diabetes_children)."}
+{"sid": 70, "stmt": "believed_involved(insulin_receptor,tissue_insulin_responsiveness,type_2_diabetes)."}
+{"sid": 70, "stmt": "responsiveness(body_tissues,insulin,defective)."}
+{"sid": 71, "stmt": "-known(insulin_receptor_defects,tissue_insulin_responsiveness)."}
+{"sid": 71, "stmt": "specific_defects(insulin_receptor,tissue_insulin_responsiveness)."}
+{"sid": 72, "stmt": "classified_separately(known_defect_diabetes)."}
+{"sid": 72, "stmt": "cause(known_defect_diabetes,known_defect)."}
+{"sid": 88, "stmt": "diagnosed_in(gestational_diabetes,second_trimester) :- not -diagnosed_in(gestational_diabetes,second_trimester)."}
+{"sid": 88, "stmt": "diagnosed_in(gestational_diabetes,third_trimester) :- not -diagnosed_in(gestational_diabetes,third_trimester)."}
+{"sid": 88, "stmt": "because_of(diagnosed_in_late_pregnancy,insulin_antagonist_hormone_increase)."}
+{"sid": 88, "stmt": "level(insulin_antagonist_hormones,increased)."}
+{"sid": 88, "stmt": "occurs_in(insulin_antagonist_hormone_increase,second_trimester)."}
+{"sid": 88, "stmt": "occurs_in(insulin_antagonist_hormone_increase,third_trimester)."}
+{"sid": 89, "stmt": "percentage_range_of(gd_women,other_diabetes_postpartum,5,10,percent)."}
+{"sid": 89, "stmt": "group(gd_women)."}
+{"sid": 89, "stmt": "history_of(gd_women,gestational_diabetes)."}
+{"sid": 89, "stmt": "other_form(gd_women,type_2_diabetes) :- not -other_form(gd_women,type_2_diabetes)."}
+{"sid": 98, "stmt": "{ performed(caesarean_section,fetal_distress) }."}
+{"sid": 98, "stmt": "{ performed(caesarean_section,macrosomia_injury_risk) }."}
+{"sid": 98, "stmt": "severity(fetal_distress,marked)."}
+{"sid": 98, "stmt": "risk(macrosomia_injury,increased)."}
+{"sid": 98, "stmt": "example_of(shoulder_dystocia,macrosomia_injury_risk)."}
+{"sid": 99, "stmt": "risk_ratio(type_2_diabetes,gd_history_women,10)."}
+{"sid": 99, "stmt": "group(gd_history_women)."}
+{"sid": 99, "stmt": "history_of(gd_history_women,gestational_diabetes)."}
+{"sid": 99, "stmt": "{ involves(postpartum_screening,dietary_intervention) }."}
+{"sid": 99, "stmt": "{ involves(postpartum_screening,lifestyle_intervention) }."}
+{"sid": 99, "stmt": "{ involves(postpartum_screening,drug_intervention) }."}
+{"sid": 99, "stmt": "because(postpartum_interventions,type_2_risk_higher)."}
+{"sid": 99, "stmt": "used_to(postpartum_interventions,prevent_type_2_diabetes)."}
+{"sid": 99, "stmt": "used_to(postpartum_interventions,delay_type_2_progression)."}
+{"sid": 100, "stmt": "full_name(mody,maturity_onset_diabetes)."}
+{"sid": 100, "stmt": "full_name_qualifier(mody,of_the_young)."}
+{"sid": 100, "stmt": "proportion(mody,rarity,rare)."}
+{"sid": 100, "stmt": "inheritance(mody,autosomal_dominant)."}
+{"sid": 100, "stmt": "cause(mody,single_gene_mutation)."}
+{"sid": 100, "stmt": "proportion(mody_mutations,causing_insulin_defects,several)."}
+{"sid": 100, "stmt": "effect(single_gene_mutation,insulin_production,defective)."}
+{"sid": 108, "stmt": "proportion(diabetes_cases,receptor_nonresponse,some)."}
+{"sid": 108, "stmt": "cause(receptor_nonresponse,tissue_receptors_not_responding)."}
+{"sid": 108, "stmt": "insulin_level(receptor_nonresponse,normal)."}
+{"sid": 108, "stmt": "separates_from(normal_insulin_levels,type_2_diabetes)."}
+{"sid": 108, "stmt": "proportion(receptor_nonresponse_form,commonness,very_uncommon)."}
+{"sid": 115, "stmt": "definition(double_diabetes,type_1_insulin_resistant)."}
+{"sid": 115, "stmt": "definition(double_diabetes,type_1_family_history_t2)."}
+{"sid": 115, "stmt": "hallmark_of(insulin_resistance,type_2_diabetes)."}
+{"sid": 115, "stmt": "history_of(type_1_family_history_t2,type_2_diabetes)."}
+{"sid": 118, "stmt": "termed(brain_insulin_resistance,type_3_diabetes)."}
+{"sid": 118, "stmt": "cause(brain_insulin_resistance,alzheimers_disease)."}
+{"sid": 118, "stmt": "proportion(researchers,term_brain_insulin_resistance,some)."}
+{"sid": 118, "stmt": "rejected_by(type_3_diabetes,some_researchers)."}
+{"sid": 118, "stmt": "reason_for_rejection(type_3_diabetes,confusion_with_type_3)."}
+{"sid": 122, "stmt": "central_role(insulin_deficiency,diabetes_mellitus_forms)."}
+{"sid": 122, "stmt": "central_role(receptor_insensitivity,diabetes_mellitus_forms)."}
+{"sid": 122, "stmt": "scope(diabetes_mellitus_forms,all)."}
+{"sid": 123, "stmt": "main_source(body,glucose,intestinal_absorption)."}
+{"sid": 123, "stmt": "main_source(body,glucose,glycogenolysis)."}
+{"sid": 123, "stmt": "main_source(body,glucose,gluconeogenesis)."}
+{"sid": 123, "stmt": "number_of_sources(glucose,3)."}
+{"sid": 123, "stmt": "definition(glycogenolysis,glycogen_breakdown)."}
+{"sid": 123, "stmt": "storage_form(glycogen,glucose)."}
+{"sid": 123, "stmt": "found_in(glycogen,liver)."}
+{"sid": 123, "stmt": "definition(gluconeogenesis,glucose_generation)."}
+{"sid": 123, "stmt": "substrate(gluconeogenesis,non_carbohydrates)."}
+{"sid": 125, "stmt": "{ inhibits(insulin,glycogen_breakdown) }."}
+{"sid": 125, "stmt": "{ inhibits(insulin,gluconeogenesis) }."}
+{"sid": 125, "stmt": "{ stimulates(insulin,glucose_transport_fat) }."}
+{"sid": 125, "stmt": "{ stimulates(insulin,glucose_transport_muscle) }."}
+{"sid": 125, "stmt": "{ stimulates(insulin,glycogen_storage) }."}
+{"sid": 127, "stmt": "ratio(body_cells,insulin_glucose_users,2,3)."}
+{"sid": 127, "stmt": "used_to(insulin,absorb_glucose_from_blood)."}
+{"sid": 127, "stmt": "used_to(insulin,fuel_use)."}
+{"sid": 127, "stmt": "used_to(insulin,molecule_conversion)."}
+{"sid": 127, "stmt": "used_to(insulin,glucose_storage)."}

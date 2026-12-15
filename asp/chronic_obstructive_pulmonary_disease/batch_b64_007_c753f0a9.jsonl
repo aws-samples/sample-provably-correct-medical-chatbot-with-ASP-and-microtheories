@@ -1,0 +1,207 @@
+{"sid": 448, "stmt": "{ safe_for(laba,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 448, "stmt": "{ safe_for(lama,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 448, "stmt": "{ safe_for(laba_lama_combination,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 448, "stmt": "usage_duration(laba,long_term)."}
+{"sid": 448, "stmt": "usage_duration(lama,long_term)."}
+{"sid": 448, "stmt": "improves(laba_lama_combination,lung_function)."}
+{"sid": 448, "stmt": "improves(laba_lama_combination,quality_of_life)."}
+{"sid": 448, "stmt": "reduces(laba_lama_combination,copd_symptom)."}
+{"sid": 448, "stmt": "reduces(laba_lama_combination,rescue_medication_use)."}
+{"sid": 448, "stmt": "abbreviation(cid,clinically_important_deterioration)."}
+{"sid": 449, "stmt": "treatment_option(triple_therapy,chronic_obstructive_pulmonary_disease,severe)."}
+{"sid": 449, "stmt": "consists_of(triple_therapy,laba)."}
+{"sid": 449, "stmt": "consists_of(triple_therapy,lama)."}
+{"sid": 449, "stmt": "consists_of(triple_therapy,inhaled_corticosteroid)."}
+{"sid": 449, "stmt": "evidence_of_benefit(triple_therapy,chronic_obstructive_pulmonary_disease,some)."}
+{"sid": 449, "stmt": "abbreviation(ics,inhaled_corticosteroid)."}
+{"sid": 450, "stmt": "{ safer_than(laba_lama_combination,triple_therapy) } :- high_risk(P,pneumonia)."}
+{"sid": 450, "stmt": "increases_risk(inhaled_corticosteroid,pneumonia)."}
+{"sid": 451, "stmt": "main_anticholinergic(ipratropium,chronic_obstructive_pulmonary_disease)."}
+{"sid": 451, "stmt": "main_anticholinergic(tiotropium,chronic_obstructive_pulmonary_disease)."}
+{"sid": 452, "stmt": "is_a(ipratropium,short_acting_muscarinic_antagonist)."}
+{"sid": 452, "stmt": "abbreviation(sama,short_acting_muscarinic_antagonist)."}
+{"sid": 452, "stmt": "is_a(tiotropium,long_acting_muscarinic_antagonist)."}
+{"sid": 452, "stmt": "abbreviation(lama,long_acting_muscarinic_antagonist)."}
+{"sid": 453, "stmt": "improves(tiotropium,lung_function)."}
+{"sid": 453, "stmt": "improves(tiotropium,quality_of_life)."}
+{"sid": 453, "stmt": "improves(tiotropium,exercise_endurance)."}
+{"sid": 453, "stmt": "reduces(tiotropium,shortness_of_breath)."}
+{"sid": 453, "stmt": "reduces(tiotropium,hyperinflation)."}
+{"sid": 453, "stmt": "reduces(tiotropium,exacerbation)."}
+{"sid": 453, "stmt": "reduces(tiotropium,rescue_medication_use)."}
+{"sid": 453, "stmt": "reduces(tiotropium,hospitalization_rate)."}
+{"sid": 453, "stmt": "reduces(tiotropium,mortality)."}
+{"sid": 454, "stmt": "better_than(tiotropium,ipratropium,tiotropium_benefit)."}
+{"sid": 455, "stmt": "{ causes(anticholinergic,dry_mouth) }."}
+{"sid": 455, "stmt": "{ causes(anticholinergic,urinary_tract_symptom) }."}
+{"sid": 455, "stmt": "applies_to(urinary_tract_symptom,men)."}
+{"sid": 456, "stmt": "-associated_with(lama,increased_risk,heart_disease)."}
+{"sid": 457, "stmt": "is_a(aclidinium,long_acting_muscarinic_antagonist)."}
+{"sid": 457, "stmt": "reduces(aclidinium,shortness_of_breath)."}
+{"sid": 457, "stmt": "improves(aclidinium,lung_function)."}
+{"sid": 457, "stmt": "improves(aclidinium,quality_of_life)."}
+{"sid": 458, "stmt": "is_a(umeclidinium_bromide,long_acting_muscarinic_antagonist)."}
+{"sid": 458, "stmt": "anticholinergic_alternative(umeclidinium_bromide)."}
+{"sid": 459, "stmt": "{ similar_efficacy(aclidinium,tiotropium) }."}
+{"sid": 459, "stmt": "{ similar_efficacy(glycopyrronium,tiotropium) }."}
+{"sid": 459, "stmt": "{ similar_efficacy(umeclidinium,tiotropium) }."}
+{"sid": 459, "stmt": "more_effective_than(aclidinium,placebo)."}
+{"sid": 459, "stmt": "more_effective_than(glycopyrronium,placebo)."}
+{"sid": 459, "stmt": "more_effective_than(umeclidinium,placebo)."}
+{"sid": 459, "stmt": "more_effective_than(tiotropium,placebo)."}
+{"sid": 460, "stmt": "is_a(inhaled_corticosteroid,anti_inflammatory)."}
+{"sid": 460, "stmt": "recommended_by(inhaled_corticosteroid,gold,first_line_maintenance_treatment)."}
+{"sid": 461, "stmt": "increases_risk(inhaled_corticosteroid,pneumonia,severe_cases)."}
+{"sid": 461, "stmt": "usage_pattern(inhaled_corticosteroid,regular)."}
+{"sid": 462, "stmt": "shown_by(studies,associated(corticosteroid_type,pneumonia_risk))."}
+{"sid": 462, "stmt": "associated_with(pneumonia_risk,all_corticosteroid_types)."}
+{"sid": 462, "stmt": "noted(dose_response_relationship,corticosteroid,pneumonia_risk)."}
+{"sid": 463, "stmt": "{ effective_for(oral_glucocorticoid,acute_exacerbation) }."}
+{"sid": 464, "stmt": "{ fewer_side_effects(oral_glucocorticoid,intravenous_glucocorticoid) }."}
+{"sid": 465, "stmt": "equally_effective(steroid_duration(5,days),steroid_duration(10,days))."}
+{"sid": 465, "stmt": "equally_effective(steroid_duration(5,days),steroid_duration(14,days))."}
+{"sid": 466, "stmt": "associated_with(corticosteroid,decrease,lymphoid_follicle_number)."}
+{"sid": 466, "stmt": "located_in(lymphoid_follicle,bronchial_lymphoid_tissue)."}
+{"sid": 467, "stmt": "improves(triple_inhaled_therapy,lung_function)."}
+{"sid": 467, "stmt": "reduces(triple_inhaled_therapy,symptom)."}
+{"sid": 467, "stmt": "reduces(triple_inhaled_therapy,exacerbation)."}
+{"sid": 467, "stmt": "more_effective_than(triple_inhaled_therapy,monotherapy)."}
+{"sid": 467, "stmt": "more_effective_than(triple_inhaled_therapy,dual_therapy)."}
+{"sid": 467, "stmt": "consists_of(triple_inhaled_therapy,laba)."}
+{"sid": 467, "stmt": "consists_of(triple_inhaled_therapy,lama)."}
+{"sid": 467, "stmt": "consists_of(triple_inhaled_therapy,inhaled_corticosteroid)."}
+{"sid": 468, "stmt": "recommends(nice,inhaled_corticosteroid,people_with_asthmatic_features)."}
+{"sid": 468, "stmt": "recommends(nice,inhaled_corticosteroid,people_with_steroid_responsiveness)."}
+{"sid": 469, "stmt": "is_a(pde4_inhibitor,anti_inflammatory)."}
+{"sid": 470, "stmt": "is_a(roflumilast,pde4_inhibitor)."}
+{"sid": 470, "stmt": "route(roflumilast,oral)."}
+{"sid": 470, "stmt": "frequency(roflumilast,daily,1)."}
+{"sid": 470, "stmt": "used_to(roflumilast,reduce_inflammation)."}
+{"sid": 470, "stmt": "-has_effect(roflumilast,direct_bronchodilatory)."}
+{"sid": 471, "stmt": "treats(roflumilast,chronic_bronchitis)."}
+{"sid": 471, "stmt": "used_with(roflumilast,systemic_corticosteroid)."}
+{"sid": 472, "stmt": "reported_adverse_effect(roflumilast,early_in_treatment)."}
+{"sid": 472, "stmt": "decreases_over_time(roflumilast_adverse_effect,continued_treatment)."}
+{"sid": 472, "stmt": "reversible(roflumilast_adverse_effect)."}
+{"sid": 473, "stmt": "adverse_effect(roflumilast,weight_loss,dramatic)."}
+{"sid": 473, "stmt": "avoid_use(roflumilast,underweight_people)."}
+{"sid": 474, "stmt": "caution_use(roflumilast,depression_patients)."}
+{"sid": 475, "stmt": "{ improves(antibiotic,outcomes) } :- hospitalized(P)."}
+{"sid": 475, "stmt": "{ improves(antibiotic,outcomes) } :- severe_exacerbation(P)."}
+{"sid": 476, "stmt": "effective_for(macrolide,reducing_exacerbation_frequency)."}
+{"sid": 476, "stmt": "example_of(azithromycin,macrolide)."}
+{"sid": 477, "stmt": "-clear_evidence(antibiotic,improved_outcomes,less_severe_cases)."}
+{"sid": 478, "stmt": "-recommended(routine_antibiotic,mild_cases)."}
+{"sid": 478, "stmt": "-recommended(routine_antibiotic,outpatient_cases)."}
+{"sid": 478, "stmt": "condition_for_non_recommendation(no_bacterial_infection_signs)."}
+{"sid": 479, "stmt": "recommends_against(fda,fluoroquinolone,when_other_options_available)."}
+{"sid": 481, "stmt": "major_concern(antibiotic,bacterial_resistance)."}
+{"sid": 481, "stmt": "shown(bacterial_resistance,antibiotic)."}
+{"sid": 482, "stmt": "{ reduces(long_term_antibiotic,microbial_diversity) }."}
+{"sid": 482, "stmt": "located_in(microbial_diversity,respiratory_tract)."}
+{"sid": 483, "stmt": "side_effect(long_term_antibiotic,hearing_loss)."}
+{"sid": 483, "stmt": "side_effect(long_term_antibiotic,tinnitus)."}
+{"sid": 483, "stmt": "side_effect(long_term_antibiotic,long_qt_syndrome)."}
+{"sid": 483, "stmt": "known_as(heart_rhythm_change,long_qt_syndrome)."}
+{"sid": 484, "stmt": "evidence_of(macrolide,reduces,exacerbation_frequency)."}
+{"sid": 484, "stmt": "example_of(azithromycin,macrolide)."}
+{"sid": 484, "stmt": "example_of(clarithromycin,macrolide)."}
+{"sid": 484, "stmt": "example_of(erythromycin,macrolide)."}
+{"sid": 485, "stmt": "unclear_mechanism(macrolide,antibacterial_property)."}
+{"sid": 485, "stmt": "unclear_mechanism(macrolide,immunomodulant_property)."}
+{"sid": 486, "stmt": "uncertain_effect(macrolide,airway_inflammation)."}
+{"sid": 486, "stmt": "significant_reduction(macrolide,neutrophil_cell_count)."}
+{"sid": 487, "stmt": "suggested_most_promising(azithromycin,macrolide)."}
+{"sid": 487, "stmt": "reason(azithromycin,better_patient_adherence)."}
+{"sid": 487, "stmt": "reason(azithromycin,better_dose_management)."}
+{"sid": 487, "stmt": "reason(azithromycin,better_side_effect_tolerability)."}
+{"sid": 488, "stmt": "caution_use(azithromycin,very_cautious)."}
+{"sid": 488, "stmt": "{ causes(azithromycin,serious_side_effect) }."}
+{"sid": 488, "stmt": "{ causes(azithromycin,increased_antibiotic_resistance) }."}
+{"sid": 489, "stmt": "is_a(roxithromycin,macrolide)."}
+{"sid": 489, "stmt": "is_a(moxifloxacin,quinolone)."}
+{"sid": 489, "stmt": "-improves(roxithromycin,exacerbation_rate)."}
+{"sid": 489, "stmt": "-improves(moxifloxacin,exacerbation_rate)."}
+{"sid": 490, "stmt": "{ increases(moxifloxacin,exacerbation_rate) }."}
+{"sid": 490, "stmt": "{ increases(doxycycline,exacerbation_rate) }."}
+{"sid": 490, "stmt": "suggests_ineffective(fluoroquinolone)."}
+{"sid": 490, "stmt": "suggests_ineffective(tetracycline)."}
+{"sid": 491, "stmt": "is_a(theophylline,methylxanthine)."}
+{"sid": 491, "stmt": "widely_used(methylxanthine)."}
+{"sid": 493, "stmt": "improves(theophylline,inspiratory_muscle_function)."}
+{"sid": 493, "stmt": "unclear_causal_effect(theophylline,inspiratory_muscle_function)."}
+{"sid": 494, "stmt": "improves(theophylline,breathlessness,add_on_to_salmeterol)."}
+{"sid": 495, "stmt": "reported_with(theophylline_improvement,sustained_release_preparation,all)."}
+{"sid": 496, "stmt": "recommended_because(methylxanthine_not_recommended,adverse_effect)."}
+{"sid": 497, "stmt": "{ reduces(mucolytic,exacerbation) }."}
+{"sid": 497, "stmt": "proportion(chronic_bronchitis_patient,mucolytic_benefit,some)."}
+{"sid": 497, "stmt": "reduces(mucolytic,hospitalization,fewer)."}
+{"sid": 497, "stmt": "reduces(mucolytic,disability_days,fewer,1,month)."}
+{"sid": 498, "stmt": "recommended_by(erdosteine,nice)."}
+{"sid": 499, "stmt": "supports(gold,mucolytic,some)."}
+{"sid": 499, "stmt": "advised_against(mucolytic,inhaled_corticosteroid_use)."}
+{"sid": 500, "stmt": "has_property(erdosteine,antioxidant)."}
+{"sid": 500, "stmt": "-enough_evidence(antioxidant,general_use)."}
+{"sid": 501, "stmt": "reduces(erdosteine,exacerbation_risk)."}
+{"sid": 501, "stmt": "shortens(erdosteine,exacerbation_duration)."}
+{"sid": 501, "stmt": "shortens(erdosteine,hospital_stay)."}
+{"sid": 501, "stmt": "shown(erdosteine,significant_effect)."}
+{"sid": 502, "stmt": "-recommended(cough_medicine,chronic_obstructive_pulmonary_disease)."}
+{"sid": 503, "stmt": "-contraindicated(beta_blocker,chronic_obstructive_pulmonary_disease)."}
+{"sid": 503, "stmt": "recommended_only_if(beta_blocker,concomitant_cardiovascular_disease)."}
+{"sid": 505, "stmt": "defined_as(low_oxygen,partial_pressure_oxygen(below,50,55,mmhg))."}
+{"sid": 505, "stmt": "defined_as(low_oxygen,oxygen_saturation(below,88,percent))."}
+{"sid": 506, "stmt": "recommended_oxygen_threshold(complications,partial_pressure_oxygen(between,56,59,mmhg))."}
+{"sid": 506, "stmt": "complication(cor_pulmonale)."}
+{"sid": 506, "stmt": "complication(pulmonary_hypertension)."}
+{"sid": 507, "stmt": "duration(oxygen_therapy,between,15,18,hours_per_day)."}
+{"sid": 507, "stmt": "decreases_risk(oxygen_therapy,heart_failure)."}
+{"sid": 507, "stmt": "decreases_risk(oxygen_therapy,death)."}
+{"sid": 508, "stmt": "{ improves(ambulatory_oxygen,shortness_of_breath) } :- normal_or_mildly_low_oxygen(P)."}
+{"sid": 508, "stmt": "condition(ambulatory_oxygen_improvement,during_exercise)."}
+{"sid": 508, "stmt": "{ -improves(ambulatory_oxygen,breathlessness) } :- normal_or_mildly_low_oxygen(P)."}
+{"sid": 508, "stmt": "{ -improves(ambulatory_oxygen,quality_of_life) } :- normal_or_mildly_low_oxygen(P)."}
+{"sid": 509, "stmt": "proportion(acute_exacerbation_patient,requires_oxygen_therapy,many)."}
+{"sid": 509, "stmt": "{ causes(high_oxygen_concentration,increased_carbon_dioxide) }."}
+{"sid": 509, "stmt": "{ causes(high_oxygen_concentration,worsened_outcomes) }."}
+{"sid": 509, "stmt": "condition(high_oxygen_concentration_risk,ignoring_oxygen_saturation)."}
+{"sid": 511, "stmt": "reassess_after(long_term_oxygen_therapy,between,60,90,days)."}
+{"sid": 511, "stmt": "reassess_to_determine(long_term_oxygen_therapy,supplemental_oxygen_still_indicated)."}
+{"sid": 511, "stmt": "reassess_to_determine(long_term_oxygen_therapy,supplemental_oxygen_effective)."}
+{"sid": 448, "stmt": "reduces(laba_lama_combination,exacerbation_risk)."}
+{"sid": 448, "stmt": "risk_type(exacerbation_risk,first_moderate_severe)."}
+{"sid": 448, "stmt": "reduces(laba_lama_combination,deterioration_risk)."}
+{"sid": 448, "stmt": "risk_type(deterioration_risk,first_clinically_important)."}
+{"sid": 450, "stmt": "recommended_because(laba_lama_combination,pneumonia_risk_increase)."}
+{"sid": 450, "stmt": "increases(inhaled_corticosteroid,pneumonia_risk)."}
+{"sid": 460, "stmt": "recommended_for(inhaled_corticosteroid,copd_patient)."}
+{"sid": 460, "stmt": "condition(copd_patient,repeated_flare_up)."}
+{"sid": 460, "stmt": "has_disease(copd_patient,chronic_obstructive_pulmonary_disease)."}
+{"sid": 462, "stmt": "related_to(pneumonia_risk,disease_severity)."}
+{"sid": 462, "stmt": "severity_of(disease_severity,chronic_obstructive_pulmonary_disease)."}
+{"sid": 469, "stmt": "improves(pde4_inhibitor,lung_function,chronic_obstructive_pulmonary_disease)."}
+{"sid": 469, "stmt": "reduces(pde4_inhibitor,exacerbation,chronic_obstructive_pulmonary_disease)."}
+{"sid": 469, "stmt": "disease_severity_level(chronic_obstructive_pulmonary_disease,moderate_to_severe)."}
+{"sid": 479, "stmt": "recommended_because(fda_avoid_fluoroquinolone,serious_side_effect)."}
+{"sid": 479, "stmt": "risk_level(serious_side_effect,higher)."}
+{"sid": 480, "stmt": "-recommended(long_term_preventive_antibiotic,copd_exacerbator)."}
+{"sid": 480, "stmt": "has_disease(copd_exacerbator,chronic_obstructive_pulmonary_disease)."}
+{"sid": 480, "stmt": "exacerbation_frequency(copd_exacerbator,frequent)."}
+{"sid": 492, "stmt": "has_effect(theophylline,bronchodilatory,mild,stable_copd)."}
+{"sid": 492, "stmt": "has_disease(stable_copd,chronic_obstructive_pulmonary_disease)."}
+{"sid": 492, "stmt": "disease_state(stable_copd,stable)."}
+{"sid": 496, "stmt": "-recommended(methylxanthine,copd_exacerbation)."}
+{"sid": 496, "stmt": "episode_of(copd_exacerbation,chronic_obstructive_pulmonary_disease)."}
+{"sid": 499, "stmt": "singles_out(gold,erdosteine,good_effect)."}
+{"sid": 499, "stmt": "effect_regardless_of(erdosteine,good_effect,corticosteroid_use)."}
+{"sid": 504, "stmt": "-efficient(metformin,copd_without_diabetes)."}
+{"sid": 504, "stmt": "has_disease(copd_without_diabetes,chronic_obstructive_pulmonary_disease)."}
+{"sid": 504, "stmt": "-has_disease(copd_without_diabetes,type_2_diabetes)."}
+{"sid": 505, "stmt": "recommended(supplemental_oxygen,respiratory_failure_patient)."}
+{"sid": 505, "stmt": "has_condition(respiratory_failure_patient,low_oxygen)."}
+{"sid": 505, "stmt": "has_condition(respiratory_failure_patient,respiratory_failure)."}
+{"sid": 505, "stmt": "state(respiratory_failure_patient,at_rest)."}
+{"sid": 510, "stmt": "recommended(oxygen_saturation(between,88,92,percent),hypercapnia_risk_patient)."}
+{"sid": 510, "stmt": "risk_of(hypercapnia_risk_patient,high_carbon_dioxide_level,high)."}
+{"sid": 510, "stmt": "recommended(oxygen_saturation(between,94,98,percent),no_hypercapnia_risk_patient)."}
+{"sid": 510, "stmt": "-risk_of(no_hypercapnia_risk_patient,high_carbon_dioxide_level,high)."}

@@ -1,0 +1,265 @@
+{"sid": 128, "stmt": "-tolerates(nsclc_patient,lobectomy) :- unwell_for_lobectomy(nsclc_patient)."}
+{"sid": 128, "stmt": "unwell_for_lobectomy(nsclc_patient)."}
+{"sid": 128, "stmt": "{ treated_with(nsclc_patient,wedge_resection) } :- unwell_for_lobectomy(nsclc_patient)."}
+{"sid": 128, "stmt": "{ treated_with(nsclc_patient,segmentectomy) } :- unwell_for_lobectomy(nsclc_patient)."}
+{"sid": 128, "stmt": "removes(wedge_resection,small_lung_tissue_portion)."}
+{"sid": 128, "stmt": "removes(segmentectomy,small_lung_tissue_portion)."}
+{"sid": 129, "stmt": "{ treated_with(nsclc_patient,pneumonectomy) } :- tumor_location(nsclc_patient,central), respiratory_system(nsclc_patient,healthy)."}
+{"sid": 129, "stmt": "removes(pneumonectomy,entire_lung)."}
+{"sid": 129, "stmt": "more_extreme_than(pneumonectomy,lobectomy)."}
+{"sid": 130, "stmt": "improves(experienced_thoracic_surgeon,survival,lung_cancer_surgery)."}
+{"sid": 130, "stmt": "improves(high_volume_surgery_clinic,survival,lung_cancer_surgery)."}
+{"sid": 131, "stmt": "{ treated_with(surgery_unable_patient,radiation_therapy) }."}
+{"sid": 131, "stmt": "{ treated_with(surgery_unwilling_patient,radiation_therapy) }."}
+{"sid": 132, "stmt": "best_practice(stereotactic_body_radiation_therapy,radiation_therapy)."}
+{"sid": 132, "stmt": "administered(stereotactic_body_radiation_therapy,several_sessions,between,1,2,weeks) :- not -administered(stereotactic_body_radiation_therapy,several_sessions,between,1,2,weeks)."}
+{"sid": 133, "stmt": "has_effect(chemotherapy,stage_i_nsclc,little)."}
+{"sid": 133, "stmt": "{ worsens(chemotherapy,disease_outcome,earliest_nsclc) }."}
+{"sid": 134, "stmt": "initiated_after(chemotherapy,surgery,between,6,12,weeks) :- stage_ii_nsclc_patient(P), not -initiated_after(chemotherapy,surgery,between,6,12,weeks)."}
+{"sid": 134, "stmt": "max_cycles(chemotherapy,stage_ii_nsclc,4)."}
+{"sid": 134, "stmt": "used_in(cisplatin,stage_ii_nsclc)."}
+{"sid": 134, "stmt": "used_in_instead(carboplatin,stage_ii_nsclc,cisplatin) :- kidney_problem(P)."}
+{"sid": 134, "stmt": "used_in_instead(carboplatin,stage_ii_nsclc,cisplatin) :- neuropathy(P)."}
+{"sid": 134, "stmt": "used_in_instead(carboplatin,stage_ii_nsclc,cisplatin) :- hearing_impairment(P)."}
+{"sid": 134, "stmt": "combined_with(cisplatin,vinorelbine)."}
+{"sid": 134, "stmt": "combined_with(cisplatin,pemetrexed)."}
+{"sid": 134, "stmt": "combined_with(cisplatin,gemcitabine)."}
+{"sid": 134, "stmt": "combined_with(cisplatin,docetaxel)."}
+{"sid": 134, "stmt": "combined_with(carboplatin,vinorelbine)."}
+{"sid": 134, "stmt": "combined_with(carboplatin,pemetrexed)."}
+{"sid": 134, "stmt": "combined_with(carboplatin,gemcitabine)."}
+{"sid": 134, "stmt": "combined_with(carboplatin,docetaxel)."}
+{"sid": 135, "stmt": "depends_on(treatment,stage_iii_nsclc,nsclc_nature)."}
+{"sid": 136, "stmt": "removes(surgery,tumor)."}
+{"sid": 136, "stmt": "removes(surgery,affected_lymph_node)."}
+{"sid": 136, "stmt": "followed_by(surgery,chemotherapy)."}
+{"sid": 136, "stmt": "{ followed_by(surgery,radiotherapy) }."}
+{"sid": 137, "stmt": "treated_with(t4_stage_iii_nsclc,combination_chemotherapy)."}
+{"sid": 137, "stmt": "treated_with(t4_stage_iii_nsclc,radiotherapy)."}
+{"sid": 137, "stmt": "treated_with(t4_stage_iii_nsclc,durvalumab)."}
+{"sid": 137, "stmt": "is_a(durvalumab,immunotherapy)."}
+{"sid": 138, "stmt": "enhances_survival_more(combined_chemoradiation,sequential_chemoradiation,stage_iii_nsclc)."}
+{"sid": 138, "stmt": "side_effect_severity(combined_chemoradiation,harsher)."}
+{"sid": 139, "stmt": "treated_with(stage_iv_disease,pain_medication)."}
+{"sid": 139, "stmt": "treated_with(stage_iv_disease,radiotherapy)."}
+{"sid": 139, "stmt": "treated_with(stage_iv_disease,immunotherapy)."}
+{"sid": 139, "stmt": "treated_with(stage_iv_disease,chemotherapy)."}
+{"sid": 140, "stmt": "has_many(advanced_disease,treatable_case,many)."}
+{"sid": 140, "stmt": "{ treated_with(advanced_disease,targeted_therapy) }."}
+{"sid": 140, "stmt": "depends_on(targeted_therapy,genetic_makeup)."}
+{"sid": 141, "stmt": "mutation_prevalence(egfr,nsclc,at_most,30,percent)."}
+{"sid": 141, "stmt": "result_of(egfr_mutation,overactive_egfr_protein)."}
+{"sid": 141, "stmt": "treated_with(egfr_mutant_tumor,osimertinib)."}
+{"sid": 141, "stmt": "treated_with(egfr_mutant_tumor,erlotinib)."}
+{"sid": 141, "stmt": "treated_with(egfr_mutant_tumor,gefitinib)."}
+{"sid": 141, "stmt": "treated_with(egfr_mutant_tumor,afatinib)."}
+{"sid": 141, "stmt": "treated_with(egfr_mutant_tumor,dacomitinib)."}
+{"sid": 141, "stmt": "is_a(osimertinib,egfr_inhibitor)."}
+{"sid": 141, "stmt": "is_a(erlotinib,egfr_inhibitor)."}
+{"sid": 141, "stmt": "is_a(gefitinib,egfr_inhibitor)."}
+{"sid": 141, "stmt": "is_a(afatinib,egfr_inhibitor)."}
+{"sid": 141, "stmt": "is_a(dacomitinib,egfr_inhibitor)."}
+{"sid": 141, "stmt": "superior_to(osimertinib,erlotinib)."}
+{"sid": 141, "stmt": "superior_to(osimertinib,gefitinib)."}
+{"sid": 141, "stmt": "superior_to(egfr_inhibitor,chemotherapy)."}
+{"sid": 142, "stmt": "mutation_prevalence(alk,nsclc,at_most,7,percent)."}
+{"sid": 142, "stmt": "result_of(alk_mutation,hyperactive_alk_protein)."}
+{"sid": 142, "stmt": "treated_with(alk_positive_nsclc,crizotinib)."}
+{"sid": 142, "stmt": "treated_with(alk_positive_nsclc,alectinib)."}
+{"sid": 142, "stmt": "treated_with(alk_positive_nsclc,brigatinib)."}
+{"sid": 142, "stmt": "treated_with(alk_positive_nsclc,ceritinib)."}
+{"sid": 142, "stmt": "is_a(crizotinib,alk_inhibitor)."}
+{"sid": 142, "stmt": "is_a(alectinib,alk_inhibitor)."}
+{"sid": 142, "stmt": "is_a(brigatinib,alk_inhibitor)."}
+{"sid": 142, "stmt": "is_a(ceritinib,alk_inhibitor)."}
+{"sid": 142, "stmt": "successor_of(alectinib,crizotinib)."}
+{"sid": 142, "stmt": "successor_of(brigatinib,crizotinib)."}
+{"sid": 142, "stmt": "successor_of(ceritinib,crizotinib)."}
+{"sid": 143, "stmt": "{ treated_with(relapsed_alk_inhibitor_patient,lorlatinib) }."}
+{"sid": 143, "stmt": "is_a(lorlatinib,alk_inhibitor)."}
+{"sid": 143, "stmt": "generation(lorlatinib,third)."}
+{"sid": 144, "stmt": "mutation_prevalence(met,nsclc,at_most,5,percent)."}
+{"sid": 144, "stmt": "overactive(met,nsclc_patient_met)."}
+{"sid": 144, "stmt": "inhibits(capmatinib,met)."}
+{"sid": 144, "stmt": "inhibits(tepotinib,met)."}
+{"sid": 144, "stmt": "is_a(capmatinib,met_inhibitor)."}
+{"sid": 144, "stmt": "is_a(tepotinib,met_inhibitor)."}
+{"sid": 145, "stmt": "{ treated_with(rare_mutation_lung_cancer,targeted_therapy) }."}
+{"sid": 145, "stmt": "proportion(rare_mutation_lung_cancer,has_targeted_therapy,some)."}
+{"sid": 146, "stmt": "prevalence(braf_nsclc,nsclc,2,percent)."}
+{"sid": 146, "stmt": "{ treated_with(braf_cancer,dabrafenib) }."}
+{"sid": 146, "stmt": "combined_with(dabrafenib,trametinib)."}
+{"sid": 146, "stmt": "is_a(trametinib,mek_inhibitor)."}
+{"sid": 147, "stmt": "prevalence(ros1_nsclc,nsclc,1,percent)."}
+{"sid": 147, "stmt": "{ inhibited_by(ros1_cancer,crizotinib) }."}
+{"sid": 147, "stmt": "{ inhibited_by(ros1_cancer,lorlatinib) }."}
+{"sid": 147, "stmt": "{ inhibited_by(ros1_cancer,entrectinib) }."}
+{"sid": 148, "stmt": "prevalence(ntrk_nsclc,nsclc,below,1,percent)."}
+{"sid": 148, "stmt": "{ treated_with(ntrk_cancer,entrectinib) }."}
+{"sid": 148, "stmt": "{ treated_with(ntrk_cancer,larotrectinib) }."}
+{"sid": 148, "stmt": "prevalence(ret_nsclc,nsclc,1,percent)."}
+{"sid": 148, "stmt": "{ treated_with(ret_cancer,selpercatinib) }."}
+{"sid": 149, "stmt": "-targetable(non_targetable_nsclc,current_molecular_therapy)."}
+{"sid": 149, "stmt": "{ treated_with(non_targetable_nsclc,combination_chemotherapy) }."}
+{"sid": 149, "stmt": "{ treated_with(non_targetable_nsclc,immune_checkpoint_inhibitor) }."}
+{"sid": 150, "stmt": "depends_on(chemotherapeutic_agent,nsclc_subtype)."}
+{"sid": 150, "stmt": "chemotherapy_for(squamous_cell_carcinoma,cisplatin)."}
+{"sid": 150, "stmt": "chemotherapy_for(squamous_cell_carcinoma,gemcitabine)."}
+{"sid": 150, "stmt": "chemotherapy_for(non_squamous_cell_carcinoma,cisplatin)."}
+{"sid": 150, "stmt": "chemotherapy_for(non_squamous_cell_carcinoma,pemetrexed)."}
+{"sid": 151, "stmt": "most_effective_against(immune_checkpoint_inhibitor,pd_l1_expressing_tumor)."}
+{"sid": 151, "stmt": "{ effective_against(immune_checkpoint_inhibitor,pd_l1_negative_tumor) }."}
+{"sid": 152, "stmt": "superior_to(pembrolizumab,chemotherapy_alone,pd_l1_expressing_tumor)."}
+{"sid": 152, "stmt": "superior_to(atezolizumab,chemotherapy_alone,pd_l1_expressing_tumor)."}
+{"sid": 152, "stmt": "superior_to(nivolumab_plus_ipilimumab,chemotherapy_alone,pd_l1_expressing_tumor)."}
+{"sid": 153, "stmt": "treated_with(relapsed_immunotherapy_patient,docetaxel)."}
+{"sid": 153, "stmt": "treated_with(relapsed_immunotherapy_patient,ramucirumab)."}
+{"sid": 153, "stmt": "line_of_therapy(docetaxel,second)."}
+{"sid": 153, "stmt": "line_of_therapy(ramucirumab,second)."}
+{"sid": 154, "stmt": "defined_as(palliative_care,medical_care_improving_symptoms)."}
+{"sid": 154, "stmt": "improves(palliative_care,survival_time,lung_cancer)."}
+{"sid": 154, "stmt": "improves(palliative_care,quality_of_life,lung_cancer)."}
+{"sid": 154, "stmt": "started_at(palliative_care,diagnosis)."}
+{"sid": 155, "stmt": "symptom(shortness_of_breath,lung_cancer) :- not -symptom(shortness_of_breath,lung_cancer)."}
+{"sid": 155, "stmt": "symptom(pain,lung_cancer) :- not -symptom(pain,lung_cancer)."}
+{"sid": 155, "stmt": "common(shortness_of_breath)."}
+{"sid": 155, "stmt": "common(pain)."}
+{"sid": 156, "stmt": "improves(supplemental_oxygen,shortness_of_breath)."}
+{"sid": 156, "stmt": "improves(improved_airflow,shortness_of_breath)."}
+{"sid": 156, "stmt": "improves(repositioning_in_bed,shortness_of_breath)."}
+{"sid": 156, "stmt": "improves(low_dose_morphine,shortness_of_breath)."}
+{"sid": 157, "stmt": "proportion_range(airway_obstruction,lung_cancer,between,20,30,percent)."}
+{"sid": 157, "stmt": "particularly_in(airway_obstruction,late_stage_lung_cancer)."}
+{"sid": 157, "stmt": "{ causes(tumor_growth,airway_obstruction) }."}
+{"sid": 157, "stmt": "causes(airway_obstruction,coughing)."}
+{"sid": 157, "stmt": "causes(airway_obstruction,difficulty_breathing)."}
+{"sid": 158, "stmt": "{ treated_with(obstructing_tumor,surgery) }."}
+{"sid": 158, "stmt": "-well_enough_for_surgery(airway_obstruction_patient) :- not well_enough_for_surgery(airway_obstruction_patient)."}
+{"sid": 159, "stmt": "recommends(acccp,stent_insertion,airway_obstruction_inoperable)."}
+{"sid": 159, "stmt": "recommends(acccp,brachytherapy,airway_obstruction_inoperable)."}
+{"sid": 159, "stmt": "recommends(acccp,bronchoscopic_removal,airway_obstruction_inoperable)."}
+{"sid": 159, "stmt": "{ aided_by(bronchoscopic_removal,thermal_ablation) }."}
+{"sid": 159, "stmt": "{ aided_by(bronchoscopic_removal,laser_ablation) }."}
+{"sid": 159, "stmt": "used_to(stent_insertion,open_airway)."}
+{"sid": 159, "stmt": "used_to(brachytherapy,shrink_tumor)."}
+{"sid": 160, "stmt": "treats(antibiotic,lung_infection)."}
+{"sid": 160, "stmt": "treats(diuretic,pulmonary_edema)."}
+{"sid": 160, "stmt": "treats(benzodiazepine,anxiety)."}
+{"sid": 160, "stmt": "treats(steroid,airway_obstruction)."}
+{"sid": 160, "stmt": "cause_of(lung_infection,shortness_of_breath)."}
+{"sid": 160, "stmt": "cause_of(pulmonary_edema,shortness_of_breath)."}
+{"sid": 160, "stmt": "cause_of(anxiety,shortness_of_breath)."}
+{"sid": 160, "stmt": "cause_of(airway_obstruction,shortness_of_breath)."}
+{"sid": 161, "stmt": "report_pain(lung_cancer_patient,at_most,92,percent)."}
+{"sid": 161, "stmt": "cause_of(tissue_damage,pain)."}
+{"sid": 161, "stmt": "cause_of(nerve_damage,pain)."}
+{"sid": 162, "stmt": "developed_by(who,three_tier_pain_system)."}
+{"sid": 162, "stmt": "used_for(three_tier_pain_system,cancer_pain)."}
+{"sid": 163, "stmt": "recommends(who,acetaminophen,mild_cancer_pain)."}
+{"sid": 163, "stmt": "recommends(who,nsaid,mild_cancer_pain)."}
+{"sid": 163, "stmt": "tier(mild_cancer_pain,one)."}
+{"sid": 164, "stmt": "ratio(lung_cancer,moderate_or_severe_pain,1,3)."}
+{"sid": 164, "stmt": "tier(moderate_cancer_pain,two)."}
+{"sid": 164, "stmt": "tier(severe_cancer_pain,three)."}
+{"sid": 164, "stmt": "recommends(who,opioid,moderate_cancer_pain)."}
+{"sid": 164, "stmt": "recommends(who,opioid,severe_cancer_pain)."}
+{"sid": 165, "stmt": "effective(opioid,nociceptive_pain) :- not -effective(opioid,nociceptive_pain)."}
+{"sid": 165, "stmt": "defined_as(nociceptive_pain,pain_from_tissue_damage)."}
+{"sid": 166, "stmt": "{ effective(opioid,neuropathic_pain) }."}
+{"sid": 166, "stmt": "defined_as(neuropathic_pain,pain_from_nerve_damage)."}
+{"sid": 167, "stmt": "used_for(anticonvulsant,neuropathic_pain) :- not -used_for(anticonvulsant,neuropathic_pain)."}
+{"sid": 167, "stmt": "used_for(tricyclic_antidepressant,neuropathic_pain) :- not -used_for(tricyclic_antidepressant,neuropathic_pain)."}
+{"sid": 167, "stmt": "used_for(snri,neuropathic_pain) :- not -used_for(snri,neuropathic_pain)."}
+{"sid": 167, "stmt": "{ combined_with(anticonvulsant,opioid) }."}
+{"sid": 167, "stmt": "{ combined_with(tricyclic_antidepressant,opioid) }."}
+{"sid": 167, "stmt": "{ combined_with(snri,opioid) }."}
+{"sid": 168, "stmt": "proportion(lung_cancer_cases,treatable_by_targeted_radiotherapy,many)."}
+{"sid": 168, "stmt": "shrinks(targeted_radiotherapy,tumor)."}
+{"sid": 168, "stmt": "reduces(targeted_radiotherapy,tumor_caused_pain)."}
+{"sid": 168, "stmt": "reduces(targeted_radiotherapy,tumor_caused_symptom)."}
+{"sid": 169, "stmt": "used_to(end_of_life_care,manage_symptoms)."}
+{"sid": 169, "stmt": "used_to(end_of_life_care,ease_suffering)."}
+{"sid": 170, "stmt": "managed_with(pain,opioid)."}
+{"sid": 170, "stmt": "managed_with(difficulty_breathing,opioid)."}
+{"sid": 170, "stmt": "transition(opioid,oral,injected) :- unable_to_swallow(patient)."}
+{"sid": 171, "stmt": "managed_with(coughing,opioid)."}
+{"sid": 171, "stmt": "managed_with(coughing,cough_suppressant)."}
+{"sid": 172, "stmt": "symptom(confused_behavior,terminal_delirium)."}
+{"sid": 172, "stmt": "symptom(unexplained_movement,terminal_delirium)."}
+{"sid": 172, "stmt": "symptom(sleep_wake_reversal,terminal_delirium)."}
+{"sid": 172, "stmt": "{ managed_with(terminal_delirium,antipsychotic) }."}
+{"sid": 172, "stmt": "{ managed_with(terminal_delirium,low_dose_sedative) }."}
+{"sid": 172, "stmt": "{ managed_with(terminal_delirium,investigating_other_causes) }."}
+{"sid": 172, "stmt": "other_cause(low_blood_sugar,terminal_delirium)."}
+{"sid": 172, "stmt": "other_cause(constipation,terminal_delirium)."}
+{"sid": 172, "stmt": "other_cause(sepsis,terminal_delirium)."}
+{"sid": 173, "stmt": "occurs_in(terminal_secretions,last_days_of_life)."}
+{"sid": 173, "stmt": "defined_as(terminal_secretions,pooled_airway_fluid)."}
+{"sid": 173, "stmt": "{ causes(terminal_secretions,rattling_breathing_sound) }."}
+{"sid": 174, "stmt": "-causes(terminal_secretions,respiratory_problem)."}
+{"sid": 174, "stmt": "{ distresses(terminal_secretions,family_member) }."}
+{"sid": 174, "stmt": "{ distresses(terminal_secretions,caregiver) }."}
+{"sid": 175, "stmt": "{ reduced_by(terminal_secretions,anticholinergic) }."}
+{"sid": 176, "stmt": "{ experiences(non_communicative_dying_patient,cancer_pain) }."}
+{"sid": 176, "stmt": "{ experiences(reduced_consciousness_dying_patient,cancer_pain) }."}
+{"sid": 176, "stmt": "continued_until_death(pain_medication) :- not -continued_until_death(pain_medication)."}
+{"sid": 176, "stmt": "continued_because(pain_medication,possible_pain_experience)."}
+{"sid": 177, "stmt": "survival(lung_cancer,5,years,19,percent)."}
+{"sid": 177, "stmt": "varies_with(prognosis,disease_stage)."}
+{"sid": 177, "stmt": "varies_with(prognosis,lung_cancer_type)."}
+{"sid": 178, "stmt": "better_prognosis(early_stage_lung_cancer)."}
+{"sid": 178, "stmt": "defined_as(stage_ia1,small_tumor_no_spread)."}
+{"sid": 178, "stmt": "survival(stage_ia1,2,years,97,percent)."}
+{"sid": 178, "stmt": "survival(stage_ia1,5,years,92,percent)."}
+{"sid": 179, "stmt": "survival(stage_ivb,2,years,10,percent)."}
+{"sid": 179, "stmt": "survival(stage_ivb,5,years,0,percent)."}
+{"sid": 180, "stmt": "survival(lung_cancer_women,5,years,22,percent)."}
+{"sid": 180, "stmt": "survival(lung_cancer_men,5,years,16,percent)."}
+{"sid": 180, "stmt": "higher_than(survival(lung_cancer_women),survival(lung_cancer_men))."}
+{"sid": 181, "stmt": "diagnosed_stage(lung_cancer_women,less_advanced) :- not -diagnosed_stage(lung_cancer_women,less_advanced)."}
+{"sid": 181, "stmt": "better_outcome(lung_cancer_women,lung_cancer_men,same_stage) :- not -better_outcome(lung_cancer_women,lung_cancer_men,same_stage)."}
+{"sid": 182, "stmt": "varies_across(survival(lung_cancer),world)."}
+{"sid": 182, "stmt": "survival(japan,5,years,33,percent)."}
+{"sid": 182, "stmt": "survival_above(mauritius,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(canada,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(us,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(china,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(south_korea,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(taiwan,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(israel,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(latvia,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(iceland,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(sweden,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(austria,5,years,20,percent)."}
+{"sid": 182, "stmt": "survival_above(switzerland,5,years,20,percent)."}
+{"sid": 183, "stmt": "aggressive(sclc,particularly)."}
+{"sid": 184, "stmt": "survival(sclc,5,years,between,10,15,percent)."}
+{"sid": 185, "stmt": "influences(disease_extent,prognosis,sclc)."}
+{"sid": 186, "stmt": "survival_time(limited_stage_sclc,between,12,20,months)."}
+{"sid": 186, "stmt": "survival_time(extensive_stage_sclc,12,months)."}
+{"sid": 187, "stmt": "responds_initially(sclc,treatment) :- not -responds_initially(sclc,treatment)."}
+{"sid": 187, "stmt": "proportion(sclc_patient,relapses_chemotherapy_resistant,most)."}
+{"sid": 187, "stmt": "survival_time(relapsed_sclc,between,3,4,months)."}
+{"sid": 188, "stmt": "chance(brain_metastasis,limited_stage_sclc_remission,2,years,50,percent)."}
+{"sid": 188, "stmt": "reduces(prophylactic_cranial_irradiation,brain_metastasis_chance)."}
+{"sid": 189, "stmt": "proportion(lung_cancer_factor,associated_with_improved_outcome,several)."}
+{"sid": 190, "stmt": "better_outcome(younger_age,lung_cancer) :- not -better_outcome(younger_age,lung_cancer)."}
+{"sid": 191, "stmt": "worse_outcome(smoking,lung_cancer) :- not -worse_outcome(smoking,lung_cancer)."}
+{"sid": 191, "stmt": "worse_outcome(weight_loss,lung_cancer) :- not -worse_outcome(weight_loss,lung_cancer)."}
+{"sid": 136, "stmt": "{ treated_with(stage_iii_nsclc,surgery) }."}
+{"sid": 136, "stmt": "limited_spread(stage_iii_nsclc)."}
+{"sid": 137, "stmt": "treated_with(stage_iii_nsclc,combination_chemotherapy) :- surgery_impractical(stage_iii_nsclc)."}
+{"sid": 137, "stmt": "treated_with(stage_iii_nsclc,radiotherapy) :- surgery_impractical(stage_iii_nsclc)."}
+{"sid": 137, "stmt": "treated_with(stage_iii_nsclc,durvalumab) :- surgery_impractical(stage_iii_nsclc)."}
+{"sid": 149, "stmt": "prevents(immune_checkpoint_inhibitor,inactivation_of_t_cell)."}
+{"sid": 149, "stmt": "inactivates(cancer_cell,immune_t_cell)."}
+{"sid": 169, "stmt": "benefits_from(advanced_lung_cancer,end_of_life_care) :- approaching_end_of_life(advanced_lung_cancer)."}
+{"sid": 170, "stmt": "common(pain,lung_cancer)."}
+{"sid": 170, "stmt": "common(difficulty_breathing,lung_cancer)."}
+{"sid": 170, "stmt": "stage(pain,end_of_life)."}
+{"sid": 170, "stmt": "stage(difficulty_breathing,end_of_life)."}
+{"sid": 171, "stmt": "common(coughing,lung_cancer)."}
+{"sid": 171, "stmt": "stage(coughing,end_of_life)."}
+{"sid": 172, "stmt": "proportion(lung_cancer,terminal_delirium,some)."}
+{"sid": 172, "stmt": "stage(terminal_delirium,end_of_life)."}
+{"sid": 173, "stmt": "proportion(lung_cancer,terminal_secretions,many)."}

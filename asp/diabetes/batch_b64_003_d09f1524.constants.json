@@ -1,0 +1,29 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "prevent_cardiovascular_disease": "preventing_cardiovascular_disease",
+  "severe_type_2_diabetes_cases": "severe_type_2_diabetes",
+  "decrease_blood_sugar": "lowering_blood_sugar",
+  "diabetes_patients": "people_with_diabetes",
+  "multiple_nerve_decompressions": "multiple_nerve_decompression",
+  "world": "worldwide"
+ },
+ "refused": [
+  "prevalence_prediabetes -> prevalence_2013: the names differ in a number",
+  "glp_1_agonist -> glp_1: the check did not confirm they are the same thing (GLP-1 hormone/class vs agonist drugs)",
+  "high_blood_pressure -> blood_pressure: the check did not confirm they are the same thing (high blood pressure vs blood pressure measure)",
+  "lowers_blood_sugar -> lowering_blood_sugar: the check did not confirm they are the same thing (claim/property vs action phrase of lowering)",
+  "adults_with_type_2_diabetes -> type_2_diabetes_patient: the check did not confirm they are the same thing (adults subset vs all type 2 patients)",
+  "estimated_cases_2013 -> prevalence_2013: the check did not confirm they are the same thing (case count vs prevalence rate)",
+  "diet -> western_style_diet: the check did not confirm they are the same thing (general diet vs western-style diet)",
+  "peripheral_tissue -> peripheral_nerves: the check did not confirm they are the same thing (tissue vs nerves, different things)",
+  "lower_blood_pressure_targets -> recommend_bp_target: the check did not confirm they are the same thing (evidence about targets vs guideline recommendation of targets)",
+  "blood_sugar -> blood_sugar_control: the check did not confirm they are the same thing (blood sugar vs control of blood sugar)",
+  "reduce_death -> mortality: the check did not confirm they are the same thing (reduce_death is an action; mortality is a measure)",
+  "long_term_mortality -> mortality: the check did not confirm they are the same thing (long-term mortality is a specific time frame of mortality)",
+  "asia_and_africa -> asia: the check did not confirm they are the same thing (Asia and Africa vs Asia alone)",
+  "good_evidence_decreases_mortality -> mortality: the check did not confirm they are the same thing (claim of evidence vs mortality)",
+  "lower_extremity_decompression -> multiple_nerve_decompression: the check did not confirm they are the same thing (lower extremity decompression is a subtype of the surgery)",
+  "urine_of_diabetics -> urine: the check did not confirm they are the same thing (urine of diabetics is a subset of urine in general; merging would change the statements)"
+ ]
+}

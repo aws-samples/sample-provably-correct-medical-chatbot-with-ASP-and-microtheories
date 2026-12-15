@@ -1,0 +1,32 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "ckd": "chronic_kidney_disease",
+  "diabetes_mellitus": "diabetes",
+  "hypertension": "high_blood_pressure",
+  "egfr": "estimated_glomerular_filtration_rate",
+  "non_dialysis_dependent_ckd": "ndd_ckd",
+  "rrt": "kidney_replacement_therapy",
+  "transplant": "kidney_transplantation",
+  "kidney_transplant": "kidney_transplantation",
+  "dialysis": "kidney_dialysis",
+  "ultrasound": "kidney_ultrasonography"
+ },
+ "refused": [
+  "kidney_function -> kidney_function_aspect: not both constants of these statements, or one is also a predicate name",
+  "kidney_dialysis -> dialysis: the check did not confirm they are the same thing (kidney dialysis is a specific form; dialysis is a general term)",
+  "kidney_transplant -> transplant: the check did not confirm they are the same thing (transplant is general; kidney transplant is a specific kind)",
+  "end_stage_kidney_disease -> end_stage_kidney_failure: the check did not confirm they are the same thing (end-stage kidney disease (ESKD) is the condition of patients on replacement therapy; end-stage kidney failure is a separate term for the failure that leads to it)",
+  "proteinuria -> urine_protein: the check did not confirm they are the same thing (proteinuria is a condition; urine_protein is the protein measured or detected in urine)",
+  "urine_albumin -> albumin: the check did not confirm they are the same thing (urine albumin vs albumin generally; the ACR is a ratio measure)",
+  "acr -> urine_acr_measurement: the check did not confirm they are the same thing (ACR as a measure vs the act of measuring it, with a specimen attached)",
+  "people_with_hypertension -> adults_with_hypertension: the check did not confirm they are the same thing (people vs adults; screening group vs prevalence ratio group)",
+  "people_with_diabetes -> adults_with_diabetes: the check did not confirm they are the same thing (people vs adults; screening group vs prevalence ratio group)",
+  "kidney_disease -> long_term_kidney_disease: the check did not confirm they are the same thing (general kidney disease history vs long-term kidney disease (CKD))",
+  "case_finding -> testing: the check did not confirm they are the same thing (case-finding is a specific kind of testing, and merging collapses the alias)",
+  "hemodialysis -> kidney_dialysis: the check did not confirm they are the same thing (hemodialysis is one type of dialysis)",
+  "serum_creatinine_measurement -> serum_creatinine: the check did not confirm they are the same thing (a measurement act vs. the lab value itself)",
+  "serum_creatinine_increase -> serum_creatinine: the check did not confirm they are the same thing (an increase in creatinine vs. creatinine itself)",
+  "patient -> chronic_kidney_disease_patient: the check did not confirm they are the same thing (generic patient vs. CKD patient; the merge would add a CKD restriction)"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diabetes": "diabetes_mellitus",
+  "cardiovascular_disorder": "cardiovascular_disease",
+  "bodily_cells": "cells",
+  "retina_damage": "diabetic_retinopathy",
+  "emergency": "medical_emergency"
+ },
+ "refused": [
+  "thirst_excessive -> thirst_increased: not both constants of these statements, or one is also a predicate name",
+  "urination_excessive -> urination_frequent: not both constants of these statements, or one is also a predicate name",
+  "insulin_resistance -> insulin_unresponsiveness: not both constants of these statements, or one is also a predicate name",
+  "weight_loss_unexplained -> weight_loss: the check did not confirm they are the same thing (unexplained weight loss is narrower than weight loss)"
+ ]
+}

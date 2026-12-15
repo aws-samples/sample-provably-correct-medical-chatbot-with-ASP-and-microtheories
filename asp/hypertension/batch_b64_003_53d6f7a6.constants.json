@@ -1,0 +1,20 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "high_blood_pressure": "hypertension",
+  "essential_hypertension": "primary_hypertension",
+  "pseudoresistant_hypertension": "apparent_resistant_hypertension"
+ },
+ "refused": [
+  "systolic_blood_pressure -> systolic_pressure: not both constants of these statements, or one is also a predicate name",
+  "blood_pressure -> lowering_blood_pressure: not both constants of these statements, or one is also a predicate name",
+  "hypertensive_population -> hypertension_patient: the check did not confirm they are the same thing (different sources and figures (over 50% vs 44%), population vs patient)",
+  "who_ish_guidelines_definition -> who_ish_guidelines: the check did not confirm they are the same thing (a definition made in 1993 vs the guidelines themselves)",
+  "unaware_of_condition -> unaware_of_hypertension: the check did not confirm they are the same thing (general condition vs specific hypertension unawareness, different statements)",
+  "myopic -> myopic_perspective: the check did not confirm they are the same thing (adjective vs the quoted phrase)",
+  "hypertension_cases_in_adolescents -> hypertension_cases_in_children: the check did not confirm they are the same thing (adolescents vs children are different groups)",
+  "thomas_young_description -> thomas_young: the check did not confirm they are the same thing (a description vs the person)",
+  "blood_pressure_measurement -> measurement: the check did not confirm they are the same thing (blood pressure measurement is specific, while the generic measurement is of systolic pressure by a sphygmomanometer)",
+  "hypertension_rate -> hypertension: the check did not confirm they are the same thing (hypertension_rate is a measure (prevalence rate) of hypertension, not the condition itself)"
+ ]
+}

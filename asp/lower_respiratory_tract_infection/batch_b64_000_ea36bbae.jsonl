@@ -1,0 +1,194 @@
+{"sid": 0, "stmt": "synonym_of(lower_respiratory_tract_infection,pneumonia)."}
+{"sid": 0, "stmt": "abbreviation_of(lrti,lower_respiratory_tract_infection)."}
+{"sid": 0, "stmt": "used_as_synonym(lower_respiratory_tract_infection,pneumonia) :- not -used_as_synonym(lower_respiratory_tract_infection,pneumonia)."}
+{"sid": 0, "stmt": "{ applies_to(lower_respiratory_tract_infection,lung_abscess) }."}
+{"sid": 0, "stmt": "{ applies_to(lower_respiratory_tract_infection,acute_bronchitis) }."}
+{"sid": 1, "stmt": "symptom(shortness_of_breath,lower_respiratory_tract_infection)."}
+{"sid": 1, "stmt": "symptom(weakness,lower_respiratory_tract_infection)."}
+{"sid": 1, "stmt": "symptom(fever,lower_respiratory_tract_infection)."}
+{"sid": 1, "stmt": "symptom(coughing,lower_respiratory_tract_infection)."}
+{"sid": 1, "stmt": "symptom(fatigue,lower_respiratory_tract_infection)."}
+{"sid": 2, "stmt": "-necessary(routine_chest_x_ray,people_with_lrti_symptoms)."}
+{"sid": 2, "stmt": "{ necessary(routine_chest_x_ray,people_with_lrti_symptoms) }."}
+{"sid": 3, "stmt": "affects(influenza,upper_respiratory_tract)."}
+{"sid": 3, "stmt": "affects(influenza,lower_respiratory_tract)."}
+{"sid": 4, "stmt": "first_line_treatment(antibiotics,pneumonia)."}
+{"sid": 4, "stmt": "-effective(antibiotics,parasitic_infection)."}
+{"sid": 4, "stmt": "-effective(antibiotics,viral_infection)."}
+{"sid": 4, "stmt": "-indicated(antibiotics,parasitic_infection)."}
+{"sid": 4, "stmt": "-indicated(antibiotics,viral_infection)."}
+{"sid": 5, "stmt": "resolves_on_its_own(acute_bronchitis) :- not -resolves_on_its_own(acute_bronchitis)."}
+{"sid": 6, "stmt": "cases(lower_respiratory_tract_infection,2015,291,million)."}
+{"sid": 7, "stmt": "cases(lower_respiratory_tract_infection,2015,291,million)."}
+{"sid": 7, "stmt": "deaths(lower_respiratory_tract_infection,2015,274,hundredth_million)."}
+{"sid": 7, "stmt": "deaths(lower_respiratory_tract_infection,1990,34,tenth_million)."}
+{"sid": 7, "stmt": "higher_than(deaths_1990,deaths_2015)."}
+{"sid": 7, "stmt": "resulted_in(cases_2015,deaths_2015)."}
+{"sid": 8, "stmt": "deaths(lower_respiratory_tract_infection,2013,274,hundredth_million)."}
+{"sid": 8, "stmt": "share_of_deaths(lower_respiratory_tract_infection,2013,48,tenth_percent)."}
+{"sid": 9, "stmt": "reported_by(lower_respiratory_infection_ranking,who)."}
+{"sid": 9, "stmt": "most_deadly_communicable_disease(lower_respiratory_infection,2021,excluding_covid_19)."}
+{"sid": 9, "stmt": "leading_cause_of_death(lower_respiratory_infection,2021,5)."}
+{"sid": 10, "stmt": "decreased(deaths(lower_respiratory_infection),13,percent,2000,2021)."}
+{"sid": 11, "stmt": "describes(bronchitis,bronchial_tube_inflammation)."}
+{"sid": 11, "stmt": "describes(bronchitis,bronchial_tube_swelling)."}
+{"sid": 12, "stmt": "classified_as(bronchitis,acute)."}
+{"sid": 12, "stmt": "classified_as(bronchitis,chronic)."}
+{"sid": 12, "stmt": "depends_on(bronchitis_classification,presentation)."}
+{"sid": 12, "stmt": "described_by(bronchitis,causative_agent)."}
+{"sid": 13, "stmt": "occurs_in(acute_bronchitis,healthy_patient)."}
+{"sid": 13, "stmt": "-history_of(healthy_patient,recurrent_disease)."}
+{"sid": 14, "stmt": "incidence(acute_bronchitis,adults,above,40,per_1000,yearly)."}
+{"sid": 14, "stmt": "consists_of(acute_bronchitis,transient_inflammation,major_bronchi)."}
+{"sid": 14, "stmt": "consists_of(acute_bronchitis,transient_inflammation,trachea)."}
+{"sid": 15, "stmt": "caused_by(acute_bronchitis,viral_infection) :- not -caused_by(acute_bronchitis,viral_infection)."}
+{"sid": 15, "stmt": "-indicated(antibiotic_therapy,immunocompetent_individual) :- caused_by(acute_bronchitis,viral_infection)."}
+{"sid": 15, "stmt": "recommended_because(no_antibiotic_therapy,viral_cause)."}
+{"sid": 16, "stmt": "{ treated_with(viral_bronchitis,antiviral_medication) }."}
+{"sid": 16, "stmt": "depends_on(antiviral_treatment,causative_virus)."}
+{"sid": 16, "stmt": "{ mitigates(anti_inflammatory_drug,symptom) }."}
+{"sid": 16, "stmt": "{ mitigates(expectorant,symptom) }."}
+{"sid": 17, "stmt": "common(antibiotic_treatment,acute_bronchitis)."}
+{"sid": 17, "stmt": "controversial(antibiotic_treatment,acute_bronchitis)."}
+{"sid": 17, "stmt": "benefit(antibiotics,acute_bronchitis,moderate)."}
+{"sid": 17, "stmt": "weighed_against(antibiotic_benefit,side_effect)."}
+{"sid": 17, "stmt": "{ side_effect(antibiotics,nausea) }."}
+{"sid": 17, "stmt": "{ side_effect(antibiotics,vomiting) }."}
+{"sid": 17, "stmt": "weighed_against(antibiotic_benefit,increased_resistance)."}
+{"sid": 17, "stmt": "weighed_against(antibiotic_benefit,treatment_cost)."}
+{"sid": 17, "stmt": "self_limiting(acute_bronchitis)."}
+{"sid": 18, "stmt": "{ used_to_relieve(beta2_agonist,cough_in_acute_bronchitis) }."}
+{"sid": 19, "stmt": "found_in(systematic_review,recent)."}
+{"sid": 19, "stmt": "-evidence_supports(beta2_agonist,cough_in_acute_bronchitis)."}
+{"sid": 20, "stmt": "caused_by(aecb,non_infective_cause) :- not -caused_by(aecb,non_infective_cause)."}
+{"sid": 20, "stmt": "caused_by(aecb,viral_infection)."}
+{"sid": 21, "stmt": "proportion(aecb_patient,colonised_with_haemophilus_influenzae,half)."}
+{"sid": 21, "stmt": "proportion(aecb_patient,colonised_with_streptococcus_pneumoniae,half)."}
+{"sid": 21, "stmt": "proportion(aecb_patient,colonised_with_moraxella_catarrhalis,half)."}
+{"sid": 22, "stmt": "effective_only_if(antibiotics,aecb,increased_dyspnea)."}
+{"sid": 22, "stmt": "effective_only_if(antibiotics,aecb,increased_sputum_volume)."}
+{"sid": 22, "stmt": "effective_only_if(antibiotics,aecb,purulence)."}
+{"sid": 22, "stmt": "requires_all(antibiotic_effectiveness,aecb)."}
+{"sid": 23, "stmt": "should_use(aecb_three_symptoms,amoxicillin,500,mg,orally,8,hours,5,days)."}
+{"sid": 23, "stmt": "should_use(aecb_three_symptoms,doxycycline,100,mg,orally,5,days)."}
+{"sid": 23, "stmt": "has_symptom(aecb_three_symptoms,increased_dyspnea)."}
+{"sid": 23, "stmt": "has_symptom(aecb_three_symptoms,increased_sputum_volume)."}
+{"sid": 23, "stmt": "has_symptom(aecb_three_symptoms,purulence)."}
+{"sid": 24, "stmt": "occurs_in_situations(pneumonia,variety)."}
+{"sid": 24, "stmt": "varies_with(pneumonia_treatment,situation)."}
+{"sid": 25, "stmt": "classified_as(pneumonia,community_acquired)."}
+{"sid": 25, "stmt": "classified_as(pneumonia,hospital_acquired)."}
+{"sid": 25, "stmt": "depends_on(pneumonia_classification,infection_location)."}
+{"sid": 26, "stmt": "life_threatening(pneumonia,elderly)."}
+{"sid": 26, "stmt": "life_threatening(pneumonia,immunocompromised_patient)."}
+{"sid": 27, "stmt": "most_common_treatment(antibiotics,pneumonia)."}
+{"sid": 27, "stmt": "varies_in(antibiotics,adverse_effect)."}
+{"sid": 27, "stmt": "varies_in(antibiotics,effectiveness)."}
+{"sid": 28, "stmt": "leading_cause_of_death(pneumonia,children,age(below,5,years),low_income_country)."}
+{"sid": 29, "stmt": "most_common_cause(streptococcus_pneumoniae,pneumonia)."}
+{"sid": 29, "stmt": "fraction(streptococcus_pneumoniae,bacteremic_pneumonia,2,3)."}
+{"sid": 30, "stmt": "mortality_rate(invasive_pneumococcal_pneumonia,20,percent,around)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,pneumonia_severity)."}
+{"sid": 31, "stmt": "includes(pneumonia_severity,treatment_location)."}
+{"sid": 31, "stmt": "treatment_location_option(home)."}
+{"sid": 31, "stmt": "treatment_location_option(hospital)."}
+{"sid": 31, "stmt": "treatment_location_option(intensive_care)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,causative_organism)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,chest_pain_analgesia)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,supplemental_oxygen_need)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,physiotherapy)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,hydration)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,bronchodilator)."}
+{"sid": 31, "stmt": "must_assess(pneumonia_patient,possible_complication)."}
+{"sid": 31, "stmt": "{ complication(pneumonia,emphysema) }."}
+{"sid": 31, "stmt": "{ complication(pneumonia,lung_abscess) }."}
+{"sid": 37, "stmt": "prevents(vaccination,bronchopneumonia)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,influenza_virus)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,adenovirus)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,measles)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,rubella)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,streptococcus_pneumoniae)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,haemophilus_influenzae)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,diphtheria)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,bacillus_anthracis)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,chickenpox)."}
+{"sid": 37, "stmt": "mostly_against(vaccination,bordetella_pertussis)."}
+{"sid": 38, "stmt": "recommended_for(vitamin_a_supplement,children_low_retinol)."}
+{"sid": 38, "stmt": "recommended_for(vitamin_a_supplement,children_malnourished)."}
+{"sid": 38, "stmt": "preventive_against(vitamin_a_supplement,acute_lrti)."}
+{"sid": 39, "stmt": "-helps(antibiotics,lower_respiratory_infection_parasitic)."}
+{"sid": 39, "stmt": "-helps(antibiotics,lower_respiratory_infection_viral)."}
+{"sid": 40, "stmt": "-requires(acute_bronchitis,antibiotic_therapy) :- not requires(acute_bronchitis,antibiotic_therapy)."}
+{"sid": 40, "stmt": "{ given(antibiotics,aecb_patient) }."}
+{"sid": 41, "stmt": "indication(antibiotic_treatment,aecb,increased_dyspnoea)."}
+{"sid": 41, "stmt": "indication(antibiotic_treatment,aecb,increased_sputum_volume)."}
+{"sid": 41, "stmt": "indication(antibiotic_treatment,aecb,increased_sputum_purulence)."}
+{"sid": 42, "stmt": "selected_by(bacterial_pneumonia_treatment,patient_age)."}
+{"sid": 42, "stmt": "selected_by(bacterial_pneumonia_treatment,illness_severity)."}
+{"sid": 42, "stmt": "selected_by(bacterial_pneumonia_treatment,underlying_disease)."}
+{"sid": 43, "stmt": "systematic_review(trials,32,participants,6078)."}
+{"sid": 43, "stmt": "population(systematic_review,acute_respiratory_infection)."}
+{"sid": 43, "stmt": "compared(procalcitonin_guided_antibiotics,no_procalcitonin)."}
+{"sid": 43, "stmt": "used_to(procalcitonin,guide_antibiotic_initiation)."}
+{"sid": 43, "stmt": "used_to(procalcitonin,guide_antibiotic_duration)."}
+{"sid": 44, "stmt": "deaths(procalcitonin_group,236,participants,3336)."}
+{"sid": 44, "stmt": "deaths(control_group,336,participants,3372)."}
+{"sid": 45, "stmt": "reduced(procalcitonin_guided_therapy,antibiotic_duration,24,tenth_days)."}
+{"sid": 45, "stmt": "fewer(antibiotic_side_effect,procalcitonin_guided_therapy)."}
+{"sid": 46, "stmt": "useful_for(procalcitonin,guiding_antibiotic_use)."}
+{"sid": 46, "stmt": "useful_for(procalcitonin,guiding_antibiotic_duration)."}
+{"sid": 48, "stmt": "needed(new_studies,azithromycin_comparison)."}
+{"sid": 48, "stmt": "{ less_treatment_failure(azithromycin,amoxicillin) }."}
+{"sid": 48, "stmt": "{ lower_side_effect(azithromycin,amoxicillin) }."}
+{"sid": 48, "stmt": "suggested_by(cochrane_review,new_studies_needed)."}
+{"sid": 49, "stmt": "-sufficient_evidence(antibiotic_prophylaxis,high_risk_children,age(below,12,years))."}
+{"sid": 51, "stmt": "{ provided_by(oxygen,nasal_prongs) }."}
+{"sid": 51, "stmt": "{ provided_by(oxygen,face_mask) }."}
+{"sid": 51, "stmt": "{ provided_by(oxygen,head_box) }."}
+{"sid": 51, "stmt": "{ provided_by(oxygen,hood) }."}
+{"sid": 51, "stmt": "{ provided_by(oxygen,nasal_catheter) }."}
+{"sid": 51, "stmt": "{ provided_by(oxygen,nasopharyngeal_catheter) }."}
+{"sid": 51, "stmt": "non_invasive(oxygen_provision)."}
+{"sid": 52, "stmt": "recommended_over(nasopharyngeal_catheter,face_mask,children,age(below,15,years))."}
+{"sid": 52, "stmt": "recommended_over(nasopharyngeal_catheter,head_box,children,age(below,15,years))."}
+{"sid": 52, "stmt": "recommended_over(nasal_prongs,face_mask,children,age(below,15,years))."}
+{"sid": 52, "stmt": "recommended_over(nasal_prongs,head_box,children,age(below,15,years))."}
+{"sid": 53, "stmt": "published_in_year(cochrane_review,2014)."}
+{"sid": 53, "stmt": "identifies(cochrane_review,children_severe_lrti)."}
+{"sid": 53, "stmt": "further_research_needed(supplemental_oxygen,effectiveness)."}
+{"sid": 53, "stmt": "further_research_needed(supplemental_oxygen,best_delivery_method)."}
+{"sid": 54, "stmt": "leading_cause_of_death(lower_respiratory_infectious_disease,5)."}
+{"sid": 54, "stmt": "combined_leading_infectious_cause_of_death(lower_respiratory_infectious_disease)."}
+{"sid": 54, "stmt": "deaths_worldwide(lower_respiratory_infectious_disease,274,hundredth_million)."}
+{"sid": 55, "stmt": "similar_to(deaths_estimate,global_burden_of_disease_2010)."}
+{"sid": 55, "stmt": "similar_to(deaths_estimate,global_burden_of_disease_2010) :- not -similar_to(deaths_estimate,global_burden_of_disease_2010)."}
+{"sid": 56, "stmt": "accounts_for_only(deaths_estimate,streptococcus_pneumoniae)."}
+{"sid": 56, "stmt": "accounts_for_only(deaths_estimate,haemophilus_influenzae)."}
+{"sid": 56, "stmt": "-accounts_for(deaths_estimate,atypical_cause)."}
+{"sid": 56, "stmt": "-accounts_for(deaths_estimate,nosocomial_cause)."}
+{"sid": 56, "stmt": "underestimates(deaths_estimate,total_disease_burden)."}
+{"sid": 57, "stmt": "strain(lower_respiratory_tract_infection,health_budget,considerable)."}
+{"sid": 57, "stmt": "more_serious(lower_respiratory_tract_infection,upper_respiratory_tract_infection) :- not -more_serious(lower_respiratory_tract_infection,upper_respiratory_tract_infection)."}
+{"sid": 58, "stmt": "burden(lower_respiratory_tract_infection,workplace)."}
+{"sid": 58, "stmt": "greater(per_person_expenditure,lrti_patient)."}
+{"sid": 58, "stmt": "greater(medical_service_utilisation,lrti_patient)."}
+{"sid": 59, "stmt": "plays_role(childhood_nutrition,lrti_acquisition,significant)."}
+{"sid": 59, "stmt": "indicated_by(childhood_nutrition_role,pan_national_data)."}
+{"sid": 59, "stmt": "promotes(nutrition_program,affected_country)."}
+{"sid": 59, "stmt": "promotes(policy_guideline,affected_country)."}
+{"sid": 13, "stmt": "defined_as(acute_bronchitis,infection)."}
+{"sid": 13, "stmt": "infection_type(acute_bronchitis,bacterial)."}
+{"sid": 13, "stmt": "infection_type(acute_bronchitis,viral)."}
+{"sid": 13, "stmt": "affects(acute_bronchitis,larger_airways)."}
+{"sid": 39, "stmt": "caused_by(lower_respiratory_infection,parasite)."}
+{"sid": 39, "stmt": "caused_by(lower_respiratory_infection,virus)."}
+{"sid": 39, "stmt": "proportion(lower_respiratory_infection,caused_by_parasite,many)."}
+{"sid": 39, "stmt": "proportion(lower_respiratory_infection,caused_by_virus,many)."}
+{"sid": 43, "stmt": "is_a(procalcitonin,blood_marker)."}
+{"sid": 43, "stmt": "marker_for(procalcitonin,bacterial_infection)."}
+{"sid": 47, "stmt": "suitable_for(amoxicillin,lower_respiratory_tract_infection)."}
+{"sid": 47, "stmt": "suitable_for(doxycycline,lower_respiratory_tract_infection)."}
+{"sid": 47, "stmt": "seen_in(lower_respiratory_tract_infection,general_practice)."}
+{"sid": 47, "stmt": "proportion(lower_respiratory_tract_infection,suitable_for_amoxicillin,many)."}
+{"sid": 47, "stmt": "proportion(lower_respiratory_tract_infection,suitable_for_doxycycline,many)."}
+{"sid": 50, "stmt": "recommended(oxygen_supplementation,lower_respiratory_tract_infection,severe) :- not -recommended(oxygen_supplementation,lower_respiratory_tract_infection,severe)."}

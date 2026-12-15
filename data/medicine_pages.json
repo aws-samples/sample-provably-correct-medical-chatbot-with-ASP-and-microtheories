@@ -1,0 +1,70 @@
+{
+  "basis": "WHO Global Health Estimates: ten leading global causes of death in 2023",
+  "source": "https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death",
+  "source_chart": "global_both_sexes",
+  "year": 2023,
+  "note": "Each WHO cause is mapped to one representative English Wikipedia disease article tagged with Template:WikiProject Medicine. The existing Hypertension article represents WHO rank 8, hypertensive heart disease, as requested; these are related but not identical concepts.",
+  "pages": [
+    {
+      "mortality_rank": 1,
+      "who_cause": "Ischaemic heart disease",
+      "wikipedia_title": "Coronary artery disease",
+      "id": "coronary_artery_disease"
+    },
+    {
+      "mortality_rank": 2,
+      "who_cause": "Stroke",
+      "wikipedia_title": "Stroke",
+      "id": "stroke"
+    },
+    {
+      "mortality_rank": 3,
+      "who_cause": "Chronic obstructive pulmonary disease",
+      "wikipedia_title": "Chronic obstructive pulmonary disease",
+      "id": "chronic_obstructive_pulmonary_disease"
+    },
+    {
+      "mortality_rank": 4,
+      "who_cause": "Lower respiratory infections",
+      "wikipedia_title": "Lower respiratory tract infection",
+      "id": "lower_respiratory_tract_infection"
+    },
+    {
+      "mortality_rank": 5,
+      "who_cause": "Alzheimer disease and other dementias",
+      "wikipedia_title": "Dementia",
+      "id": "dementia"
+    },
+    {
+      "mortality_rank": 6,
+      "who_cause": "Diabetes mellitus",
+      "wikipedia_title": "Diabetes",
+      "id": "diabetes",
+      "main_constant": "diabetes_mellitus"
+    },
+    {
+      "mortality_rank": 7,
+      "who_cause": "Trachea, bronchus and lung cancers",
+      "wikipedia_title": "Lung cancer",
+      "id": "lung_cancer"
+    },
+    {
+      "mortality_rank": 8,
+      "who_cause": "Hypertensive heart disease",
+      "wikipedia_title": "Hypertension",
+      "id": "hypertension"
+    },
+    {
+      "mortality_rank": 9,
+      "who_cause": "Kidney diseases",
+      "wikipedia_title": "Chronic kidney disease",
+      "id": "chronic_kidney_disease"
+    },
+    {
+      "mortality_rank": 10,
+      "who_cause": "Diarrhoeal diseases",
+      "wikipedia_title": "Diarrhea",
+      "id": "diarrhea"
+    }
+  ]
+}

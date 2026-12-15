@@ -1,0 +1,25 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "cad": "coronary_artery_disease",
+  "chd": "coronary_heart_disease",
+  "ihd": "ischemic_heart_disease",
+  "heart_attack": "myocardial_infarction",
+  "cholesterol_plaque": "atheromatous_plaque"
+ },
+ "refused": [
+  "fibrinogen -> high_serum_fibrinogen: not both constants of these statements, or one is also a predicate name",
+  "sleep_disturbances -> sleep_disturbance: not both constants of these statements, or one is also a predicate name",
+  "coronary_artery -> heart_arteries: not both constants of these statements, or one is also a predicate name",
+  "regular_exercise -> exercise: the check did not confirm they are the same thing (Regular exercise is a risk-reducing practice. Exercise in general is the activity that triggers angina.)",
+  "healthy_weight -> overweight: the check did not confirm they are the same thing (Healthy weight is the opposite of overweight)",
+  "heart_disease -> cardiovascular_disease: the check did not confirm they are the same thing (Heart disease is a broader or different category than cardiovascular disease)",
+  "premature_cardiovascular_disease -> cardiovascular_disease: the check did not confirm they are the same thing (Premature cardiovascular disease is a narrower category than cardiovascular disease)",
+  "chest_discomfort -> chest_pain: the check did not confirm they are the same thing (Pain and discomfort differ in degree)",
+  "oxygen_rich_blood_supply -> blood_flow: the check did not confirm they are the same thing (oxygen-rich blood supply vs general blood flow; different statements and scope)",
+  "reduced_blood_supply -> blood_flow_reduction: the check did not confirm they are the same thing (reduced supply as a state vs reduction involved in and caused by plaques; not clearly identical)",
+  "first_sign_heart_attack -> myocardial_infarction: the check did not confirm they are the same thing (first sign being a heart attack is a claim about the disease; myocardial infarction is the event itself)",
+  "pain_due_to_cad -> coronary_artery_disease: the check did not confirm they are the same thing (pain due to CAD is a symptom of the disease, not the disease)",
+  "immediate_emergency_medical_services -> emergency_department: the check did not confirm they are the same thing (emergency services vs emergency department; different things)"
+ ]
+}

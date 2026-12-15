@@ -1,0 +1,18 @@
+s205	constant has 6 words, at most 4 allowed; split it into arguments or statements: recommend_bp_target_below_140_90	proportion(international_guidelines,recommend_bp_target_below_140_90,many).
+s208	constant has 6 words, at most 4 allowed; split it into arguments or statements: reduce_progression_end_stage_renal_disease	purpose(renin_angiotensin_inhibitor,reduce_progression_end_stage_renal_disease).
+s209	constant has 5 words, at most 4 allowed; split it into arguments or statements: aceis_superior_to_arbs_aliskiren	evidence(aceis_superior_to_arbs_aliskiren,preventing_cardiovascular_disease,some).
+s212	constant has 5 words, at most 4 allowed; split it into arguments or statements: prevent_cardiovascular_disease_in_diabetes	controversial(aspirin,prevent_cardiovascular_disease_in_diabetes).
+s214	constant has 5 words, at most 4 allowed; split it into arguments or statements: intermediate_risk_adults_with_diabetes	recommends(ada,low_dose_aspirin,intermediate_risk_adults_with_diabetes).
+s214	syntax error: syntax error	risk_range(intermediate_cardiovascular_risk,10_year,5,10,percent).
+s216	constant has 5 words, at most 4 allowed; split it into arguments or statements: obesity_with_type_2_diabetes	usually(effective(weight_loss_surgery,obesity_with_type_2_diabetes)).
+s217	constant has 5 words, at most 4 allowed; split it into arguments or statements: normal_blood_sugar_after_surgery	proportion(obesity_type_2_patient,normal_blood_sugar_after_surgery,many).
+s220	constant has 5 words, at most 4 allowed; split it into arguments or statements: weight_and_blood_sugar_uncontrolled	recommended_consideration(weight_loss_surgery,weight_and_blood_sugar_uncontrolled).
+s221	constant has 5 words, at most 4 allowed; split it into arguments or statements: type_1_diabetes_severe_complications	possibly(considered(pancreas_transplant,type_1_diabetes_severe_complications)).
+s228	constant has 5 words, at most 4 allowed; split it into arguments or statements: slight_improvement_blood_sugar_control	evidence(social_prescribing,slight_improvement_blood_sugar_control,type_2_diabetes).
+s231	constant has 5 words, at most 4 allowed; split it into arguments or statements: effects_on_quality_of_life	-evidence(computer_based_self_management,effects_on_quality_of_life).
+s237	constant has 5 words, at most 4 allowed; split it into arguments or statements: high_blood_glucose_and_complications	deaths_attributable(high_blood_glucose_and_complications,2200000,worldwide).
+s242	constant has 5 words, at most 4 allowed; split it into arguments or statements: energy_dense_nutrient_poor_food	marked_by(global_nutrition_transition,energy_dense_nutrient_poor_food).
+s246	constant has 5 words, at most 4 allowed; split it into arguments or statements: too_great_emptying_of_urine	mentions(egyptian_manuscript,too_great_emptying_of_urine).
+s247	constant has 5 words, at most 4 allowed; split it into arguments or statements: too_great_emptying_of_urine	recommended_for(drink,too_great_emptying_of_urine).
+s251	constant has 5 words, at most 4 allowed; split it into arguments or statements: symptoms_observed_only_advanced_stage	possibly(cause(symptoms_observed_only_advanced_stage,diabetes_considered_rare)).
+s254	constant has 5 words, at most 4 allowed; split it into arguments or statements: blood_dissolution_causes_urine_flow	hypothesis(author,blood_dissolution_causes_urine_flow).

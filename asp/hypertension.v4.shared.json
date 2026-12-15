@@ -1,0 +1,46 @@
+{
+ "19": [
+  {
+   "stmt": "proportion(hypertensive_people,unaware_of_hypertension,half).",
+   "stored_under": 22
+  }
+ ],
+ "29": [
+  {
+   "stmt": "due_to(secondary_hypertension,identifiable_cause).",
+   "stored_under": 7
+  }
+ ],
+ "32": [
+  {
+   "stmt": "causes(renal_artery_stenosis,secondary_hypertension).",
+   "stored_under": 7
+  }
+ ],
+ "57": [
+  {
+   "stmt": "synonym(primary_hypertension,essential_hypertension).",
+   "stored_under": 4
+  }
+ ],
+ "62": [
+  {
+   "stmt": "lowers(reducing_salt_intake,blood_pressure).",
+   "stored_under": 13
+  },
+  {
+   "stmt": "lowers(weight_loss,blood_pressure).",
+   "stored_under": 13
+  },
+  {
+   "stmt": "lowers(exercise,blood_pressure).",
+   "stored_under": 13
+  }
+ ],
+ "73": [
+  {
+   "stmt": "due_to(secondary_hypertension,identifiable_cause).",
+   "stored_under": 7
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "within_batch": {
+  "0": {
+   "physical_exercise": "exercise_training",
+   "decreased_salt_intake": "reduced_dietary_salt",
+   "both_sides_midline": "both_sides_of_midline"
+  },
+  "1": {
+   "correct_measurement_technique": "proper_measurement_technique",
+   "sympathetic_abnormality": "sympathetic_nervous_system_abnormality",
+   "high_pulse_pressure": "increased_pulse_pressure"
+  },
+  "2": {
+   "clinic_blood_pressure": "office_blood_pressure",
+   "hypertension_patients": "people_with_hypertension"
+  },
+  "3": {
+   "antihypertensive_drugs": "antihypertensive_drug",
+   "pseudoresistant_hypertension": "apparent_resistant_hypertension"
+  },
+  "4": {
+   "hypertension_patient": "people_with_hypertension"
+  }
+ },
+ "across_batches": {
+  "coarctation_of_the_aorta": "coarctation_of_aorta",
+  "high_blood_pressure": "hypertension",
+  "essential_hypertension": "primary_hypertension",
+  "clinic_blood_pressure": "office_blood_pressure",
+  "cuff_sphygmomanometer": "cuff_based_sphygmomanometer",
+  "renal_artery_narrowing": "renal_artery_stenosis",
+  "borderline_hypertension": "prehypertension",
+  "beta_blocker": "beta_blockers",
+  "calcium_channel_blockers": "calcium_channel_blocker",
+  "ace_inhibitor": "ace_inhibitors",
+  "angiotensin_receptor_blocker": "arbs",
+  "antihypertensive_agents": "antihypertensive_agent",
+  "antihypertensive_drug": "antihypertensive_agent",
+  "blood_pressure_medication": "blood_pressure_medications",
+  "hypertension_patients": "people_with_hypertension",
+  "alcohol_use": "alcohol_drinking",
+  "blood_pressure_lowering": "lowering_blood_pressure",
+  "lifestyle_modification": "lifestyle_changes"
+ },
+ "refused": [
+  "batch 0: urine_protein_present -> urine_protein: the check did not confirm they are the same thing (KEEP is used negated, to say protein is absent in gestational hypertension. DROP says protein is present in pre-eclampsia.)",
+  "batch 0: unexplained_irritability -> irritability: the check did not confirm they are the same thing (unexplained irritability is narrower than irritability, and the two come from different age groups)",
+  "batch 0: lack_of_energy -> fatigue: the check did not confirm they are the same thing (lack of energy and fatigue are not clearly the same, and they come from different age groups)",
+  "batch 1: hyperkinetic_pattern -> hyperkinetic_borderline_hypertension: the check did not confirm they are the same thing (a pattern in general vs the specific hyperkinetic borderline hypertension subgroup)",
+  "batch 1: multiple_readings -> blood_pressure_readings: the check did not confirm they are the same thing (multiple readings is a subset of blood pressure readings, and the names differ in number)",
+  "batch 2: individual_antihypertensive_medication -> single_medication: the check did not confirm they are the same thing (single_medication is generic, not specifically antihypertensive; sentence scope differs)",
+  "batch 3: hypertensive_population -> hypertension_patients: the check did not confirm they are the same thing (hypertensive population vs hypertension patients; statements differ (above 50% vs almost half), so the merge would conflate distinct claims)",
+  "batch 3: autonomic_hyperactivity -> autonomic_nervous_system_activity: the check did not confirm they are the same thing (hyperactivity vs activity of the autonomic nervous system; a degree difference, and the DROP statement names the effect (neurogenic hypertension))",
+  "batch 3: medium_income_countries -> middle_income_countries: the check did not confirm they are the same thing (medium income and middle income appear in different sentences with different scopes (all income levels vs low and middle))",
+  "batch 3: unaware_of_condition -> unaware_of_hypertension: the check did not confirm they are the same thing (the generic unawareness of condition differs from the specific unawareness of hypertension, and they come from different claims)",
+  "across batches: interleukin_6 -> interleukin_17: the names differ in a number",
+  "across batches: cochrane_review -> cochrane_review_2020: the names differ in a number",
+  "across batches: ambulatory_bp_monitoring -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (24-hour only vs 12\u201324 hour monitoring; drop's duration is 24 hours)",
+  "across batches: office_bp_measurement -> office_blood_pressure: the check did not confirm they are the same thing (measurement vs the blood pressure value itself; uncertain)",
+  "across batches: cochrane_review -> cochrane_systematic_review: the check did not confirm they are the same thing (may be different reviews; Cochrane review of beta-blockers vs systematic review of weight loss)",
+  "across batches: gestational_hypertension -> hypertension_in_pregnancy: the check did not confirm they are the same thing (subtype vs whole category of hypertension in pregnancy)",
+  "across batches: sleep_apnea -> obstructive_sleep_apnea: the check did not confirm they are the same thing (obstructive sleep apnea is a subtype of sleep apnea)",
+  "across batches: blood_pressure_medications -> medications: the check did not confirm they are the same thing (blood pressure medications are a subset of medications)",
+  "across batches: ambulatory_blood_pressure -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (a measurement type versus the monitoring procedure)",
+  "across batches: home_blood_pressure_monitoring -> home_blood_pressure: the check did not confirm they are the same thing (home BP values versus the monitoring procedure)",
+  "across batches: blood_pressure_readings -> blood_pressure_measurement: the check did not confirm they are the same thing (readings are not the measurement procedure)",
+  "across batches: population -> world_population: the check did not confirm they are the same thing (general population versus world population)",
+  "across batches: cuff_application -> cuff: the check did not confirm they are the same thing (applying a cuff versus the cuff device)",
+  "across batches: hypertension_or_treatment -> hypertension: the check did not confirm they are the same thing (hypertension or treated is broader than hypertension)",
+  "across batches: hypertensive_crisis_like_symptoms -> fullness_disease: the check did not confirm they are the same thing (Symptoms similar to a hypertensive crisis are not the same as the fullness disease chapter. One is a symptom set and the other is a disease.)",
+  "across batches: renal_vascular_angiotensin_ii -> adrenal_response_angiotensin_ii: the check did not confirm they are the same thing (Renal vascular response and adrenal response are different sites.)"
+ ]
+}

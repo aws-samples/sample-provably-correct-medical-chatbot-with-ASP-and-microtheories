@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "mpo": "myeloperoxidase",
+  "mic": "morbus_ischaemicus_cordis",
+  "icp": "infarct_combat_project",
+  "heart_attack": "myocardial_infarction"
+ },
+ "refused": [
+  "mpo_serum_concentration -> mpo_serum_level: the check did not confirm they are the same thing (serum concentration vs serum level may differ in scope; one is a specific study finding, so merging is not certain)"
+ ]
+}

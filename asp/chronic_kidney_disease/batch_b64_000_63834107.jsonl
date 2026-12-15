@@ -1,0 +1,204 @@
+{"sid": 0, "stmt": "is_a(chronic_kidney_disease,long_term_kidney_disease)."}
+{"sid": 0, "stmt": "defined_by(chronic_kidney_disease,abnormal_kidney_function)."}
+{"sid": 0, "stmt": "defined_by(chronic_kidney_disease,abnormal_kidney_structure)."}
+{"sid": 0, "stmt": "sustained(abnormal_kidney_function,chronic_kidney_disease)."}
+{"sid": 0, "stmt": "sustained(abnormal_kidney_structure,chronic_kidney_disease)."}
+{"sid": 0, "stmt": "alias(ckd,chronic_kidney_disease)."}
+{"sid": 1, "stmt": "criteria_duration(chronic_kidney_disease,abnormal_kidney_function,at_least,3,months)."}
+{"sid": 1, "stmt": "criteria_duration(chronic_kidney_disease,abnormal_kidney_structure,at_least,3,months)."}
+{"sid": 2, "stmt": "asymptomatic(patient,chronic_kidney_disease,early_stage) :- not -asymptomatic(patient,chronic_kidney_disease,early_stage)."}
+{"sid": 2, "stmt": "{ diagnosed_via(chronic_kidney_disease,proteinuria) }."}
+{"sid": 3, "stmt": "{ symptom(leg_swelling,chronic_kidney_disease,later_stage) }."}
+{"sid": 3, "stmt": "{ symptom(tiredness,chronic_kidney_disease,later_stage) }."}
+{"sid": 3, "stmt": "{ symptom(vomiting,chronic_kidney_disease,later_stage) }."}
+{"sid": 3, "stmt": "{ symptom(loss_of_appetite,chronic_kidney_disease,later_stage) }."}
+{"sid": 3, "stmt": "{ symptom(confusion,chronic_kidney_disease,later_stage) }."}
+{"sid": 4, "stmt": "{ relates_to(complication,hormonal_dysfunction_of_kidney) }."}
+{"sid": 4, "stmt": "complication(high_blood_pressure,chronic_kidney_disease)."}
+{"sid": 4, "stmt": "complication(insulin_resistance,chronic_kidney_disease)."}
+{"sid": 4, "stmt": "complication(bone_disease,chronic_kidney_disease)."}
+{"sid": 4, "stmt": "complication(anemia,chronic_kidney_disease)."}
+{"sid": 4, "stmt": "related_to(high_blood_pressure,renin_angiotensin_system_activation) :- not -related_to(high_blood_pressure,renin_angiotensin_system_activation)."}
+{"sid": 5, "stmt": "complication(cardiovascular_disease,chronic_kidney_disease)."}
+{"sid": 5, "stmt": "risk(chronic_kidney_disease_patient,cardiovascular_complication,increased)."}
+{"sid": 5, "stmt": "risk(chronic_kidney_disease_patient,death,increased)."}
+{"sid": 5, "stmt": "risk(chronic_kidney_disease_patient,hospitalization,increased)."}
+{"sid": 6, "stmt": "{ leads_to(chronic_kidney_disease,end_stage_kidney_failure) }."}
+{"sid": 6, "stmt": "requires(end_stage_kidney_failure,kidney_dialysis)."}
+{"sid": 6, "stmt": "requires(end_stage_kidney_failure,kidney_transplantation)."}
+{"sid": 7, "stmt": "causes(diabetes,chronic_kidney_disease)."}
+{"sid": 7, "stmt": "causes(high_blood_pressure,chronic_kidney_disease)."}
+{"sid": 7, "stmt": "causes(glomerulonephritis,chronic_kidney_disease)."}
+{"sid": 7, "stmt": "causes(polycystic_kidney_disease,chronic_kidney_disease)."}
+{"sid": 8, "stmt": "risk_factor(family_history_of_ckd,chronic_kidney_disease)."}
+{"sid": 9, "stmt": "diagnosed_by(chronic_kidney_disease,blood_test)."}
+{"sid": 9, "stmt": "measures(blood_test,estimated_glomerular_filtration_rate)."}
+{"sid": 9, "stmt": "diagnosed_by(chronic_kidney_disease,urine_test)."}
+{"sid": 9, "stmt": "measures(urine_test,albumin)."}
+{"sid": 10, "stmt": "{ performed_to_determine_cause(ultrasound,chronic_kidney_disease) }."}
+{"sid": 10, "stmt": "{ performed_to_determine_cause(kidney_biopsy,chronic_kidney_disease) }."}
+{"sid": 11, "stmt": "has_many(chronic_kidney_disease,staging_system,several)."}
+{"sid": 11, "stmt": "based_on(staging_system,severity)."}
+{"sid": 11, "stmt": "in_use(staging_system)."}
+{"sid": 12, "stmt": "recommended(testing,people_with_risk_factors,chronic_kidney_disease)."}
+{"sid": 12, "stmt": "alias(case_finding,testing)."}
+{"sid": 13, "stmt": "{ initial_treatment(medication_to_lower_cholesterol,chronic_kidney_disease) }."}
+{"sid": 14, "stmt": "first_line_for(ace_inhibitor,blood_pressure_control) :- not -first_line_for(ace_inhibitor,blood_pressure_control)."}
+{"sid": 14, "stmt": "first_line_for(arb,blood_pressure_control) :- not -first_line_for(arb,blood_pressure_control)."}
+{"sid": 14, "stmt": "slows(ace_inhibitor,kidney_disease_progression)."}
+{"sid": 14, "stmt": "slows(arb,kidney_disease_progression)."}
+{"sid": 14, "stmt": "reduces(ace_inhibitor,heart_disease_risk)."}
+{"sid": 14, "stmt": "reduces(arb,heart_disease_risk)."}
+{"sid": 15, "stmt": "{ used_to(loop_diuretic,control_edema) }."}
+{"sid": 15, "stmt": "{ used_to(loop_diuretic,lower_blood_pressure_further) } :- needed(lower_blood_pressure_further)."}
+{"sid": 16, "stmt": "should_avoid(nsaid,chronic_kidney_disease)."}
+{"sid": 17, "stmt": "recommended_measure(chronic_kidney_disease,staying_active)."}
+{"sid": 17, "stmt": "recommended_measure(chronic_kidney_disease,healthy_diverse_diet)."}
+{"sid": 17, "stmt": "consumption(plant_based_food,higher,compared_to,animal_based_food)."}
+{"sid": 17, "stmt": "consumption(ultraprocessed_food,lower,recommended,chronic_kidney_disease)."}
+{"sid": 18, "stmt": "feasible(plant_based_diet)."}
+{"sid": 18, "stmt": "associated_with(plant_based_diet,improved_intermediate_outcome)."}
+{"sid": 18, "stmt": "associated_with(plant_based_diet,improved_biomarker)."}
+{"sid": 19, "stmt": "example_of(canada_food_guide_diet,general_healthy_diet)."}
+{"sid": 19, "stmt": "suitable_for(canada_food_guide_diet,chronic_kidney_disease_patient)."}
+{"sid": 19, "stmt": "requires_restriction(chronic_kidney_disease_patient,none) :- suitable_for(canada_food_guide_diet,chronic_kidney_disease_patient)."}
+{"sid": 20, "stmt": "should_refer(chronic_kidney_disease_patient,dietitian) :- requires(chronic_kidney_disease_patient,dietary_restriction)."}
+{"sid": 20, "stmt": "should_refer(chronic_kidney_disease_patient,dietitian) :- has(chronic_kidney_disease_patient,specific_nutritional_problem)."}
+{"sid": 21, "stmt": "{ required_treatment(anemia_treatment,chronic_kidney_disease) }."}
+{"sid": 21, "stmt": "{ required_treatment(bone_disease_treatment,chronic_kidney_disease) }."}
+{"sid": 22, "stmt": "requires_for_survival(severe_chronic_kidney_disease,hemodialysis)."}
+{"sid": 22, "stmt": "requires_for_survival(severe_chronic_kidney_disease,peritoneal_dialysis)."}
+{"sid": 22, "stmt": "requires_for_survival(severe_chronic_kidney_disease,kidney_transplant)."}
+{"sid": 23, "stmt": "prevalence(chronic_kidney_disease,world_population,between,8,16,percent)."}
+{"sid": 24, "stmt": "affects(chronic_kidney_disease,people,753000000,year_2016)."}
+{"sid": 24, "stmt": "affects(chronic_kidney_disease,females,417000000,year_2016)."}
+{"sid": 24, "stmt": "affects(chronic_kidney_disease,males,336000000,year_2016)."}
+{"sid": 25, "stmt": "deaths_in_year(chronic_kidney_disease,2015,12,tenth_million)."}
+{"sid": 25, "stmt": "deaths_in_year(chronic_kidney_disease,1990,409000,count)."}
+{"sid": 25, "stmt": "higher_than(deaths_in_year_2015,deaths_in_year_1990)."}
+{"sid": 26, "stmt": "deaths_by_cause(chronic_kidney_disease,high_blood_pressure,550000)."}
+{"sid": 26, "stmt": "deaths_by_cause(chronic_kidney_disease,diabetes,418000)."}
+{"sid": 26, "stmt": "deaths_by_cause(chronic_kidney_disease,glomerulonephritis,238000)."}
+{"sid": 26, "stmt": "greatest_deaths_cause(high_blood_pressure,1)."}
+{"sid": 26, "stmt": "greatest_deaths_cause(diabetes,2)."}
+{"sid": 26, "stmt": "greatest_deaths_cause(glomerulonephritis,3)."}
+{"sid": 27, "stmt": "initially_without_symptoms(chronic_kidney_disease)."}
+{"sid": 27, "stmt": "detected_by(chronic_kidney_disease,serum_creatinine_increase) :- not -detected_by(chronic_kidney_disease,serum_creatinine_increase)."}
+{"sid": 27, "stmt": "detected_by(chronic_kidney_disease,urine_protein) :- not -detected_by(chronic_kidney_disease,urine_protein)."}
+{"sid": 27, "stmt": "detected_on(chronic_kidney_disease,routine_screening_blood_work)."}
+{"sid": 28, "stmt": "{ symptom(unpleasant_symptom,chronic_kidney_disease,decreased_kidney_function) }."}
+{"sid": 29, "stmt": "most_common_cause(diabetes_mellitus,chronic_kidney_disease)."}
+{"sid": 29, "stmt": "most_common_cause(hypertension,chronic_kidney_disease)."}
+{"sid": 29, "stmt": "most_common_cause(glomerulonephritis,chronic_kidney_disease)."}
+{"sid": 30, "stmt": "ratio(adults_with_hypertension,chronic_kidney_disease,1,5)."}
+{"sid": 30, "stmt": "ratio(adults_with_diabetes,chronic_kidney_disease,1,3)."}
+{"sid": 31, "stmt": "called(chronic_kidney_disease,idiopathic) :- unknown_cause(chronic_kidney_disease)."}
+{"sid": 32, "stmt": "diagnosis_based_on(chronic_kidney_disease,history,largely)."}
+{"sid": 32, "stmt": "diagnosis_based_on(chronic_kidney_disease,examination,largely)."}
+{"sid": 32, "stmt": "diagnosis_based_on(chronic_kidney_disease,urine_dipstick,largely)."}
+{"sid": 32, "stmt": "combined_with(urine_dipstick,serum_creatinine_measurement)."}
+{"sid": 33, "stmt": "important(differentiating(chronic_kidney_disease,acute_kidney_injury))."}
+{"sid": 33, "stmt": "important_because(differentiating(chronic_kidney_disease,acute_kidney_injury),reversible(acute_kidney_injury))."}
+{"sid": 33, "stmt": "{ reversible(acute_kidney_injury) }."}
+{"sid": 34, "stmt": "diagnostic_clue(chronic_kidney_disease,acute_kidney_injury,serum_creatinine_rise,gradual)."}
+{"sid": 34, "stmt": "-diagnostic_clue(chronic_kidney_disease,acute_kidney_injury,serum_creatinine_rise,sudden)."}
+{"sid": 35, "stmt": "proportion(chronic_kidney_disease_patient,known_previous_kidney_disease,many)."}
+{"sid": 35, "stmt": "proportion(chronic_kidney_disease_patient,known_underlying_disease,many)."}
+{"sid": 36, "stmt": "proportion(chronic_kidney_disease_patient,unknown_cause,several)."}
+{"sid": 38, "stmt": "should_be_screened(chronic_kidney_disease,people)."}
+{"sid": 39, "stmt": "should_be_screened(chronic_kidney_disease,people_with_hypertension)."}
+{"sid": 39, "stmt": "should_be_screened(chronic_kidney_disease,people_with_diabetes)."}
+{"sid": 39, "stmt": "should_be_screened(chronic_kidney_disease,people_with_marked_obesity)."}
+{"sid": 39, "stmt": "should_be_screened_age(chronic_kidney_disease,people,age(above,60,years))."}
+{"sid": 39, "stmt": "should_be_screened(chronic_kidney_disease,african_american_ancestry)."}
+{"sid": 39, "stmt": "should_be_screened(chronic_kidney_disease,relatives_of_dialysis_patients)."}
+{"sid": 40, "stmt": "screening_includes(chronic_kidney_disease,egfr_calculation)."}
+{"sid": 40, "stmt": "calculated_from(egfr,serum_creatinine)."}
+{"sid": 40, "stmt": "screening_includes(chronic_kidney_disease,urine_acr_measurement)."}
+{"sid": 40, "stmt": "specimen(urine_acr_measurement,first_morning_urine)."}
+{"sid": 40, "stmt": "reflects(acr,urine_albumin)."}
+{"sid": 40, "stmt": "screening_includes(chronic_kidney_disease,urine_dipstick_for_hematuria)."}
+{"sid": 41, "stmt": "derived_from(gfr,serum_creatinine)."}
+{"sid": 41, "stmt": "proportional_to(gfr,reciprocal_of_creatinine)."}
+{"sid": 41, "stmt": "relationship(gfr,serum_creatinine,reciprocal)."}
+{"sid": 41, "stmt": "higher(serum_creatinine) :- lower(gfr)."}
+{"sid": 42, "stmt": "reflects(gfr,kidney_function_aspect)."}
+{"sid": 42, "stmt": "measures(gfr,glomeruli_efficiency)."}
+{"sid": 42, "stmt": "is_a(glomeruli,filtering_unit)."}
+{"sid": 43, "stmt": "normal_value(gfr,above,90,ml_per_min)."}
+{"sid": 44, "stmt": "varies_between(creatinine_unit,countries)."}
+{"sid": 44, "stmt": "comprises(glomeruli,kidney_mass,below,5,percent)."}
+{"sid": 44, "stmt": "-reflects(gfr,all_kidney_health_aspects)."}
+{"sid": 44, "stmt": "reason(-reflects(gfr,all_kidney_health_aspects),glomeruli_small_mass)."}
+{"sid": 45, "stmt": "combined_with(gfr,clinical_assessment)."}
+{"sid": 45, "stmt": "includes(clinical_assessment,fluid_status)."}
+{"sid": 45, "stmt": "measured(hemoglobin)."}
+{"sid": 45, "stmt": "measured(potassium)."}
+{"sid": 45, "stmt": "measured(phosphate)."}
+{"sid": 45, "stmt": "measured(parathyroid_hormone)."}
+{"sid": 46, "stmt": "useful_for(kidney_ultrasonography,diagnosis,chronic_kidney_disease)."}
+{"sid": 46, "stmt": "useful_for(kidney_ultrasonography,prognosis,chronic_kidney_disease)."}
+{"sid": 47, "stmt": "result(kidney_ultrasonography,increased_cortical_echogenicity,chronic_kidney_disease) :- not -result(kidney_ultrasonography,increased_cortical_echogenicity,chronic_kidney_disease)."}
+{"sid": 47, "stmt": "pathologic_change(chronic_kidney_disease,glomerular_sclerosis)."}
+{"sid": 47, "stmt": "pathologic_change(chronic_kidney_disease,tubular_atrophy)."}
+{"sid": 47, "stmt": "pathologic_change(chronic_kidney_disease,interstitial_fibrosis)."}
+{"sid": 47, "stmt": "pathologic_change(chronic_kidney_disease,inflammation)."}
+{"sid": 48, "stmt": "should_relate(kidney_echogenicity,liver_echogenicity)."}
+{"sid": 48, "stmt": "should_relate(kidney_echogenicity,spleen_echogenicity)."}
+{"sid": 49, "stmt": "seen_on(kidney_ultrasonography,decreased_kidney_size,chronic_kidney_disease) :- not -seen_on(kidney_ultrasonography,decreased_kidney_size,chronic_kidney_disease)."}
+{"sid": 49, "stmt": "seen_on(kidney_ultrasonography,cortical_thinning,chronic_kidney_disease) :- not -seen_on(kidney_ultrasonography,cortical_thinning,chronic_kidney_disease)."}
+{"sid": 49, "stmt": "especially_when(progresses,chronic_kidney_disease)."}
+{"sid": 50, "stmt": "correlates_with(kidney_size,height)."}
+{"sid": 50, "stmt": "small_kidneys(short_persons) :- not -small_kidneys(short_persons)."}
+{"sid": 50, "stmt": "unreliable(kidney_size,only_parameter)."}
+{"sid": 51, "stmt": "{ additional_test(chronic_kidney_disease,mag3_scan) }."}
+{"sid": 51, "stmt": "used_to(mag3_scan,confirm_blood_flow)."}
+{"sid": 51, "stmt": "used_to(mag3_scan,establish_differential_function)."}
+{"sid": 52, "stmt": "used_in(dmsa_scan,kidney_imaging)."}
+{"sid": 52, "stmt": "chelated_with(mag3_scan,technetium_99)."}
+{"sid": 52, "stmt": "chelated_with(dmsa_scan,technetium_99)."}
+{"sid": 52, "stmt": "is_a(technetium_99,radioactive_element)."}
+{"sid": 54, "stmt": "includes(kidney_damage_signs,acr(at_least,30))."}
+{"sid": 56, "stmt": "independent_marker(urine_protein,kidney_function_worsening)."}
+{"sid": 56, "stmt": "independent_marker(urine_protein,cardiovascular_disease)."}
+{"sid": 57, "stmt": "appends_letter(british_guidelines,p,chronic_kidney_disease_stage) :- significant_protein_loss."}
+{"sid": 57, "stmt": "because(appends_letter(british_guidelines,p),independent_marker(urine_protein,kidney_function_worsening))."}
+{"sid": 58, "stmt": "alias(ndd_ckd,non_dialysis_dependent_ckd)."}
+{"sid": 58, "stmt": "includes(kidney_replacement_therapy,maintenance_dialysis)."}
+{"sid": 58, "stmt": "includes(kidney_replacement_therapy,kidney_transplantation)."}
+{"sid": 58, "stmt": "alias(rrt,kidney_replacement_therapy)."}
+{"sid": 59, "stmt": "includes(replacement_therapy_types,dialysis)."}
+{"sid": 59, "stmt": "includes(replacement_therapy_types,transplant)."}
+{"sid": 60, "stmt": "irreversible_conclusion(ndd_ckd,start_of_eskd)."}
+{"sid": 61, "stmt": "refers_to(ndd_ckd,ckd_stage,between,1,4)."}
+{"sid": 61, "stmt": "refers_to(ndd_ckd,ckd_stage,5)."}
+{"sid": 61, "stmt": "not_started(ckd_stage_5_patient,kidney_replacement_therapy)."}
+{"sid": 62, "stmt": "is_a(chronic_kidney_disease,serious_condition)."}
+{"sid": 62, "stmt": "linked_to(chronic_kidney_disease,diabetes) :- not -linked_to(chronic_kidney_disease,diabetes)."}
+{"sid": 62, "stmt": "linked_to(chronic_kidney_disease,high_blood_pressure) :- not -linked_to(chronic_kidney_disease,high_blood_pressure)."}
+{"sid": 63, "stmt": "-cure(chronic_kidney_disease)."}
+{"sid": 63, "stmt": "{ slows_progression(lifestyle_change,chronic_kidney_disease) }."}
+{"sid": 63, "stmt": "{ slows_progression(medication,chronic_kidney_disease) }."}
+{"sid": 13, "stmt": "{ initial_treatment(medication,chronic_kidney_disease) }."}
+{"sid": 13, "stmt": "{ lowers(medication,blood_pressure) }."}
+{"sid": 13, "stmt": "{ lowers(medication,blood_sugar) }."}
+{"sid": 34, "stmt": "duration(serum_creatinine_rise,chronic_kidney_disease,between,several,months,years)."}
+{"sid": 34, "stmt": "duration(serum_creatinine_rise,acute_kidney_injury,between,several,days,weeks)."}
+{"sid": 37, "stmt": "-recommended(screening,people,chronic_kidney_disease)."}
+{"sid": 37, "stmt": "-has(people,symptom)."}
+{"sid": 37, "stmt": "-has(people,risk_factor)."}
+{"sid": 39, "stmt": "should_be_screened(chronic_kidney_disease,people_with_cvd)."}
+{"sid": 39, "stmt": "history_of(people_with_cvd,cardiovascular_disease)."}
+{"sid": 39, "stmt": "should_be_screened(chronic_kidney_disease,people_with_ckd_history)."}
+{"sid": 39, "stmt": "history_of(people_with_ckd_history,kidney_disease)."}
+{"sid": 53, "stmt": "normal(gfr(at_least,60,ml_per_min_173),chronic_kidney_disease_absent) :- no_kidney_damage."}
+{"sid": 54, "stmt": "defined_as(kidney_damage,signs_of_damage)."}
+{"sid": 54, "stmt": "seen_in(signs_of_damage,blood)."}
+{"sid": 54, "stmt": "seen_in(signs_of_damage,urine)."}
+{"sid": 54, "stmt": "seen_in(signs_of_damage,imaging_studies)."}
+{"sid": 55, "stmt": "defined_as(chronic_kidney_disease,gfr(below,60,ml_per_min_173),duration(3,months))."}
+{"sid": 58, "stmt": "designation(ndd_ckd,established_ckd)."}
+{"sid": 58, "stmt": "-requires(established_ckd,kidney_replacement_therapy)."}
+{"sid": 59, "stmt": "referred_to_as(ckd_patient_on_rrt,end_stage_kidney_disease)."}
+{"sid": 59, "stmt": "requires(ckd_patient_on_rrt,kidney_replacement_therapy)."}
+{"sid": 63, "stmt": "{ slows_progression(lifestyle_change_and_medication,chronic_kidney_disease) }."}

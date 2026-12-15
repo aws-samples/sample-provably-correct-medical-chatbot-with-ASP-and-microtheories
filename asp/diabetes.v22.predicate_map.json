@@ -1,0 +1,20 @@
+{
+ "cause_of/2": "causes",
+ "complication_of/2": "complication",
+ "decreases_risk/2": "helps_prevent",
+ "disappears_after_delivery/1": "transient",
+ "effective_for_prevention/2": "helps_prevent",
+ "example/2": "example_of",
+ "example_complication/2": "complication",
+ "full_name/2": "also_termed",
+ "greater_rate/3": "higher_risk",
+ "greater_risk/3": "higher_risk",
+ "increased_risk/2": "increases_risk",
+ "isolated/3": "purified",
+ "lead_to/2": "leads_to",
+ "mingled_with/2": "mingled",
+ "proportion_of_cases/4": "share_of_cases",
+ "proportion_of_cases/6": "share_of_cases",
+ "sign_of/2": "sign",
+ "symptom_of/2": "symptom"
+}

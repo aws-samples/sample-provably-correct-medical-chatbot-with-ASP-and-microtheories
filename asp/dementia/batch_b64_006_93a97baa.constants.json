@@ -1,0 +1,21 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "emergency_department_visit": "emergency_department_visits",
+  "telehealth": "telemedicine",
+  "low_middle_income_country": "lmic",
+  "worldwide": "world",
+  "carer": "caregiver"
+ },
+ "refused": [
+  "high_income_countries -> high_income_country: not both constants of these statements, or one is also a predicate name",
+  "emergency_department_presentation -> emergency_department: the check did not confirm they are the same thing (presentation (event) vs the department (place))",
+  "one_to_one_support -> one_to_one_care: the check did not confirm they are the same thing (support vs care; not clearly identical, so keep distinct)",
+  "person_with_dementia -> dementia: the check did not confirm they are the same thing (person with dementia vs the condition)",
+  "dementia_carer -> carer: the check did not confirm they are the same thing (dementia carer is a subset of carers in general)",
+  "specialist_palliative_care -> palliative_care: the check did not confirm they are the same thing (specialist palliative care is a subtype of palliative care)",
+  "total_care -> palliative_care: the check did not confirm they are the same thing (total care is a description or category, not the same as palliative care)",
+  "advanced_dementia -> dementia: the check did not confirm they are the same thing (advanced dementia is a stage or subgroup of dementia)",
+  "rural_areas -> urban_areas: the check did not confirm they are the same thing (rural and urban are opposite places)"
+ ]
+}

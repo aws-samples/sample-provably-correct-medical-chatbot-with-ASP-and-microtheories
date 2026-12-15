@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "high_blood_pressure": "blood_pressure_high",
+  "pulse_pressure_increased": "pulse_pressure_high",
+  "borderline_hypertension": "prehypertension",
+  "syndrome_x": "metabolic_syndrome",
+  "primary_hypertension": "essential_hypertension",
+  "ambulatory_monitoring": "ambulatory_blood_pressure_monitoring"
+ },
+ "refused": [
+  "hyperkinetic_pattern -> hyperkinetic_borderline_hypertension: the check did not confirm they are the same thing (pattern vs. the condition showing it; scope differs)"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "31": [
+  {
+   "stmt": "spelling(diarrhea,american_english).",
+   "stored_under": 0
+  },
+  {
+   "stmt": "spelling(diarrhea,british_english).",
+   "stored_under": 0
+  }
+ ],
+ "65": [
+  {
+   "stmt": "{ causes(diarrhea,dehydration) }.",
+   "stored_under": 1
+  }
+ ],
+ "217": [
+  {
+   "stmt": "age(children_with_diarrhea,above,6,months).",
+   "stored_under": 216
+  }
+ ],
+ "223": [
+  {
+   "stmt": "deaths(diarrhea,children,age(below,5,years),2004,15,tenth_million).",
+   "stored_under": 221
+  }
+ ]
+}

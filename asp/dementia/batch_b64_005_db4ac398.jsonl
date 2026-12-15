@@ -1,0 +1,255 @@
+{"sid": 320, "stmt": "-well_researched(medication_for_sleep_disturbance,dementia)."}
+{"sid": 320, "stmt": "-well_researched(commonly_prescribed_sleep_medication,dementia)."}
+{"sid": 321, "stmt": "recommended_avoid(american_geriatrics_society,benzodiazepine,dementia)."}
+{"sid": 321, "stmt": "recommended_avoid(american_geriatrics_society,non_benzodiazepine_sleeping_pill,dementia)."}
+{"sid": 321, "stmt": "example_of(diazepam,benzodiazepine)."}
+{"sid": 321, "stmt": "recommendation_year(american_geriatrics_society,avoid_benzodiazepine,2012)."}
+{"sid": 321, "stmt": "recommended_because(avoid_benzodiazepine,increased_cognitive_impairment)."}
+{"sid": 321, "stmt": "recommended_because(avoid_benzodiazepine,falls)."}
+{"sid": 322, "stmt": "promotes(benzodiazepine,delirium)."}
+{"sid": 323, "stmt": "evidence_level(effectiveness_of_benzodiazepine,dementia,little)."}
+{"sid": 324, "stmt": "-improves(melatonin,sleep_in_alzheimers_dementia)."}
+{"sid": 324, "stmt": "-improves(ramelteon,sleep_in_alzheimers_dementia)."}
+{"sid": 324, "stmt": "evidence_level(melatonin_ramelteon_sleep_effect,alzheimers_dementia,none_clear)."}
+{"sid": 324, "stmt": "treats(melatonin,rem_sleep_behavior_disorder)."}
+{"sid": 324, "stmt": "treats(ramelteon,rem_sleep_behavior_disorder)."}
+{"sid": 324, "stmt": "occurs_in(rem_sleep_behavior_disorder,dementia_with_lewy_bodies)."}
+{"sid": 325, "stmt": "evidence_level(trazodone_low_dose_sleep,dementia,limited)."}
+{"sid": 325, "stmt": "{ improves(trazodone,sleep_in_dementia) }."}
+{"sid": 325, "stmt": "needs_more_research(trazodone,dementia)."}
+{"sid": 326, "stmt": "suggested(non_pharmacological_approach,dementia)."}
+{"sid": 326, "stmt": "-strong_evidence(non_pharmacological_approach,effectiveness)."}
+{"sid": 326, "stmt": "-firm_conclusion(non_pharmacological_approach,effectiveness)."}
+{"sid": 326, "stmt": "especially_lacking(evidence,institutionalized_dementia_patient)."}
+{"sid": 326, "stmt": "example_of(nursing_home,institutionalized_setting)."}
+{"sid": 326, "stmt": "example_of(long_term_care_home,institutionalized_setting)."}
+{"sid": 327, "stmt": "{ useful_for(sleep_management_programme,dementia) }."}
+{"sid": 327, "stmt": "includes(sleep_management_programme,sleep_hygiene_education)."}
+{"sid": 327, "stmt": "includes(sleep_management_programme,exercise)."}
+{"sid": 327, "stmt": "includes(sleep_management_programme,tailored_activities)."}
+{"sid": 328, "stmt": "overlooked(pain,moderate_to_severe_dementia) :- not -overlooked(pain,moderate_to_severe_dementia)."}
+{"sid": 328, "stmt": "poorly_assessed(pain,moderate_to_severe_dementia) :- not -poorly_assessed(pain,moderate_to_severe_dementia)."}
+{"sid": 328, "stmt": "incapable_of(moderate_to_severe_dementia,communicating_pain)."}
+{"sid": 328, "stmt": "caused_by(poor_pain_assessment,incapable_of_communicating_pain)."}
+{"sid": 329, "stmt": "ratio_approx(dementia_nursing_home_patient,pain,80,percent)."}
+{"sid": 329, "stmt": "{ experiences(dementia_nursing_home_patient,pain) }."}
+{"sid": 329, "stmt": "difficult_to_communicate(pain,dementia_nursing_home_patient)."}
+{"sid": 329, "stmt": "{ expressed_as(pain,behavioral_symptom) }."}
+{"sid": 330, "stmt": "has_implication(persistent_pain,functional)."}
+{"sid": 330, "stmt": "leads_to(persistent_pain,decreased_mobility)."}
+{"sid": 330, "stmt": "leads_to(persistent_pain,depression)."}
+{"sid": 330, "stmt": "leads_to(persistent_pain,sleep_disturbance)."}
+{"sid": 330, "stmt": "leads_to(persistent_pain,impaired_appetite)."}
+{"sid": 330, "stmt": "leads_to(persistent_pain,cognitive_impairment_exacerbation)."}
+{"sid": 330, "stmt": "contributes_to(persistent_pain,falls)."}
+{"sid": 331, "stmt": "{ can_learn(caregiver,recognize_pain_cues) }."}
+{"sid": 331, "stmt": "{ can_learn(caregiver,assess_pain_cues) }."}
+{"sid": 333, "stmt": "{ impaired(communication_ability,dementia) }."}
+{"sid": 333, "stmt": "{ seems_unable_to_understand(dementia_patient) }."}
+{"sid": 333, "stmt": "{ trouble_communicating_needs(dementia_patient) }."}
+{"sid": 334, "stmt": "affects(communication_challenge,pain_medication_administration)."}
+{"sid": 334, "stmt": "affects(communication_challenge,hydration)."}
+{"sid": 334, "stmt": "affects(communication_challenge,nutrition)."}
+{"sid": 334, "stmt": "affects(communication_challenge,physical_care)."}
+{"sid": 334, "stmt": "affects(communication_challenge,emotional_care)."}
+{"sid": 335, "stmt": "{ hard(relationship_formation,formal_caregiver) }."}
+{"sid": 335, "stmt": "caused_by(hard_relationship_formation,communication_barrier)."}
+{"sid": 336, "stmt": "usable_for(nonverbal_communication,dementia_patient_lost_speech)."}
+{"sid": 337, "stmt": "helps(attention_to_eye_movements,caregiver,understanding_speechless_patient)."}
+{"sid": 337, "stmt": "helps(attention_to_facial_expressions,caregiver,understanding_speechless_patient)."}
+{"sid": 337, "stmt": "helps(attention_to_body_movements,caregiver,understanding_speechless_patient)."}
+{"sid": 338, "stmt": "{ needed(unique_communication_form,dementia_patient) }."}
+{"sid": 338, "stmt": "caused_by(unique_communication_form,individual_variation_in_dementia)."}
+{"sid": 339, "stmt": "impairs(hearing_loss,communication_with_staff)."}
+{"sid": 340, "stmt": "often(prevents(barrier,adequate_hearing_care))."}
+{"sid": 340, "stmt": "barrier(lack_of_knowledge)."}
+{"sid": 340, "stmt": "barrier(time_pressure)."}
+{"sid": 341, "stmt": "proportion(dementia_patient,neuropsychiatric_symptom,majority)."}
+{"sid": 341, "stmt": "{ has_symptom(dementia,agitation) }."}
+{"sid": 341, "stmt": "{ has_symptom(dementia,sleep_problem) }."}
+{"sid": 341, "stmt": "{ has_symptom(dementia,aggression) }."}
+{"sid": 341, "stmt": "{ has_symptom(dementia,psychosis) }."}
+{"sid": 341, "stmt": "is_a(agitation,neuropsychiatric_symptom)."}
+{"sid": 341, "stmt": "is_a(sleep_problem,neuropsychiatric_symptom)."}
+{"sid": 341, "stmt": "is_a(aggression,neuropsychiatric_symptom)."}
+{"sid": 341, "stmt": "is_a(psychosis,neuropsychiatric_symptom)."}
+{"sid": 342, "stmt": "aimed_at(treatment_of_neuropsychiatric_symptom,reduce_distress)."}
+{"sid": 342, "stmt": "aimed_at(treatment_of_neuropsychiatric_symptom,keep_person_safe)."}
+{"sid": 343, "stmt": "most_promising(dice_interaction,non_pharmacological_approach)."}
+{"sid": 343, "stmt": "used_for(dice_interaction,evaluating_neuropsychiatric_symptom)."}
+{"sid": 343, "stmt": "followed_by(dice_interaction,caregiver_training)."}
+{"sid": 343, "stmt": "includes(dice_interaction,describe)."}
+{"sid": 343, "stmt": "includes(dice_interaction,investigate)."}
+{"sid": 343, "stmt": "includes(dice_interaction,create)."}
+{"sid": 343, "stmt": "includes(dice_interaction,evaluate)."}
+{"sid": 344, "stmt": "{ results_in(severe_behavioral_symptom,hospital_admission) }."}
+{"sid": 344, "stmt": "purpose(hospital_admission,psychiatric_assessment)."}
+{"sid": 344, "stmt": "purpose(hospital_admission,care)."}
+{"sid": 344, "stmt": "purpose(hospital_admission,treatment)."}
+{"sid": 345, "stmt": "better_than(cognitive_and_behavioral_intervention,medication,agitation)."}
+{"sid": 345, "stmt": "better_than(cognitive_and_behavioral_intervention,medication,aggression)."}
+{"sid": 346, "stmt": "{ effective_for(cognitive_rehabilitation,managing_daily_activities) }."}
+{"sid": 346, "stmt": "applies_to(cognitive_rehabilitation,mild_to_moderate_dementia)."}
+{"sid": 347, "stmt": "suggested_by(meta_analysis,mind_body_exercise,2025)."}
+{"sid": 347, "stmt": "suggested_by(meta_analysis,mind_body_exercise,2026)."}
+{"sid": 347, "stmt": "proportion(meta_analysis,suggested_mind_body_benefit,several)."}
+{"sid": 347, "stmt": "{ benefits(mind_body_exercise,dementia) }."}
+{"sid": 347, "stmt": "includes(mind_body_exercise,mindfulness_based_exercise)."}
+{"sid": 347, "stmt": "includes(mind_body_exercise,yoga)."}
+{"sid": 347, "stmt": "includes(mind_body_exercise,tai_chi)."}
+{"sid": 347, "stmt": "integrates(mind_body_exercise,physical_movement)."}
+{"sid": 347, "stmt": "integrates(mind_body_exercise,controlled_breathing)."}
+{"sid": 347, "stmt": "integrates(mind_body_exercise,focused_attention)."}
+{"sid": 348, "stmt": "used_in(montessori_based_programme,nursing_home)."}
+{"sid": 348, "stmt": "is_a(montessori_based_programme,non_pharmacological_intervention)."}
+{"sid": 350, "stmt": "beneficial_for(exercise_program,activities_of_daily_living)."}
+{"sid": 351, "stmt": "higher_ranking(massage_therapy,non_pharmacological_measure)."}
+{"sid": 351, "stmt": "higher_ranking(personally_tailored_therapy,non_pharmacological_measure)."}
+{"sid": 351, "stmt": "higher_ranking(animal_assisted_therapy,non_pharmacological_measure)."}
+{"sid": 351, "stmt": "higher_ranking(pet_robot_use,non_pharmacological_measure)."}
+{"sid": 352, "stmt": "{ improves(massage_and_touch_therapy,agitation) }."}
+{"sid": 352, "stmt": "{ improves(massage_and_touch_therapy,behavioral_problem) }."}
+{"sid": 352, "stmt": "significant_improvement(hand_massage,agitation)."}
+{"sid": 352, "stmt": "significant_improvement(head_massage,agitation)."}
+{"sid": 352, "stmt": "significant_improvement(foot_massage,agitation)."}
+{"sid": 353, "stmt": "findings(cannabinoid,dementia_symptom,mixed)."}
+{"sid": 354, "stmt": "often(overlooked(caregiver_role,dementia_management))."}
+{"sid": 355, "stmt": "-has(healthcare_worker,sufficient_tool)."}
+{"sid": 355, "stmt": "-has(healthcare_worker,sufficient_clinical_guidance)."}
+{"sid": 356, "stmt": "{ improves(talking_about_interests,quality_of_life,care_home_resident) }."}
+{"sid": 356, "stmt": "{ reduces(talking_about_interests,agitation) }."}
+{"sid": 356, "stmt": "{ reduces(talking_about_interests,depression) }."}
+{"sid": 357, "stmt": "needed_fewer(care_home_resident,gp_visit)."}
+{"sid": 357, "stmt": "needed_fewer(care_home_resident,hospital_admission)."}
+{"sid": 357, "stmt": "cost_saving(programme)."}
+{"sid": 357, "stmt": "caused_by(cost_saving,fewer_visits_and_admissions)."}
+{"sid": 358, "stmt": "is_a(reminiscence_therapy,psychological_therapy)."}
+{"sid": 358, "stmt": "evidence_level(reminiscence_therapy,dementia,limited)."}
+{"sid": 358, "stmt": "positive_effect(reminiscence_therapy,quality_of_life,some)."}
+{"sid": 358, "stmt": "positive_effect(reminiscence_therapy,cognition,some)."}
+{"sid": 358, "stmt": "positive_effect(reminiscence_therapy,communication,some)."}
+{"sid": 358, "stmt": "positive_effect(reminiscence_therapy,mood,some)."}
+{"sid": 358, "stmt": "particularly_in(positive_effect_on_cognition,care_home)."}
+{"sid": 358, "stmt": "particularly_in(positive_effect_on_communication,care_home)."}
+{"sid": 358, "stmt": "benefit(cognitive_reframing,caretaker,some)."}
+{"sid": 358, "stmt": "evidence_level(validation_therapy,dementia,unclear)."}
+{"sid": 358, "stmt": "improves(cognitive_stimulation_program,communication,mild_to_moderate_dementia)."}
+{"sid": 358, "stmt": "improves(cognitive_stimulation_program,social_interaction,mild_to_moderate_dementia)."}
+{"sid": 359, "stmt": "{ reduces(personally_tailored_activity,challenging_behavior) }."}
+{"sid": 359, "stmt": "{ improves(personally_tailored_activity,quality_of_life) }."}
+{"sid": 360, "stmt": "impairs(dementia,normal_communication)."}
+{"sid": 360, "stmt": "indicates(agitated_behavior,pain) :- not -indicates(agitated_behavior,pain)."}
+{"sid": 360, "stmt": "indicates(agitated_behavior,illness) :- not -indicates(agitated_behavior,illness)."}
+{"sid": 360, "stmt": "indicates(agitated_behavior,overstimulation) :- not -indicates(agitated_behavior,overstimulation)."}
+{"sid": 362, "stmt": "evidence_quality(music_therapy,care_home_resident,low)."}
+{"sid": 362, "stmt": "{ helps(music_therapy,care_home_resident) }."}
+{"sid": 362, "stmt": "regular_sessions(music_therapy,at_least,5,sessions)."}
+{"sid": 363, "stmt": "{ reduces(music_therapy,depressive_symptom) }."}
+{"sid": 363, "stmt": "{ improves(music_therapy,overall_behavior) }."}
+{"sid": 364, "stmt": "{ improves(music_therapy,emotional_well_being) }."}
+{"sid": 364, "stmt": "{ improves(music_therapy,quality_of_life) }."}
+{"sid": 364, "stmt": "{ reduces(music_therapy,anxiety) }."}
+{"sid": 365, "stmt": "introduced_in_year(singing_for_the_brain,2003)."}
+{"sid": 365, "stmt": "introduced_by(singing_for_the_brain,alzheimers_society_uk)."}
+{"sid": 365, "stmt": "is_a(singing_for_the_brain,group_singing_model)."}
+{"sid": 365, "stmt": "used_by(singing_for_the_brain,dementia_patient)."}
+{"sid": 365, "stmt": "used_by(singing_for_the_brain,carer)."}
+{"sid": 365, "stmt": "includes(singing_for_the_brain,vocal_exercise)."}
+{"sid": 365, "stmt": "aimed_at(vocal_exercise,improved_brain_activity)."}
+{"sid": 365, "stmt": "aimed_at(vocal_exercise,improved_well_being)."}
+{"sid": 366, "stmt": "found_helpful(color_designs_pictures_lights,dementia_adjusting_to_hospital,some_london_hospitals)."}
+{"sid": 368, "stmt": "addresses_needs(life_story_work,client)."}
+{"sid": 368, "stmt": "addresses_needs(life_story_work,caregiver)."}
+{"sid": 368, "stmt": "part_of(life_story_work,reminiscence_therapy)."}
+{"sid": 368, "stmt": "addresses_needs(video_biography,client)."}
+{"sid": 368, "stmt": "addresses_needs(video_biography,caregiver)."}
+{"sid": 368, "stmt": "offers(life_story_work,legacy_opportunity)."}
+{"sid": 368, "stmt": "enhances(life_story_work,personhood)."}
+{"sid": 368, "stmt": "benefits(life_story_work,youth)."}
+{"sid": 369, "stmt": "more_beneficial_at(life_story_work,early_stage_dementia)."}
+{"sid": 369, "stmt": "more_beneficial_at(video_biography,early_stage_dementia)."}
+{"sid": 370, "stmt": "{ problematic(life_story_work,difficulty_processing_past_experiences) }."}
+{"sid": 370, "stmt": "{ problematic(video_biography,difficulty_processing_past_experiences) }."}
+{"sid": 371, "stmt": "helpful(animal_assisted_therapy)."}
+{"sid": 371, "stmt": "particularly_helpful(dog,animal_assisted_therapy)."}
+{"sid": 372, "stmt": "addresses(occupational_therapy,psychological_need)."}
+{"sid": 372, "stmt": "addresses(occupational_therapy,psychosocial_need)."}
+{"sid": 372, "stmt": "achieved_by(occupational_therapy,improved_daily_occupational_performance)."}
+{"sid": 372, "stmt": "achieved_by(occupational_therapy,improved_caregiver_competence)."}
+{"sid": 373, "stmt": "enhances(compensatory_intervention_strategy,performance_level)."}
+{"sid": 373, "stmt": "reduces(compensatory_intervention_strategy,caregiver_burden)."}
+{"sid": 373, "stmt": "condition_of(compensatory_intervention_strategy,added_to_daily_routine)."}
+{"sid": 374, "stmt": "takes_into_account(person_centered_care,need)."}
+{"sid": 374, "stmt": "takes_into_account(person_centered_care,preference)."}
+{"sid": 374, "stmt": "takes_into_account(person_centered_care,experience)."}
+{"sid": 374, "stmt": "takes_into_account(person_centered_care,value)."}
+{"sid": 374, "stmt": "works_by(person_centered_care,building_personal_relationship)."}
+{"sid": 374, "stmt": "-same_as(person_centered_care,patient_participation)."}
+{"sid": 375, "stmt": "especially_important(person_centered_care)."}
+{"sid": 375, "stmt": "aimed_at(person_centered_care,maintaining_dignity)."}
+{"sid": 375, "stmt": "aimed_at(person_centered_care,maintaining_sense_of_identity)."}
+{"sid": 376, "stmt": "{ reduces(person_centered_care,agitation) }."}
+{"sid": 376, "stmt": "{ reduces(person_centered_care,neuropsychiatric_symptom) }."}
+{"sid": 376, "stmt": "{ reduces(person_centered_care,depression) }."}
+{"sid": 376, "stmt": "{ improves(person_centered_care,quality_of_life) }."}
+{"sid": 377, "stmt": "reported_benefit(person_centered_care,dementia_care_worker)."}
+{"sid": 377, "stmt": "reduces(person_centered_care,stress)."}
+{"sid": 377, "stmt": "reduces(person_centered_care,burnout)."}
+{"sid": 377, "stmt": "reduces(person_centered_care,job_dissatisfaction)."}
+{"sid": 378, "stmt": "is_a(pcom,standardized_questionnaire)."}
+{"sid": 378, "stmt": "is_a(pcom,validated_questionnaire)."}
+{"sid": 379, "stmt": "emphasizes(pcom,person_centered_care)."}
+{"sid": 380, "stmt": "{ type_of(pcom,self_reported) }."}
+{"sid": 380, "stmt": "{ type_of(pcom,proxy_reported) }."}
+{"sid": 380, "stmt": "completed_by(self_reported_pcom,person_with_dementia)."}
+{"sid": 380, "stmt": "completed_by(proxy_reported_pcom,person_who_knows_patient)."}
+{"sid": 381, "stmt": "used_in(proxy_reported_pcom,advanced_dementia)."}
+{"sid": 381, "stmt": "used_because(proxy_reported_pcom,unable_to_self_report)."}
+{"sid": 382, "stmt": "supports(pcom,systematic_assessment)."}
+{"sid": 382, "stmt": "enables(pcom,shared_decision_making)."}
+{"sid": 382, "stmt": "enables(pcom,change_in_care_provision)."}
+{"sid": 382, "stmt": "example_of(improved_communication,change_in_care_provision)."}
+{"sid": 382, "stmt": "example_of(referral_to_other_services,change_in_care_provision)."}
+{"sid": 382, "stmt": "improves(pcom,outcomes)."}
+{"sid": 382, "stmt": "example_of(improved_symptom_management,outcomes)."}
+{"sid": 382, "stmt": "enables(pcom,evaluation_of_care_provision)."}
+{"sid": 382, "stmt": "used_in(pcom,routine_care)."}
+{"sid": 383, "stmt": "is_a(ipos_dem,pcom)."}
+{"sid": 383, "stmt": "is_a(ipos_dem,palliative_dementia_pcom)."}
+{"sid": 383, "stmt": "comprehensive(ipos_dem)."}
+{"sid": 383, "stmt": "measures(ipos_dem,symptom)."}
+{"sid": 383, "stmt": "measures(ipos_dem,concern)."}
+{"sid": 383, "stmt": "used_for(ipos_dem,dementia_patient)."}
+{"sid": 383, "stmt": "used_for(ipos_dem,family)."}
+{"sid": 332, "stmt": "is_a(pain_assessment_scale,assessment_scale)."}
+{"sid": 332, "stmt": "used_for(pain_assessment_scale,pain_assessment,advanced_dementia)."}
+{"sid": 332, "stmt": "{ helps(pain_assessment_scale,healthcare_worker) }."}
+{"sid": 332, "stmt": "care_of(healthcare_worker,advanced_dementia)."}
+{"sid": 339, "stmt": "rate(hearing_loss,dementia_patient,high) :- not -rate(hearing_loss,dementia_patient,high)."}
+{"sid": 339, "stmt": "lives_in(dementia_patient,long_term_care_home)."}
+{"sid": 349, "stmt": "{ indicator_for(cornell_depression_scale,depression) }."}
+{"sid": 349, "stmt": "used_in(cornell_depression_scale,dementia)."}
+{"sid": 351, "stmt": "{ improved_by(behavioral_psychological_symptom,non_pharmacological_measure) }."}
+{"sid": 351, "stmt": "proportion(behavioral_psychological_symptom,improved_by_measure,many)."}
+{"sid": 354, "stmt": "overlooked_in(caregiver_support,dementia_management)."}
+{"sid": 354, "stmt": "supports(caregiver,multiple_intervention)."}
+{"sid": 355, "stmt": "lacks_guidance_for(healthcare_worker,behavioral_psychological_symptom)."}
+{"sid": 355, "stmt": "lacks_guidance_for(healthcare_worker,medication_use)."}
+{"sid": 358, "stmt": "positive_effect_in(reminiscence_therapy,quality_of_life,care_home)."}
+{"sid": 361, "stmt": "strongest_evidence(non_pharmacological_approach,behavior_management,dementia)."}
+{"sid": 367, "stmt": "is_a(layout_adjustment,environmental_change)."}
+{"sid": 367, "stmt": "location(layout_adjustment,dementia_wing,london_hospital)."}
+{"sid": 367, "stmt": "uses(layout_adjustment,color)."}
+{"sid": 367, "stmt": "uses(layout_adjustment,design)."}
+{"sid": 367, "stmt": "uses(layout_adjustment,picture)."}
+{"sid": 367, "stmt": "uses(layout_adjustment,light)."}
+{"sid": 367, "stmt": "helps(layout_adjustment,patient)."}
+{"sid": 367, "stmt": "prevents(layout_adjustment,confusion)."}
+{"sid": 378, "stmt": "measures(pcom,opinion,own_health)."}
+{"sid": 378, "stmt": "measures(pcom,opinion,own_wellbeing)."}
+{"sid": 379, "stmt": "focuses_on(pcom,symptom,most_important)."}
+{"sid": 379, "stmt": "focuses_on(pcom,concern,most_important)."}
+{"sid": 382, "stmt": "supports(pcom,health_monitoring)."}
+{"sid": 382, "stmt": "supports(pcom,wellbeing_monitoring)."}
+{"sid": 382, "stmt": "supports(pcom,health_assessment)."}
+{"sid": 382, "stmt": "supports(pcom,wellbeing_assessment)."}

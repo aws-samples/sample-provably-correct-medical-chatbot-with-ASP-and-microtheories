@@ -1,0 +1,39 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diabetes": "diabetes_mellitus",
+  "cardiovascular_disorder": "cardiovascular_disease",
+  "identical_twins": "monozygotic_twins",
+  "genes_responsible_for_diabetes": "diabetes_genes"
+ },
+ "refused": [
+  "diagnosed_people_worldwide -> projection_2045: not both constants of these statements, or one is also a predicate name",
+  "eyes -> eye_disorder: the check did not confirm they are the same thing (the organ (eyes) is not the same as its disorder)",
+  "kidneys -> kidney_disorder: the check did not confirm they are the same thing (the organ (kidneys) is not the same as its disorder)",
+  "nerves -> nerve_disorder: the check did not confirm they are the same thing (the organ (nerves) is not the same as its disorder)",
+  "cells -> beta_cell: the check did not confirm they are the same thing (cells in general vs. the beta cell subtype)",
+  "t_cell_autoimmune_attack -> beta_cell_attack: the check did not confirm they are the same thing (the T cell attack is the cause of beta cell loss, not the same as the attack on beta cells)",
+  "twin_studies -> twin_rates: the check did not confirm they are the same thing (studies vs. the rates they report)",
+  "patient -> diabetes_patient: the check did not confirm they are the same thing (patient in general vs. diabetes patient)",
+  "individual -> diabetes_patient: the check did not confirm they are the same thing (generic individual vs diabetes patients group)",
+  "individuals_without_diabetes -> risk_non_diabetic_gallstones: the check did not confirm they are the same thing (non-diabetic group vs risk of gallstones in them)",
+  "elderly -> insulin_treated_elderly: the check did not confirm they are the same thing (elderly vs insulin-treated subgroup)",
+  "predisposes_to_falls -> falls: the check did not confirm they are the same thing (claim about falls vs falls themselves)",
+  "medical_emergency -> diabetes_emergency: the check did not confirm they are the same thing (general emergency vs diabetes emergency category)",
+  "insulin_injection -> insulin_replacement_therapy: the check did not confirm they are the same thing (injection is a kind of replacement therapy)",
+  "nerve_damage -> diabetic_neuropathy: the check did not confirm they are the same thing (general nerve damage vs diabetic neuropathy)",
+  "retinal_damage -> diabetic_retinopathy: the check did not confirm they are the same thing (general retinal damage vs diabetic retinopathy)",
+  "cognitive_deterioration -> cognitive_decline: the check did not confirm they are the same thing (deterioration vs decline, not clearly identical; doubt)",
+  "cognitive_deficit -> cognitive_decline: the check did not confirm they are the same thing (deficit vs decline differ)",
+  "hypoglycemia_presentation -> hypoglycemia: the check did not confirm they are the same thing (a presentation of the condition vs the condition itself)",
+  "multiple_genes -> hla_genotype: the check did not confirm they are the same thing (multiple genes is broader than HLA genotypes, which are one example)",
+  "neonatal_diabetes -> monogenic_diabetes: the check did not confirm they are the same thing (a subtype vs its parent category)",
+  "mody -> monogenic_diabetes: the check did not confirm they are the same thing (a subtype vs its parent category)",
+  "blood_sugar_elevation -> blood_sugar: the check did not confirm they are the same thing (elevation of blood sugar vs blood sugar itself)",
+  "increased_sharply -> increasing: the check did not confirm they are the same thing (a trend value that is sharp vs a general increase)",
+  "inherited_risk -> genetic_component: the check did not confirm they are the same thing (inherited risk vs genetic component, a different concept)",
+  "some_genetic_factor -> genetic_component: the check did not confirm they are the same thing (some genetic factor vs the genetic component in general)",
+  "type_1_diabetes_onset -> type_1_diabetes: the check did not confirm they are the same thing (onset of the disease vs the disease)",
+  "genetic_condition -> monogenic_diabetes: the check did not confirm they are the same thing (genetic conditions is the broader category; monogenic diabetes syndromes are an example of it)"
+ ]
+}

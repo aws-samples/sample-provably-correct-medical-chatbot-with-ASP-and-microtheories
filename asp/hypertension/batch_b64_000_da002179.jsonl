@@ -1,0 +1,223 @@
+{"sid": 0, "stmt": "synonym(hypertension,high_blood_pressure)."}
+{"sid": 0, "stmt": "is_a(hypertension,long_term_medical_condition)."}
+{"sid": 0, "stmt": "blood_pressure(arteries,elevated,persistently) :- has_condition(P,hypertension); in_arteries(P)."}
+{"sid": 1, "stmt": "-causes(hypertension,symptoms) :- not causes(hypertension,symptoms)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,stroke)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,coronary_artery_disease)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,heart_failure)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,atrial_fibrillation)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,peripheral_arterial_disease)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,vision_loss)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,chronic_kidney_disease)."}
+{"sid": 2, "stmt": "risk_factor(hypertension,dementia)."}
+{"sid": 2, "stmt": "risk_level(hypertension,major)."}
+{"sid": 3, "stmt": "cause_of(hypertension,premature_death,worldwide)."}
+{"sid": 3, "stmt": "risk_level(hypertension,major_cause_of_death)."}
+{"sid": 4, "stmt": "classified_as(hypertension,primary_hypertension)."}
+{"sid": 4, "stmt": "classified_as(hypertension,secondary_hypertension)."}
+{"sid": 4, "stmt": "synonym(primary_hypertension,essential_hypertension)."}
+{"sid": 5, "stmt": "proportion_percent(primary_hypertension,hypertension,between,90,95,percent)."}
+{"sid": 5, "stmt": "due_to(primary_hypertension,non_specific_lifestyle_factors)."}
+{"sid": 5, "stmt": "due_to(primary_hypertension,genetic_factors)."}
+{"sid": 6, "stmt": "increases_risk(excess_dietary_salt,primary_hypertension)."}
+{"sid": 6, "stmt": "increases_risk(excess_body_weight,primary_hypertension)."}
+{"sid": 6, "stmt": "increases_risk(smoking,primary_hypertension)."}
+{"sid": 6, "stmt": "increases_risk(physical_inactivity,primary_hypertension)."}
+{"sid": 6, "stmt": "increases_risk(alcohol_use,primary_hypertension)."}
+{"sid": 7, "stmt": "proportion_percent(secondary_hypertension,hypertension,between,5,10,percent)."}
+{"sid": 7, "stmt": "due_to(secondary_hypertension,identifiable_cause)."}
+{"sid": 7, "stmt": "example_cause(chronic_kidney_disease,secondary_hypertension)."}
+{"sid": 7, "stmt": "example_cause(renal_artery_narrowing,secondary_hypertension)."}
+{"sid": 7, "stmt": "example_cause(endocrine_disorder,secondary_hypertension)."}
+{"sid": 7, "stmt": "example_cause(birth_control_pill_use,secondary_hypertension)."}
+{"sid": 8, "stmt": "classified_by(blood_pressure,systolic_pressure)."}
+{"sid": 8, "stmt": "classified_by(blood_pressure,diastolic_pressure)."}
+{"sid": 8, "stmt": "order(systolic_pressure,first_number)."}
+{"sid": 8, "stmt": "order(diastolic_pressure,second_number)."}
+{"sid": 9, "stmt": "normal_blood_pressure(most_adults,systolic_pressure(below,120,mmhg),diastolic_pressure(below,80,mmhg),at_rest)."}
+{"sid": 9, "stmt": "elevated_blood_pressure(most_adults,systolic_pressure(between,120,129,mmhg),diastolic_pressure(below,80,mmhg))."}
+{"sid": 9, "stmt": "high_blood_pressure_stage(most_adults,stage_1,blood_pressure(at_least,130,80,mmhg),persistently)."}
+{"sid": 9, "stmt": "high_blood_pressure_stage(most_adults,stage_2,blood_pressure(at_least,140,90,mmhg),persistently)."}
+{"sid": 10, "stmt": "different_values_apply(blood_pressure,children)."}
+{"sid": 11, "stmt": "more_accurate(ambulatory_bp_monitoring,office_bp_measurement)."}
+{"sid": 11, "stmt": "duration(ambulatory_bp_monitoring,24,hours)."}
+{"sid": 11, "stmt": "more_accurate(ambulatory_bp_monitoring,office_bp_measurement) :- not -more_accurate(ambulatory_bp_monitoring,office_bp_measurement)."}
+{"sid": 12, "stmt": "{ lowers(lifestyle_changes,blood_pressure) }."}
+{"sid": 12, "stmt": "{ lowers(medications,blood_pressure) }."}
+{"sid": 12, "stmt": "{ decreases_risk(lifestyle_changes,health_complications) }."}
+{"sid": 12, "stmt": "{ decreases_risk(medications,health_complications) }."}
+{"sid": 13, "stmt": "lowers(weight_loss,blood_pressure)."}
+{"sid": 13, "stmt": "lowers(physical_exercise,blood_pressure)."}
+{"sid": 13, "stmt": "lowers(decreased_salt_intake,blood_pressure)."}
+{"sid": 13, "stmt": "lowers(reduced_alcohol_intake,blood_pressure)."}
+{"sid": 13, "stmt": "lowers(healthy_diet,blood_pressure)."}
+{"sid": 14, "stmt": "used(blood_pressure_medications,hypertension) :- not sufficient(lifestyle_changes,hypertension)."}
+{"sid": 15, "stmt": "controls_in_people(blood_pressure_medications,blood_pressure,90,percent,at_most,3,medications)."}
+{"sid": 16, "stmt": "associated_with(bp_medication_treatment,improved_life_expectancy)."}
+{"sid": 16, "stmt": "defined_as(moderately_high_blood_pressure,blood_pressure(above,160,100,mmhg))."}
+{"sid": 17, "stmt": "effect_clarity(treatment,blood_pressure(between,130,80,160,100,mmhg),less_clear)."}
+{"sid": 17, "stmt": "proportion(reviews,finding_benefit,some)."}
+{"sid": 18, "stmt": "prevalence(high_blood_pressure,population,33,percent,globally)."}
+{"sid": 19, "stmt": "proportion(people_with_hypertension,unaware_of_condition,half)."}
+{"sid": 20, "stmt": "believed_factor_in_deaths(high_blood_pressure,19,percent,2019)."}
+{"sid": 20, "stmt": "deaths(high_blood_pressure,104,tenth_million,2019,globally)."}
+{"sid": 21, "stmt": "{ accompanied_by(hypertension,symptoms) }."}
+{"sid": 22, "stmt": "proportion(people_with_hypertension,unaware_of_condition,half)."}
+{"sid": 23, "stmt": "identified_by(hypertension,health_screening) :- not -identified_by(hypertension,health_screening)."}
+{"sid": 23, "stmt": "identified_by(hypertension,seeking_care_unrelated_problem) :- not -identified_by(hypertension,seeking_care_unrelated_problem)."}
+{"sid": 24, "stmt": "proportion(people_with_hypertension,reports_headache,some)."}
+{"sid": 24, "stmt": "proportion(people_with_hypertension,reports_lightheadedness,some)."}
+{"sid": 24, "stmt": "proportion(people_with_hypertension,reports_vertigo,some)."}
+{"sid": 24, "stmt": "proportion(people_with_hypertension,reports_tinnitus,some)."}
+{"sid": 24, "stmt": "proportion(people_with_hypertension,reports_altered_vision,some)."}
+{"sid": 24, "stmt": "proportion(people_with_hypertension,reports_fainting,some)."}
+{"sid": 25, "stmt": "{ related_to(headache,anxiety) }."}
+{"sid": 25, "stmt": "{ related_to(lightheadedness,anxiety) }."}
+{"sid": 25, "stmt": "{ related_to(vertigo,anxiety) }."}
+{"sid": 25, "stmt": "{ related_to(tinnitus,anxiety) }."}
+{"sid": 25, "stmt": "{ related_to(altered_vision,anxiety) }."}
+{"sid": 25, "stmt": "{ related_to(fainting,anxiety) }."}
+{"sid": 25, "stmt": "{ -caused_by(headache,high_blood_pressure) }."}
+{"sid": 26, "stmt": "{ causes(untreated_hypertension,organ_damage) }."}
+{"sid": 26, "stmt": "sign(optic_fundus_changes,organ_damage)."}
+{"sid": 26, "stmt": "detected_by(optic_fundus_changes,ophthalmoscopy)."}
+{"sid": 26, "stmt": "duration(untreated_hypertension,long_standing)."}
+{"sid": 27, "stmt": "correlates(hypertensive_retinopathy_severity,hypertension_duration,roughly)."}
+{"sid": 27, "stmt": "correlates(hypertensive_retinopathy_severity,hypertension_severity,roughly)."}
+{"sid": 28, "stmt": "causes(hypertension,chronic_kidney_disease)."}
+{"sid": 28, "stmt": "causes(hypertension,heart_muscle_thickening)."}
+{"sid": 29, "stmt": "due_to(secondary_hypertension,identifiable_cause)."}
+{"sid": 29, "stmt": "{ causes(secondary_hypertension,specific_additional_signs) }."}
+{"sid": 30, "stmt": "causes(cushings_syndrome,high_blood_pressure)."}
+{"sid": 30, "stmt": "causes(cushings_syndrome,truncal_obesity) :- not -causes(cushings_syndrome,truncal_obesity)."}
+{"sid": 30, "stmt": "causes(cushings_syndrome,glucose_intolerance) :- not -causes(cushings_syndrome,glucose_intolerance)."}
+{"sid": 30, "stmt": "causes(cushings_syndrome,moon_face) :- not -causes(cushings_syndrome,moon_face)."}
+{"sid": 30, "stmt": "causes(cushings_syndrome,buffalo_hump) :- not -causes(cushings_syndrome,buffalo_hump)."}
+{"sid": 30, "stmt": "causes(cushings_syndrome,purple_abdominal_stretch_marks) :- not -causes(cushings_syndrome,purple_abdominal_stretch_marks)."}
+{"sid": 31, "stmt": "causes(hyperthyroidism,weight_loss) :- not -causes(hyperthyroidism,weight_loss)."}
+{"sid": 31, "stmt": "causes(hyperthyroidism,increased_appetite) :- not -causes(hyperthyroidism,increased_appetite)."}
+{"sid": 31, "stmt": "causes(hyperthyroidism,fast_heart_rate) :- not -causes(hyperthyroidism,fast_heart_rate)."}
+{"sid": 31, "stmt": "causes(hyperthyroidism,bulging_eyes) :- not -causes(hyperthyroidism,bulging_eyes)."}
+{"sid": 31, "stmt": "causes(hyperthyroidism,tremor) :- not -causes(hyperthyroidism,tremor)."}
+{"sid": 32, "stmt": "cause_of(renal_artery_stenosis,secondary_hypertension)."}
+{"sid": 32, "stmt": "{ associated_with(renal_artery_stenosis,abdominal_bruit) }."}
+{"sid": 32, "stmt": "location(abdominal_bruit,both_sides_of_midline)."}
+{"sid": 33, "stmt": "causes(coarctation_of_aorta,delayed_femoral_pulses) :- not -causes(coarctation_of_aorta,delayed_femoral_pulses)."}
+{"sid": 33, "stmt": "causes(coarctation_of_aorta,absent_femoral_pulses) :- not -causes(coarctation_of_aorta,absent_femoral_pulses)."}
+{"sid": 34, "stmt": "{ causes(pheochromocytoma,hypertensive_episodes) }."}
+{"sid": 34, "stmt": "accompanied_by(hypertensive_episodes,headache)."}
+{"sid": 34, "stmt": "accompanied_by(hypertensive_episodes,palpitations)."}
+{"sid": 34, "stmt": "accompanied_by(hypertensive_episodes,pale_appearance)."}
+{"sid": 34, "stmt": "accompanied_by(hypertensive_episodes,excessive_sweating)."}
+{"sid": 35, "stmt": "hypertensive_crisis(blood_pressure(at_least,180,120,mmhg))."}
+{"sid": 35, "stmt": "defined_as(hypertensive_crisis,systolic_pressure(at_least,180,mmhg))."}
+{"sid": 35, "stmt": "defined_as(hypertensive_crisis,diastolic_pressure(at_least,120,mmhg))."}
+{"sid": 36, "stmt": "classified_as(hypertensive_crisis,hypertensive_urgency)."}
+{"sid": 36, "stmt": "classified_as(hypertensive_crisis,hypertensive_emergency)."}
+{"sid": 36, "stmt": "end_organ_damage(hypertensive_urgency,absent)."}
+{"sid": 36, "stmt": "end_organ_damage(hypertensive_emergency,present)."}
+{"sid": 37, "stmt": "-evidence(hypertensive_urgency,end_organ_damage)."}
+{"sid": 38, "stmt": "used_to(oral_medications,lower_blood_pressure_gradually) :- hypertensive_urgency_case."}
+{"sid": 38, "stmt": "duration(blood_pressure_lowering,between,24,48,hours)."}
+{"sid": 39, "stmt": "evidence(hypertensive_emergency,direct_organ_damage)."}
+{"sid": 39, "stmt": "organs_damaged(hypertensive_emergency,one_or_more)."}
+{"sid": 40, "stmt": "most_affected(hypertensive_emergency,brain)."}
+{"sid": 40, "stmt": "most_affected(hypertensive_emergency,kidney)."}
+{"sid": 40, "stmt": "most_affected(hypertensive_emergency,heart)."}
+{"sid": 40, "stmt": "most_affected(hypertensive_emergency,lungs)."}
+{"sid": 40, "stmt": "{ produces(hypertensive_emergency,confusion) }."}
+{"sid": 40, "stmt": "{ produces(hypertensive_emergency,drowsiness) }."}
+{"sid": 40, "stmt": "{ produces(hypertensive_emergency,chest_pain) }."}
+{"sid": 40, "stmt": "{ produces(hypertensive_emergency,breathlessness) }."}
+{"sid": 41, "stmt": "must_reduce_rapidly(blood_pressure,hypertensive_emergency)."}
+{"sid": 41, "stmt": "used_to(rapid_reduction,stop_ongoing_organ_damage)."}
+{"sid": 41, "stmt": "-evidence(rapid_reduction,randomized_controlled_trial)."}
+{"sid": 42, "stmt": "prevalence(hypertension,pregnancies,between,8,10,percent)."}
+{"sid": 43, "stmt": "diagnostic_of(blood_pressure_measurements(above,140,90,mmhg),hypertension_in_pregnancy)."}
+{"sid": 43, "stmt": "measurements(hypertension_in_pregnancy,2,apart,6,hours)."}
+{"sid": 44, "stmt": "classified_as(hypertension_in_pregnancy,pre_existing_hypertension)."}
+{"sid": 44, "stmt": "classified_as(hypertension_in_pregnancy,gestational_hypertension)."}
+{"sid": 44, "stmt": "classified_as(hypertension_in_pregnancy,pre_eclampsia)."}
+{"sid": 45, "stmt": "increased_risk(W,premature_birth) :- chronic_hypertension_before_pregnancy(W)."}
+{"sid": 45, "stmt": "increased_risk(W,low_birthweight) :- chronic_hypertension_before_pregnancy(W)."}
+{"sid": 45, "stmt": "increased_risk(W,stillbirth) :- chronic_hypertension_before_pregnancy(W)."}
+{"sid": 46, "stmt": "relative_risk(hypertensive_women_with_complications,cardiovascular_disease,3,times,normotensive_women_without_complications)."}
+{"sid": 47, "stmt": "is_a(pre_eclampsia,serious_condition)."}
+{"sid": 47, "stmt": "occurs_in(pre_eclampsia,second_half_of_pregnancy)."}
+{"sid": 47, "stmt": "characterised_by(pre_eclampsia,blood_pressure_increased)."}
+{"sid": 47, "stmt": "characterised_by(pre_eclampsia,urine_protein_present)."}
+{"sid": 48, "stmt": "prevalence(pre_eclampsia,pregnancies,5,percent)."}
+{"sid": 48, "stmt": "responsible_for(pre_eclampsia,maternal_deaths,16,percent,globally)."}
+{"sid": 49, "stmt": "relative_risk(pre_eclampsia,perinatal_infant_death,2,times)."}
+{"sid": 50, "stmt": "-symptoms(pre_eclampsia) :- not symptoms(pre_eclampsia)."}
+{"sid": 50, "stmt": "detected_by(pre_eclampsia,routine_screening)."}
+{"sid": 51, "stmt": "common_symptom(pre_eclampsia,headache)."}
+{"sid": 51, "stmt": "common_symptom(pre_eclampsia,visual_disturbance)."}
+{"sid": 51, "stmt": "common_symptom(pre_eclampsia,vomiting)."}
+{"sid": 51, "stmt": "common_symptom(pre_eclampsia,stomach_pain)."}
+{"sid": 51, "stmt": "common_symptom(pre_eclampsia,swelling)."}
+{"sid": 51, "stmt": "often(visual_disturbance,flashing_lights)."}
+{"sid": 52, "stmt": "{ progresses_to(pre_eclampsia,eclampsia) }."}
+{"sid": 52, "stmt": "is_a(eclampsia,life_threatening_condition)."}
+{"sid": 52, "stmt": "is_a(eclampsia,hypertensive_emergency)."}
+{"sid": 52, "stmt": "complication(eclampsia,vision_loss)."}
+{"sid": 52, "stmt": "complication(eclampsia,brain_swelling)."}
+{"sid": 52, "stmt": "complication(eclampsia,seizures)."}
+{"sid": 52, "stmt": "complication(eclampsia,kidney_failure)."}
+{"sid": 52, "stmt": "complication(eclampsia,pulmonary_edema)."}
+{"sid": 52, "stmt": "complication(eclampsia,disseminated_intravascular_coagulation)."}
+{"sid": 52, "stmt": "is_a(disseminated_intravascular_coagulation,blood_clotting_disorder)."}
+{"sid": 53, "stmt": "defined_as(gestational_hypertension,new_onset_hypertension)."}
+{"sid": 53, "stmt": "occurs_in(gestational_hypertension,second_half_of_pregnancy)."}
+{"sid": 53, "stmt": "-present(urine_protein,gestational_hypertension)."}
+{"sid": 54, "stmt": "safe(exercise,pregnancy) :- not -safe(exercise,pregnancy)."}
+{"sid": 54, "stmt": "{ improves(exercise,hypertension_in_pregnancy) }."}
+{"sid": 54, "stmt": "{ prevents(exercise,gestational_hypertension) }."}
+{"sid": 54, "stmt": "{ prevents(exercise,gestational_hypertension_complications) }."}
+{"sid": 55, "stmt": "{ associated_with(failure_to_thrive,hypertension_in_newborns) }."}
+{"sid": 55, "stmt": "{ associated_with(seizures,hypertension_in_newborns) }."}
+{"sid": 55, "stmt": "{ associated_with(irritability,hypertension_in_newborns) }."}
+{"sid": 55, "stmt": "{ associated_with(lack_of_energy,hypertension_in_newborns) }."}
+{"sid": 55, "stmt": "{ associated_with(difficulty_breathing,hypertension_in_newborns) }."}
+{"sid": 56, "stmt": "{ causes(hypertension_in_older_children,headache) }."}
+{"sid": 56, "stmt": "{ causes(hypertension_in_older_children,unexplained_irritability) }."}
+{"sid": 56, "stmt": "{ causes(hypertension_in_older_children,fatigue) }."}
+{"sid": 56, "stmt": "{ causes(hypertension_in_older_children,failure_to_thrive) }."}
+{"sid": 56, "stmt": "{ causes(hypertension_in_older_children,blurred_vision) }."}
+{"sid": 56, "stmt": "{ causes(hypertension_in_older_children,nosebleeds) }."}
+{"sid": 56, "stmt": "{ causes(hypertension_in_older_children,facial_paralysis) }."}
+{"sid": 57, "stmt": "synonym(primary_hypertension,essential_hypertension)."}
+{"sid": 57, "stmt": "results_from(primary_hypertension,gene_environment_interaction)."}
+{"sid": 58, "stmt": "identified_variants(common_genetic_variants,blood_pressure,above,2000)."}
+{"sid": 58, "stmt": "effect_size(common_genetic_variants,small)."}
+{"sid": 58, "stmt": "proportion(genetic_variants,rare_with_large_effect,some)."}
+{"sid": 59, "stmt": "{ links(dna_methylation,sequence_variation,blood_pressure) }."}
+{"sid": 59, "stmt": "{ acts_via(dna_methylation,vascular_function) }."}
+{"sid": 59, "stmt": "{ acts_via(dna_methylation,renal_function) }."}
+{"sid": 60, "stmt": "rises_with(blood_pressure,aging,western_societies)."}
+{"sid": 60, "stmt": "risk(later_life_hypertension,western_societies,substantial)."}
+{"sid": 60, "stmt": "proportion(western_societies,substantial_hypertension_risk,most)."}
+{"sid": 61, "stmt": "influences(environmental_factors,blood_pressure)."}
+{"sid": 61, "stmt": "proportion(environmental_factors,influence_blood_pressure,several)."}
+{"sid": 62, "stmt": "lowers(reduced_dietary_salt,blood_pressure)."}
+{"sid": 62, "stmt": "lowers(weight_loss,blood_pressure)."}
+{"sid": 62, "stmt": "lowers(exercise_training,blood_pressure)."}
+{"sid": 62, "stmt": "lowers(vegetarian_diet,blood_pressure)."}
+{"sid": 62, "stmt": "lowers(increased_potassium_intake,blood_pressure)."}
+{"sid": 62, "stmt": "lowers(high_calcium_supplementation,blood_pressure)."}
+{"sid": 63, "stmt": "associated_with(increasing_alcohol_intake,higher_blood_pressure)."}
+{"sid": 63, "stmt": "clarity_of_role(caffeine_consumption,blood_pressure,less_clear)."}
+{"sid": 63, "stmt": "clarity_of_role(vitamin_d_deficiency,blood_pressure,less_clear)."}
+{"sid": 15, "stmt": "controls(blood_pressure_medications,blood_pressure,at_most,3,medications)."}
+{"sid": 15, "stmt": "proportion_controlled(blood_pressure_medications,people,90,percent)."}
+{"sid": 17, "stmt": "proportion(reviews,finding_unclear_benefit,some)."}
+{"sid": 17, "stmt": "proportion(reviews,finding_no_benefit,some)."}
+{"sid": 24, "stmt": "description(tinnitus,buzzing_in_ears)."}
+{"sid": 24, "stmt": "description(tinnitus,hissing_in_ears)."}
+{"sid": 30, "stmt": "description(buffalo_hump,fat_hump)."}
+{"sid": 30, "stmt": "location(buffalo_hump,behind_neck_and_shoulders)."}
+{"sid": 32, "stmt": "location(abdominal_bruit,left_of_midline)."}
+{"sid": 32, "stmt": "location(abdominal_bruit,right_of_midline)."}
+{"sid": 32, "stmt": "location(abdominal_bruit,both_sides_midline)."}
+{"sid": 33, "stmt": "causes(coarctation_of_aorta,decreased_leg_pressure) :- not -causes(coarctation_of_aorta,decreased_leg_pressure)."}
+{"sid": 33, "stmt": "blood_pressure(lower_extremities,decreased,relative_to_arms) :- not -blood_pressure(lower_extremities,decreased,relative_to_arms)."}

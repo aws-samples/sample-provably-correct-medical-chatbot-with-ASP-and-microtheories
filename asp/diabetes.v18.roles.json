@@ -1,0 +1,2342 @@
+{
+ "absorbed_by/2": {
+  "signature": "absorbed_by(Substance,Cell)",
+  "gloss": "Substance is taken up by Cell"
+ },
+ "absorbed_properly/2": {
+  "signature": "absorbed_properly(Substance,Tissue)",
+  "gloss": "Substance is absorbed properly by Tissue"
+ },
+ "accelerates/2": {
+  "signature": "accelerates(Cause,Effect)",
+  "gloss": "Cause speeds up Effect"
+ },
+ "achieves/2": {
+  "signature": "achieves(Method,Effect)",
+  "gloss": "Method achieves Effect"
+ },
+ "acts_opposite_to/2": {
+  "signature": "acts_opposite_to(Hormone1,Hormone2)",
+  "gloss": "Hormone1 acts in the opposite manner to Hormone2"
+ },
+ "acts_via/3": {
+  "signature": "acts_via(Hormone,Mediator,Tissue)",
+  "gloss": "Hormone acts through Mediator in Tissue"
+ },
+ "added_initially/2": {
+  "signature": "added_initially(Drug,Disease)",
+  "gloss": "Drug is usually added first when treating Disease"
+ },
+ "added_word/3": {
+  "signature": "added_word(Person,Word,Term)",
+  "gloss": "Person added Word to Term"
+ },
+ "adequate_evidence/2": {
+  "signature": "adequate_evidence(Method,Outcome)",
+  "gloss": "there is adequate evidence that Method affects Outcome"
+ },
+ "adjusted_for/2": {
+  "signature": "adjusted_for(Measure,Factor)",
+  "gloss": "Measure is adjusted for Factor"
+ },
+ "affected_by/2": {
+  "signature": "affected_by(Group,Disease)",
+  "gloss": "Group is affected by Disease"
+ },
+ "affects/2": {
+  "signature": "affects(Cause,Organ)",
+  "gloss": "Cause affects Organ"
+ },
+ "age_range/4": {
+  "signature": "age_range(Group,MinAge,MaxAge,Unit)",
+  "gloss": "Group spans ages MinAge to MaxAge in Unit"
+ },
+ "age_related/1": {
+  "signature": "age_related(Condition)",
+  "gloss": "Condition is related to age"
+ },
+ "alias/2": {
+  "signature": "alias(Term1,Term2)",
+  "gloss": "Term1 is another name for Term2"
+ },
+ "also_termed/2": {
+  "signature": "also_termed(Disease1,Disease2)",
+  "gloss": "Disease1 is also called Disease2"
+ },
+ "appear_before/2": {
+  "signature": "appear_before(Symptom,Effect)",
+  "gloss": "Symptom appears before Effect"
+ },
+ "applies_in/2": {
+  "signature": "applies_in(Drug,Disease)",
+  "gloss": "Drug is applied in Disease"
+ },
+ "applies_to/2": {
+  "signature": "applies_to(Claim,Group)",
+  "gloss": "Claim applies to Group"
+ },
+ "approach/2": {
+  "signature": "approach(Activity,Method)",
+  "gloss": "Activity is carried out with Method"
+ },
+ "arises_during/2": {
+  "signature": "arises_during(Disease,Period)",
+  "gloss": "Disease arises during Period"
+ },
+ "associated_cases/5": {
+  "signature": "associated_cases(Cause,Disease,Group,Degree,Unit)",
+  "gloss": "Cause is associated with Degree Unit of Disease cases in Group"
+ },
+ "associated_cases_range/6": {
+  "signature": "associated_cases_range(Cause,Disease,Group,MinDegree,MaxDegree,Unit)",
+  "gloss": "Cause is associated with MinDegree to MaxDegree Unit of Disease cases in Group"
+ },
+ "associated_with/2": {
+  "signature": "associated_with(Method,Effect)",
+  "gloss": "Method is associated with Effect"
+ },
+ "associated_with/3": {
+  "signature": "associated_with(Cause,Degree,Effect)",
+  "gloss": "Cause is associated with Degree of Effect"
+ },
+ "asymptomatic/1": {
+  "signature": "asymptomatic(Group)",
+  "gloss": "Group may show no symptoms"
+ },
+ "asymptomatic_for/3": {
+  "signature": "asymptomatic_for(Group,Count,Unit)",
+  "gloss": "Group may remain asymptomatic for Count Unit"
+ },
+ "attacks/2": {
+  "signature": "attacks(Cause,Cell)",
+  "gloss": "Cause attacks Cell"
+ },
+ "attention_paid_to/1": {
+  "signature": "attention_paid_to(Cause)",
+  "gloss": "attention is paid to Cause"
+ },
+ "attributable_to/2": {
+  "signature": "attributable_to(Effect,Cause)",
+  "gloss": "Effect is attributable to Cause"
+ },
+ "attributed_to/3": {
+  "signature": "attributed_to(Person,Disease,Cause)",
+  "gloss": "Person attributed Disease to Cause"
+ },
+ "availability/4": {
+  "signature": "availability(Drug,Group,Degree,Unit)",
+  "gloss": "Drug is available in Degree Unit of Group"
+ },
+ "based_on/2": {
+  "signature": "based_on(Claim,Reason)",
+  "gloss": "Claim is based on Reason"
+ },
+ "basis/2": {
+  "signature": "basis(Claim,Reason)",
+  "gloss": "Claim has Reason as its basis"
+ },
+ "because/2": {
+  "signature": "because(Reason,Claim)",
+  "gloss": "Claim holds because of Reason"
+ },
+ "believed/2": {
+  "signature": "believed(Claim,Disease)",
+  "gloss": "Claim is believed to be Disease"
+ },
+ "believed_involves/2": {
+  "signature": "believed_involves(Effect,Cause)",
+  "gloss": "Effect is believed to involve Cause"
+ },
+ "benefits_from/2": {
+  "signature": "benefits_from(Group,Method)",
+  "gloss": "Group can benefit from Method"
+ },
+ "best_for_all/2": {
+  "signature": "best_for_all(Method,Group)",
+  "gloss": "Method is best for all of Group"
+ },
+ "better_than/3": {
+  "signature": "better_than(Method1,Method2,Effect)",
+  "gloss": "Method1 is better than Method2 for determining Effect"
+ },
+ "birth_weight/2": {
+  "signature": "birth_weight(Effect,Degree)",
+  "gloss": "Effect is a birth weight of Degree"
+ },
+ "blood_glucose/2": {
+  "signature": "blood_glucose(Degree,Duration)",
+  "gloss": "blood glucose is at Degree for Duration"
+ },
+ "blood_sugar/2": {
+  "signature": "blood_sugar(Group,Degree)",
+  "gloss": "Group has blood sugar of Degree"
+ },
+ "breakdown_of/2": {
+  "signature": "breakdown_of(Method,Substance)",
+  "gloss": "Method is the breakdown of Substance"
+ },
+ "cannot_absorb_all_glucose/1": {
+  "signature": "cannot_absorb_all_glucose(Organ)",
+  "gloss": "Organ cannot absorb all glucose"
+ },
+ "cardiovascular_risk/2": {
+  "signature": "cardiovascular_risk(Group,Degree)",
+  "gloss": "Group has cardiovascular risk of Degree"
+ },
+ "category_count/2": {
+  "signature": "category_count(Claim,Count)",
+  "gloss": "Claim has Count categories"
+ },
+ "causal_link/2": {
+  "signature": "causal_link(Disease1,Disease2)",
+  "gloss": "Disease1 may be causally linked to Disease2"
+ },
+ "cause/2": {
+  "signature": "cause(Disease,Cause)",
+  "gloss": "Disease can result from Cause"
+ },
+ "caused_by/3": {
+  "signature": "caused_by(Disease,Cause,Degree)",
+  "gloss": "Disease is caused by Cause being Degree"
+ },
+ "causes/2": {
+  "signature": "causes(Cause,Effect)",
+  "gloss": "Cause leads to Effect"
+ },
+ "cell_response_to_insulin/1": {
+  "signature": "cell_response_to_insulin(Degree)",
+  "gloss": "cell response to insulin is Degree"
+ },
+ "chance/4": {
+  "signature": "chance(Group,Disease,Degree,Unit)",
+  "gloss": "Group has Degree Unit chance of Disease"
+ },
+ "chance/5": {
+  "signature": "chance(Group,Disease,Qualifier,Degree,Unit)",
+  "gloss": "Group has a chance of Disease that is Qualifier Degree Unit"
+ },
+ "characterized_by/2": {
+  "signature": "characterized_by(Disease,Effect)",
+  "gloss": "Disease is characterized by Effect"
+ },
+ "characterized_by/3": {
+  "signature": "characterized_by(Disease,Effect,Degree)",
+  "gloss": "Disease is characterized by Effect at Degree"
+ },
+ "classified_as/2": {
+  "signature": "classified_as(Disease,Term)",
+  "gloss": "Disease was classified as Term"
+ },
+ "classified_by/2": {
+  "signature": "classified_by(Disease,Group)",
+  "gloss": "Disease is classified by Group"
+ },
+ "classified_separately/2": {
+  "signature": "classified_separately(Disease,Cause)",
+  "gloss": "Disease is classified separately due to Cause"
+ },
+ "clear/1": {
+  "signature": "clear(Claim)",
+  "gloss": "Claim is clear"
+ },
+ "combination_of_forms/1": {
+  "signature": "combination_of_forms(Group)",
+  "gloss": "Group may have a combination of forms of diabetes"
+ },
+ "combined_with/2": {
+  "signature": "combined_with(Condition1,Condition2)",
+  "gloss": "Condition1 may be combined with Condition2"
+ },
+ "comment/3": {
+  "signature": "comment(Person,Observation,Count)",
+  "gloss": "Person commented on having seen Count cases"
+ },
+ "common_symptom/2": {
+  "signature": "common_symptom(Symptom,Disease)",
+  "gloss": "Symptom is a classic symptom of Disease"
+ },
+ "commonly_used/2": {
+  "signature": "commonly_used(Term,Setting)",
+  "gloss": "Term is (or is not) commonly used in Setting"
+ },
+ "compared/3": {
+  "signature": "compared(Study,Intervention,Comparator)",
+  "gloss": "Study compared Intervention to Comparator"
+ },
+ "compared_to/2": {
+  "signature": "compared_to(Group1,Group2)",
+  "gloss": "Group1 is compared to Group2"
+ },
+ "compared_with/2": {
+  "signature": "compared_with(Result,Group)",
+  "gloss": "Result is compared with Group"
+ },
+ "complication/2": {
+  "signature": "complication(Complication,Disease)",
+  "gloss": "Complication can result from untreated Disease"
+ },
+ "complication_frequency/2": {
+  "signature": "complication_frequency(Condition,Frequency)",
+  "gloss": "Condition is associated with complications of Frequency"
+ },
+ "complication_severity/2": {
+  "signature": "complication_severity(Condition,Severity)",
+  "gloss": "Condition is associated with complications of Severity"
+ },
+ "composed_of/2": {
+  "signature": "composed_of(Word,Part)",
+  "gloss": "Word is composed of Part"
+ },
+ "concordance_rate/5": {
+  "signature": "concordance_rate(Disease,Group,Qualifier,Count,Unit)",
+  "gloss": "Disease has a concordance rate of Count Unit (Qualifier) in Group"
+ },
+ "condition_for/2": {
+  "signature": "condition_for(Effect,Cause)",
+  "gloss": "Effect depends on the condition Cause"
+ },
+ "confirmation_method/2": {
+  "signature": "confirmation_method(Method,Timing)",
+  "gloss": "a positive result is confirmed by Method at Timing"
+ },
+ "consensus/2": {
+  "signature": "consensus(Degree,Claim)",
+  "gloss": "there is Degree of consensus on Claim"
+ },
+ "considered/2": {
+  "signature": "considered(Method,Group)",
+  "gloss": "Method is considered for Group"
+ },
+ "considered_rare/2": {
+  "signature": "considered_rare(Disease,Period)",
+  "gloss": "Disease was considered rare during Period"
+ },
+ "consistency/3": {
+  "signature": "consistency(Claim,Place,Degree)",
+  "gloss": "Claim is consistent to Degree in Place"
+ },
+ "context/2": {
+  "signature": "context(Claim,Context)",
+  "gloss": "Claim applies within Context"
+ },
+ "continues/2": {
+  "signature": "continues(Drug,Disease)",
+  "gloss": "Drug is continued in treating Disease"
+ },
+ "contrasted_with/2": {
+  "signature": "contrasted_with(Disease1,Disease2)",
+  "gloss": "Disease1 is distinguished from Disease2"
+ },
+ "contributes_to/3": {
+  "signature": "contributes_to(Cause,Effect,Disease)",
+  "gloss": "Cause contributes to Effect for Disease"
+ },
+ "controllable_without_insulin/1": {
+  "signature": "controllable_without_insulin(Disease)",
+  "gloss": "Disease can often be controlled without insulin"
+ },
+ "controls/2": {
+  "signature": "controls(Hormone,Process)",
+  "gloss": "Hormone controls Process"
+ },
+ "controversial/3": {
+  "signature": "controversial(Method,Purpose,Disease)",
+  "gloss": "Method used for Purpose in Disease is controversial"
+ },
+ "converts/3": {
+  "signature": "converts(Process,Source,Product)",
+  "gloss": "Process converts Source into Product"
+ },
+ "course/2": {
+  "signature": "course(Disease,Course)",
+  "gloss": "Disease may have Course"
+ },
+ "damages_health/2": {
+  "signature": "damages_health(Cause,Group)",
+  "gloss": "Cause can damage the health of Group"
+ },
+ "data_limited/1": {
+  "signature": "data_limited(Group)",
+  "gloss": "data are limited for Group"
+ },
+ "date/3": {
+  "signature": "date(Source,Year,Era)",
+  "gloss": "Source dates from Year Era"
+ },
+ "deaths_attributable/3": {
+  "signature": "deaths_attributable(Cause,Place,Count)",
+  "gloss": "Count deaths in Place are attributable to Cause"
+ },
+ "deaths_per_year/2": {
+  "signature": "deaths_per_year(Disease,Count)",
+  "gloss": "Disease accounts for Count deaths each year"
+ },
+ "debate/3": {
+  "signature": "debate(Intervention,Issue,Group)",
+  "gloss": "there is debate whether Intervention is Issue for Group"
+ },
+ "decisions_about/2": {
+  "signature": "decisions_about(Decision,Topic)",
+  "gloss": "Decision concerns Topic"
+ },
+ "decreased/2": {
+  "signature": "decreased(Outcome,Method)",
+  "gloss": "Outcome is decreased following Method"
+ },
+ "decreases/2": {
+  "signature": "decreases(Cause,Effect)",
+  "gloss": "Cause decreases Effect"
+ },
+ "decreases/3": {
+  "signature": "decreases(Cause,Effect,Location)",
+  "gloss": "Cause decreases Effect in Location"
+ },
+ "decreases_blood_sugar/2": {
+  "signature": "decreases_blood_sugar(Drug,Disease)",
+  "gloss": "Drug decreases blood sugar in Disease"
+ },
+ "decreases_risk/2": {
+  "signature": "decreases_risk(Cause,Disease)",
+  "gloss": "Cause decreases the risk of Disease"
+ },
+ "decreases_sugar_absorption/2": {
+  "signature": "decreases_sugar_absorption(Drug,Location)",
+  "gloss": "Drug decreases sugar absorption from Location"
+ },
+ "defective/2": {
+  "signature": "defective(Function,Tissue)",
+  "gloss": "Function of Tissue is defective"
+ },
+ "defined_as/2": {
+  "signature": "defined_as(Term,Definition)",
+  "gloss": "Term is defined as Definition"
+ },
+ "defined_by/2": {
+  "signature": "defined_by(Condition,Criterion)",
+  "gloss": "Condition is defined by Criterion"
+ },
+ "definition/2": {
+  "signature": "definition(Term,Definition)",
+  "gloss": "Term is defined as Definition"
+ },
+ "degree/2": {
+  "signature": "degree(Thing,Degree)",
+  "gloss": "Thing has the Degree"
+ },
+ "delayable/1": {
+  "signature": "delayable(Disease)",
+  "gloss": "Disease can often be delayed"
+ },
+ "demonstrated/3": {
+  "signature": "demonstrated(Group,Degree,Outcome)",
+  "gloss": "Group is shown to be Degree likely to experience Outcome"
+ },
+ "deprecated_by/2": {
+  "signature": "deprecated_by(Entity,Organization)",
+  "gloss": "Entity was deprecated by Organization"
+ },
+ "deprecated_in_year/2": {
+  "signature": "deprecated_in_year(Entity,Year)",
+  "gloss": "Entity was deprecated in Year"
+ },
+ "derived_from/2": {
+  "signature": "derived_from(Word,Source)",
+  "gloss": "Word derives from Source"
+ },
+ "described/3": {
+  "signature": "described(Person,Aspect,Disease)",
+  "gloss": "Person described Aspect of Disease"
+ },
+ "designation/2": {
+  "signature": "designation(Term,Referent)",
+  "gloss": "Term is a designation for Referent"
+ },
+ "developed/3": {
+  "signature": "developed(Treatment,Disease,Period)",
+  "gloss": "Treatment for Disease was (or was not) developed by Period"
+ },
+ "developed_in_decade/2": {
+  "signature": "developed_in_decade(Drug,Decade)",
+  "gloss": "Drug was developed in Decade"
+ },
+ "develops/2": {
+  "signature": "develops(Group,Condition)",
+  "gloss": "Group develops (or does not develop) Condition"
+ },
+ "develops_at_lower_body_fat/2": {
+  "signature": "develops_at_lower_body_fat(Group,Disease)",
+  "gloss": "Group can develop Disease at lower body fat"
+ },
+ "develops_at_younger_age/2": {
+  "signature": "develops_at_younger_age(Group,Disease)",
+  "gloss": "Group can develop Disease at a younger age"
+ },
+ "develops_earlier/2": {
+  "signature": "develops_earlier(Group,Disease)",
+  "gloss": "Group tends to develop Disease earlier in life"
+ },
+ "develops_in/2": {
+  "signature": "develops_in(Disease,Period)",
+  "gloss": "Disease develops in Period"
+ },
+ "diabetes_care_location/2": {
+  "signature": "diabetes_care_location(HealthSystem,CareSetting)",
+  "gloss": "Diabetes care in HealthSystem takes place mainly in CareSetting"
+ },
+ "diagnosed/2": {
+  "signature": "diagnosed(Disease,Timing)",
+  "gloss": "Disease is diagnosed at Timing"
+ },
+ "diagnosed_because/2": {
+  "signature": "diagnosed_because(Disease,Reason)",
+  "gloss": "Disease is diagnosed at a given time because of Reason"
+ },
+ "diagnosed_by/2": {
+  "signature": "diagnosed_by(Disease,Criteria)",
+  "gloss": "Disease is diagnosed by meeting Criteria"
+ },
+ "diagnosed_in/2": {
+  "signature": "diagnosed_in(Disease,Period)",
+  "gloss": "Disease is most often diagnosed in Period"
+ },
+ "diagnosed_people/5": {
+  "signature": "diagnosed_people(Place,Disease,Count,Unit,Year)",
+  "gloss": "In Place, Count Unit people were diagnosed with Disease in Year"
+ },
+ "diagnosed_with/2": {
+  "signature": "diagnosed_with(Disease,Method)",
+  "gloss": "Disease is diagnosed with Method"
+ },
+ "diagnosed_younger_lower_bmi/2": {
+  "signature": "diagnosed_younger_lower_bmi(Group,Disease)",
+  "gloss": "Group tends to be diagnosed with Disease at a younger age and lower BMI"
+ },
+ "diagnostic_criterion/3": {
+  "signature": "diagnostic_criterion(Disease,Group,Criterion)",
+  "gloss": "Criterion is a diagnostic criterion for Disease in Group"
+ },
+ "diagnostic_entity/2": {
+  "signature": "diagnostic_entity(Classification,Disease)",
+  "gloss": "Disease is a diagnostic entity in Classification"
+ },
+ "diagnostic_for/2": {
+  "signature": "diagnostic_for(Measurement,Disease)",
+  "gloss": "Measurement is diagnostic for Disease"
+ },
+ "diagnostic_term_for/2": {
+  "signature": "diagnostic_term_for(Term,Condition)",
+  "gloss": "Term is the diagnostic term for Condition"
+ },
+ "differentiates_by/3": {
+  "signature": "differentiates_by(Disease1,Disease2,Method)",
+  "gloss": "Disease1 is differentiated from Disease2 by Method"
+ },
+ "differs/2": {
+  "signature": "differs(Characteristic,Group)",
+  "gloss": "Characteristic differs between or by Group"
+ },
+ "differs_from/2": {
+  "signature": "differs_from(Disease1,Disease2)",
+  "gloss": "Disease1 differs from Disease2"
+ },
+ "difficult_to_demonstrate/2": {
+  "signature": "difficult_to_demonstrate(Subject,Property)",
+  "gloss": "It is hard to demonstrate why Subject has Property"
+ },
+ "difficulty_explaining/3": {
+  "signature": "difficulty_explaining(Phenomenon,Disease,Degree)",
+  "gloss": "Explaining Phenomenon in Disease is of Degree difficulty"
+ },
+ "directed_at/2": {
+  "signature": "directed_at(Stigma,Group)",
+  "gloss": "Stigma is directed at Group"
+ },
+ "disappears_after_delivery/1": {
+  "signature": "disappears_after_delivery(Disease)",
+  "gloss": "Disease may disappear after delivery"
+ },
+ "discovered_in_year/2": {
+  "signature": "discovered_in_year(Disease,Year)",
+  "gloss": "Disease was first discovered in Year"
+ },
+ "discussed_differential_diagnosis/3": {
+  "signature": "discussed_differential_diagnosis(Person,Disease,Condition)",
+  "gloss": "Person discussed differential diagnosis of Disease from Condition"
+ },
+ "documented/2": {
+  "signature": "documented(Disparity,Group)",
+  "gloss": "Disparity is documented for Group"
+ },
+ "dose/4": {
+  "signature": "dose(Drug,Amount,Unit,Frequency)",
+  "gloss": "Drug is given at Amount Unit per Frequency"
+ },
+ "drain/3": {
+  "signature": "drain(Cause,Resource,Degree)",
+  "gloss": "Cause is a drain of Degree on Resource"
+ },
+ "driving_force/2": {
+  "signature": "driving_force(Cause,Effect)",
+  "gloss": "Cause is a major force driving Effect"
+ },
+ "due_to/3": {
+  "signature": "due_to(Effect,Cause,Degree)",
+  "gloss": "Effect is due to Cause at Degree"
+ },
+ "duration/3": {
+  "signature": "duration(Test,Count,Unit)",
+  "gloss": "Test lasts Count Unit"
+ },
+ "dysfunction/2": {
+  "signature": "dysfunction(Organ,Degree)",
+  "gloss": "Organ has dysfunction of Degree"
+ },
+ "earlier_diagnosis/4": {
+  "signature": "earlier_diagnosis(Group,Disease,Count,Unit)",
+  "gloss": "Group is diagnosed with Disease about Count Unit earlier"
+ },
+ "earliest_surviving_work_with_detailed_reference/2": {
+  "signature": "earliest_surviving_work_with_detailed_reference(Person,Disease)",
+  "gloss": "Person wrote the earliest surviving work with detailed reference to Disease"
+ },
+ "early_stage_of/2": {
+  "signature": "early_stage_of(Disease1,Disease2)",
+  "gloss": "Disease1 is an early stage of Disease2"
+ },
+ "edition_type/2": {
+  "signature": "edition_type(Edition,Kind)",
+  "gloss": "Edition is of Kind"
+ },
+ "effect/2": {
+  "signature": "effect(Effect,Cause)",
+  "gloss": "Effect is an effect of Cause"
+ },
+ "effect/3": {
+  "signature": "effect(Cause,Property,Effect)",
+  "gloss": "Cause has Effect on Property"
+ },
+ "effective/2": {
+  "signature": "effective(Method,Group)",
+  "gloss": "Method is effective for Group"
+ },
+ "effective_for_prevention/2": {
+  "signature": "effective_for_prevention(Method,Disease)",
+  "gloss": "Method is effective for preventing Disease"
+ },
+ "emergency/2": {
+  "signature": "emergency(Disease,Emergency)",
+  "gloss": "Emergency is an emergency of Disease"
+ },
+ "enabled/2": {
+  "signature": "enabled(Cause,Effect)",
+  "gloss": "Cause enabled Effect"
+ },
+ "encountered_in/2": {
+  "signature": "encountered_in(Disease,Group)",
+  "gloss": "Disease is encountered in Group"
+ },
+ "equal_rates/3": {
+  "signature": "equal_rates(Disease,Group1,Group2)",
+  "gloss": "Disease rates are roughly equal in Group1 and Group2"
+ },
+ "er_visit_rate/4": {
+  "signature": "er_visit_rate(Group,Count,Unit,Year)",
+  "gloss": "Group had an ER visit rate of Count Unit in Year"
+ },
+ "especially/1": {
+  "signature": "especially(Group)",
+  "gloss": "The claim applies especially to Group"
+ },
+ "especially/2": {
+  "signature": "especially(Cause,Effect)",
+  "gloss": "Cause is especially responsible for Effect"
+ },
+ "especially_in/2": {
+  "signature": "especially_in(Cause,Group)",
+  "gloss": "Cause raises risk especially in Group"
+ },
+ "established/2": {
+  "signature": "established(Group,Program)",
+  "gloss": "Group established Program"
+ },
+ "estimated/2": {
+  "signature": "estimated(Subject,Claim)",
+  "gloss": "Subject is estimated to be Claim"
+ },
+ "estimated/3": {
+  "signature": "estimated(Method,Claim,Group)",
+  "gloss": "Method estimated Claim for Group"
+ },
+ "estimated_by/3": {
+  "signature": "estimated_by(Source,Claim,Count)",
+  "gloss": "Source estimated Claim to be Count"
+ },
+ "estimated_cases/4": {
+  "signature": "estimated_cases(Disease,Place,Year,Count)",
+  "gloss": "Count people had Disease in Place in Year"
+ },
+ "estimates/2": {
+  "signature": "estimates(Source,Claim)",
+  "gloss": "Source estimates Claim"
+ },
+ "evidence/2": {
+  "signature": "evidence(Degree,Claim)",
+  "gloss": "There is Degree of evidence for Claim"
+ },
+ "evidence/3": {
+  "signature": "evidence(Degree,Claim,Group)",
+  "gloss": "There is Degree of evidence for Claim in Group"
+ },
+ "evidence/4": {
+  "signature": "evidence(Method,Effect,Outcome,Group)",
+  "gloss": "Evidence shows Method gives Effect on Outcome in Group"
+ },
+ "evidence_level/3": {
+  "signature": "evidence_level(Method,Group,Degree)",
+  "gloss": "Evidence for Method in Group is Degree"
+ },
+ "evident_from/2": {
+  "signature": "evident_from(Source,Claim)",
+  "gloss": "Claim is evident from Source"
+ },
+ "example/2": {
+  "signature": "example(Example,Category)",
+  "gloss": "Example is an example of Category"
+ },
+ "example_complication/2": {
+  "signature": "example_complication(Complication,Cause)",
+  "gloss": "Complication is an example complication related to Cause"
+ },
+ "example_of/2": {
+  "signature": "example_of(Drug,Category)",
+  "gloss": "Drug is an example of Category"
+ },
+ "excreted_in/2": {
+  "signature": "excreted_in(Substance,Fluid)",
+  "gloss": "Substance is excreted in Fluid"
+ },
+ "expected/2": {
+  "signature": "expected(Subject,Claim)",
+  "gloss": "Subject is expected to be Claim"
+ },
+ "expenditure/5": {
+  "signature": "expenditure(Cost_Area,Region,Amount,Unit,Period)",
+  "gloss": "Region spends Amount Unit per Period on Cost_Area"
+ },
+ "explained_by/2": {
+  "signature": "explained_by(Claim,Cause)",
+  "gloss": "Claim is explained by Cause"
+ },
+ "family_history_of/2": {
+  "signature": "family_history_of(Group,Disease)",
+  "gloss": "Group has a family history of Disease"
+ },
+ "faster_than/3": {
+  "signature": "faster_than(Trend,Group1,Group2)",
+  "gloss": "Trend rose faster in Group1 than in Group2"
+ },
+ "fastest_increase_expected/2": {
+  "signature": "fastest_increase_expected(Disease,Region)",
+  "gloss": "The fastest increase in Disease is expected in Region"
+ },
+ "fewer_complications/2": {
+  "signature": "fewer_complications(Group,Method)",
+  "gloss": "Group has fewer complications when using Method"
+ },
+ "first_recorded_in/2": {
+  "signature": "first_recorded_in(Term,Language)",
+  "gloss": "Term is first recorded in Language"
+ },
+ "first_time_identified/1": {
+  "signature": "first_time_identified(Disease)",
+  "gloss": "Disease was identified as separate conditions for the first time"
+ },
+ "first_used/3": {
+  "signature": "first_used(Term,Year,Era)",
+  "gloss": "Term was first used in Year of Era"
+ },
+ "followed_by/2": {
+  "signature": "followed_by(Event1,Event2)",
+  "gloss": "Event1 was followed by Event2"
+ },
+ "follows/2": {
+  "signature": "follows(Effect,Cause)",
+  "gloss": "Effect follows Cause"
+ },
+ "for/2": {
+  "signature": "for(Recommendation,Reason)",
+  "gloss": "Recommendation is for Reason"
+ },
+ "form/2": {
+  "signature": "form(Term,Form)",
+  "gloss": "Term is recorded in the form Form"
+ },
+ "form_of/2": {
+  "signature": "form_of(Disease1,Disease2)",
+  "gloss": "Disease1 is a form of Disease2"
+ },
+ "found/3": {
+  "signature": "found(Finding,Disease,Group)",
+  "gloss": "Finding was found for Disease in Group"
+ },
+ "found/4": {
+  "signature": "found(Study,Year,Finding,Target)",
+  "gloss": "Study in Year found Finding about Target"
+ },
+ "found/5": {
+  "signature": "found(Study,Finding,Drug1,Drug2,Outcome)",
+  "gloss": "Study found Finding comparing Drug1 and Drug2 on Outcome"
+ },
+ "found_in/2": {
+  "signature": "found_in(Substance,Source)",
+  "gloss": "Substance is found in Source"
+ },
+ "found_in/3": {
+  "signature": "found_in(Pattern,Group,Degree)",
+  "gloss": "Pattern is found in Group to Degree"
+ },
+ "fully_genetic/1": {
+  "signature": "fully_genetic(Disease)",
+  "gloss": "Disease is fully genetic"
+ },
+ "gap_treatment_coverage/4": {
+  "signature": "gap_treatment_coverage(Group,Year,Count,Unit)",
+  "gloss": "Group had a treatment coverage gap of Count Unit in Year"
+ },
+ "generation_of_glucose_from/2": {
+  "signature": "generation_of_glucose_from(Method,Source)",
+  "gloss": "Method generates glucose from Source"
+ },
+ "genetic_risk/3": {
+  "signature": "genetic_risk(Group,Cause,Degree)",
+  "gloss": "Group has Degree genetic risk of Cause"
+ },
+ "genetically_determined/1": {
+  "signature": "genetically_determined(Cause)",
+  "gloss": "Cause may be genetically determined"
+ },
+ "genetically_susceptible/1": {
+  "signature": "genetically_susceptible(Group)",
+  "gloss": "Group is genetically susceptible"
+ },
+ "gives_insight/2": {
+  "signature": "gives_insight(Method,Claim)",
+  "gloss": "Method gives insight into Claim"
+ },
+ "glucose_source/2": {
+  "signature": "glucose_source(Group,Method)",
+  "gloss": "Group obtains glucose from Method"
+ },
+ "goal/2": {
+  "signature": "goal(Method,Effect)",
+  "gloss": "Method has the goal Effect"
+ },
+ "goal/3": {
+  "signature": "goal(Method,Cause,Degree)",
+  "gloss": "Method has the goal of keeping Cause at Degree"
+ },
+ "greater_chance/3": {
+  "signature": "greater_chance(Group1,Group2,Disease)",
+  "gloss": "Group1 has a greater chance of Disease than Group2"
+ },
+ "greatest_increase/2": {
+  "signature": "greatest_increase(Disease,Group)",
+  "gloss": "Disease has increased most in Group"
+ },
+ "growing_evidence/2": {
+  "signature": "growing_evidence(Cause,Claim)",
+  "gloss": "There is growing evidence that Cause is Claim"
+ },
+ "hallmark/2": {
+  "signature": "hallmark(Cause,Disease)",
+  "gloss": "Cause is the hallmark of Disease"
+ },
+ "heritability/2": {
+  "signature": "heritability(Disease,Degree)",
+  "gloss": "Disease is inherited to Degree"
+ },
+ "high_in/2": {
+  "signature": "high_in(Group,Cause)",
+  "gloss": "Group is high in Cause"
+ },
+ "higher_absolute_cardiovascular_mortality/1": {
+  "signature": "higher_absolute_cardiovascular_mortality(Group)",
+  "gloss": "Group has higher absolute cardiovascular mortality"
+ },
+ "higher_in/3": {
+  "signature": "higher_in(Effect,Group,Region)",
+  "gloss": "Effect is higher in Group in Region"
+ },
+ "higher_prevalence/2": {
+  "signature": "higher_prevalence(Group,Disease)",
+  "gloss": "Group has higher prevalence of Disease"
+ },
+ "higher_rate/3": {
+  "signature": "higher_rate(Disease,Effect,Group)",
+  "gloss": "People with Disease have higher rates of Effect than Group"
+ },
+ "higher_rates/2": {
+  "signature": "higher_rates(Group,Region)",
+  "gloss": "Group has higher rates in Region"
+ },
+ "higher_relative_risk/2": {
+  "signature": "higher_relative_risk(Group,Effect)",
+  "gloss": "Group has higher relative risk of Effect"
+ },
+ "higher_risk/3": {
+  "signature": "higher_risk(Group1,Effect,Group2)",
+  "gloss": "Group1 has higher risk of Effect than Group2"
+ },
+ "higher_risk_in/2": {
+  "signature": "higher_risk_in(Effect,Group)",
+  "gloss": "Effect has higher risk in Group"
+ },
+ "higher_than/2": {
+  "signature": "higher_than(Count1,Count2)",
+  "gloss": "Count1 is higher than Count2"
+ },
+ "higher_than/3": {
+  "signature": "higher_than(Effect,Group1,Group2)",
+  "gloss": "Effect is higher in Group1 than in Group2"
+ },
+ "hormone/1": {
+  "signature": "hormone(Cause)",
+  "gloss": "Cause is a hormone"
+ },
+ "hospital_specialist_care_used_only/1": {
+  "signature": "hospital_specialist_care_used_only(Reason)",
+  "gloss": "Hospital specialist care is used only for Reason"
+ },
+ "hunger/2": {
+  "signature": "hunger(Disease,Degree)",
+  "gloss": "Disease symptom is hunger of Degree"
+ },
+ "hypothesis/3": {
+  "signature": "hypothesis(Author,Claim,Cause)",
+  "gloss": "Author hypothesizes Claim due to Cause"
+ },
+ "hypothesized_correlation/3": {
+  "signature": "hypothesized_correlation(Author,Disease1,Disease2)",
+  "gloss": "Author hypothesized a correlation between Disease1 and Disease2"
+ },
+ "icd_10_code/2": {
+  "signature": "icd_10_code(Disease,Code)",
+  "gloss": "Disease has ICD-10 code Code"
+ },
+ "ideally_uses/2": {
+  "signature": "ideally_uses(Disease,Method)",
+  "gloss": "Disease is ideally treated using Method"
+ },
+ "identified/3": {
+  "signature": "identified(Group,Disease,Year)",
+  "gloss": "Group identified Disease in Year"
+ },
+ "identified_in_period/4": {
+  "signature": "identified_in_period(Claim,Year1,Year2,Era)",
+  "gloss": "Claim was identified between Year1 and Year2 of Era"
+ },
+ "identified_in_year/2": {
+  "signature": "identified_in_year(Claim,Year)",
+  "gloss": "Claim was identified in Year"
+ },
+ "identified_separate_conditions/2": {
+  "signature": "identified_separate_conditions(Group,Disease)",
+  "gloss": "Group identified Disease as separate conditions"
+ },
+ "ignored_causes/2": {
+  "signature": "ignored_causes(Claim,Cause)",
+  "gloss": "Claim ignores Cause"
+ },
+ "impact/3": {
+  "signature": "impact(Cause,Effect,Degree)",
+  "gloss": "Cause has Degree impact on Effect"
+ },
+ "impaired_fasting_glucose/2": {
+  "signature": "impaired_fasting_glucose(Group,Degree)",
+  "gloss": "Group defines impaired fasting glucose as Degree range"
+ },
+ "impaired_glucose_tolerance/1": {
+  "signature": "impaired_glucose_tolerance(Degree)",
+  "gloss": "Plasma glucose in Degree range indicates impaired glucose tolerance"
+ },
+ "implicated_in/2": {
+  "signature": "implicated_in(Cause,Disease)",
+  "gloss": "Cause has been implicated as an environmental trigger of Disease"
+ },
+ "important/1": {
+  "signature": "important(Claim)",
+  "gloss": "Claim is important"
+ },
+ "important/2": {
+  "signature": "important(Claim,Reason)",
+  "gloss": "Claim is important with respect to Reason"
+ },
+ "important_for/2": {
+  "signature": "important_for(Cause,Disease)",
+  "gloss": "Cause is important for the risk of Disease"
+ },
+ "important_for_development/2": {
+  "signature": "important_for_development(Cause,Disease)",
+  "gloss": "Cause is important to the development of Disease"
+ },
+ "important_preventive_measure/1": {
+  "signature": "important_preventive_measure(Method)",
+  "gloss": "Method can be an important preventive measure"
+ },
+ "improves/2": {
+  "signature": "improves(Method,Effect)",
+  "gloss": "Method improves Effect"
+ },
+ "improves_after_delivery/1": {
+  "signature": "improves_after_delivery(Disease)",
+  "gloss": "Disease may improve or disappear after delivery"
+ },
+ "inactivates/2": {
+  "signature": "inactivates(Cause,Effect)",
+  "gloss": "Cause inactivates Effect"
+ },
+ "incidence/3": {
+  "signature": "incidence(Group,Disease,Degree)",
+  "gloss": "Group has Degree incidence of Disease"
+ },
+ "includes/2": {
+  "signature": "includes(Group,Effect)",
+  "gloss": "Group includes Effect as a member or component"
+ },
+ "includes_complication/2": {
+  "signature": "includes_complication(Disease,Effect)",
+  "gloss": "Disease includes Effect as a complication"
+ },
+ "increase/2": {
+  "signature": "increase(Cause,Effect)",
+  "gloss": "Cause increases during Effect"
+ },
+ "increase/6": {
+  "signature": "increase(Cause,Group,Count,Unit,Year1,Year2)",
+  "gloss": "Cause may increase in Group by Count Unit between Year1 and Year2"
+ },
+ "increase_degree/3": {
+  "signature": "increase_degree(Effect,Group,Degree)",
+  "gloss": "Effect increases in Group to Degree"
+ },
+ "increased_gradually/2": {
+  "signature": "increased_gradually(Drug,Effect)",
+  "gloss": "Drug is increased gradually until Effect is reached"
+ },
+ "increased_risk/2": {
+  "signature": "increased_risk(Cause,Disease)",
+  "gloss": "Cause increases the risk of Disease"
+ },
+ "increases/2": {
+  "signature": "increases(Cause,Effect)",
+  "gloss": "Cause increases Effect"
+ },
+ "increases/3": {
+  "signature": "increases(Drug,Effect,Group)",
+  "gloss": "Drug increases Effect in Group"
+ },
+ "increases_glucose_excretion/2": {
+  "signature": "increases_glucose_excretion(Drug,Effect)",
+  "gloss": "Drug increases glucose excretion in Effect"
+ },
+ "increases_insulin_release/1": {
+  "signature": "increases_insulin_release(Drug)",
+  "gloss": "Drug increases insulin release"
+ },
+ "increases_insulin_sensitivity/1": {
+  "signature": "increases_insulin_sensitivity(Drug)",
+  "gloss": "Drug increases insulin sensitivity"
+ },
+ "increases_likelihood/4": {
+  "signature": "increases_likelihood(Cause,Disease,Count,Unit)",
+  "gloss": "Cause increases the likelihood of Disease by Count Unit"
+ },
+ "indicated/2": {
+  "signature": "indicated(Method,Reason)",
+  "gloss": "Method may be indicated with Reason"
+ },
+ "indicates/4": {
+  "signature": "indicates(Cause,Effect,Disease,Degree)",
+  "gloss": "Cause indicates Effect involved in Disease to Degree"
+ },
+ "influences_risk/2": {
+  "signature": "influences_risk(Cause,Disease)",
+  "gloss": "Cause influences the risk of Disease"
+ },
+ "inheritance/2": {
+  "signature": "inheritance(Disease,Method)",
+  "gloss": "Disease is inherited by Method"
+ },
+ "inhibits/2": {
+  "signature": "inhibits(Cause,Effect)",
+  "gloss": "Cause inhibits Effect"
+ },
+ "insulin_amount/1": {
+  "signature": "insulin_amount(Degree)",
+  "gloss": "the available amount of insulin is Degree"
+ },
+ "insulin_level/2": {
+  "signature": "insulin_level(Disease,Degree)",
+  "gloss": "Disease has insulin level Degree"
+ },
+ "insulin_production/3": {
+  "signature": "insulin_production(Disease1,Degree,Disease2)",
+  "gloss": "Disease1 has insulin production at Degree relative to Disease2"
+ },
+ "insulin_state/1": {
+  "signature": "insulin_state(Degree)",
+  "gloss": "the insulin is in state Degree"
+ },
+ "intended_meaning/2": {
+  "signature": "intended_meaning(Disease,Claim)",
+  "gloss": "Disease was used with the intended meaning Claim"
+ },
+ "introduced_in_year/2": {
+  "signature": "introduced_in_year(Claim,Year)",
+  "gloss": "Claim was introduced in Year"
+ },
+ "involves/2": {
+  "signature": "involves(Disease,Effect)",
+  "gloss": "Disease involves Effect"
+ },
+ "is_a/2": {
+  "signature": "is_a(Disease,Group)",
+  "gloss": "Disease is a kind of Group"
+ },
+ "isolated_and_purified/2": {
+  "signature": "isolated_and_purified(Group,Drug)",
+  "gloss": "Group isolated and purified Drug"
+ },
+ "known/2": {
+  "signature": "known(Cause,Effect)",
+  "gloss": "Cause is known with respect to Effect"
+ },
+ "known_as/2": {
+  "signature": "known_as(Disease1,Disease2)",
+  "gloss": "Disease1 is known as Disease2"
+ },
+ "known_preventive_measure/1": {
+  "signature": "known_preventive_measure(Disease)",
+  "gloss": "there is a known preventive measure for Disease"
+ },
+ "lead_to/2": {
+  "signature": "lead_to(Cause,Effect)",
+  "gloss": "Cause leads to Effect"
+ },
+ "leading_cause_of_death/3": {
+  "signature": "leading_cause_of_death(Disease,Group,Count)",
+  "gloss": "Disease is the Count-th leading cause of death in Group"
+ },
+ "leading_cause_of_death_rank/2": {
+  "signature": "leading_cause_of_death_rank(Disease,Count)",
+  "gloss": "Disease is the Count-th leading cause of death"
+ },
+ "leads_to/2": {
+  "signature": "leads_to(Cause,Effect)",
+  "gloss": "Cause leads to Effect"
+ },
+ "less_common_than/2": {
+  "signature": "less_common_than(Disease,Group)",
+  "gloss": "Disease is less common than Group"
+ },
+ "less_likely/2": {
+  "signature": "less_likely(Group,Method)",
+  "gloss": "Group is less likely to receive Method"
+ },
+ "less_preferential_treatment/2": {
+  "signature": "less_preferential_treatment(Group1,Group2)",
+  "gloss": "Group1 reports less preferential treatment than Group2"
+ },
+ "level/2": {
+  "signature": "level(Effect,Degree)",
+  "gloss": "Effect occurs at level Degree"
+ },
+ "lifestyle_change/2": {
+  "signature": "lifestyle_change(Group,Method)",
+  "gloss": "Method is a healthy lifestyle change for Group"
+ },
+ "likelihood_ratio/3": {
+  "signature": "likelihood_ratio(Group,Effect,Count)",
+  "gloss": "Group is Count times more likely to be Effect"
+ },
+ "likelihood_ratio/4": {
+  "signature": "likelihood_ratio(Group1,Group2,Count,Effect)",
+  "gloss": "Group1 is Count times as likely as Group2 to have Effect"
+ },
+ "linked/2": {
+  "signature": "linked(Effect,Disease)",
+  "gloss": "Effect is linked to Disease"
+ },
+ "listed_as_underlying_cause/2": {
+  "signature": "listed_as_underlying_cause(Disease,Claim)",
+  "gloss": "Disease is listed as underlying cause on Claim"
+ },
+ "literal_meaning/2": {
+  "signature": "literal_meaning(Claim,Effect)",
+  "gloss": "Claim literally means Effect"
+ },
+ "lives_in/3": {
+  "signature": "lives_in(Group,Claim,Year)",
+  "gloss": "Group lives in Claim in Year"
+ },
+ "located_in/2": {
+  "signature": "located_in(Cause,Effect)",
+  "gloss": "Cause is located in Effect"
+ },
+ "location/2": {
+  "signature": "location(Cause,Effect)",
+  "gloss": "Cause occurs at Effect"
+ },
+ "long_term_complication/2": {
+  "signature": "long_term_complication(Effect,Disease)",
+  "gloss": "Effect is a long-term complication of Disease"
+ },
+ "longstanding/1": {
+  "signature": "longstanding(Disease)",
+  "gloss": "Disease has been longstanding"
+ },
+ "lower_bmi_at_diagnosis/3": {
+  "signature": "lower_bmi_at_diagnosis(Group,Degree,Unit)",
+  "gloss": "Group is diagnosed with type 2 diabetes at a BMI lower by Degree Unit"
+ },
+ "lowered/1": {
+  "signature": "lowered(Effect)",
+  "gloss": "Effect (such as a glycemic threshold) is lowered"
+ },
+ "lowers/2": {
+  "signature": "lowers(Cause,Effect)",
+  "gloss": "Cause lowers Effect"
+ },
+ "lowest/3": {
+  "signature": "lowest(Effect,Group,Year)",
+  "gloss": "Effect is lowest in Group in Year"
+ },
+ "macrovascular_morbidity/2": {
+  "signature": "macrovascular_morbidity(Effect,Disease)",
+  "gloss": "Effect is a macrovascular morbidity of Disease"
+ },
+ "mainly_form/2": {
+  "signature": "mainly_form(Group,Method)",
+  "gloss": "Group of drugs mainly takes the form Method"
+ },
+ "major_cause/2": {
+  "signature": "major_cause(Cause,Effect)",
+  "gloss": "Cause is a major cause of Effect"
+ },
+ "major_risk_factor/2": {
+  "signature": "major_risk_factor(Cause,Disease)",
+  "gloss": "Cause is a major risk factor for Disease"
+ },
+ "major_type/2": {
+  "signature": "major_type(Disease1,Disease2)",
+  "gloss": "Disease1 is a major type of Disease2"
+ },
+ "management_includes/2": {
+  "signature": "management_includes(Disease,Method)",
+  "gloss": "Management of Disease includes Method"
+ },
+ "manages/2": {
+  "signature": "manages(Method,Disease)",
+  "gloss": "Method is used to manage Disease"
+ },
+ "manifestation/2": {
+  "signature": "manifestation(Effect,Disease)",
+  "gloss": "Effect is a manifestation of Disease"
+ },
+ "marked_by/2": {
+  "signature": "marked_by(Cause,Effect)",
+  "gloss": "Cause is marked by Effect"
+ },
+ "matches/3": {
+  "signature": "matches(Method,Effect,Degree)",
+  "gloss": "Method matches Effect to the given Degree"
+ },
+ "meaning/2": {
+  "signature": "meaning(Claim,Effect)",
+  "gloss": "the term Claim means Effect"
+ },
+ "measure_of/2": {
+  "signature": "measure_of(Method,Effect)",
+  "gloss": "Method is a measure of Effect"
+ },
+ "measured_after/6": {
+  "signature": "measured_after(Method,Count1,Unit1,Cause,Count2,Unit2)",
+  "gloss": "Method is measured Count1 Unit1 after a Count2 Unit2 dose of Cause"
+ },
+ "mechanism_differs/2": {
+  "signature": "mechanism_differs(Drug,Effect)",
+  "gloss": "Drug acts through differing mechanisms to produce Effect"
+ },
+ "medication/2": {
+  "signature": "medication(Drug,Group)",
+  "gloss": "Drug is a medication in Group"
+ },
+ "mentioned_in/2": {
+  "signature": "mentioned_in(Claim,Method)",
+  "gloss": "Claim is mentioned in the source Method"
+ },
+ "meta_analysis/3": {
+  "signature": "meta_analysis(Year,Count,Unit)",
+  "gloss": "A meta-analysis in Year covered Count Unit"
+ },
+ "method/2": {
+  "signature": "method(Claim,Method)",
+  "gloss": "Claim was produced using Method"
+ },
+ "mimics/2": {
+  "signature": "mimics(Disease1,Disease2)",
+  "gloss": "Disease1 has symptoms that mimic Disease2"
+ },
+ "mingled_with/2": {
+  "signature": "mingled_with(Cause1,Cause2)",
+  "gloss": "Cause1 is mixed with Cause2"
+ },
+ "misdiagnosed_as/2": {
+  "signature": "misdiagnosed_as(Group,Disease)",
+  "gloss": "Group is misdiagnosed as having Disease"
+ },
+ "misdiagnosis_based_on/2": {
+  "signature": "misdiagnosis_based_on(Group,Reason)",
+  "gloss": "Group's misdiagnosis is based on Reason"
+ },
+ "modifiable_risk_factor/2": {
+  "signature": "modifiable_risk_factor(Disease,Cause)",
+  "gloss": "Cause is a modifiable risk factor for Disease"
+ },
+ "more_common/2": {
+  "signature": "more_common(Disease,Group)",
+  "gloss": "Disease is more common in Group"
+ },
+ "more_issues/3": {
+  "signature": "more_issues(Group,Effect,Disease)",
+  "gloss": "Group experiences more Effect associated with Disease"
+ },
+ "more_likely/2": {
+  "signature": "more_likely(Disease1,Disease2)",
+  "gloss": "Disease1 patients are more likely to experience Disease2"
+ },
+ "more_likely_diagnosed/3": {
+  "signature": "more_likely_diagnosed(Group1,Disease,Group2)",
+  "gloss": "Group1 is more likely to be diagnosed with Disease than Group2"
+ },
+ "more_prevalent/3": {
+  "signature": "more_prevalent(Disease1,Disease2,Group)",
+  "gloss": "Disease1 is more prevalent than Disease2 in Group"
+ },
+ "more_prone/2": {
+  "signature": "more_prone(Group,Effect)",
+  "gloss": "Group is more prone to Effect"
+ },
+ "most_common_cause/2": {
+  "signature": "most_common_cause(Cause,Effect)",
+  "gloss": "Cause is the most common cause of Effect"
+ },
+ "most_common_cause/3": {
+  "signature": "most_common_cause(Cause,Effect,Group)",
+  "gloss": "Cause is the most common cause of Effect in Group"
+ },
+ "most_common_treatment/2": {
+  "signature": "most_common_treatment(Method,Disease)",
+  "gloss": "Method is the most common treatment for Disease"
+ },
+ "most_common_type/2": {
+  "signature": "most_common_type(Disease1,Disease2)",
+  "gloss": "Disease1 is the most common type of Disease2"
+ },
+ "most_common_type_diagnosed/3": {
+  "signature": "most_common_type_diagnosed(Disease,Group,Claim)",
+  "gloss": "Disease is the most common type diagnosed in Group meeting age condition Claim"
+ },
+ "most_commonly_affected/2": {
+  "signature": "most_commonly_affected(Disease,Group)",
+  "gloss": "Disease most commonly affects Group"
+ },
+ "most_evidence/3": {
+  "signature": "most_evidence(Source,Method,Effect)",
+  "gloss": "Source says Method has the most evidence for Effect"
+ },
+ "name_refers_to/2": {
+  "signature": "name_refers_to(Disease,Claim)",
+  "gloss": "the name of Disease refers to Claim"
+ },
+ "named/3": {
+  "signature": "named(Source,Disease,Claim)",
+  "gloss": "Source named Disease as Claim"
+ },
+ "narrowed_by/2": {
+  "signature": "narrowed_by(Cause,Method)",
+  "gloss": "Cause (genes) has been narrowed down by Method"
+ },
+ "nationality/2": {
+  "signature": "nationality(Group,Claim)",
+  "gloss": "Group (a person) has nationality Claim"
+ },
+ "nearly_double/2": {
+  "signature": "nearly_double(Claim1,Claim2)",
+  "gloss": "Claim1 is nearly double Claim2"
+ },
+ "needed_to_prevent/2": {
+  "signature": "needed_to_prevent(Method,Effect)",
+  "gloss": "Method is needed to prevent Effect"
+ },
+ "negative_beliefs/2": {
+  "signature": "negative_beliefs(Group,Claim)",
+  "gloss": "Group holds negative beliefs about Claim"
+ },
+ "no_reason_to_wonder/2": {
+  "signature": "no_reason_to_wonder(Claim,Group)",
+  "gloss": "there is no reason for Group to wonder about Claim"
+ },
+ "non_specific/2": {
+  "signature": "non_specific(Effect,Disease)",
+  "gloss": "Effect is a non-specific symptom of Disease"
+ },
+ "non_traumatic/1": {
+  "signature": "non_traumatic(Effect)",
+  "gloss": "Effect is non-traumatic"
+ },
+ "normal_bmi_at_development/2": {
+  "signature": "normal_bmi_at_development(Group,Disease)",
+  "gloss": "Group often develops Disease at a normal BMI"
+ },
+ "noted/2": {
+  "signature": "noted(Group,Claim)",
+  "gloss": "Group noted Claim"
+ },
+ "noted_by/2": {
+  "signature": "noted_by(Group,Claim)",
+  "gloss": "Group noted Claim"
+ },
+ "noticed/3": {
+  "signature": "noticed(Group,Effect,Cause)",
+  "gloss": "Group noticed Effect in Cause"
+ },
+ "noticed_earlier/3": {
+  "signature": "noticed_earlier(Group,Effect,Cause)",
+  "gloss": "Group noticed Effect in Cause earlier"
+ },
+ "number_of_measurements/2": {
+  "signature": "number_of_measurements(Method,Count)",
+  "gloss": "Method requires Count measurements"
+ },
+ "observed_only_in/2": {
+  "signature": "observed_only_in(Effect,Reason)",
+  "gloss": "Effect was observed only in Reason"
+ },
+ "occurs_at_age/2": {
+  "signature": "occurs_at_age(Disease,Group)",
+  "gloss": "Disease can occur at the age Group"
+ },
+ "occurs_in/2": {
+  "signature": "occurs_in(Disease1,Disease2)",
+  "gloss": "Disease1 occurs in Disease2"
+ },
+ "occurs_throughout/2": {
+  "signature": "occurs_throughout(Disease,Group)",
+  "gloss": "Disease occurs throughout Group"
+ },
+ "occurs_when/2": {
+  "signature": "occurs_when(Disease,Cause)",
+  "gloss": "Disease occurs when Cause is present"
+ },
+ "one_of_first_described/1": {
+  "signature": "one_of_first_described(Disease)",
+  "gloss": "Disease was one of the first diseases described"
+ },
+ "onset/2": {
+  "signature": "onset(Disease,Onset)",
+  "gloss": "Disease has the given Onset pattern"
+ },
+ "onset_in/2": {
+  "signature": "onset_in(Disease,Group)",
+  "gloss": "Disease may have onset in Group (an age group)"
+ },
+ "other_drug_group_of/2": {
+  "signature": "other_drug_group_of(Drug,Disease)",
+  "gloss": "Drug belongs to the other groups of drugs used for Disease"
+ },
+ "other_form_found/2": {
+  "signature": "other_form_found(Group,Disease)",
+  "gloss": "Group is found after pregnancy to have another form of diabetes, Disease"
+ },
+ "particularly/1": {
+  "signature": "particularly(Group)",
+  "gloss": "Group is particularly affected"
+ },
+ "particularly/2": {
+  "signature": "particularly(Disease,Claim)",
+  "gloss": "Claim applies particularly to Disease"
+ },
+ "particularly_likely/3": {
+  "signature": "particularly_likely(Group,Effect,Disease)",
+  "gloss": "Group is particularly likely to Effect (develop) Disease"
+ },
+ "performed/2": {
+  "signature": "performed(Method,Reason)",
+  "gloss": "Method may be performed because of Reason"
+ },
+ "period/2": {
+  "signature": "period(Group,Period)",
+  "gloss": "Group (a person) dates to Period"
+ },
+ "period_range/4": {
+  "signature": "period_range(Effect,Year1,Year2,Unit)",
+  "gloss": "Effect occurred between Year1 and Year2, measured in Unit"
+ },
+ "plays_central_role/2": {
+  "signature": "plays_central_role(Cause,Disease)",
+  "gloss": "Cause plays a central role in Disease"
+ },
+ "plays_critical_role/2": {
+  "signature": "plays_critical_role(Drug,Effect)",
+  "gloss": "Drug plays a critical role in Effect"
+ },
+ "pooled_analysis_studies/1": {
+  "signature": "pooled_analysis_studies(Count)",
+  "gloss": "A pooled analysis included Count studies"
+ },
+ "postpones/2": {
+  "signature": "postpones(Method,Effect)",
+  "gloss": "Method postpones Effect"
+ },
+ "prediabetic_state/1": {
+  "signature": "prediabetic_state(Disease)",
+  "gloss": "Disease is a prediabetic state"
+ },
+ "predisposes_to/2": {
+  "signature": "predisposes_to(Cause,Effect)",
+  "gloss": "Cause predisposes to Effect"
+ },
+ "predisposes_to/3": {
+  "signature": "predisposes_to(Disease,Effect,Group)",
+  "gloss": "Disease predisposes Group to Effect"
+ },
+ "preferable_for_diagnosis/2": {
+  "signature": "preferable_for_diagnosis(Method,Disease)",
+  "gloss": "Method is preferable for diagnosing Disease"
+ },
+ "present/1": {
+  "signature": "present(Disease)",
+  "gloss": "Disease or condition is present"
+ },
+ "present_from/2": {
+  "signature": "present_from(Disease,Year)",
+  "gloss": "Disease is present from Year (a time such as birth)"
+ },
+ "prevalence/4": {
+  "signature": "prevalence(Disease,Group,Count,Unit)",
+  "gloss": "Disease has prevalence Count in Group, in Unit"
+ },
+ "prevalence_1980/4": {
+  "signature": "prevalence_1980(Disease,Group,Count,Unit)",
+  "gloss": "Disease had prevalence Count in Group in 1980, in Unit"
+ },
+ "prevalence_range/5": {
+  "signature": "prevalence_range(Disease,Group,Count1,Count2,Unit)",
+  "gloss": "Disease prevalence in Group ranges from Count1 to Count2 in Unit"
+ },
+ "prevalence_trend/3": {
+  "signature": "prevalence_trend(Disease,Group,Degree)",
+  "gloss": "Disease prevalence in Group is Degree (trend)"
+ },
+ "preventable/1": {
+  "signature": "preventable(Disease)",
+  "gloss": "Disease can be prevented"
+ },
+ "prevents/2": {
+  "signature": "prevents(Method,Effect)",
+  "gloss": "Method prevents Effect"
+ },
+ "primarily_due_to/2": {
+  "signature": "primarily_due_to(Disease,Cause)",
+  "gloss": "Disease is primarily due to Cause"
+ },
+ "primarily_related_to/2": {
+  "signature": "primarily_related_to(Disease,Cause)",
+  "gloss": "Disease is primarily related to Cause"
+ },
+ "primary_goal/2": {
+  "signature": "primary_goal(Method,Effect)",
+  "gloss": "The primary goal of Method is Effect"
+ },
+ "principal_hormone_regulating/2": {
+  "signature": "principal_hormone_regulating(Drug,Effect)",
+  "gloss": "Drug is the principal hormone regulating Effect"
+ },
+ "produces/2": {
+  "signature": "produces(Cause,Effect)",
+  "gloss": "Cause produces Effect"
+ },
+ "production/2": {
+  "signature": "production(Cause,Degree)",
+  "gloss": "Cause is produced to the given Degree"
+ },
+ "prognostic_advantage/2": {
+  "signature": "prognostic_advantage(Method1,Method2)",
+  "gloss": "Method1 has a prognostic advantage over Method2"
+ },
+ "progresses/2": {
+  "signature": "progresses(Disease,Degree)",
+  "gloss": "Disease progresses in Degree"
+ },
+ "progression_from/2": {
+  "signature": "progression_from(Effect,Disease)",
+  "gloss": "Effect is progression from Disease"
+ },
+ "progression_to/2": {
+  "signature": "progression_to(Method,Disease)",
+  "gloss": "Method relates to reducing progression to Disease"
+ },
+ "projection/5": {
+  "signature": "projection(Disease,Group,Count,Unit,Year)",
+  "gloss": "Disease is projected to affect Count Unit of Group by Year"
+ },
+ "pronunciation/2": {
+  "signature": "pronunciation(Term,Variant)",
+  "gloss": "Term has pronunciation Variant"
+ },
+ "property/2": {
+  "signature": "property(Cause,Degree)",
+  "gloss": "Cause has the property Degree"
+ },
+ "proportion/3": {
+  "signature": "proportion(Group1,Group2,Degree)",
+  "gloss": "Group1 relates to Group2 in the proportion Degree"
+ },
+ "proportion_at_least/5": {
+  "signature": "proportion_at_least(Group,Claim,Degree,Count,Unit)",
+  "gloss": "Proportion of Group with Claim is Degree Count Unit"
+ },
+ "proportion_er_visits_uninsured/3": {
+  "signature": "proportion_er_visits_uninsured(Count,Unit,Year)",
+  "gloss": "Count Unit of diabetes ER visits in Year were uninsured"
+ },
+ "proportion_not_taking_medication/4": {
+  "signature": "proportion_not_taking_medication(Group,Group2,Degree,Year)",
+  "gloss": "Degree of Group (aged Group2) did not take medication in Year"
+ },
+ "proportion_of_cases/5": {
+  "signature": "proportion_of_cases(Disease1,Disease2,Degree,Count,Unit)",
+  "gloss": "Disease1 accounts for Degree Count Unit of Disease2 cases"
+ },
+ "proportion_of_cases/6": {
+  "signature": "proportion_of_cases(Disease1,Disease2,Degree,Count1,Count2,Unit)",
+  "gloss": "Disease1 accounts for Count1 to Count2 Unit of Disease2 cases"
+ },
+ "proportion_of_deaths/5": {
+  "signature": "proportion_of_deaths(Group,Cause,Degree,Count,Unit)",
+  "gloss": "Cause accounts for Degree Count Unit of deaths in Group"
+ },
+ "proportion_of_dialysis_patients/5": {
+  "signature": "proportion_of_dialysis_patients(Disease,Group,Degree,Count,Unit)",
+  "gloss": "Disease accounts for Degree Count Unit of dialysis patients in Group"
+ },
+ "proportion_of_new_diagnoses/4": {
+  "signature": "proportion_of_new_diagnoses(Disease,Group,Count,Unit)",
+  "gloss": "Disease accounts for Count Unit of new diagnoses in Group"
+ },
+ "proportion_range/5": {
+  "signature": "proportion_range(Group,Effect,Count1,Count2,Unit)",
+  "gloss": "Count1 to Count2 Unit of Group have Effect"
+ },
+ "provides_benefit/3": {
+  "signature": "provides_benefit(Method,Degree,Group)",
+  "gloss": "Method provides Degree benefit to Group"
+ },
+ "provokes/2": {
+  "signature": "provokes(Drug,Disease)",
+  "gloss": "Drug can provoke Disease"
+ },
+ "provokes/3": {
+  "signature": "provokes(Cause,Effect,Degree)",
+  "gloss": "Cause provokes Effect to the given Degree"
+ },
+ "published_in/2": {
+  "signature": "published_in(Claim,Place)",
+  "gloss": "Claim (a work) was published in Place"
+ },
+ "published_in_year/2": {
+  "signature": "published_in_year(Claim,Year)",
+  "gloss": "Claim (a work) was published in Year"
+ },
+ "purpose/2": {
+  "signature": "purpose(Method,Reason)",
+  "gloss": "Method has the purpose Reason"
+ },
+ "purpose_of_glucose_absorption/1": {
+  "signature": "purpose_of_glucose_absorption(Reason)",
+  "gloss": "Glucose is absorbed for Reason"
+ },
+ "rare/1": {
+  "signature": "rare(Disease)",
+  "gloss": "Disease is rare"
+ },
+ "rarity/3": {
+  "signature": "rarity(Effect,Cause,Degree)",
+  "gloss": "Effect of Cause is of Degree rarity"
+ },
+ "rarity/4": {
+  "signature": "rarity(Complication,Group1,Degree,Group2)",
+  "gloss": "Complication is Degree rarer in Group1 than in Group2"
+ },
+ "ratio/4": {
+  "signature": "ratio(Disease,Group,Count1,Count2)",
+  "gloss": "Disease affects Count1 in every Count2 of Group"
+ },
+ "reaches/2": {
+  "signature": "reaches(Organ,Threshold)",
+  "gloss": "Organ reaches Threshold"
+ },
+ "reason/3": {
+  "signature": "reason(Subject,Effect,Cause)",
+  "gloss": "Subject shows Effect because of Cause"
+ },
+ "reason_not_used/2": {
+  "signature": "reason_not_used(Term,Reason)",
+  "gloss": "Term is no longer used because of Reason"
+ },
+ "reasonable/2": {
+  "signature": "reasonable(Drug,Group)",
+  "gloss": "Drug is reasonable for Group"
+ },
+ "receives_less_help/2": {
+  "signature": "receives_less_help(Group1,Group2)",
+  "gloss": "Group1 receives less help than Group2"
+ },
+ "recognized_in/2": {
+  "signature": "recognized_in(Complication,Group)",
+  "gloss": "Complication is recognized in Group"
+ },
+ "recommended/2": {
+  "signature": "recommended(Method,Claim)",
+  "gloss": "Method is recommended for Claim"
+ },
+ "recommended_because/2": {
+  "signature": "recommended_because(Method,Reason)",
+  "gloss": "Method is recommended because of Reason"
+ },
+ "recommended_by/3": {
+  "signature": "recommended_by(Drug,Source,Group)",
+  "gloss": "Drug is recommended by Source for Group"
+ },
+ "recommended_considered/2": {
+  "signature": "recommended_considered(Method,Reason)",
+  "gloss": "Method is recommended to be considered in the case of Reason"
+ },
+ "recommended_first_line/2": {
+  "signature": "recommended_first_line(Drug,Disease)",
+  "gloss": "Drug is recommended as first-line treatment for Disease"
+ },
+ "recommended_frequency/3": {
+  "signature": "recommended_frequency(Method,Group,Frequency)",
+  "gloss": "Method is recommended for Group at Frequency"
+ },
+ "recommended_initial_treatment/2": {
+  "signature": "recommended_initial_treatment(Group,Method)",
+  "gloss": "Method is recommended as initial treatment for Group"
+ },
+ "recommended_screening/3": {
+  "signature": "recommended_screening(Disease,Group,Timing)",
+  "gloss": "Group is recommended to be screened for Disease at Timing"
+ },
+ "recommended_visit/4": {
+  "signature": "recommended_visit(Group,Specialist,Count,Frequency)",
+  "gloss": "Group is recommended to visit Specialist Count times at Frequency"
+ },
+ "recommends/4": {
+  "signature": "recommends(Source,Year,Method,Group)",
+  "gloss": "Source in Year recommends Method for Group"
+ },
+ "recommends_against/3": {
+  "signature": "recommends_against(Source,Drug,Group)",
+  "gloss": "Source recommends against Drug for Group"
+ },
+ "recommends_target/3": {
+  "signature": "recommends_target(Source,Group,Target)",
+  "gloss": "Source recommends Target for Group"
+ },
+ "recorded_in_year/3": {
+  "signature": "recorded_in_year(Term,Language,Year)",
+  "gloss": "Term is first recorded in Language in Year"
+ },
+ "reduced/3": {
+  "signature": "reduced(Property,Substance,Degree)",
+  "gloss": "Property of Substance is reduced to Degree"
+ },
+ "reduces/2": {
+  "signature": "reduces(Method,Effect)",
+  "gloss": "Method reduces Effect"
+ },
+ "reduces_risk/4": {
+  "signature": "reduces_risk(Method,Disease,Degree,Unit)",
+  "gloss": "Method reduces risk of Disease by Degree in Unit"
+ },
+ "reflects_belief_in/2": {
+  "signature": "reflects_belief_in(Person,Claim)",
+  "gloss": "Person's view reflects belief in Claim"
+ },
+ "registry_finding/4": {
+  "signature": "registry_finding(Disease,Finding,Degree,Unit)",
+  "gloss": "Registry of Disease found Finding at Degree in Unit"
+ },
+ "registry_participants/2": {
+  "signature": "registry_participants(Disease,Count)",
+  "gloss": "Registry of Disease has Count participants"
+ },
+ "regulates_uptake_in/2": {
+  "signature": "regulates_uptake_in(Drug,Tissue)",
+  "gloss": "Drug regulates glucose uptake in Tissue"
+ },
+ "rejected_to_avoid/2": {
+  "signature": "rejected_to_avoid(Term,Reason)",
+  "gloss": "Term is rejected by some to avoid Reason"
+ },
+ "related/2": {
+  "signature": "related(Disease1,Disease2)",
+  "gloss": "Disease1 is related to Disease2"
+ },
+ "related_to/2": {
+  "signature": "related_to(Cause,Effect)",
+  "gloss": "Cause is related to Effect"
+ },
+ "relates_to/2": {
+  "signature": "relates_to(Symptom,Cause)",
+  "gloss": "Symptom may relate to Cause"
+ },
+ "relative_risk_range/4": {
+  "signature": "relative_risk_range(Cause,Disease,Low,High)",
+  "gloss": "Cause gives relative risk of Disease from Low to High"
+ },
+ "released_after/2": {
+  "signature": "released_after(Drug,Event)",
+  "gloss": "Drug is released after Event"
+ },
+ "released_by/2": {
+  "signature": "released_by(Drug,Organ)",
+  "gloss": "Drug is released by Organ"
+ },
+ "released_in_response_to/2": {
+  "signature": "released_in_response_to(Drug,Cause)",
+  "gloss": "Drug is released in response to Cause"
+ },
+ "remains_in/2": {
+  "signature": "remains_in(Substance,Location)",
+  "gloss": "Substance remains in Location"
+ },
+ "replaced/2": {
+  "signature": "replaced(Term1,Term2)",
+  "gloss": "Term1 has replaced Term2"
+ },
+ "replaced_by/2": {
+  "signature": "replaced_by(Loss,Source)",
+  "gloss": "Loss is replaced by Source"
+ },
+ "reported/2": {
+  "signature": "reported(Method,Claim)",
+  "gloss": "Method reported Claim"
+ },
+ "reported_by/2": {
+  "signature": "reported_by(Source,Year)",
+  "gloss": "Source reported in Year"
+ },
+ "requires/2": {
+  "signature": "requires(Method,Claim)",
+  "gloss": "Method requires Claim"
+ },
+ "requires/3": {
+  "signature": "requires(Disease,Method,Period)",
+  "gloss": "Disease requires Method throughout Period"
+ },
+ "resembles/2": {
+  "signature": "resembles(Disease1,Disease2)",
+  "gloss": "Disease1 resembles Disease2"
+ },
+ "resolves_after/2": {
+  "signature": "resolves_after(Disease,Event)",
+  "gloss": "Disease resolves after Event"
+ },
+ "resolves_when/2": {
+  "signature": "resolves_when(Disease,Cause)",
+  "gloss": "Disease resolves when Cause happens"
+ },
+ "response_to/3": {
+  "signature": "response_to(Group,Drug,Degree)",
+  "gloss": "Group responds to Drug to Degree"
+ },
+ "result_clarity/3": {
+  "signature": "result_clarity(Method,Degree,Effect)",
+  "gloss": "Method gives Degree results for Effect"
+ },
+ "result_of/2": {
+  "signature": "result_of(Claim,Cause)",
+  "gloss": "Claim was the result of Cause"
+ },
+ "results_in/2": {
+  "signature": "results_in(Cause,Effect)",
+  "gloss": "Cause results in Effect"
+ },
+ "risk/3": {
+  "signature": "risk(Cause,Effect,Degree)",
+  "gloss": "Cause carries Effect risk of Degree"
+ },
+ "risk/7": {
+  "signature": "risk(Disease,Count1,Unit1,Relation,Count2,Count3,Unit2)",
+  "gloss": "Risk of Disease over Count1 Unit1 is Relation Count2 and Count3 Unit2"
+ },
+ "risk_factor/2": {
+  "signature": "risk_factor(Cause,Disease)",
+  "gloss": "Cause is a risk factor for Disease"
+ },
+ "risk_higher_if/2": {
+  "signature": "risk_higher_if(Disease1,Cause)",
+  "gloss": "Risk of Disease1 is higher given Cause"
+ },
+ "risk_multiplier/3": {
+  "signature": "risk_multiplier(Cause,Disease,Count)",
+  "gloss": "Cause multiplies risk of Disease by Count"
+ },
+ "risk_to_baby/2": {
+  "signature": "risk_to_baby(Disease,Effect)",
+  "gloss": "Disease poses Effect risk to the baby"
+ },
+ "root/2": {
+  "signature": "root(Term,Root)",
+  "gloss": "Term has Root as its root"
+ },
+ "salt_kind/1": {
+  "signature": "salt_kind(Kind)",
+  "gloss": "Kind is a kind of salt"
+ },
+ "salt_taste/2": {
+  "signature": "salt_taste(Substance,Degree)",
+  "gloss": "Substance has salt taste Degree"
+ },
+ "salty/2": {
+  "signature": "salty(Substance,Group)",
+  "gloss": "Substance is salty in Group"
+ },
+ "scenario/2": {
+  "signature": "scenario(Condition,Scenario)",
+  "gloss": "Scenario is a situation in which Condition (diabetes stigma) shows up"
+ },
+ "screening_starts/3": {
+  "signature": "screening_starts(Disease,Age,Group)",
+  "gloss": "Screening for Disease typically starts at Age for Group"
+ },
+ "secondary_to/2": {
+  "signature": "secondary_to(Effect,Cause)",
+  "gloss": "Effect is secondary to Cause"
+ },
+ "seeks_more_help/1": {
+  "signature": "seeks_more_help(Group)",
+  "gloss": "Group seeks out more medical help"
+ },
+ "seen_in/2": {
+  "signature": "seen_in(Condition,Setting)",
+  "gloss": "Condition is seen in Setting"
+ },
+ "seen_internally/1": {
+  "signature": "seen_internally(Condition)",
+  "gloss": "Condition is also seen internally, in people's beliefs about themselves"
+ },
+ "serious_complication/2": {
+  "signature": "serious_complication(Complication,Disease)",
+  "gloss": "Complication is a serious complication of Disease"
+ },
+ "setting/1": {
+  "signature": "setting(Setting)",
+  "gloss": "Setting is a setting in which the stated association holds"
+ },
+ "severe/1": {
+  "signature": "severe(Disease)",
+  "gloss": "Disease is in a severe form"
+ },
+ "severity/2": {
+  "signature": "severity(Symptom,Degree)",
+  "gloss": "Symptom has the given Degree of severity"
+ },
+ "sex_predisposition/4": {
+  "signature": "sex_predisposition(Group,Sex,Disease,Degree)",
+  "gloss": "In Group, Sex is predisposed to Disease to the given Degree"
+ },
+ "share_of_cases/4": {
+  "signature": "share_of_cases(Disease1,Disease2,Count,Unit)",
+  "gloss": "Disease1 accounts for Count Unit of cases of Disease2"
+ },
+ "share_of_cases_range/5": {
+  "signature": "share_of_cases_range(Disease1,Disease2,Count1,Count2,Unit)",
+  "gloss": "Disease1 makes up between Count1 and Count2 Unit of cases of Disease2"
+ },
+ "share_of_deaths/5": {
+  "signature": "share_of_deaths(Cause,Group,Degree,Count,Unit)",
+  "gloss": "Group has a share of Cause deaths that is Degree Count Unit"
+ },
+ "shares_care/3": {
+  "signature": "shares_care(Provider1,Provider2,Reason)",
+  "gloss": "Provider1 and Provider2 share diabetes care under the circumstances Reason"
+ },
+ "short_term_mortality_risk/4": {
+  "signature": "short_term_mortality_risk(Method,Degree,Count,Unit)",
+  "gloss": "Method carries a short-term mortality risk Degree Count Unit"
+ },
+ "should_be_confirmed/2": {
+  "signature": "should_be_confirmed(Result,Disease)",
+  "gloss": "A Result for Disease should be confirmed by repeat testing"
+ },
+ "side_effect_of/2": {
+  "signature": "side_effect_of(Effect,Drug)",
+  "gloss": "Effect is a side effect of Drug"
+ },
+ "sign_of/2": {
+  "signature": "sign_of(Sign,Disease)",
+  "gloss": "Sign may be a sign of Disease"
+ },
+ "similar/2": {
+  "signature": "similar(Claim1,Claim2)",
+  "gloss": "Claim1 and Claim2 are similar"
+ },
+ "similar/3": {
+  "signature": "similar(Subject,Group1,Group2)",
+  "gloss": "Subject is similar between Group1 and Group2, or to the stated degree"
+ },
+ "similar_relationship_in/3": {
+  "signature": "similar_relationship_in(Cause,Disease,Group)",
+  "gloss": "The relationship between Cause and Disease is similar in Group"
+ },
+ "similar_to/2": {
+  "signature": "similar_to(Disease1,Disease2)",
+  "gloss": "Disease1 is similar to Disease2"
+ },
+ "slowed_by/2": {
+  "signature": "slowed_by(Disease,Method)",
+  "gloss": "Disease progression can be slowed by Method"
+ },
+ "slower_onset/2": {
+  "signature": "slower_onset(Disease1,Disease2)",
+  "gloss": "Disease1 has a slower onset than Disease2"
+ },
+ "small_dog_breed/1": {
+  "signature": "small_dog_breed(Group)",
+  "gloss": "Group is a small dog breed particularly likely to develop diabetes"
+ },
+ "source/2": {
+  "signature": "source(Claim,Source)",
+  "gloss": "Claim has Source as its source"
+ },
+ "source_attribution/3": {
+  "signature": "source_attribution(Claim,Group,Source)",
+  "gloss": "Claim about Group is attributed to Source"
+ },
+ "specific_defects/2": {
+  "signature": "specific_defects(Cause,Effect)",
+  "gloss": "Specific defects in Cause underlie Effect"
+ },
+ "standard_nomenclature/1": {
+  "signature": "standard_nomenclature(Group)",
+  "gloss": "There is an agreed standard nomenclature for Group"
+ },
+ "stated_by/2": {
+  "signature": "stated_by(Person,Year)",
+  "gloss": "Person made the statement in Year"
+ },
+ "status/2": {
+  "signature": "status(Claim,Status)",
+  "gloss": "Claim has the given research Status"
+ },
+ "stems_from/2": {
+  "signature": "stems_from(Condition,Cause)",
+  "gloss": "Condition stems from Cause"
+ },
+ "stimulates/2": {
+  "signature": "stimulates(Cause,Effect)",
+  "gloss": "Cause stimulates Effect"
+ },
+ "storage_form_of_glucose/2": {
+  "signature": "storage_form_of_glucose(Form,Organ)",
+  "gloss": "Form is the storage form of glucose found in Organ"
+ },
+ "stored_appropriately/2": {
+  "signature": "stored_appropriately(Substance,Organ)",
+  "gloss": "Substance is stored appropriately in Organ"
+ },
+ "strong_predictor/2": {
+  "signature": "strong_predictor(Cause,Disease)",
+  "gloss": "Cause is a strong predictor of the onset of Disease"
+ },
+ "strongest_effect/2": {
+  "signature": "strongest_effect(Cause,Effect)",
+  "gloss": "Cause has the strongest effect among Effect"
+ },
+ "struggle/2": {
+  "signature": "struggle(Group,Claim)",
+  "gloss": "Group struggles with Claim"
+ },
+ "studied/1": {
+  "signature": "studied(Group)",
+  "gloss": "Group was studied"
+ },
+ "subtype/2": {
+  "signature": "subtype(Disease,Subtype)",
+  "gloss": "Subtype is a subtype of Disease"
+ },
+ "subtype_count/3": {
+  "signature": "subtype_count(Disease,Degree,Count)",
+  "gloss": "Disease has Degree (at least) Count subtypes"
+ },
+ "success_level/2": {
+  "signature": "success_level(Method,Degree)",
+  "gloss": "Method has the given Degree of success"
+ },
+ "sufficient_evidence/2": {
+  "signature": "sufficient_evidence(Method,Claim)",
+  "gloss": "There is sufficient evidence that Method gives Claim"
+ },
+ "sufficient_for/2": {
+  "signature": "sufficient_for(Cause,Effect)",
+  "gloss": "Cause is sufficient for Effect"
+ },
+ "suffixed_with/2": {
+  "signature": "suffixed_with(Word,Suffix)",
+  "gloss": "Word is suffixed with Suffix"
+ },
+ "superimposed/2": {
+  "signature": "superimposed(Disease,Cause)",
+  "gloss": "Disease is superimposed with Cause"
+ },
+ "superior_for/2": {
+  "signature": "superior_for(Drug,Effect)",
+  "gloss": "Drug is superior for Effect"
+ },
+ "supports_evidence/2": {
+  "signature": "supports_evidence(Claim,Method)",
+  "gloss": "Claim provides support for Method"
+ },
+ "supports_over/3": {
+  "signature": "supports_over(Claim,Method1,Method2)",
+  "gloss": "Claim supports Method1 over Method2"
+ },
+ "survey_data/4": {
+  "signature": "survey_data(Group,Year1,Year2,Method)",
+  "gloss": "Survey data for Group covers Year1 to Year2 and is adjusted by Method"
+ },
+ "sweetness/3": {
+  "signature": "sweetness(Cause,Group,Degree)",
+  "gloss": "Cause is sweet to the given Degree in Group"
+ },
+ "symptom/2": {
+  "signature": "symptom(Symptom,Disease)",
+  "gloss": "Symptom is a symptom of Disease"
+ },
+ "synonym/2": {
+  "signature": "synonym(Term1,Term2)",
+  "gloss": "Term1 and Term2 mean the same thing"
+ },
+ "team_member/2": {
+  "signature": "team_member(Group,Member)",
+  "gloss": "Member is part of Group's health care team"
+ },
+ "termed_by_some/2": {
+  "signature": "termed_by_some(Cause,Disease)",
+  "gloss": "Some researchers call Cause by the name Disease"
+ },
+ "tested/2": {
+  "signature": "tested(Claim,Group)",
+  "gloss": "Claim was tested in Group"
+ },
+ "theory/4": {
+  "signature": "theory(Disease,Claim,Group,Effect)",
+  "gloss": "The theory is that Disease Claim Group to Effect"
+ },
+ "thirst/2": {
+  "signature": "thirst(Symptom,Degree)",
+  "gloss": "Symptom is thirst of the given Degree"
+ },
+ "time_before/2": {
+  "signature": "time_before(Claim,Unit)",
+  "gloss": "Claim was noticed Unit before"
+ },
+ "timing/3": {
+  "signature": "timing(Event,Disease,Timing)",
+  "gloss": "Event of Disease occurs at Timing relative to delivery"
+ },
+ "tolerance/3": {
+  "signature": "tolerance(Group,Substance,Degree)",
+  "gloss": "Group has Degree of tolerance for Substance"
+ },
+ "trained_in/2": {
+  "signature": "trained_in(Specialist,Field)",
+  "gloss": "Specialist is trained in Field"
+ },
+ "transient/1": {
+  "signature": "transient(Disease)",
+  "gloss": "Disease may be temporary"
+ },
+ "treatable/1": {
+  "signature": "treatable(Condition)",
+  "gloss": "Condition can be treated"
+ },
+ "treatable/2": {
+  "signature": "treatable(Disease,Method)",
+  "gloss": "Disease is treatable to the extent or by the Method given"
+ },
+ "treated_with/2": {
+  "signature": "treated_with(Disease,Drug)",
+  "gloss": "Disease is treated with Drug"
+ },
+ "treatment_goal/2": {
+  "signature": "treatment_goal(Disease,Goal)",
+  "gloss": "Treatment of Disease aims at Goal"
+ },
+ "treatment_principle/2": {
+  "signature": "treatment_principle(Disease,Method)",
+  "gloss": "Method is a principle of treating Disease"
+ },
+ "trend/3": {
+  "signature": "trend(Group,Disease,Direction)",
+  "gloss": "Group's measure for Disease is changing in Direction"
+ },
+ "triggers/2": {
+  "signature": "triggers(Cause,Disease)",
+  "gloss": "Cause can trigger the onset of Disease"
+ },
+ "type_of/2": {
+  "signature": "type_of(Item,Category)",
+  "gloss": "Item is a kind of Category"
+ },
+ "types/2": {
+  "signature": "types(Cause,Type)",
+  "gloss": "Cause has Type as a variety"
+ },
+ "unclear/2": {
+  "signature": "unclear(Factor,Outcome)",
+  "gloss": "Relationship between Factor and Outcome is unclear or inconsistent"
+ },
+ "underreported/3": {
+  "signature": "underreported(Disease,Group,Degree)",
+  "gloss": "Disease is underreported in Group to Degree"
+ },
+ "undiagnosed_ratio/3": {
+  "signature": "undiagnosed_ratio(Group,Count1,Count2)",
+  "gloss": "In Group, Count1 in every Count2 cases are undiagnosed"
+ },
+ "unknown_in/2": {
+  "signature": "unknown_in(Work,Place)",
+  "gloss": "Work was unknown in Place"
+ },
+ "unknown_until_year/3": {
+  "signature": "unknown_until_year(Work,Place,Year)",
+  "gloss": "Work remained unknown in Place until Year"
+ },
+ "unofficial_term/2": {
+  "signature": "unofficial_term(Disease1,Disease2)",
+  "gloss": "Disease1 is an unofficial term for Disease2"
+ },
+ "untreated/1": {
+  "signature": "untreated(Disease)",
+  "gloss": "Disease is left untreated"
+ },
+ "urination/2": {
+  "signature": "urination(Symptom,Degree)",
+  "gloss": "Symptom involves urination of Degree"
+ },
+ "used/1": {
+  "signature": "used(Term)",
+  "gloss": "Term is in use"
+ },
+ "used_after/2": {
+  "signature": "used_after(Drug,Event)",
+  "gloss": "Drug is used after Event"
+ },
+ "used_because/2": {
+  "signature": "used_because(Term,Reason)",
+  "gloss": "Term is used because of Reason"
+ },
+ "used_by/2": {
+  "signature": "used_by(Term,Person)",
+  "gloss": "Term was used by Person"
+ },
+ "used_by/5": {
+  "signature": "used_by(Substance,Target,Measure,Count1,Count2)",
+  "gloss": "Substance is used by the Measure of Target, Count1 over Count2"
+ },
+ "used_for/2": {
+  "signature": "used_for(Drug,Purpose)",
+  "gloss": "Drug is used for Purpose"
+ },
+ "used_for/3": {
+  "signature": "used_for(Drug,Group,Criterion)",
+  "gloss": "Drug is used for Group meeting Criterion"
+ },
+ "used_in/2": {
+  "signature": "used_in(Treatment,Disease)",
+  "gloss": "Treatment is used in Disease"
+ },
+ "used_to/2": {
+  "signature": "used_to(Method,Purpose)",
+  "gloss": "Method is used to achieve Purpose"
+ },
+ "used_to_describe/2": {
+  "signature": "used_to_describe(Term,Condition)",
+  "gloss": "Term has been used to describe Condition"
+ },
+ "used_upon/2": {
+  "signature": "used_upon(Drug,Event)",
+  "gloss": "Drug is used upon Event"
+ },
+ "used_widely/1": {
+  "signature": "used_widely(Method)",
+  "gloss": "Method is widely used"
+ },
+ "used_with/2": {
+  "signature": "used_with(Drug,Occasion)",
+  "gloss": "Drug is used with Occasion"
+ },
+ "used_word/3": {
+  "signature": "used_word(Person,Word,Meaning)",
+  "gloss": "Person used Word as Meaning"
+ },
+ "uses/2": {
+  "signature": "uses(Disease,Drug)",
+  "gloss": "Disease treatment uses Drug"
+ },
+ "uses_range/5": {
+  "signature": "uses_range(Organization,Condition,Low,High,Unit)",
+  "gloss": "Organization uses range Low to High in Unit for Condition"
+ },
+ "uses_since_year/3": {
+  "signature": "uses_since_year(Organization,Item,Year)",
+  "gloss": "Organization has used Item since Year"
+ },
+ "variability/2": {
+  "signature": "variability(Disease,Degree)",
+  "gloss": "Disease shows Degree of variability"
+ },
+ "varies/3": {
+  "signature": "varies(Subject,Scope,Degree)",
+  "gloss": "Subject varies across Scope to Degree"
+ },
+ "varies_with/2": {
+  "signature": "varies_with(Feature,Cause)",
+  "gloss": "Feature varies according to Cause"
+ },
+ "viable_approach/2": {
+  "signature": "viable_approach(Method,Situation)",
+  "gloss": "Method is a viable approach in Situation"
+ },
+ "waist_hip_ratio/2": {
+  "signature": "waist_hip_ratio(Group,Degree)",
+  "gloss": "Group has Degree of waist-hip ratio"
+ },
+ "widened/3": {
+  "signature": "widened(Gap,Group1,Group2)",
+  "gloss": "Gap widened between Group1 and Group2"
+ },
+ "worse_experience/3": {
+  "signature": "worse_experience(Group1,Area,Group2)",
+  "gloss": "Group1 has worse experiences in Area than Group2"
+ },
+ "year/2": {
+  "signature": "year(Claim,Year)",
+  "gloss": "Claim holds as of Year"
+ }
+}

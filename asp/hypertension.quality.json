@@ -1,0 +1,28 @@
+{
+ "id": "hypertension",
+ "questions_generated": 340,
+ "statements_rejected": 0,
+ "quantity_findings": 2,
+ "answer_evaluation": {
+  "questions": 50,
+  "correct": 42,
+  "incorrect": 8,
+  "no_answer": 0,
+  "accuracy": 0.84,
+  "file": "data/eval/hypertension-50.freq.jsonl"
+ },
+ "yesno_evaluation": {
+  "questions": 35,
+  "correct": 33,
+  "incorrect": 1,
+  "no_answer": 1,
+  "accuracy": 0.9429,
+  "file": "data/eval/hypertension-35.yesno-freq.jsonl"
+ },
+ "faithfulness": {
+  "claim_coverage": 0.755,
+  "sentence_full_coverage": 0.535,
+  "statement_soundness": 0.82
+ },
+ "note": "Evaluation questions were generated from the same source sentences as the theory; they are not a held-out set."
+}

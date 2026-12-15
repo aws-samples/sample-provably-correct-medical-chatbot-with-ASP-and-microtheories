@@ -1,0 +1,70 @@
+{
+ "within_batch": {
+  "0": {
+   "physical_exercise": "exercise_training",
+   "decreased_salt_intake": "reduced_dietary_salt",
+   "unaware_of_hypertension": "unaware_of_condition",
+   "people_with_hypertension": "hypertensive_people"
+  },
+  "1": {
+   "prehypertension": "borderline_hypertension",
+   "antihypertensive_drug": "antihypertensive_drugs",
+   "primary_hypertension": "essential_hypertension",
+   "syndrome_x": "metabolic_syndrome",
+   "high_pulse_pressure": "increased_pulse_pressure"
+  },
+  "2": {},
+  "3": {
+   "apparent_resistant_hypertension": "pseudoresistant_hypertension",
+   "high_blood_pressure": "hypertension"
+  },
+  "4": {
+   "hypertension_patients": "people_with_hypertension"
+  }
+ },
+ "across_batches": {
+  "high_blood_pressure": "hypertension",
+  "calcium_channel_blocker": "calcium_channel_blockers",
+  "thiazide_diuretics": "thiazide_diuretic",
+  "blood_pressure_medication": "blood_pressure_medications",
+  "antihypertensive_agents": "antihypertensive_agent",
+  "randomized_controlled_trial": "randomized_controlled_trials",
+  "office_measurement": "office_blood_pressure",
+  "ambulatory_monitoring": "ambulatory_blood_pressure_monitoring",
+  "persons_with_hypertension": "people_with_hypertension",
+  "lifestyle_modification": "lifestyle_changes",
+  "low_birthweight": "low_birth_weight",
+  "reduced_dietary_salt": "reducing_dietary_salt",
+  "hypertensive_people": "people_with_hypertension",
+  "hypertension_in_pregnancy": "pregnancy_hypertension"
+ },
+ "refused": [
+  "batch 1: proper_blood_pressure_measurement -> proper_measurement_technique: the check did not confirm they are the same thing (specific sitting/cuff requirements vs general technique; the general one risks adding or losing scope)",
+  "batch 1: correct_measurement_technique -> proper_measurement_technique: the check did not confirm they are the same thing ('correct' technique with several steps vs 'proper' technique required for diagnosis; not clearly identical)",
+  "batch 2: office_blood_pressure_measurement -> office_blood_pressure: the check did not confirm they are the same thing (measurement procedure vs the blood pressure value/type; KEEP is also tied to guideline thresholds)",
+  "batch 2: cochrane_lower_target_finding -> lower_target_finding: the check did not confirm they are the same thing (DROP is the finding about applicability to other populations; KEEP is the general finding. Merging would change what each statement says)",
+  "batch 2: lifestyle_modification -> lifestyle_changes: the check did not confirm they are the same thing (DROP is a modification in a specific guideline context; KEEP is a broad set of lifestyle changes with many statements. Not clearly identical)",
+  "batch 2: blood_pressure_medication -> antihypertensive_medication: the check did not confirm they are the same thing (blood pressure medication in general vs the antihypertensive class; the evidence statements about children would transfer)",
+  "batch 2: medication -> antihypertensive_medication: the check did not confirm they are the same thing (generic medication is broader than antihypertensive medication)",
+  "across batches: cochrane_review -> cochrane_review_walking: the check did not confirm they are the same thing (a specific review on walking vs. a different review of beta-blockers)",
+  "across batches: cochrane_review -> cochrane_reviews: the check did not confirm they are the same thing (one specific review vs. reviews in general)",
+  "across batches: home_blood_pressure_monitoring -> home_blood_pressure: the check did not confirm they are the same thing (monitoring (method) vs home blood pressure (the measure itself))",
+  "across batches: autonomic_nervous_system_activity -> autonomic_nervous_system: the check did not confirm they are the same thing (the system's activity vs the system itself)",
+  "across batches: sympathetic_nervous_abnormality -> sympathetic_nervous_system: the check did not confirm they are the same thing (an abnormality of the system vs the system itself)",
+  "across batches: kidney_disease -> chronic_kidney_disease: the check did not confirm they are the same thing (kidney disease in general vs chronic kidney disease (a subtype))",
+  "across batches: birth_weight -> low_birth_weight: the check did not confirm they are the same thing (birth weight in general vs low birth weight)",
+  "across batches: hypertension_diagnosis -> hypertension: the check did not confirm they are the same thing (the diagnosis process vs the condition)",
+  "across batches: dna_methylation_cpg_sites -> dna_methylation: the check did not confirm they are the same thing (methylation at CpG sites is a specific form of DNA methylation)",
+  "across batches: unaware_of_hypertension -> unaware_of_condition: the check did not confirm they are the same thing (KEEP is a generic condition, and its statements cover the WHL and the campaign. DROP is specific to hypertension with a 44% figure.)",
+  "across batches: interleukin_17_targets -> interleukin_17: the check did not confirm they are the same thing (The DROP name is a 'targets' construct, not the cytokine itself.)",
+  "across batches: peripheral_vascular_disease -> peripheral_arterial_disease: the check did not confirm they are the same thing (Peripheral vascular disease is broader than peripheral arterial disease.)",
+  "across batches: elevated_blood_pressure_measurement -> elevated_blood_pressure: the check did not confirm they are the same thing (One is the measurements required for diagnosis, the other is the elevated blood pressure category.)",
+  "across batches: neurogenic_hypertension -> resistant_hypertension: the check did not confirm they are the same thing (Neurogenic hypertension is a cause or subtype of resistant hypertension, not the same thing.)",
+  "across batches: renin_angiotensin_system_inhibitor -> ace_inhibitors: the check did not confirm they are the same thing (RAS inhibitors are a broader class than ACE inhibitors.)",
+  "across batches: localized_abdominal_bruit -> abdominal_bruit: the check did not confirm they are the same thing (Localized abdominal bruit is more specific than abdominal bruit.)",
+  "across batches: women_with_hypertension -> people_with_hypertension: the check did not confirm they are the same thing (women are a subgroup of people with hypertension)",
+  "across batches: men_with_hypertension -> people_with_hypertension: the check did not confirm they are the same thing (men are a subgroup of people with hypertension)",
+  "across batches: resting_blood_pressure -> persistently_high: the check did not confirm they are the same thing (a measurement vs. a descriptor of its level)",
+  "across batches: misdiagnosis_of_hypertension -> improper_blood_pressure_measurement: the check did not confirm they are the same thing (cause vs. effect; the merge would make leads_to self-referential)"
+ ]
+}

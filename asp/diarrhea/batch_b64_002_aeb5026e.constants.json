@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "wash": "water_sanitation_hygiene",
+  "child_with_diarrhea": "children_with_diarrhea"
+ },
+ "refused": [
+  "diarrheal_disease -> diarrhea: the check did not confirm they are the same thing (diarrheal disease (infection category) vs the symptom diarrhea; kept conservative)",
+  "improved_sanitation -> improved_sanitation_access: the check did not confirm they are the same thing (improved sanitation vs access to improved sanitation; the first is a general measure and the second is the provision of access, so the meaning differs)"
+ ]
+}

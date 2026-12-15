@@ -1,0 +1,26 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "lowering_blood_sugar": "lower_blood_sugar",
+  "diabetes_patients": "people_with_diabetes",
+  "diabetes_patient": "people_with_diabetes",
+  "oral_medications": "oral_medication",
+  "lifestyle_choices": "health_promoting_lifestyle_choices",
+  "severe_type_2_diabetes_cases": "severe_type_2_diabetes"
+ },
+ "refused": [
+  "cases_2013 -> diabetes_cases: the names differ in a number",
+  "dpn -> diabetic_peripheral_neuropathy_itself: the check did not confirm they are the same thing",
+  "multiple_nerve_decompressions -> multiple_nerve_decompression: the check did not confirm they are the same thing",
+  "glp_1 -> glp_1_agonists: the check did not confirm they are the same thing",
+  "decreases_mortality -> mortality: the check did not confirm they are the same thing",
+  "kidney_problems -> kidney_failure: the check did not confirm they are the same thing",
+  "urine_sweet_taste -> honey_like: the check did not confirm they are the same thing",
+  "honey_urine -> honey_like: the check did not confirm they are the same thing",
+  "normal_blood_sugar -> glucose_within_normal_range: the check did not confirm they are the same thing",
+  "prevalence_1980 -> adults_1980: the check did not confirm they are the same thing",
+  "sedentary_lifestyle -> less_physically_demanding_work: the check did not confirm they are the same thing",
+  "nutrition_transition_diet -> western_style_diet: the check did not confirm they are the same thing",
+  "asia_and_africa -> asia: the check did not confirm they are the same thing"
+ ]
+}

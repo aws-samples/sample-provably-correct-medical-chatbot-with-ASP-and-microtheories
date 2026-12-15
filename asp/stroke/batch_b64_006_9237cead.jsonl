@@ -1,0 +1,251 @@
+{"sid": 384, "stmt": "{ future_research_area(exercise_after_stroke,optimal_exercise_prescription) }."}
+{"sid": 384, "stmt": "{ future_research_area(exercise_after_stroke,long_term_health_benefit) }."}
+{"sid": 385, "stmt": "{ further_study(physical_training,cognition_after_stroke) }."}
+{"sid": 386, "stmt": "important_following(independent_walking_in_community,stroke)."}
+{"sid": 386, "stmt": "location(independent_walking,indoors)."}
+{"sid": 386, "stmt": "location(independent_walking,outdoors)."}
+{"sid": 387, "stmt": "-reported(negative_effect,walking_program)."}
+{"sid": 387, "stmt": "unclear(improves(walking_program,outcome,usual_treatment))."}
+{"sid": 388, "stmt": "includes_method(stroke_therapy,virtual_reality,rehabilitation)."}
+{"sid": 388, "stmt": "includes_method(stroke_therapy,video_game,rehabilitation)."}
+{"sid": 388, "stmt": "status(virtual_reality,current_and_future)."}
+{"sid": 388, "stmt": "status(video_game,current_and_future)."}
+{"sid": 389, "stmt": "{ motivates(virtual_reality,people,specific_therapy_task) }."}
+{"sid": 389, "stmt": "{ motivates(video_game,people,specific_therapy_task) }."}
+{"sid": 389, "stmt": "-motivates(other_rehabilitation_form,people,specific_therapy_task) :- proportion_note(other_rehabilitation_form,many)."}
+{"sid": 390, "stmt": "found_in_year(systematic_review_update,2025)."}
+{"sid": 390, "stmt": "evidence_certainty(virtual_reality,gait_speed,moderate_to_low)."}
+{"sid": 390, "stmt": "evidence_certainty(virtual_reality,balance,moderate_to_low)."}
+{"sid": 390, "stmt": "evidence_certainty(virtual_reality,participation,moderate_to_low)."}
+{"sid": 390, "stmt": "evidence_certainty(virtual_reality,quality_of_life,moderate_to_low)."}
+{"sid": 390, "stmt": "evidence_certainty(video_game,gait_speed,moderate_to_low)."}
+{"sid": 390, "stmt": "evidence_certainty(video_game,balance,moderate_to_low)."}
+{"sid": 390, "stmt": "evidence_certainty(video_game,participation,moderate_to_low)."}
+{"sid": 390, "stmt": "evidence_certainty(video_game,quality_of_life,moderate_to_low)."}
+{"sid": 390, "stmt": "improves(virtual_reality,gait_speed)."}
+{"sid": 390, "stmt": "improves(virtual_reality,balance)."}
+{"sid": 390, "stmt": "improves(virtual_reality,participation)."}
+{"sid": 390, "stmt": "improves(virtual_reality,quality_of_life)."}
+{"sid": 390, "stmt": "improves(video_game,gait_speed)."}
+{"sid": 390, "stmt": "improves(video_game,balance)."}
+{"sid": 390, "stmt": "improves(video_game,participation)."}
+{"sid": 390, "stmt": "improves(video_game,quality_of_life)."}
+{"sid": 391, "stmt": "used_for(virtual_reality,exercise)."}
+{"sid": 391, "stmt": "used_for(virtual_reality,social_interaction)."}
+{"sid": 391, "stmt": "used_for(virtual_reality,rehabilitation)."}
+{"sid": 391, "stmt": "used_for(video_game,exercise)."}
+{"sid": 391, "stmt": "used_for(video_game,social_interaction)."}
+{"sid": 391, "stmt": "used_for(video_game,rehabilitation)."}
+{"sid": 391, "stmt": "adopted_because(virtual_reality,affordable)."}
+{"sid": 391, "stmt": "adopted_because(virtual_reality,accessible)."}
+{"sid": 391, "stmt": "adopted_because(video_game,affordable)."}
+{"sid": 391, "stmt": "adopted_because(video_game,accessible)."}
+{"sid": 391, "stmt": "usable_in(virtual_reality,clinic)."}
+{"sid": 391, "stmt": "usable_in(virtual_reality,home)."}
+{"sid": 393, "stmt": "used_to_augment(neurotherapy,physical_therapy,motor_function,stroke)."}
+{"sid": 393, "stmt": "is_a(neurotherapy,non_invasive_rehabilitation_method)."}
+{"sid": 393, "stmt": "example_of(transcranial_magnetic_stimulation,neurotherapy)."}
+{"sid": 393, "stmt": "example_of(transcranial_direct_current_stimulation,neurotherapy)."}
+{"sid": 394, "stmt": "used_to_augment(robotic_therapy,physical_therapy,motor_function,stroke)."}
+{"sid": 394, "stmt": "is_a(robotic_therapy,non_invasive_rehabilitation_method)."}
+{"sid": 395, "stmt": "{ effective_for(constraint_induced_movement_therapy,upper_limb_function) }."}
+{"sid": 395, "stmt": "{ effective_for(mental_practice,upper_limb_function) }."}
+{"sid": 395, "stmt": "{ effective_for(mirror_therapy,upper_limb_function) }."}
+{"sid": 395, "stmt": "{ effective_for(sensory_impairment_intervention,upper_limb_function) }."}
+{"sid": 395, "stmt": "{ effective_for(virtual_reality,upper_limb_function) }."}
+{"sid": 395, "stmt": "{ effective_for(repetitive_task_practice,upper_limb_function) }."}
+{"sid": 395, "stmt": "dose(repetitive_task_practice,relatively_high)."}
+{"sid": 396, "stmt": "needed(further_primary_research,constraint_induced_movement_therapy)."}
+{"sid": 396, "stmt": "needed(further_primary_research,mental_practice)."}
+{"sid": 396, "stmt": "needed(further_primary_research,mirror_therapy)."}
+{"sid": 396, "stmt": "needed(further_primary_research,virtual_reality)."}
+{"sid": 397, "stmt": "confirms_importance(clinical_study,orthosis,stroke_rehabilitation)."}
+{"sid": 398, "stmt": "supports(orthosis,therapeutic_application)."}
+{"sid": 398, "stmt": "helps_mobilize(orthosis,stroke_patient,early_stage)."}
+{"sid": 399, "stmt": "{ learned_again(physiological_standing,stroke) } :- uses(stroke_patient,orthosis)."}
+{"sid": 399, "stmt": "{ learned_again(physiological_walking,stroke) } :- uses(stroke_patient,orthosis)."}
+{"sid": 399, "stmt": "{ prevented(late_health_consequence,orthosis) }."}
+{"sid": 399, "stmt": "caused_by(late_health_consequence,wrong_gait_pattern)."}
+{"sid": 400, "stmt": "{ used_to_support(orthosis_treatment,stroke_therapy) }."}
+{"sid": 401, "stmt": "{ affects(stroke,ability_to_live_independently) }."}
+{"sid": 401, "stmt": "{ affects(stroke,quality_of_life) }."}
+{"sid": 402, "stmt": "is_a(self_management_program,special_training)."}
+{"sid": 402, "stmt": "educates(self_management_program,stroke_survivor,stroke)."}
+{"sid": 402, "stmt": "educates(self_management_program,stroke_survivor,stroke_consequence)."}
+{"sid": 402, "stmt": "helps(self_management_program,stroke_survivor,acquire_coping_skill)."}
+{"sid": 402, "stmt": "helps(self_management_program,stroke_survivor,set_own_goal)."}
+{"sid": 402, "stmt": "helps(self_management_program,stroke_survivor,meet_own_goal)."}
+{"sid": 402, "stmt": "during(self_management_program,recovery_process)."}
+{"sid": 403, "stmt": "tailored_to(self_management_program,target_audience)."}
+{"sid": 403, "stmt": "led_by(self_management_program,stroke_expert)."}
+{"sid": 403, "stmt": "trained_in(stroke_expert,stroke)."}
+{"sid": 403, "stmt": "is_a(stroke_expert,professional) :- not -is_a(stroke_expert,professional)."}
+{"sid": 403, "stmt": "{ is_a(stroke_expert,stroke_survivor) }."}
+{"sid": 403, "stmt": "{ is_a(stroke_expert,peer) }."}
+{"sid": 404, "stmt": "reported_in_year(review,2016)."}
+{"sid": 404, "stmt": "-has_effect(self_management_program,negative)."}
+{"sid": 405, "stmt": "feels(people_with_stroke,empowered,more) :- participated(people_with_stroke,self_management_program)."}
+{"sid": 405, "stmt": "feels(people_with_stroke,happy,more) :- participated(people_with_stroke,self_management_program)."}
+{"sid": 405, "stmt": "feels(people_with_stroke,satisfied_with_life,more) :- participated(people_with_stroke,self_management_program)."}
+{"sid": 406, "stmt": "proportion_percent(stroke_survivor,disability_decreasing_work_ability,75,percent)."}
+{"sid": 407, "stmt": "{ affects(stroke,people,physically) }."}
+{"sid": 407, "stmt": "{ affects(stroke,people,mentally) }."}
+{"sid": 407, "stmt": "{ affects(stroke,people,emotionally) }."}
+{"sid": 408, "stmt": "varies_with(stroke_result,lesion_size)."}
+{"sid": 408, "stmt": "varies_with(stroke_result,lesion_location)."}
+{"sid": 408, "stmt": "varies(stroke_result,widely)."}
+{"sid": 409, "stmt": "{ result_of(muscle_weakness,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(numbness,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(pressure_sore,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(pneumonia,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(incontinence,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(apraxia,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(difficulty_in_daily_activities,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(appetite_loss,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(speech_loss,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(vision_loss,stroke) }."}
+{"sid": 409, "stmt": "{ result_of(pain,stroke) }."}
+{"sid": 409, "stmt": "is_a(muscle_weakness,physical_disability)."}
+{"sid": 410, "stmt": "result(coma,stroke) :- severe(stroke)."}
+{"sid": 410, "stmt": "result(death,stroke) :- severe(stroke)."}
+{"sid": 410, "stmt": "result(coma,stroke) :- location(stroke,brainstem)."}
+{"sid": 410, "stmt": "result(death,stroke) :- location(stroke,brainstem)."}
+{"sid": 411, "stmt": "max_proportion(stroke_patient,seizure,10,percent)."}
+{"sid": 411, "stmt": "timing(seizure,first_week_after_stroke) :- not -timing(seizure,first_week_after_stroke)."}
+{"sid": 411, "stmt": "increases_likelihood(stroke_severity,seizure)."}
+{"sid": 412, "stmt": "duration_proportion(stroke_patient,urinary_incontinence,15,percent,above,1,years)."}
+{"sid": 412, "stmt": "estimated(duration_proportion)."}
+{"sid": 413, "stmt": "proportion_percent(stroke_patient,sexual_dysfunction,50,percent)."}
+{"sid": 413, "stmt": "is_a(sexual_dysfunction,decline_in_sexual_function)."}
+{"sid": 414, "stmt": "corresponds_to(emotional_dysfunction_after_stroke,damaged_brain_area)."}
+{"sid": 414, "stmt": "corresponds_to(mental_dysfunction_after_stroke,damaged_brain_area)."}
+{"sid": 415, "stmt": "{ caused_by(emotional_problem,frustration) }."}
+{"sid": 415, "stmt": "{ caused_by(emotional_problem,difficulty_adapting_to_limitations) }."}
+{"sid": 416, "stmt": "includes(post_stroke_emotional_difficulty,anxiety)."}
+{"sid": 416, "stmt": "includes(post_stroke_emotional_difficulty,panic_attack)."}
+{"sid": 416, "stmt": "includes(post_stroke_emotional_difficulty,flat_affect)."}
+{"sid": 416, "stmt": "includes(post_stroke_emotional_difficulty,mania)."}
+{"sid": 416, "stmt": "includes(post_stroke_emotional_difficulty,apathy)."}
+{"sid": 416, "stmt": "includes(post_stroke_emotional_difficulty,psychosis)."}
+{"sid": 416, "stmt": "defined_as(flat_affect,failure_to_express_emotions)."}
+{"sid": 417, "stmt": "{ includes(post_stroke_emotional_difficulty,decreased_emotional_communication) }."}
+{"sid": 417, "stmt": "communicated_through(emotion,facial_expression)."}
+{"sid": 417, "stmt": "communicated_through(emotion,body_language)."}
+{"sid": 417, "stmt": "communicated_through(emotion,voice)."}
+{"sid": 418, "stmt": "leads_to(disruption_in_self_identity,social_consequence)."}
+{"sid": 418, "stmt": "leads_to(disruption_in_relationships,social_consequence)."}
+{"sid": 418, "stmt": "caused_by(social_consequence,lack_of_communication_ability)."}
+{"sid": 421, "stmt": "risk_of(stroke_survivor,paralysis)."}
+{"sid": 421, "stmt": "{ leads_to(paralysis,disturbed_body_image) }."}
+{"sid": 421, "stmt": "{ leads_to(disturbed_body_image,social_issue) }."}
+{"sid": 422, "stmt": "proportion_percent(stroke_survivor,post_stroke_depression,between,30,50,percent)."}
+{"sid": 422, "stmt": "characterized_by(post_stroke_depression,lethargy)."}
+{"sid": 422, "stmt": "characterized_by(post_stroke_depression,irritability)."}
+{"sid": 422, "stmt": "characterized_by(post_stroke_depression,sleep_disturbance)."}
+{"sid": 422, "stmt": "characterized_by(post_stroke_depression,lowered_self_esteem)."}
+{"sid": 422, "stmt": "characterized_by(post_stroke_depression,withdrawal)."}
+{"sid": 423, "stmt": "most_common_in(post_stroke_depression,anterior_brain_stroke) :- not -most_common_in(post_stroke_depression,anterior_brain_stroke)."}
+{"sid": 423, "stmt": "most_common_in(post_stroke_depression,basal_ganglia_stroke) :- not -most_common_in(post_stroke_depression,basal_ganglia_stroke)."}
+{"sid": 423, "stmt": "particularly(most_common_in(post_stroke_depression,left_side))."}
+{"sid": 424, "stmt": "{ reduces(post_stroke_depression,motivation) }."}
+{"sid": 424, "stmt": "{ worsens(post_stroke_depression,outcome) }."}
+{"sid": 424, "stmt": "{ treated_with(post_stroke_depression,social_support) }."}
+{"sid": 424, "stmt": "{ treated_with(post_stroke_depression,family_support) }."}
+{"sid": 424, "stmt": "{ treated_with(post_stroke_depression,psychotherapy) }."}
+{"sid": 424, "stmt": "{ treated_with(post_stroke_depression,antidepressant) } :- severe(post_stroke_depression)."}
+{"sid": 425, "stmt": "{ improves(psychotherapy,mood_after_stroke,small) }."}
+{"sid": 425, "stmt": "{ prevents(psychotherapy,depression_after_stroke,small) }."}
+{"sid": 426, "stmt": "{ useful_for(antidepressant,depression_after_stroke) }."}
+{"sid": 426, "stmt": "associated_with(antidepressant,gastrointestinal_adverse_event)."}
+{"sid": 427, "stmt": "consequence_of(emotional_lability,stroke)."}
+{"sid": 427, "stmt": "causes(emotional_lability,inappropriate_emotional_expression)."}
+{"sid": 428, "stmt": "corresponds_to(emotional_lability_expression,actual_emotion) :- not -corresponds_to(emotional_lability_expression,actual_emotion)."}
+{"sid": 428, "stmt": "causes(severe_emotional_lability,pathological_laughing_and_crying)."}
+{"sid": 428, "stmt": "independent_of(pathological_laughing_and_crying,context)."}
+{"sid": 428, "stmt": "independent_of(pathological_laughing_and_crying,emotion)."}
+{"sid": 429, "stmt": "proportion(emotional_lability_patient,shows_opposite_of_feeling,some)."}
+{"sid": 429, "stmt": "example(shows_opposite_of_feeling,crying_when_happy)."}
+{"sid": 430, "stmt": "proportion_percent(stroke_survivor,emotional_lability,20,percent)."}
+{"sid": 430, "stmt": "approximately(proportion_percent)."}
+{"sid": 431, "stmt": "more_likely(right_hemisphere_stroke,empathy_problem)."}
+{"sid": 431, "stmt": "{ makes_harder(empathy_problem,communication) }."}
+{"sid": 432, "stmt": "includes(cognitive_deficit_from_stroke,perceptual_disorder)."}
+{"sid": 432, "stmt": "includes(cognitive_deficit_from_stroke,aphasia)."}
+{"sid": 432, "stmt": "includes(cognitive_deficit_from_stroke,dementia)."}
+{"sid": 432, "stmt": "includes(cognitive_deficit_from_stroke,attention_problem)."}
+{"sid": 432, "stmt": "includes(cognitive_deficit_from_stroke,memory_problem)."}
+{"sid": 433, "stmt": "{ unaware_of_disability(stroke_survivor) }."}
+{"sid": 433, "stmt": "is_a(unawareness_of_disability,anosognosia)."}
+{"sid": 435, "stmt": "affected_by(cognitive_outcome_after_stroke,age_at_stroke)."}
+{"sid": 435, "stmt": "affected_by(cognitive_outcome_after_stroke,baseline_intellectual_functioning)."}
+{"sid": 435, "stmt": "affected_by(cognitive_outcome_after_stroke,psychiatric_history)."}
+{"sid": 435, "stmt": "affected_by(cognitive_outcome_after_stroke,pre_existing_brain_pathology)."}
+{"sid": 435, "stmt": "affected_by(psychological_outcome_after_stroke,age_at_stroke)."}
+{"sid": 435, "stmt": "affected_by(psychological_outcome_after_stroke,baseline_intellectual_functioning)."}
+{"sid": 435, "stmt": "affected_by(psychological_outcome_after_stroke,psychiatric_history)."}
+{"sid": 435, "stmt": "affected_by(psychological_outcome_after_stroke,pre_existing_brain_pathology)."}
+{"sid": 436, "stmt": "cause_of_death_rank(stroke,worldwide,2,2011)."}
+{"sid": 436, "stmt": "deaths(stroke,worldwide,62,tenth_million,2011)."}
+{"sid": 436, "stmt": "proportion_percent(stroke,total_deaths,11,percent)."}
+{"sid": 436, "stmt": "approximately(proportion_percent)."}
+{"sid": 437, "stmt": "people_with_stroke(2010,17,million)."}
+{"sid": 437, "stmt": "approximately(people_with_stroke)."}
+{"sid": 437, "stmt": "stroke_survivors(2010,33,million)."}
+{"sid": 438, "stmt": "incidence_change(stroke,developed_world,decrease,10,percent,1990,2010)."}
+{"sid": 438, "stmt": "incidence_change(stroke,developing_world,increase,10,percent,1990,2010)."}
+{"sid": 439, "stmt": "ratio(stroke,age(above,65,years),2,3)."}
+{"sid": 440, "stmt": "high_risk(south_asians,stroke)."}
+{"sid": 440, "stmt": "proportion_percent(south_asians,global_stroke_deaths,40,percent)."}
+{"sid": 441, "stmt": "incidence_ratio(ischemic_stroke,haemorrhagic_stroke,10)."}
+{"sid": 441, "stmt": "higher_than(incidence_ischemic_stroke,incidence_haemorrhagic_stroke)."}
+{"sid": 442, "stmt": "ranked_after(stroke,heart_disease)."}
+{"sid": 442, "stmt": "ranked_before(stroke,cancer)."}
+{"sid": 443, "stmt": "leading_cause(stroke,disability,united_states)."}
+{"sid": 443, "stmt": "declined_rank(stroke,cause_of_death,united_states,3,4)."}
+{"sid": 444, "stmt": "observed(geographic_disparity,stroke_incidence)."}
+{"sid": 444, "stmt": "exists(stroke_belt,southeastern_united_states)."}
+{"sid": 444, "stmt": "linked_to(stroke_belt,lower_socioeconomic_status)."}
+{"sid": 444, "stmt": "-fully_explained(stroke_belt)."}
+{"sid": 445, "stmt": "risk_increases(stroke,exponentially,age(at_least,30,years))."}
+{"sid": 445, "stmt": "varies_with(stroke_cause,age)."}
+{"sid": 446, "stmt": "significant_risk_factor(advanced_age,stroke)."}
+{"sid": 447, "stmt": "proportion_percent(stroke,age(at_least,45,years),95,percent)."}
+{"sid": 447, "stmt": "ratio(stroke,age(above,65,years),2,3)."}
+{"sid": 389, "stmt": "proportion(other_rehabilitation_form,not_motivating,many)."}
+{"sid": 389, "stmt": "-motivates(other_rehabilitation_form,people,therapy_task)."}
+{"sid": 391, "stmt": "has_many(clinic,adopter,many)."}
+{"sid": 391, "stmt": "adopts(clinic,virtual_reality)."}
+{"sid": 391, "stmt": "adopts(clinic,video_game)."}
+{"sid": 391, "stmt": "has_many(hospital,adopter,many)."}
+{"sid": 391, "stmt": "adopts(hospital,virtual_reality)."}
+{"sid": 391, "stmt": "adopts(hospital,video_game)."}
+{"sid": 391, "stmt": "adopted_because(virtual_reality,usable_in_clinic)."}
+{"sid": 391, "stmt": "adopted_because(virtual_reality,usable_at_home)."}
+{"sid": 391, "stmt": "adopted_because(video_game,usable_in_clinic)."}
+{"sid": 391, "stmt": "adopted_because(video_game,usable_at_home)."}
+{"sid": 392, "stmt": "associated_with(mirror_therapy,improved_function,upper_extremity_motor)."}
+{"sid": 392, "stmt": "applies_to(mirror_therapy,stroke_survivor)."}
+{"sid": 404, "stmt": "improves(self_management_program,quality_of_life)."}
+{"sid": 404, "stmt": "after(quality_of_life,stroke)."}
+{"sid": 409, "stmt": "defined_as(apraxia,inability_to_move)."}
+{"sid": 409, "stmt": "inability_object(apraxia,learned_movement)."}
+{"sid": 415, "stmt": "{ caused_by(emotional_problem,direct_damage) }."}
+{"sid": 415, "stmt": "{ damaged_part(emotional_problem,emotional_center) }."}
+{"sid": 418, "stmt": "leads_to(disruption_in_wellbeing,social_consequence)."}
+{"sid": 418, "stmt": "aspect_of(wellbeing,emotional)."}
+{"sid": 419, "stmt": "proportion(people_with_communication_impairment,harder_social_coping,many)."}
+{"sid": 419, "stmt": "harder_to_cope(social_issue,physical_impairment)."}
+{"sid": 420, "stmt": "must_address(broader_care,emotional_impact)."}
+{"sid": 420, "stmt": "impact_of(emotional_impact,speech_impairment)."}
+{"sid": 426, "stmt": "associated_with(antidepressant,adverse_event_cns)."}
+{"sid": 427, "stmt": "causes(emotional_lability,quick_mood_switching)."}
+{"sid": 427, "stmt": "switches_between(emotional_lability,emotional_high,emotional_low)."}
+{"sid": 427, "stmt": "example(inappropriate_emotional_expression,excess_laughing)."}
+{"sid": 427, "stmt": "example(inappropriate_emotional_expression,excess_crying)."}
+{"sid": 427, "stmt": "provocation(inappropriate_emotional_expression,little_or_none)."}
+{"sid": 434, "stmt": "unable_to_attend(hemispatial_neglect,opposite_side_of_space)."}
+{"sid": 434, "stmt": "opposite_to(side_of_space,damaged_hemisphere)."}
+{"sid": 444, "stmt": "linked_to(stroke_belt,higher_prevalence)."}
+{"sid": 444, "stmt": "prevalence_of(higher_prevalence,traditional_risk_factor)."}
+{"sid": 444, "stmt": "linked_to(stroke_belt,larger_proportion)."}
+{"sid": 444, "stmt": "proportion_of(larger_proportion,black_residents)."}

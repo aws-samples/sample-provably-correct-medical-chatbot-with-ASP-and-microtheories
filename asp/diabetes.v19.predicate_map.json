@@ -1,0 +1,16 @@
+{
+ "cause/2": "causes",
+ "complication_of/2": "complication",
+ "decreases_risk/2": "decreases",
+ "greater_rate/3": "greater_risk",
+ "isolated/3": "purified",
+ "percentage_of/4": "proportion_of_cases",
+ "percentage_of/6": "percent_of_cases",
+ "rebated/2": "rebated_or_lost",
+ "reported_by/2": "reported",
+ "resolves_after/2": "resolved_after",
+ "result_in/2": "results_in",
+ "share_of_cases/6": "percent_of_cases",
+ "similar_to/2": "resembles",
+ "year_of/2": "year"
+}

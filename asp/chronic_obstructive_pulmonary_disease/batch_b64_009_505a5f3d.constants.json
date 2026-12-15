@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "tobacco_use": "smoking",
+  "tobacco_smoking": "smoking"
+ },
+ "refused": [
+  "smoke -> smoking: the check did not confirm they are the same thing ('smoke' is the action (men more likely to smoke). 'smoking' is the risk factor. Merging would change the statement.)",
+  "chronic_respiratory_disease -> chronic_lung_disease: the check did not confirm they are the same thing (chronic respiratory disease is broader than chronic lung disease, so they are not clearly identical)",
+  "increase_awareness -> raise_public_awareness: the check did not confirm they are the same thing (the purposes belong to different observances (a month versus a day) and are phrased differently ('increase awareness' versus 'raise public awareness'))"
+ ]
+}

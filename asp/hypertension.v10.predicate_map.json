@@ -1,0 +1,9 @@
+{
+ "accompanies/2": "accompanied_by",
+ "also_known_as/2": "alias",
+ "cause_of/2": "causes",
+ "identified_in_year/2": "examined_in_year",
+ "increases_risk/2": "increased_risk",
+ "more_common_in/2": "more_common_with",
+ "obstacle_to/2": "obstacle"
+}

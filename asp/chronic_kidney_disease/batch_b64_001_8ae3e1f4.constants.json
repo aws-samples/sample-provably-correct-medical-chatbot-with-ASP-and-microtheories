@@ -1,0 +1,16 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "ckd_stage_5": "stage_5_ckd",
+  "child_with_ckd": "children_with_ckd",
+  "heart_attack": "myocardial_infarction"
+ },
+ "refused": [
+  "mini_stroke -> transient_ischemic_attack: the check did not confirm they are the same thing (the name for the condition and its nickname are linked by known_as, and merging would give known_as(tia,tia))",
+  "death_any_cause -> all_cause_mortality: the check did not confirm they are the same thing (death from any cause in CKD patients is not the same as the all-cause mortality measure)",
+  "transplantation -> kidney_transplant: the check did not confirm they are the same thing (transplantation in general vs. kidney transplant, and the statements say different things)",
+  "chronic_kidney_disease_management -> improve_ckd_management: the check did not confirm they are the same thing (a topic of management vs. the goal of improving management)",
+  "physical_activity -> exercise: the check did not confirm they are the same thing (exercise is a form of physical activity; the statements differ in scope)",
+  "protein_bound_uremic_toxin -> protein_bound_solute: the check did not confirm they are the same thing (protein-bound uremic toxin is a particular toxin group member, protein_bound_solute is a class of solutes)"
+ ]
+}

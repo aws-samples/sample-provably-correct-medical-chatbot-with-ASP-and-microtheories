@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "low_physical_activity": "reduced_physical_activity"
+ },
+ "refused": [
+  "bronchitis -> chronic_bronchitis: the check did not confirm they are the same thing (bronchitis is general; chronic bronchitis is a specific COPD form)",
+  "productive_cough -> chronic_productive_cough: the check did not confirm they are the same thing (productive cough vs chronic productive cough differ in duration)",
+  "long_lasting -> long_term: the check did not confirm they are the same thing (long-lasting symptoms vs long-term disease; different subjects)",
+  "smoking_exposure -> tobacco_smoke: the check did not confirm they are the same thing (smoking exposure is the act of exposure; tobacco smoke is the substance)"
+ ]
+}

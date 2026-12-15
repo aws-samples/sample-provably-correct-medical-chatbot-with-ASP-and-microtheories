@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "flare_up": "exacerbation",
+  "pulmonary_function": "lung_function",
+  "dyspnea": "breathlessness"
+ },
+ "refused": [
+  "acute_exacerbation -> exacerbation: the check did not confirm they are the same thing (acute exacerbation is a subtype; adds 'acute')",
+  "hospital_stay_length -> hospital_stay: the check did not confirm they are the same thing (length of stay vs hospital stay itself)",
+  "coil -> nitinol_coil: the check did not confirm they are the same thing (coil is general; nitinol coil is a specific type)"
+ ]
+}

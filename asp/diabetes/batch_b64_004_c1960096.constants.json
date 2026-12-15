@@ -1,0 +1,9 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "treatment_lagging_prevalence": "treatment_not_increased_enough"
+ },
+ "refused": [
+  "receive_guideline_reduction -> guideline_cardiovascular_risk_reduction: the check did not confirm they are the same thing (Names are tied to different subjects (younger women vs women with T2D). The sentence is truncated, so I can't confirm they mean the same thing. Doubt means DIFFERENT.)"
+ ]
+}

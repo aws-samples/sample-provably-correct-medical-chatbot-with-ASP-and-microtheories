@@ -1,0 +1,17 @@
+{
+ "id": "dementia",
+ "questions_generated": 718,
+ "statements_rejected": 0,
+ "quantity_findings": 3,
+ "answer_evaluation": {
+  "questions": 20,
+  "correct": 19,
+  "incorrect": 1,
+  "no_answer": 0,
+  "accuracy": 0.95,
+  "file": "data/eval/dementia-20.top10.jsonl"
+ },
+ "yesno_evaluation": null,
+ "faithfulness": null,
+ "note": "Evaluation questions were generated from the same source sentences as the theory; they are not a held-out set."
+}

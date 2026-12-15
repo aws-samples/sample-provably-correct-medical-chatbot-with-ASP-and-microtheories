@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "blood_clot": "thrombus",
+  "low_blood_oxygen_content": "hypoxemia",
+  "medial_lemniscus_pathway": "dorsal_column_pathway",
+  "cerebral_amyloid_angiopathy": "amyloid_angiopathy",
+  "pathway_symptoms": "pathway_symptom",
+  "recognition_of_stroke": "stroke_recognition"
+ },
+ "refused": [
+  "blood_flow_reduction -> global_blood_flow_reduction: the check did not confirm they are the same thing (global reduction is more specific than reduction in general)"
+ ]
+}

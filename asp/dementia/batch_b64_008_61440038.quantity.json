@@ -1,0 +1,12 @@
+{
+ "key": "969fe7eab5f2",
+ "findings": [
+  {
+   "sid": 558,
+   "stmt": "has_many(celebrity,platform_use,many).",
+   "verdict": "different",
+   "sentence_counts": "celebrities (many celebrities have used their platforms)",
+   "statement_counts": "platform_use (the Thing owned by celebrity)"
+  }
+ ]
+}

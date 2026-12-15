@@ -1,0 +1,181 @@
+{"sid": 192, "stmt": "treatment(thrombolytic,people_without_stroke,unnecessary)."}
+{"sid": 192, "stmt": "adds_to(thrombolytic_in_non_stroke,health_care_cost)."}
+{"sid": 192, "stmt": "unnecessary_treatment(thrombolytic,non_stroke_patient)."}
+{"sid": 192, "stmt": "increases(unnecessary_thrombolytic,health_care_cost)."}
+{"sid": 193, "stmt": "states(aha_asa_guidelines,preferred(start_intravenous_tpa,stroke_mimic,over_delaying_for_testing))."}
+{"sid": 193, "stmt": "preferred_over(intravenous_tpa_start,delay_for_additional_testing,stroke_mimic)."}
+{"sid": 194, "stmt": "more_often_misdiagnosed(women,stroke)."}
+{"sid": 194, "stmt": "more_often_misdiagnosed(african_americans,stroke)."}
+{"sid": 194, "stmt": "more_often_misdiagnosed(hispanic_americans,stroke)."}
+{"sid": 194, "stmt": "more_often_misdiagnosed(asian_and_pacific_islanders,stroke)."}
+{"sid": 195, "stmt": "likelihood_ratio(missed_stroke,adults,age(below,44,years),adults,age(above,75,years),7,times)."}
+{"sid": 196, "stmt": "especially_misdiagnosed(younger_people,stroke)."}
+{"sid": 196, "stmt": "misdiagnosed_in(stroke,posterior_circulation_infarct,younger_people)."}
+{"sid": 197, "stmt": "used_in_experimental_studies(hyperacute_mri,people_low_stroke_likelihood)."}
+{"sid": 197, "stmt": "proportion(medical_center,used_hyperacute_mri,some)."}
+{"sid": 197, "stmt": "proportion(people_low_stroke_likelihood,stroke_found,some)."}
+{"sid": 197, "stmt": "treated_with(stroke_found_by_mri,thrombolytic)."}
+{"sid": 198, "stmt": "important(stroke_prevention,public_health_concern)."}
+{"sid": 198, "stmt": "reason(stroke_prevention_important,stroke_disease_burden)."}
+{"sid": 199, "stmt": "less_effective(primary_prevention,secondary_prevention)."}
+{"sid": 199, "stmt": "measured_by(effectiveness,number_needed_to_treat,stroke_per_year)."}
+{"sid": 200, "stmt": "details_evidence(recent_guidelines,primary_prevention,stroke)."}
+{"sid": 201, "stmt": "-beneficial(aspirin,healthy_people)."}
+{"sid": 201, "stmt": "-recommended(aspirin,healthy_people)."}
+{"sid": 201, "stmt": "reason(aspirin_not_recommended,not_beneficial)."}
+{"sid": 201, "stmt": "protects_against(aspirin,first_stroke,high_cardiovascular_risk_people)."}
+{"sid": 201, "stmt": "protects_against(aspirin,first_stroke,myocardial_infarction_history_people)."}
+{"sid": 201, "stmt": "proportion(aspirin_protection,some,some)."}
+{"sid": 202, "stmt": "{ beneficial(aspirin,previous_stroke_patients) }."}
+{"sid": 202, "stmt": "{ beneficial(clopidogrel,previous_stroke_patients) }."}
+{"sid": 202, "stmt": "{ beneficial(dipyridamole,previous_stroke_patients) }."}
+{"sid": 203, "stmt": "recommends_against(uspstf,screening_carotid_artery_stenosis,asymptomatic_people)."}
+{"sid": 204, "stmt": "most_important_modifiable_risk_factor(chronic_uncontrolled_hypertension,stroke)."}
+{"sid": 204, "stmt": "most_important_modifiable_risk_factor(atrial_fibrillation,stroke)."}
+{"sid": 204, "stmt": "effect_size(these_risk_factors,small)."}
+{"sid": 204, "stmt": "number_needed_to_treat(stroke,833,people,1,years)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(high_blood_cholesterol,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(diabetes_mellitus,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(end_stage_kidney_disease,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(active_smoking,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(passive_smoking,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(heavy_alcohol_use,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(drug_use,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(physical_inactivity,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(obesity,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(processed_red_meat_consumption,stroke)."}
+{"sid": 205, "stmt": "modifiable_risk_factor(unhealthy_diet,stroke)."}
+{"sid": 206, "stmt": "increases_risk(smoking_cigarettes(1,daily),stroke,above,30,percent)."}
+{"sid": 207, "stmt": "{ predisposes_to(alcohol_use,ischemic_stroke) }."}
+{"sid": 207, "stmt": "{ predisposes_to(alcohol_use,intracerebral_hemorrhage) }."}
+{"sid": 207, "stmt": "{ predisposes_to(alcohol_use,subarachnoid_hemorrhage) }."}
+{"sid": 207, "stmt": "{ mechanism(alcohol_use,hypertension) }."}
+{"sid": 207, "stmt": "{ mechanism(alcohol_use,atrial_fibrillation) }."}
+{"sid": 207, "stmt": "{ mechanism(alcohol_use,rebound_thrombocytosis) }."}
+{"sid": 207, "stmt": "{ mechanism(alcohol_use,platelet_aggregation) }."}
+{"sid": 207, "stmt": "{ mechanism(alcohol_use,clotting_disturbance) }."}
+{"sid": 208, "stmt": "{ induces(drug_abuse,stroke) }."}
+{"sid": 208, "stmt": "most_commonly_involves(drug_abuse,amphetamine)."}
+{"sid": 208, "stmt": "most_commonly_involves(drug_abuse,cocaine)."}
+{"sid": 208, "stmt": "mechanism(drug_abuse,brain_blood_vessel_damage)."}
+{"sid": 208, "stmt": "mechanism(drug_abuse,acute_hypertension)."}
+{"sid": 209, "stmt": "risk_multiplier(migraine_with_aura,ischemic_stroke,2,times)."}
+{"sid": 210, "stmt": "{ underlying_cause(celiac_disease,stroke) } :- untreated(celiac_disease)."}
+{"sid": 210, "stmt": "applies_regardless_of(celiac_disease,symptoms)."}
+{"sid": 210, "stmt": "{ underlying_cause(celiac_disease,stroke) } :- child_patient(celiac_disease)."}
+{"sid": 210, "stmt": "{ underlying_cause(celiac_disease,stroke) } :- adult_patient(celiac_disease)."}
+{"sid": 211, "stmt": "reported_by(who,study,2021)."}
+{"sid": 211, "stmt": "increases_risk(working_hours(at_least,55,hours_per_week),stroke,35,percent,compared_to,working_hours(between,35,40,hours_per_week))."}
+{"sid": 211, "stmt": "increases_risk(working_hours(at_least,55,hours_per_week),death_from_heart_condition,17,percent,compared_to,working_hours(between,35,40,hours_per_week))."}
+{"sid": 212, "stmt": "reduces_risk(high_physical_activity,stroke,26,percent,about)."}
+{"sid": 213, "stmt": "lacking(high_quality_studies,lifestyle_promotion_efforts)."}
+{"sid": 214, "stmt": "includes(best_medical_management,advice_on_diet)."}
+{"sid": 214, "stmt": "includes(best_medical_management,advice_on_exercise)."}
+{"sid": 214, "stmt": "includes(best_medical_management,advice_on_smoking)."}
+{"sid": 214, "stmt": "includes(best_medical_management,advice_on_alcohol_use)."}
+{"sid": 214, "stmt": "reason(best_management_includes_advice,large_circumstantial_evidence)."}
+{"sid": 215, "stmt": "most_common(medication,stroke_prevention_method)."}
+{"sid": 215, "stmt": "{ useful(carotid_endarterectomy,stroke_prevention) }."}
+{"sid": 216, "stmt": "reported_in_year(study,2025)."}
+{"sid": 216, "stmt": "higher_risk(women,age(below,50,years),ischemic_stroke)."}
+{"sid": 216, "stmt": "history_of(women,pregnancy_complication)."}
+{"sid": 217, "stmt": "more_common_in(hypertensive_disorders_of_pregnancy,stroke_patient,non_stroke_people)."}
+{"sid": 217, "stmt": "more_common_in(gestational_diabetes,stroke_patient,non_stroke_people)."}
+{"sid": 217, "stmt": "more_common_in(preterm_birth,stroke_patient,non_stroke_people)."}
+{"sid": 217, "stmt": "more_common_in(stillbirth,stroke_patient,non_stroke_people)."}
+{"sid": 217, "stmt": "more_common_in(miscarriage,stroke_patient,non_stroke_people)."}
+{"sid": 218, "stmt": "especially_elevated_risk(ischemic_stroke,large_artery_disease_stroke,women)."}
+{"sid": 218, "stmt": "prior_condition(women,hypertensive_disorders)."}
+{"sid": 218, "stmt": "prior_condition(women,preterm_birth)."}
+{"sid": 219, "stmt": "accounts_for(high_blood_pressure,stroke_risk,between,35,50,percent)."}
+{"sid": 220, "stmt": "reduces_risk(blood_pressure_reduction(10,mmhg,systolic),stroke,40,percent,about)."}
+{"sid": 220, "stmt": "reduces_risk(blood_pressure_reduction(5,mmhg,diastolic),stroke,40,percent,about)."}
+{"sid": 221, "stmt": "prevents(lowering_blood_pressure,ischemic_stroke)."}
+{"sid": 221, "stmt": "prevents(lowering_blood_pressure,hemorrhagic_stroke)."}
+{"sid": 221, "stmt": "conclusively_shown(lowering_blood_pressure,prevents_stroke)."}
+{"sid": 222, "stmt": "equally_important(lowering_blood_pressure,secondary_prevention,stroke)."}
+{"sid": 223, "stmt": "benefits_from(people,age(above,80,years),antihypertensive_therapy)."}
+{"sid": 223, "stmt": "benefits_from(isolated_systolic_hypertension_patients,none,antihypertensive_therapy)."}
+{"sid": 224, "stmt": "-large_differences(antihypertensive_drug,stroke_prevention)."}
+{"sid": 224, "stmt": "should_consider(cost,antihypertensive_choice)."}
+{"sid": 225, "stmt": "-shown_beneficial(routine_beta_blocker,stroke_or_tia_patients)."}
+{"sid": 226, "stmt": "inconsistently_associated(high_cholesterol,ischemic_stroke)."}
+{"sid": 227, "stmt": "reduces_risk(statin,stroke,15,percent,about)."}
+{"sid": 228, "stmt": "{ mechanism_other_than_lipid_lowering(statin,stroke_risk) }."}
+{"sid": 229, "stmt": "risk_multiplier(diabetes_mellitus,stroke,2,times)."}
+{"sid": 229, "stmt": "more_pronounced_effect(diabetes_mellitus,ischemic_stroke,hemorrhagic_stroke)."}
+{"sid": 230, "stmt": "reduces(intensive_blood_sugar_control,kidney_damage)."}
+{"sid": 230, "stmt": "reduces(intensive_blood_sugar_control,retinal_damage)."}
+{"sid": 230, "stmt": "-reduces(intensive_blood_sugar_control,stroke)."}
+{"sid": 231, "stmt": "mainstay(oral_anticoagulant,stroke_prevention,above,50,years)."}
+{"sid": 231, "stmt": "example_of(warfarin,oral_anticoagulant)."}
+{"sid": 232, "stmt": "proportion(studies,show_antiplatelet_effective,several)."}
+{"sid": 233, "stmt": "effective_equally(aspirin_dose(between,75,150,mg),aspirin_dose(above,150,mg))."}
+{"sid": 233, "stmt": "fewer_side_effects(aspirin_dose(between,75,150,mg),high_dose_aspirin)."}
+{"sid": 233, "stmt": "unknown(lowest_effective_dose,aspirin)."}
+{"sid": 234, "stmt": "{ more_effective(thienopyridine,aspirin,slightly) }."}
+{"sid": 234, "stmt": "lower_risk(thienopyridine,gastrointestinal_bleeding,aspirin)."}
+{"sid": 234, "stmt": "more_expensive(thienopyridine,aspirin)."}
+{"sid": 234, "stmt": "example_of(clopidogrel,thienopyridine)."}
+{"sid": 234, "stmt": "example_of(ticlopidine,thienopyridine)."}
+{"sid": 235, "stmt": "{ useful(aspirin,minor_stroke_first_weeks) }."}
+{"sid": 235, "stmt": "{ useful(clopidogrel,minor_stroke_first_weeks) }."}
+{"sid": 236, "stmt": "fewer_side_effects(clopidogrel,ticlopidine)."}
+{"sid": 237, "stmt": "{ adds_small_benefit(dipyridamole,aspirin_therapy) }."}
+{"sid": 237, "stmt": "common_side_effect(dipyridamole,headache)."}
+{"sid": 239, "stmt": "annual_risk(atrial_fibrillation_patients,stroke,5,percent)."}
+{"sid": 239, "stmt": "higher_risk(valvular_atrial_fibrillation_patients,stroke,atrial_fibrillation_patients)."}
+{"sid": 240, "stmt": "useful(anticoagulation,stroke_prevention)."}
+{"sid": 240, "stmt": "example_of(warfarin,anticoagulation_medication)."}
+{"sid": 240, "stmt": "example_of(aspirin,anticoagulation_medication)."}
+{"sid": 240, "stmt": "varies_with(comparative_effectiveness,treatment_type)."}
+{"sid": 240, "stmt": "depends_on(anticoagulation_usefulness,stroke_risk)."}
+{"sid": 241, "stmt": "superior_to(xa_inhibitor,warfarin,stroke_reduction)."}
+{"sid": 241, "stmt": "superior_to(thrombin_inhibitor,warfarin,stroke_reduction)."}
+{"sid": 241, "stmt": "example_of(apixaban,xa_inhibitor)."}
+{"sid": 241, "stmt": "example_of(dabigatran,thrombin_inhibitor)."}
+{"sid": 241, "stmt": "bleeding_risk(oral_anticoagulant,atrial_fibrillation_patients,lower_or_similar)."}
+{"sid": 242, "stmt": "-advised(oral_anticoagulant,stroke_prevention) :- not atrial_fibrillation_patient."}
+{"sid": 243, "stmt": "-reduces_risk(antiplatelet,ischemic_stroke,primary_prevention)."}
+{"sid": 243, "stmt": "increases_risk(antiplatelet,major_bleeding,primary_prevention)."}
+{"sid": 244, "stmt": "needed(further_studies,aspirin_protection_ischemic_stroke,women)."}
+{"sid": 245, "stmt": "used_to_remove(carotid_endarterectomy,carotid_atherosclerotic_narrowing)."}
+{"sid": 245, "stmt": "used_to_remove(carotid_angioplasty,carotid_atherosclerotic_narrowing)."}
+{"sid": 246, "stmt": "evidence_supports(carotid_procedure,selected_cases)."}
+{"sid": 247, "stmt": "useful(endarterectomy,preventing_further_stroke,significant_stenosis)."}
+{"sid": 248, "stmt": "-shown_equally_useful(carotid_artery_stenting,endarterectomy)."}
+{"sid": 249, "stmt": "selection_criterion(carotid_endarterectomy,age)."}
+{"sid": 249, "stmt": "selection_criterion(carotid_endarterectomy,gender)."}
+{"sid": 249, "stmt": "selection_criterion(carotid_endarterectomy,degree_of_stenosis)."}
+{"sid": 249, "stmt": "selection_criterion(carotid_endarterectomy,time_since_symptoms)."}
+{"sid": 249, "stmt": "selection_criterion(carotid_endarterectomy,patient_preference)."}
+{"sid": 250, "stmt": "most_efficient_when_not_delayed(carotid_endarterectomy)."}
+{"sid": 250, "stmt": "recurrent_stroke_risk(stenosis(at_least,50,percent),5,years,at_most,20,percent)."}
+{"sid": 250, "stmt": "recurrent_stroke_risk_after_endarterectomy(5,years,about,5,percent)."}
+{"sid": 251, "stmt": "number_needed_to_cure(carotid_endarterectomy,early_surgery,5,within,2,weeks)."}
+{"sid": 251, "stmt": "number_needed_to_cure(carotid_endarterectomy,delayed_surgery,125,above,12,weeks)."}
+{"sid": 252, "stmt": "-useful_test(screening_carotid_narrowing,stroke,general_population)."}
+{"sid": 253, "stmt": "small_decrease(risk_of_stroke,surgery_asymptomatic_carotid_stenosis)."}
+{"sid": 254, "stmt": "should_keep(surgery_complication_rate(below,4,percent),carotid_stenosis_surgery,beneficial)."}
+{"sid": 255, "stmt": "outcome(carotid_surgery,100,surgeries,5,benefit_avoid_stroke)."}
+{"sid": 255, "stmt": "outcome(carotid_surgery,100,surgeries,3,stroke_despite_surgery)."}
+{"sid": 255, "stmt": "outcome(carotid_surgery,100,surgeries,89,stroke_free_without_intervention)."}
+{"sid": 217, "stmt": "more_common_in(small_for_gestational_age,stroke_patient,non_stroke_people)."}
+{"sid": 217, "stmt": "is_a(small_for_gestational_age,infant_condition)."}
+{"sid": 218, "stmt": "prior_condition(women,small_for_gestational_age)."}
+{"sid": 224, "stmt": "should_consider(cardiovascular_protection,antihypertensive_choice)."}
+{"sid": 224, "stmt": "scope(cardiovascular_protection,other_cardiovascular_disease)."}
+{"sid": 228, "stmt": "-decreased_risk(lipid_lowering_drug,stroke)."}
+{"sid": 232, "stmt": "highly_effective(aspirin,secondary_prevention,after_stroke)."}
+{"sid": 232, "stmt": "highly_effective(aspirin,secondary_prevention,after_tia)."}
+{"sid": 232, "stmt": "highly_effective(antiplatelet,secondary_prevention,after_stroke)."}
+{"sid": 232, "stmt": "highly_effective(antiplatelet,secondary_prevention,after_tia)."}
+{"sid": 235, "stmt": "{ useful(aspirin,high_risk_tia,first_weeks) }."}
+{"sid": 235, "stmt": "{ useful(clopidogrel,high_risk_tia,first_weeks) }."}
+{"sid": 238, "stmt": "effective(low_dose_aspirin,stroke_prevention,after_myocardial_infarction)."}
+{"sid": 242, "stmt": "reason(oral_anticoagulant_not_advised,bleeding_risk_offsets_benefit)."}
+{"sid": 255, "stmt": "outcome(carotid_surgery,100,surgeries,3,stroke_from_surgery)."}
+{"sid": 255, "stmt": "outcome(carotid_surgery,100,surgeries,3,death_from_surgery)."}
+{"sid": 228, "stmt": "recommended_because(statin_other_mechanism,earlier_meta_analysis)."}
+{"sid": 228, "stmt": "meta_analysis_of(earlier_meta_analysis,lipid_lowering_drug)."}
+{"sid": 228, "stmt": "-showed_decreased_risk(earlier_meta_analysis,stroke)."}

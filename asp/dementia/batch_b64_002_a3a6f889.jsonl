@@ -1,0 +1,202 @@
+{"sid": 128, "stmt": "is_a(flortaucipir,pet_scan_tracer)."}
+{"sid": 128, "stmt": "used_for_detecting(flortaucipir,tau_protein)."}
+{"sid": 128, "stmt": "approved_in(flortaucipir,united_states,2024)."}
+{"sid": 128, "stmt": "approved_in(flortaucipir,europe,2024)."}
+{"sid": 129, "stmt": "most_affected_by(medial_temporal_lobe,alzheimers_disease,brain_part)."}
+{"sid": 129, "stmt": "has_role(medial_temporal_lobe,spatial_memory,vital)."}
+{"sid": 129, "stmt": "has_role(medial_temporal_lobe,episodic_memory,vital)."}
+{"sid": 130, "stmt": "includes(medial_temporal_lobe,hippocampus)."}
+{"sid": 130, "stmt": "includes(medial_temporal_lobe,amygdala)."}
+{"sid": 130, "stmt": "includes(medial_temporal_lobe,parahippocampal_gyrus)."}
+{"sid": 130, "stmt": "earliest_site_of(medial_temporal_lobe,atrophy)."}
+{"sid": 130, "stmt": "earliest_site_of(medial_temporal_lobe,tau_pathology)."}
+{"sid": 131, "stmt": "is_a(noddi,diffusion_mri_technique)."}
+{"sid": 131, "stmt": "emerging(noddi)."}
+{"sid": 131, "stmt": "used_for_examining(noddi,microstructure,grey_matter)."}
+{"sid": 131, "stmt": "used_for_examining(noddi,microstructure,white_matter)."}
+{"sid": 132, "stmt": "{ shows(noddi,neurodegeneration_changes,ageing) }."}
+{"sid": 132, "stmt": "{ shows(noddi,neurodegeneration_changes,alzheimers_disease) }."}
+{"sid": 132, "stmt": "used_for_investigating(noddi,link,neurite_density,mild_cognitive_impairment)."}
+{"sid": 132, "stmt": "used_for_investigating(noddi,link,neurite_density,alzheimers_disease)."}
+{"sid": 133, "stmt": "proportion_of_cases(vascular_dementia,dementia,at_least,20,percent)."}
+{"sid": 133, "stmt": "second_most_common(vascular_dementia,dementia_type)."}
+{"sid": 134, "stmt": "most_common_in(vascular_dementia,mixed_dementia,alongside_alzheimers_disease)."}
+{"sid": 135, "stmt": "involves(vascular_dementia,series_of_mini_strokes) :- not -involves(vascular_dementia,series_of_mini_strokes)."}
+{"sid": 136, "stmt": "depends_on(vascular_dementia_symptoms,stroke_location_in_brain)."}
+{"sid": 136, "stmt": "depends_on(vascular_dementia_symptoms,affected_vessel_size)."}
+{"sid": 137, "stmt": "{ feature_in_stage(hallucinations,middle_stage) }."}
+{"sid": 138, "stmt": "{ causes(repeated_brain_injury,progressive_dementia) }."}
+{"sid": 138, "stmt": "{ causes(single_injury_critical_area,sudden_cognitive_decline) }."}
+{"sid": 138, "stmt": "critical_area_for_cognition(hippocampus)."}
+{"sid": 138, "stmt": "critical_area_for_cognition(thalamus)."}
+{"sid": 139, "stmt": "{ present_in(vascular_dementia_elements,other_dementia_forms) }."}
+{"sid": 141, "stmt": "risk_factor(tobacco_use,vascular_dementia)."}
+{"sid": 141, "stmt": "risk_factor(high_blood_pressure,vascular_dementia)."}
+{"sid": 141, "stmt": "risk_factor(atrial_fibrillation,vascular_dementia)."}
+{"sid": 141, "stmt": "risk_factor(high_cholesterol,vascular_dementia)."}
+{"sid": 141, "stmt": "risk_factor(diabetes_mellitus,vascular_dementia)."}
+{"sid": 141, "stmt": "risk_factor(vascular_disease_signs,vascular_dementia)."}
+{"sid": 141, "stmt": "example_of(previous_heart_attack,vascular_disease_signs)."}
+{"sid": 141, "stmt": "example_of(angina,vascular_disease_signs)."}
+{"sid": 142, "stmt": "includes(lewy_body_dementia,dementia_with_lewy_bodies)."}
+{"sid": 142, "stmt": "includes(lewy_body_dementia,parkinsons_disease_dementia)."}
+{"sid": 143, "stmt": "is_a(parkinsons_disease,synucleinopathy)."}
+{"sid": 143, "stmt": "is_a(dementia_with_lewy_bodies,synucleinopathy)."}
+{"sid": 143, "stmt": "characterized_by(synucleinopathy,lewy_bodies_in_brain)."}
+{"sid": 144, "stmt": "is_a(lewy_body,inclusion_body)."}
+{"sid": 144, "stmt": "aggregate_of(lewy_body,alpha_synuclein)."}
+{"sid": 144, "stmt": "is_a(alpha_synuclein,presynaptic_protein)."}
+{"sid": 144, "stmt": "located_in(alpha_synuclein,neurons)."}
+{"sid": 145, "stmt": "similar_signs_and_symptoms(parkinsons_disease_dementia,dementia_with_lewy_bodies)."}
+{"sid": 145, "stmt": "only_difference(parkinsons_disease_dementia,dementia_with_lewy_bodies,parkinsons_disease_precedes_dementia)."}
+{"sid": 145, "stmt": "precedes_by(parkinsons_disease,parkinsons_disease_dementia,1,years) :- not -precedes_by(parkinsons_disease,parkinsons_disease_dementia,1,years)."}
+{"sid": 146, "stmt": "prodromal_symptom(mild_cognitive_impairment,dementia_with_lewy_bodies)."}
+{"sid": 146, "stmt": "prodromal_symptom(delirium_onset,dementia_with_lewy_bodies)."}
+{"sid": 147, "stmt": "symptom_frequency(dementia_with_lewy_bodies,other_dementia_subtypes,more_frequent)."}
+{"sid": 147, "stmt": "symptom_severity(dementia_with_lewy_bodies,other_dementia_subtypes,more_severe)."}
+{"sid": 147, "stmt": "symptom_onset(dementia_with_lewy_bodies,other_dementia_subtypes,earlier)."}
+{"sid": 148, "stmt": "primary_symptom(fluctuating_cognition,dementia_with_lewy_bodies)."}
+{"sid": 148, "stmt": "primary_symptom(fluctuating_alertness,dementia_with_lewy_bodies)."}
+{"sid": 148, "stmt": "primary_symptom(fluctuating_attention,dementia_with_lewy_bodies)."}
+{"sid": 148, "stmt": "primary_symptom(rem_sleep_behavior_disorder,dementia_with_lewy_bodies)."}
+{"sid": 148, "stmt": "primary_symptom(parkinsonism_feature,dementia_with_lewy_bodies)."}
+{"sid": 148, "stmt": "requires_count(dementia_with_lewy_bodies,parkinsonism_main_feature,at_least,1)."}
+{"sid": 148, "stmt": "-due_to(parkinsonism_feature,medication)."}
+{"sid": 148, "stmt": "-due_to(parkinsonism_feature,stroke)."}
+{"sid": 148, "stmt": "primary_symptom(repeated_visual_hallucinations,dementia_with_lewy_bodies)."}
+{"sid": 149, "stmt": "proportion_of_cases(dementia_with_lewy_bodies,visual_hallucinations,at_most,80,percent)."}
+{"sid": 149, "stmt": "characteristic(visual_hallucinations,well_formed)."}
+{"sid": 149, "stmt": "content_of(visual_hallucinations,people) :- not -content_of(visual_hallucinations,people)."}
+{"sid": 149, "stmt": "content_of(visual_hallucinations,animals) :- not -content_of(visual_hallucinations,animals)."}
+{"sid": 149, "stmt": "content_of(visual_hallucinations,children) :- not -content_of(visual_hallucinations,children)."}
+{"sid": 150, "stmt": "symptom(autonomic_function_disruption,dementia_with_lewy_bodies)."}
+{"sid": 151, "stmt": "{ begins_before(abnormal_sleep_behaviors,cognitive_decline) }."}
+{"sid": 151, "stmt": "core_feature(abnormal_sleep_behaviors,dementia_with_lewy_bodies)."}
+{"sid": 152, "stmt": "diagnosed_by(rem_sleep_behavior_disorder,sleep_study_recording)."}
+{"sid": 152, "stmt": "diagnosed_by_when(rem_sleep_behavior_disorder,medical_history,sleep_study_not_possible)."}
+{"sid": 152, "stmt": "diagnosed_by_when(rem_sleep_behavior_disorder,validated_questionnaire,sleep_study_not_possible)."}
+{"sid": 153, "stmt": "characterized_by(frontotemporal_dementia,personality_change,drastic)."}
+{"sid": 153, "stmt": "characterized_by(frontotemporal_dementia,language_difficulty,present)."}
+{"sid": 154, "stmt": "major_feature(early_social_withdrawal,frontotemporal_dementia)."}
+{"sid": 154, "stmt": "major_feature(lack_of_insight,frontotemporal_dementia)."}
+{"sid": 154, "stmt": "-major_feature(memory_problems,frontotemporal_dementia)."}
+{"sid": 155, "stmt": "most_common_variant(behavioral_variant_ftd,frontotemporal_dementia)."}
+{"sid": 155, "stmt": "known_as(behavioral_variant_ftd,bv_ftd)."}
+{"sid": 155, "stmt": "major_symptom(personality_change,behavioral_variant_ftd)."}
+{"sid": 155, "stmt": "major_symptom(behavior_change,behavioral_variant_ftd)."}
+{"sid": 156, "stmt": "is_a(bv_ftd,young_onset_dementia)."}
+{"sid": 156, "stmt": "affects_age(bv_ftd,age(between,45,65,years)) :- not -affects_age(bv_ftd,age(between,45,65,years))."}
+{"sid": 157, "stmt": "progressive_atrophy(grey_matter,bv_ftd)."}
+{"sid": 157, "stmt": "early_stage_affects(grey_matter_atrophy,executive_function_areas,bv_ftd)."}
+{"sid": 157, "stmt": "responsible_for(executive_function_areas,inhibitory_control)."}
+{"sid": 158, "stmt": "results_in(early_grey_matter_atrophy,socioemotional_disturbance)."}
+{"sid": 158, "stmt": "example_of(impulsive_behavior,socioemotional_disturbance)."}
+{"sid": 159, "stmt": "rare(primary_progressive_aphasia_variant)."}
+{"sid": 159, "stmt": "subtype_of(primary_progressive_aphasia,frontotemporal_dementia)."}
+{"sid": 159, "stmt": "variant_count(primary_progressive_aphasia,3)."}
+{"sid": 159, "stmt": "is_a(primary_progressive_aphasia,language_led_dementia)."}
+{"sid": 159, "stmt": "main_symptom(aphasia,primary_progressive_aphasia)."}
+{"sid": 160, "stmt": "is_a(semantic_dementia,primary_progressive_aphasia)."}
+{"sid": 160, "stmt": "known_as(semantic_dementia,semantic_ppa)."}
+{"sid": 160, "stmt": "main_feature(loss_of_word_meaning,semantic_dementia)."}
+{"sid": 161, "stmt": "is_a(progressive_nonfluent_aphasia,primary_progressive_aphasia)."}
+{"sid": 161, "stmt": "known_as(progressive_nonfluent_aphasia,agrammatic_ppa)."}
+{"sid": 161, "stmt": "mainly(main_feature(difficulty_producing_speech,progressive_nonfluent_aphasia))."}
+{"sid": 161, "stmt": "feature(word_finding_difficulty,progressive_nonfluent_aphasia)."}
+{"sid": 161, "stmt": "feature(speech_muscle_coordination_problem,progressive_nonfluent_aphasia)."}
+{"sid": 162, "stmt": "{ eventually_lost(ability_to_talk,progressive_nonfluent_aphasia) }."}
+{"sid": 163, "stmt": "is_a(logopenic_progressive_aphasia,primary_progressive_aphasia)."}
+{"sid": 163, "stmt": "third_type(logopenic_progressive_aphasia,primary_progressive_aphasia)."}
+{"sid": 163, "stmt": "identified_in_year(logopenic_progressive_aphasia,2004)."}
+{"sid": 163, "stmt": "feature(repetition_impairment,logopenic_progressive_aphasia)."}
+{"sid": 163, "stmt": "feature(word_retrieval_impairment,logopenic_progressive_aphasia)."}
+{"sid": 164, "stmt": "overlaps_with(bv_ftd,amyotrophic_lateral_sclerosis)."}
+{"sid": 164, "stmt": "known_as(bv_ftd_with_als,ftd_als)."}
+{"sid": 164, "stmt": "includes_symptom(ftd_als,behavior_problem)."}
+{"sid": 164, "stmt": "includes_symptom(ftd_als,language_problem)."}
+{"sid": 164, "stmt": "includes_symptom(ftd_als,movement_problem)."}
+{"sid": 164, "stmt": "includes_symptom(ftd_als,motor_function_decline)."}
+{"sid": 165, "stmt": "ftd_related_disorder(progressive_supranuclear_palsy)."}
+{"sid": 165, "stmt": "ftd_related_disorder(corticobasal_degeneration)."}
+{"sid": 165, "stmt": "is_a(progressive_supranuclear_palsy,tauopathy)."}
+{"sid": 165, "stmt": "is_a(corticobasal_degeneration,tauopathy)."}
+{"sid": 166, "stmt": "known_as(multiple_dementia_types_together,mixed_dementia)."}
+{"sid": 166, "stmt": "proportion_of_cases(mixed_dementia,dementia,at_least,10,percent)."}
+{"sid": 168, "stmt": "more_frequent_in(mixed_dementia,elderly)."}
+{"sid": 168, "stmt": "progresses(mixed_dementia,more_rapidly) :- not -progresses(mixed_dementia,more_rapidly)."}
+{"sid": 169, "stmt": "reported_by(nih_study,2025,mixed_dementia,most_common_dementia_type)."}
+{"sid": 170, "stmt": "difficult(diagnosis,mixed_dementia)."}
+{"sid": 170, "stmt": "predominates(one_dementia_type,mixed_dementia) :- not -predominates(one_dementia_type,mixed_dementia)."}
+{"sid": 170, "stmt": "reason(diagnosis_difficulty,one_type_predominates)."}
+{"sid": 170, "stmt": "proportion(mixed_dementia_patient,miss_helpful_treatment,many)."}
+{"sid": 171, "stmt": "{ earlier_onset(symptoms,mixed_dementia) }."}
+{"sid": 171, "stmt": "{ faster_worsening(symptoms,mixed_dementia) }."}
+{"sid": 171, "stmt": "because(more_brain_parts_affected,mixed_dementia)."}
+{"sid": 172, "stmt": "important_in(hippocampus,memory_formation)."}
+{"sid": 173, "stmt": "becomes(hippocampal_tissue,hardened,hippocampal_sclerosis)."}
+{"sid": 173, "stmt": "shrinks(hippocampal_tissue,hippocampal_sclerosis)."}
+{"sid": 174, "stmt": "accompanied_by(hippocampal_sclerosis,misfolded_tdp_43) :- not -accompanied_by(hippocampal_sclerosis,misfolded_tdp_43)."}
+{"sid": 175, "stmt": "affects_age(hippocampal_sclerosis_dementia,age(above,85,years)) :- not -affects_age(hippocampal_sclerosis_dementia,age(above,85,years))."}
+{"sid": 176, "stmt": "{ mistaken_for(autoimmune_cognitive_decline,dementia_subtype) }."}
+{"sid": 177, "stmt": "critical(correct_identification,autoimmune_dementia,approved_treatments)."}
+{"sid": 178, "stmt": "rules_out(dementia_treatment,immunotherapy)."}
+{"sid": 178, "stmt": "{ treats(immunotherapy,autoimmune_dementia) }."}
+{"sid": 178, "stmt": "{ reverses(immunotherapy,autoimmune_dementia) }."}
+{"sid": 179, "stmt": "contraindicated_if(monoclonal_antibody,alzheimers_disease,unreported_autoantibodies_present)."}
+{"sid": 180, "stmt": "has_many(childhood_dementia,type,many)."}
+{"sid": 180, "stmt": "proportion(childhood_dementia,genetic_cause,most)."}
+{"sid": 181, "stmt": "prevalence(dementia,people,age(above,65,years),7,percent)."}
+{"sid": 182, "stmt": "{ develops_before_age(dementia,age(below,65,years)) }."}
+{"sid": 182, "stmt": "known_as(early_onset_dementia,young_onset_dementia)."}
+{"sid": 183, "stmt": "proportion_of_cases(early_onset_alzheimers_dementia,genetic_mutation_cause,below,1,percent)."}
+{"sid": 183, "stmt": "onset_age(genetic_mutation_alzheimers,45,years,around)."}
+{"sid": 183, "stmt": "earlier_onset(genetic_mutation_alzheimers,much)."}
+{"sid": 184, "stmt": "is_a(late,dementia_type)."}
+{"sid": 185, "stmt": "diagnosed_only_on(late,autopsy)."}
+{"sid": 185, "stmt": "diagnosed_when(late,tdp_43_clusters_in_brain)."}
+{"sid": 186, "stmt": "late_onset(late) :- not -late_onset(late)."}
+{"sid": 186, "stmt": "affects_age(late,age(above,80,years)) :- not -affects_age(late,age(above,80,years))."}
+{"sid": 186, "stmt": "{ found_alongside(late,alzheimers_disease) }."}
+{"sid": 187, "stmt": "is_a(huntingtons_disease,neurodegenerative_disease)."}
+{"sid": 187, "stmt": "caused_by(huntingtons_disease,mutation_in_htt)."}
+{"sid": 187, "stmt": "single_gene(huntingtons_disease,htt)."}
+{"sid": 187, "stmt": "encodes(htt,huntingtin_protein)."}
+{"sid": 188, "stmt": "symptom(cognitive_impairment,huntingtons_disease)."}
+{"sid": 188, "stmt": "declines_into(cognitive_impairment,dementia) :- not -declines_into(cognitive_impairment,dementia)."}
+{"sid": 189, "stmt": "symptom(chorea,huntingtons_disease)."}
+{"sid": 189, "stmt": "definition(chorea,jerky_movements)."}
+{"sid": 189, "stmt": "symptom(memory_lapse,huntingtons_disease)."}
+{"sid": 189, "stmt": "symptom(depression,huntingtons_disease)."}
+{"sid": 189, "stmt": "symptom(stumbling,huntingtons_disease)."}
+{"sid": 189, "stmt": "symptom(clumsiness,huntingtons_disease)."}
+{"sid": 189, "stmt": "symptom(mood_swings,huntingtons_disease)."}
+{"sid": 189, "stmt": "symptom(behavior_change,huntingtons_disease)."}
+{"sid": 189, "stmt": "example_of(impulsivity,behavior_change)."}
+{"sid": 189, "stmt": "example_of(irritability,behavior_change)."}
+{"sid": 189, "stmt": "{ becomes_more_aggressive(behavior_change,later_stages) }."}
+{"sid": 190, "stmt": "result_of(hiv_associated_neurocognitive_disorder,hiv_infection,late_stage)."}
+{"sid": 190, "stmt": "stands_for(hand,hiv_associated_neurocognitive_disorder)."}
+{"sid": 190, "stmt": "mostly_affects(hand,younger_people)."}
+{"sid": 191, "stmt": "essential_feature(disabling_cognitive_impairment,hand)."}
+{"sid": 191, "stmt": "essential_feature(motor_dysfunction,hand)."}
+{"sid": 191, "stmt": "essential_feature(speech_problem,hand)."}
+{"sid": 191, "stmt": "essential_feature(behavioral_change,hand)."}
+{"sid": 131, "stmt": "expansion_of(noddi,neurite_orientation_dispersion)."}
+{"sid": 131, "stmt": "expansion_of(noddi,density_imaging)."}
+{"sid": 135, "stmt": "caused_by(vascular_dementia,disease)."}
+{"sid": 135, "stmt": "caused_by(vascular_dementia,injury)."}
+{"sid": 135, "stmt": "affects(disease,blood_supply)."}
+{"sid": 135, "stmt": "affects(injury,blood_supply)."}
+{"sid": 135, "stmt": "supplies(blood_supply,brain)."}
+{"sid": 140, "stmt": "{ shows(brain_scan,stroke) }."}
+{"sid": 140, "stmt": "{ shows(brain_scan,multiple_strokes) }."}
+{"sid": 140, "stmt": "{ stroke_size(brain_scan,different) }."}
+{"sid": 140, "stmt": "{ stroke_location(brain_scan,various) }."}
+{"sid": 167, "stmt": "most_common(mixed_dementia_type,alzheimers_disease,vascular_dementia)."}
+{"sid": 167, "stmt": "second_most_common(mixed_dementia_type,alzheimers_disease,lewy_body_dementia)."}
+{"sid": 181, "stmt": "prevalence(dementia,people,age(above,65,years),at_most,10,percent)."}
+{"sid": 181, "stmt": "high_life_expectancy(place)."}
+{"sid": 181, "stmt": "higher_than(prevalence(place),prevalence(general))."}
+{"sid": 184, "stmt": "expansion_of(late,limbic_predominant)."}
+{"sid": 184, "stmt": "expansion_of(late,age_related)."}
+{"sid": 184, "stmt": "expansion_of(late,tdp_43_encephalopathy)."}

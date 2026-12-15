@@ -1,0 +1,216 @@
+{"sid": 64, "stmt": "higher_than(blood_pressure_winter,blood_pressure_summer)."}
+{"sid": 64, "stmt": "average_blood_pressure(people,winter,higher_than_summer)."}
+{"sid": 65, "stmt": "associated_with(depression,hypertension)."}
+{"sid": 65, "stmt": "risk_factor(loneliness,hypertension)."}
+{"sid": 66, "stmt": "associated_with(periodontal_disease,hypertension)."}
+{"sid": 66, "stmt": "blood_pressure(periodontal_disease_patients,high)."}
+{"sid": 67, "stmt": "associated_with(arsenic_exposure,blood_pressure_elevated)."}
+{"sid": 67, "stmt": "exposure_route(arsenic,drinking_water)."}
+{"sid": 68, "stmt": "associated_with(air_pollution,hypertension)."}
+{"sid": 69, "stmt": "unknown(causal(periodontal_disease,hypertension))."}
+{"sid": 69, "stmt": "unknown(causal(arsenic_exposure,hypertension))."}
+{"sid": 69, "stmt": "unknown(causal(air_pollution,hypertension))."}
+{"sid": 70, "stmt": "associated_with(gout,hypertension)."}
+{"sid": 70, "stmt": "associated_with(elevated_blood_uric_acid,hypertension)."}
+{"sid": 70, "stmt": "evidence_from(mendelian_randomization_study,causal_relationship_gout_hypertension)."}
+{"sid": 70, "stmt": "evidence_from(clinical_trial,causal_relationship_gout_hypertension)."}
+{"sid": 70, "stmt": "causal(gout,hypertension) :- not -causal(gout,hypertension)."}
+{"sid": 70, "stmt": "causal(elevated_blood_uric_acid,hypertension) :- not -causal(elevated_blood_uric_acid,hypertension)."}
+{"sid": 71, "stmt": "common_in(insulin_resistance,obesity)."}
+{"sid": 71, "stmt": "component_of(insulin_resistance,metabolic_syndrome)."}
+{"sid": 71, "stmt": "synonym(syndrome_x,metabolic_syndrome)."}
+{"sid": 71, "stmt": "{ causes(insulin_resistance,hyperuricemia) }."}
+{"sid": 71, "stmt": "{ causes(insulin_resistance,gout) }."}
+{"sid": 71, "stmt": "associated_with(insulin_resistance,elevated_blood_pressure)."}
+{"sid": 72, "stmt": "{ risk_factor(low_birth_weight,adult_essential_hypertension) }."}
+{"sid": 72, "stmt": "{ risk_factor(maternal_smoking,adult_essential_hypertension) }."}
+{"sid": 72, "stmt": "{ risk_factor(lack_of_breastfeeding,adult_essential_hypertension) }."}
+{"sid": 73, "stmt": "caused_by(secondary_hypertension,identifiable_cause)."}
+{"sid": 74, "stmt": "most_common_cause(kidney_disease,secondary_hypertension)."}
+{"sid": 75, "stmt": "{ causes(cushings_syndrome,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(hyperthyroidism,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(hypothyroidism,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(acromegaly,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(conns_syndrome,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(hyperaldosteronism,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(renal_artery_stenosis,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(hyperparathyroidism,hypertension) }."}
+{"sid": 75, "stmt": "{ causes(pheochromocytoma,hypertension) }."}
+{"sid": 75, "stmt": "is_a(cushings_syndrome,endocrine_condition)."}
+{"sid": 75, "stmt": "is_a(hyperthyroidism,endocrine_condition)."}
+{"sid": 75, "stmt": "is_a(hypothyroidism,endocrine_condition)."}
+{"sid": 75, "stmt": "is_a(acromegaly,endocrine_condition)."}
+{"sid": 75, "stmt": "is_a(conns_syndrome,endocrine_condition)."}
+{"sid": 75, "stmt": "is_a(hyperaldosteronism,endocrine_condition)."}
+{"sid": 75, "stmt": "is_a(hyperparathyroidism,endocrine_condition)."}
+{"sid": 75, "stmt": "is_a(pheochromocytoma,endocrine_condition)."}
+{"sid": 75, "stmt": "caused_by(renal_artery_stenosis,atherosclerosis)."}
+{"sid": 75, "stmt": "caused_by(renal_artery_stenosis,fibromuscular_dysplasia)."}
+{"sid": 76, "stmt": "cause(obesity,secondary_hypertension)."}
+{"sid": 76, "stmt": "cause(sleep_apnea,secondary_hypertension)."}
+{"sid": 76, "stmt": "cause(pregnancy,secondary_hypertension)."}
+{"sid": 76, "stmt": "cause(coarctation_of_aorta,secondary_hypertension)."}
+{"sid": 76, "stmt": "cause(liquorice_eating,secondary_hypertension)."}
+{"sid": 76, "stmt": "intake(liquorice,excessive)."}
+{"sid": 76, "stmt": "cause(alcohol_drinking,secondary_hypertension)."}
+{"sid": 76, "stmt": "intake(alcohol,excessive)."}
+{"sid": 76, "stmt": "cause(prescription_medicine,secondary_hypertension)."}
+{"sid": 76, "stmt": "{ cause(prescription_medicine,secondary_hypertension) }."}
+{"sid": 76, "stmt": "cause(herbal_remedy,secondary_hypertension)."}
+{"sid": 76, "stmt": "cause(stimulant,secondary_hypertension)."}
+{"sid": 76, "stmt": "example_of(cocaine,stimulant)."}
+{"sid": 76, "stmt": "example_of(methamphetamine,stimulant)."}
+{"sid": 77, "stmt": "review_year(alcohol_blood_pressure_review,2018)."}
+{"sid": 77, "stmt": "increases(alcohol,blood_pressure,males,any_amount)."}
+{"sid": 77, "stmt": "increases_risk(alcohol,blood_pressure,females,drinks(above,1,drinks,daily))."}
+{"sid": 78, "stmt": "accounts_for(increased_peripheral_resistance,high_pressure,essential_hypertension)."}
+{"sid": 78, "stmt": "proportion(established_essential_hypertension_patients,increased_peripheral_resistance,most)."}
+{"sid": 78, "stmt": "cardiac_output(established_essential_hypertension,normal)."}
+{"sid": 79, "stmt": "evidence_for(hyperkinetic_borderline_hypertension)."}
+{"sid": 79, "stmt": "proportion(younger_prehypertension_people,hyperkinetic_borderline_hypertension,some)."}
+{"sid": 79, "stmt": "cardiac_output(hyperkinetic_borderline_hypertension,high)."}
+{"sid": 79, "stmt": "heart_rate(hyperkinetic_borderline_hypertension,elevated)."}
+{"sid": 79, "stmt": "peripheral_resistance(hyperkinetic_borderline_hypertension,normal)."}
+{"sid": 79, "stmt": "synonym(prehypertension,borderline_hypertension)."}
+{"sid": 80, "stmt": "{ develops(hyperkinetic_borderline_hypertension,established_essential_hypertension) }."}
+{"sid": 80, "stmt": "cardiac_output_trend(hyperkinetic_borderline_hypertension,falls_with_age)."}
+{"sid": 80, "stmt": "peripheral_resistance_trend(hyperkinetic_borderline_hypertension,rises_with_age)."}
+{"sid": 81, "stmt": "disputed(typical_of_all(hyperkinetic_borderline_hypertension,hypertension))."}
+{"sid": 82, "stmt": "regulated_by(peripheral_resistance_established_hypertension,small_artery_narrowing,mainly)."}
+{"sid": 82, "stmt": "attributable_to(increased_peripheral_resistance,structural_narrowing_small_arteries,mainly)."}
+{"sid": 82, "stmt": "attributable_to(increased_peripheral_resistance,structural_narrowing_arterioles,mainly)."}
+{"sid": 82, "stmt": "{ contributes_to(capillary_reduction,increased_peripheral_resistance) }."}
+{"sid": 83, "stmt": "unclear(role_of(arteriolar_vasoconstriction,hypertension))."}
+{"sid": 84, "stmt": "associated_with(hypertension,decreased_venous_compliance)."}
+{"sid": 84, "stmt": "{ increases(decreased_venous_compliance,venous_return) }."}
+{"sid": 84, "stmt": "{ increases(decreased_venous_compliance,cardiac_preload) }."}
+{"sid": 84, "stmt": "{ causes(decreased_venous_compliance,diastolic_dysfunction) }."}
+{"sid": 85, "stmt": "risk_factor_for_in(high_heart_rate_variability,atrial_fibrillation,hypertension_patients)."}
+{"sid": 86, "stmt": "increased(pulse_pressure,older_people_with_hypertension) :- not -increased(pulse_pressure,older_people_with_hypertension)."}
+{"sid": 86, "stmt": "defined_as(pulse_pressure,difference_systolic_diastolic_pressure)."}
+{"sid": 87, "stmt": "{ means(increased_pulse_pressure,high_systolic_pressure) }."}
+{"sid": 87, "stmt": "{ diastolic_pressure(older_people_hypertension,normal) }."}
+{"sid": 87, "stmt": "{ diastolic_pressure(older_people_hypertension,low) }."}
+{"sid": 88, "stmt": "explained_by(high_pulse_pressure,increased_arterial_stiffness)."}
+{"sid": 88, "stmt": "accompanies(arterial_stiffness,aging) :- not -accompanies(arterial_stiffness,aging)."}
+{"sid": 88, "stmt": "{ exacerbated_by(arterial_stiffness,high_blood_pressure) }."}
+{"sid": 89, "stmt": "has_many(proposed_mechanism,rise_in_peripheral_resistance,many)."}
+{"sid": 90, "stmt": "implicated_in(sympathetic_nervous_system_abnormality,peripheral_resistance_rise)."}
+{"sid": 91, "stmt": "contributes_to(sympathetic_nervous_system_abnormality,essential_hypertension) :- not -contributes_to(sympathetic_nervous_system_abnormality,essential_hypertension)."}
+{"sid": 92, "stmt": "{ contributes_to(endothelial_dysfunction,increased_peripheral_resistance) }."}
+{"sid": 92, "stmt": "{ contributes_to(vascular_inflammation,increased_peripheral_resistance) }."}
+{"sid": 92, "stmt": "{ contributes_to(endothelial_dysfunction,vascular_damage) }."}
+{"sid": 92, "stmt": "{ contributes_to(vascular_inflammation,vascular_damage) }."}
+{"sid": 93, "stmt": "increases_production(interleukin_17,tumor_necrosis_factor_alpha)."}
+{"sid": 93, "stmt": "increases_production(interleukin_17,interleukin_1)."}
+{"sid": 93, "stmt": "increases_production(interleukin_17,interleukin_6)."}
+{"sid": 93, "stmt": "increases_production(interleukin_17,interleukin_8)."}
+{"sid": 93, "stmt": "involved_in(tumor_necrosis_factor_alpha,hypertension)."}
+{"sid": 93, "stmt": "involved_in(interleukin_1,hypertension)."}
+{"sid": 93, "stmt": "involved_in(interleukin_6,hypertension)."}
+{"sid": 93, "stmt": "involved_in(interleukin_8,hypertension)."}
+{"sid": 94, "stmt": "leads_to(excessive_sodium_diet,excessive_intracellular_sodium)."}
+{"sid": 94, "stmt": "leads_to(insufficient_potassium_diet,excessive_intracellular_sodium)."}
+{"sid": 94, "stmt": "contracts(excessive_intracellular_sodium,vascular_smooth_muscle)."}
+{"sid": 94, "stmt": "restricts(vascular_smooth_muscle_contraction,blood_flow)."}
+{"sid": 94, "stmt": "increases(vascular_smooth_muscle_contraction,blood_pressure)."}
+{"sid": 95, "stmt": "is_a(non_modulating_essential_hypertension,salt_sensitive_hypertension)."}
+{"sid": 95, "stmt": "-modulates(sodium_intake,adrenal_response_angiotensin_ii)."}
+{"sid": 96, "stmt": "proportion_of(non_modulating_essential_hypertension,hypertensive_population,25,percent)."}
+{"sid": 98, "stmt": "required_for_diagnosis(elevated_blood_pressure_measurement,hypertension,occasions(at_least,2,occasions))."}
+{"sid": 99, "stmt": "required_for(proper_measurement_technique,accurate_diagnosis_hypertension)."}
+{"sid": 100, "stmt": "common(improper_blood_pressure_measurement)."}
+{"sid": 100, "stmt": "changes_reading(improper_measurement,blood_pressure,at_most,10,mmhg)."}
+{"sid": 100, "stmt": "{ leads_to(improper_measurement,misdiagnosis_hypertension) }."}
+{"sid": 100, "stmt": "{ leads_to(improper_measurement,misclassification_hypertension) }."}
+{"sid": 101, "stmt": "has_many(correct_measurement_technique,step,several)."}
+{"sid": 102, "stmt": "requires(blood_pressure_measurement,sitting_quietly(at_least,5,minutes))."}
+{"sid": 102, "stmt": "followed_by(sitting_quietly,application_of_cuff)."}
+{"sid": 102, "stmt": "cuff_placement(properly_fitted_cuff,bare_upper_arm)."}
+{"sid": 103, "stmt": "should(patient_posture,back_supported)."}
+{"sid": 103, "stmt": "should(patient_posture,feet_flat_on_floor)."}
+{"sid": 103, "stmt": "should(patient_posture,legs_uncrossed)."}
+{"sid": 104, "stmt": "should_avoid(patient,talking)."}
+{"sid": 104, "stmt": "should_avoid(patient,moving)."}
+{"sid": 105, "stmt": "should(arm_position,supported_on_flat_surface)."}
+{"sid": 105, "stmt": "should(arm_position,at_heart_level)."}
+{"sid": 106, "stmt": "should_be_done_in(blood_pressure_measurement,quiet_room)."}
+{"sid": 106, "stmt": "reason(quiet_room,hear_korotkoff_sounds)."}
+{"sid": 106, "stmt": "used_for(stethoscope,listening_brachial_artery)."}
+{"sid": 107, "stmt": "should(cuff_deflation,slow)."}
+{"sid": 107, "stmt": "deflation_rate(cuff,between,2,3,mmhg_per_second)."}
+{"sid": 108, "stmt": "should_be_done_before(bladder_emptying,blood_pressure_measurement)."}
+{"sid": 108, "stmt": "increases(full_bladder,blood_pressure,at_most,15,10,mmhg)."}
+{"sid": 109, "stmt": "should_obtain(blood_pressure_readings,count(at_least,2,readings))."}
+{"sid": 109, "stmt": "spacing(blood_pressure_readings,between,1,2,minutes)."}
+{"sid": 109, "stmt": "reason(multiple_readings,accuracy)."}
+{"sid": 110, "stmt": "most_accurate_method(ambulatory_blood_pressure_monitoring,confirm_hypertension_diagnosis)."}
+{"sid": 110, "stmt": "duration(ambulatory_blood_pressure_monitoring,between,12,24,hours)."}
+{"sid": 111, "stmt": "especially(poor_organ_function)."}
+{"sid": 112, "stmt": "available(home_blood_pressure_machine)."}
+{"sid": 113, "stmt": "duration(home_blood_pressure_monitoring,7,days)."}
+{"sid": 115, "stmt": "{ requires_consideration(pseudohypertension,diagnosis_hypertension) }."}
+{"sid": 115, "stmt": "{ requires_consideration(noncompressibility_artery_syndrome,diagnosis_hypertension) }."}
+{"sid": 115, "stmt": "occurs_in(pseudohypertension,elderly)."}
+{"sid": 116, "stmt": "due_to(pseudohypertension,artery_calcification) :- not -due_to(pseudohypertension,artery_calcification)."}
+{"sid": 116, "stmt": "causes(artery_calcification,abnormally_high_cuff_readings)."}
+{"sid": 116, "stmt": "intra_arterial_blood_pressure(pseudohypertension,normal)."}
+{"sid": 118, "stmt": "{ further_testing(hypertension,find_secondary_hypertension) }."}
+{"sid": 118, "stmt": "{ further_testing(hypertension,identify_comorbidities) }."}
+{"sid": 118, "stmt": "example_of(diabetes_mellitus,comorbidity)."}
+{"sid": 118, "stmt": "{ further_testing(hypertension,identify_organ_damage) }."}
+{"sid": 118, "stmt": "example_of(chronic_kidney_disease,hypertension_organ_damage)."}
+{"sid": 118, "stmt": "example_of(heart_muscle_thickening,hypertension_organ_damage)."}
+{"sid": 118, "stmt": "{ further_testing(hypertension,cardiovascular_risk_stratification) }."}
+{"sid": 119, "stmt": "more_common_in(secondary_hypertension,preadolescent_children)."}
+{"sid": 119, "stmt": "proportion(secondary_hypertension_in_children,caused_by_kidney_disease,most)."}
+{"sid": 120, "stmt": "more_common_in(primary_hypertension,adolescents)."}
+{"sid": 120, "stmt": "more_common_in(primary_hypertension,adults)."}
+{"sid": 120, "stmt": "synonym(primary_hypertension,essential_hypertension)."}
+{"sid": 120, "stmt": "risk_factor(obesity,primary_hypertension)."}
+{"sid": 120, "stmt": "risk_factor(family_history_of_hypertension,primary_hypertension)."}
+{"sid": 120, "stmt": "has_many(primary_hypertension,risk_factor,many)."}
+{"sid": 121, "stmt": "should_include(initial_assessment_hypertension,complete_history)."}
+{"sid": 121, "stmt": "should_include(initial_assessment_hypertension,physical_examination)."}
+{"sid": 122, "stmt": "suggests_initial_test(who,hypertension,serum_electrolytes)."}
+{"sid": 122, "stmt": "suggests_initial_test(who,hypertension,serum_creatinine)."}
+{"sid": 122, "stmt": "suggests_initial_test(who,hypertension,lipid_panel)."}
+{"sid": 122, "stmt": "suggests_initial_test(who,hypertension,hba1c)."}
+{"sid": 122, "stmt": "suggests_initial_test(who,hypertension,fasting_glucose)."}
+{"sid": 122, "stmt": "suggests_initial_test(who,hypertension,urine_dipstick)."}
+{"sid": 122, "stmt": "suggests_initial_test(who,hypertension,electrocardiogram)."}
+{"sid": 123, "stmt": "used_to(serum_creatinine,assess_kidney_disease)."}
+{"sid": 123, "stmt": "{ cause(kidney_disease,hypertension) }."}
+{"sid": 123, "stmt": "{ result_of(kidney_disease,hypertension) }."}
+{"sid": 124, "stmt": "provides_baseline(egfr,kidney_function)."}
+{"sid": 125, "stmt": "secondary_indicator_of(urine_protein_test,kidney_disease)."}
+{"sid": 126, "stmt": "used_to(lipid_panel,identify_comorbidities)."}
+{"sid": 126, "stmt": "used_to(glucose_test,identify_comorbidities)."}
+{"sid": 126, "stmt": "example_of(diabetes_mellitus,comorbidity)."}
+{"sid": 126, "stmt": "example_of(hyperlipidemia,comorbidity)."}
+{"sid": 126, "stmt": "used_to(lipid_panel,cardiovascular_risk_stratification)."}
+{"sid": 126, "stmt": "used_to(glucose_test,cardiovascular_risk_stratification)."}
+{"sid": 127, "stmt": "example_of(heart_muscle_thickening,heart_strain_evidence)."}
+{"sid": 127, "stmt": "example_of(silent_heart_attack,prior_minor_heart_disturbance)."}
+{"sid": 72, "stmt": "strength(early_life_events,hypertension_relationship,weak)."}
+{"sid": 72, "stmt": "unclear(mechanism,early_life_events,adult_hypertension)."}
+{"sid": 87, "stmt": "synonym(isolated_systolic_hypertension,systolic_pressure_abnormality)."}
+{"sid": 87, "stmt": "blood_pressure_pattern(isolated_systolic_hypertension,systolic,high)."}
+{"sid": 87, "stmt": "blood_pressure_pattern(isolated_systolic_hypertension,diastolic,normal_or_low)."}
+{"sid": 90, "stmt": "proportion(evidence,implicates_kidney_handling,most)."}
+{"sid": 90, "stmt": "proportion(evidence,implicates_sympathetic_system,most)."}
+{"sid": 90, "stmt": "implicated_in(kidney_salt_water_handling,peripheral_resistance_rise)."}
+{"sid": 90, "stmt": "implicated_in(intrarenal_renin_angiotensin_abnormality,kidney_salt_water_handling)."}
+{"sid": 91, "stmt": "-mutually_exclusive(kidney_salt_water_handling,sympathetic_nervous_system_abnormality)."}
+{"sid": 91, "stmt": "contributes_to(kidney_salt_water_handling,essential_hypertension) :- not -contributes_to(kidney_salt_water_handling,essential_hypertension)."}
+{"sid": 95, "stmt": "-modulates(sodium_intake,renal_response,angiotensin_ii)."}
+{"sid": 97, "stmt": "diagnosed_based_on(hypertension,resting_blood_pressure,persistently_high)."}
+{"sid": 111, "stmt": "exception_to(very_high_readings,ambulatory_monitoring,most_accurate_confirmation)."}
+{"sid": 112, "stmt": "led_to(white_coat_hypertension_concern,protocol_change)."}
+{"sid": 112, "stmt": "available(ambulatory_monitor,hours_24)."}
+{"sid": 113, "stmt": "best_practice(united_kingdom,raised_clinic_reading,ambulatory_blood_pressure_measurement)."}
+{"sid": 113, "stmt": "less_ideal_practice(united_kingdom,raised_clinic_reading,home_blood_pressure_monitoring)."}
+{"sid": 114, "stmt": "recommends(uspstf,blood_pressure_measurement,outside_healthcare)."}
+{"sid": 117, "stmt": "defined_as(orthostatic_hypertension,blood_pressure,increase_on_standing)."}
+{"sid": 124, "stmt": "used_to(egfr,monitor,antihypertensive_side_effects,kidney_function)."}
+{"sid": 127, "stmt": "used_to(electrocardiogram,check,heart_strain,high_blood_pressure)."}

@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "latent_autoimmune_diabetes": "lada",
+  "maturity_onset_diabetes": "mody",
+  "macrosomia_injury_risk": "injury_risk_from_macrosomia",
+  "defective_tissue_responsiveness": "defective_responsiveness_to_insulin",
+  "breakdown_of_glycogen": "glycogen_breakdown"
+ },
+ "refused": [
+  "malnutrition_related_diabetes -> type_5_diabetes: the names differ in a number",
+  "chinese_and_japanese_people -> chinese_and_japanese_descent: the check did not confirm they are the same thing (One is people of Chinese and Japanese nationality or ethnicity, the other is people of that descent, which is a different grouping)"
+ ]
+}

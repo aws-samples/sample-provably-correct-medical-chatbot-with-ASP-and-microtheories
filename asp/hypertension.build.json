@@ -1,0 +1,28 @@
+{
+ "id": "hypertension",
+ "title": "Hypertension",
+ "topic": "Hypertension",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Hypertension",
+ "wikiproject": "Template:WikiProject Medicine",
+ "costs": {
+  "kiro_credits": 0.0,
+  "kiro_usd": 0.0,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ },
+ "stages": [
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:53:59.356117+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ]
+}

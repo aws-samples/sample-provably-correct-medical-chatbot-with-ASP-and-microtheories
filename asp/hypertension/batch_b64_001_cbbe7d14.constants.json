@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "borderline_hypertension": "prehypertension",
+  "proper_measurement_technique": "correct_measurement_technique",
+  "blood_pressure_elevated": "elevated_blood_pressure"
+ },
+ "refused": [
+  "liquorice_eating -> liquorice: the check did not confirm they are the same thing (eating liquorice is an action; liquorice is the substance)",
+  "alcohol_drinking -> alcohol: the check did not confirm they are the same thing (drinking alcohol is an action; alcohol is the substance)",
+  "ambulatory_blood_pressure_measurement -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (UK sentence names a measurement. The other names monitoring over 12 to 24 hours, so the two may differ)"
+ ]
+}

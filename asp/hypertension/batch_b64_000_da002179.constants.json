@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "physical_exercise": "exercise_training",
+  "decreased_salt_intake": "reduced_dietary_salt",
+  "both_sides_midline": "both_sides_of_midline"
+ },
+ "refused": [
+  "urine_protein_present -> urine_protein: the check did not confirm they are the same thing (KEEP is used negated, to say protein is absent in gestational hypertension. DROP says protein is present in pre-eclampsia.)",
+  "unexplained_irritability -> irritability: the check did not confirm they are the same thing (unexplained irritability is narrower than irritability, and the two come from different age groups)",
+  "lack_of_energy -> fatigue: the check did not confirm they are the same thing (lack of energy and fatigue are not clearly the same, and they come from different age groups)"
+ ]
+}

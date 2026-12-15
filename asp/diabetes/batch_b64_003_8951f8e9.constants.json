@@ -1,0 +1,41 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "blood_sugar": "blood_glucose",
+  "lowers_blood_glucose": "lowering_blood_glucose",
+  "glp_1_agonist": "glp_1",
+  "decrease_blood_glucose": "lowering_blood_glucose",
+  "adults_intermediate_risk": "intermediate_risk_adults"
+ },
+ "refused": [
+  "people_with_diabetes_2013 -> people_with_diabetes_1980: the names differ in a number",
+  "ada_recommendation -> ada_2015: the names differ in a number",
+  "systematic_review_later -> systematic_review_2016: the names differ in a number",
+  "adults_1980 -> adults: the names differ in a number",
+  "cases_seen -> seen_only_two_cases: not both constants of these statements, or one is also a predicate name",
+  "deaths_in_year -> deaths_in_year_2017: not both constants of these statements, or one is also a predicate name",
+  "prevalence_now -> prevalence_1980: the names differ in a number",
+  "people_with_diabetes -> diabetes_patients: not both constants of these statements, or one is also a predicate name",
+  "people_with_diabetes -> global_diabetes_cases: not both constants of these statements, or one is also a predicate name",
+  "high_blood_pressure -> blood_pressure: the check did not confirm they are the same thing (high blood pressure vs blood pressure in general)",
+  "health_quality_of_life -> effect_on_emotional_outcomes: the check did not confirm they are the same thing (quality of life vs emotional outcomes)",
+  "confirmed_cardiovascular_disease -> cardiovascular_disease: the check did not confirm they are the same thing (confirmed CVD is narrower than CVD)",
+  "medication -> oral_medication: the check did not confirm they are the same thing (medication is broader than oral medication)",
+  "general_practitioners -> specialists: the check did not confirm they are the same thing (general practitioners and specialists are distinct roles)",
+  "reduce_death -> reduce_cardiovascular_events: the check did not confirm they are the same thing (death vs cardiovascular events are different outcomes)",
+  "effect_on_weight -> weight: the check did not confirm they are the same thing (effect on weight vs weight itself)",
+  "effect_on_blood_pressure -> blood_pressure: the check did not confirm they are the same thing (effect on blood pressure vs blood pressure itself)",
+  "us_adults -> adults: the check did not confirm they are the same thing (US adults is a subgroup of adults)",
+  "honey_urine -> madhumeha: the check did not confirm they are the same thing (the name madhumeha vs its meaning 'honey urine'; merge would make meaning(madhumeha,madhumeha))",
+  "diarrhea_urinosa -> diarrhea_of_the_urine: the check did not confirm they are the same thing (Latin name vs English name; merge makes self-referential fact)",
+  "aspirin_for_cardiovascular_prevention -> aspirin: the check did not confirm they are the same thing (specific use for CV prevention vs aspirin in general)",
+  "routine_aspirin -> aspirin: the check did not confirm they are the same thing (routine use is narrower than aspirin generally)",
+  "dpn_nerve_compression -> diabetic_peripheral_neuropathy: the check did not confirm they are the same thing (a theory/claim vs the disease)",
+  "compression_at_narrowing_sites -> compression: the check did not confirm they are the same thing (compression at narrowing sites is more specific than compression)",
+  "shared_diabetes_care -> diabetes_care: the check did not confirm they are the same thing (shared team approach vs diabetes care in general)",
+  "home_telehealth_support -> social_prescribing: the check did not confirm they are the same thing (different interventions)",
+  "type_2_diabetes_patient -> obesity_t2d_patient: the check did not confirm they are the same thing (all T2D patients vs subgroup with obesity)",
+  "obesity_with_type_2_diabetes -> obesity_t2d_patient: the check did not confirm they are the same thing (condition vs patient group; merge changes meaning)",
+  "kidney_failure -> end_stage_kidney_disease: the check did not confirm they are the same thing (end stage disease is a severe subtype of kidney failure)"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "within_batch": {
+  "0": {
+   "second_half_pregnancy": "second_half_of_pregnancy",
+   "identifiable_cause": "clearly_identifiable_cause",
+   "physical_exercise": "exercise_training",
+   "decreased_salt_intake": "reduced_dietary_salt",
+   "increased_blood_pressure": "higher_blood_pressure",
+   "hypertension_in_pregnancy": "pregnancy_hypertension",
+   "urine_protein": "protein_in_urine",
+   "blood_pressure_medication": "blood_pressure_medications"
+  },
+  "1": {
+   "primary_hypertension": "essential_hypertension",
+   "borderline_hypertension": "prehypertension",
+   "syndrome_x": "metabolic_syndrome",
+   "non_modulating_hypertension": "non_modulating_essential_hypertension",
+   "increased_peripheral_resistance": "peripheral_resistance_increase",
+   "home_blood_pressure_monitoring": "home_monitoring",
+   "structural_narrowing_of_arterioles": "small_artery_narrowing"
+  },
+  "2": {
+   "clinic_blood_pressure": "office_blood_pressure",
+   "dietary_approaches_hypertension": "dash_diet",
+   "effect_on_death": "effect_on_mortality"
+  },
+  "3": {
+   "high_blood_pressure": "hypertension"
+  },
+  "4": {}
+ },
+ "across_batches": {
+  "high_blood_pressure": "hypertension",
+  "cushing_syndrome": "cushings_syndrome",
+  "essential_hypertension": "primary_hypertension",
+  "clinic_blood_pressure": "office_blood_pressure",
+  "home_blood_pressure_monitoring": "home_monitoring",
+  "ambulatory_monitoring": "ambulatory_blood_pressure_monitoring",
+  "hypertensive_people": "people_with_hypertension",
+  "reduced_dietary_salt": "reducing_dietary_salt",
+  "pseudoresistant_hypertension": "apparent_resistant_hypertension",
+  "hypertension_patients": "people_with_hypertension"
+ },
+ "refused": [
+  "batch 0: unaware_of_hypertension -> unaware_of_condition: the check did not confirm they are the same thing (unaware_of_condition is generic; merging changes the name's scope)",
+  "batch 0: reduced_alcohol_intake -> increasing_alcohol_intake: the check did not confirm they are the same thing (reduced vs increasing alcohol intake, opposite direction)",
+  "batch 0: excess_dietary_salt -> reduced_dietary_salt: the check did not confirm they are the same thing (excess salt vs reduced salt, opposite)",
+  "batch 0: buzzing_in_ears -> hissing_in_ears: the check did not confirm they are the same thing (buzzing and hissing are two distinct tinnitus descriptions)",
+  "batch 0: persistent_resting -> persistently_elevated: the check did not confirm they are the same thing (persistent resting state differs from persistently elevated pressure)",
+  "batch 1: peripheral_resistance -> total_peripheral_resistance: not both constants of these statements, or one is also a predicate name",
+  "batch 1: multiple_readings -> blood_pressure_readings: the check did not confirm they are the same thing (multiple readings is a subset or practice of BP readings, so it is not identical)",
+  "batch 2: uspstf_insufficient_evidence -> uspstf: the check did not confirm they are the same thing (a position/claim vs the organization itself)",
+  "batch 2: american_college_of_physicians -> acp_experts: the check did not confirm they are the same thing (organization vs a subset of experts within it)",
+  "batch 2: potassium_ -> potassium_supplements: the check did not confirm they are the same thing (potassium_ is unclear, possibly includes potassium-enriched salts, and the ARB users differ from ACE-inhibitor users)",
+  "batch 2: single_antihypertensive_medication -> medication: the check did not confirm they are the same thing (a single medication vs medication in general)",
+  "batch 2: lowers_blood_pressure -> lower_blood_pressure: the check did not confirm they are the same thing (lowers_blood_pressure is a claim about an effect; lower_blood_pressure is a goal)",
+  "batch 2: preventing_cardiovascular_disease -> prevents_cardiovascular_disease: the check did not confirm they are the same thing (a gerund (the activity) vs a verb phrase (the claim), with different contexts)",
+  "batch 2: reduces_cardiovascular_disease -> prevents_cardiovascular_disease: the check did not confirm they are the same thing (reduces vs prevents are different claims)",
+  "batch 2: cvd_history_patients -> people_with_diabetes: the check did not confirm they are the same thing (different subgroups)",
+  "batch 2: non_hypertensive_people -> experienced_by_non_hypertensive: the check did not confirm they are the same thing (a group of people vs a proportion or experience claim)",
+  "batch 2: hypertension_treatment -> treated_hypertension: the check did not confirm they are the same thing (treatment of hypertension vs. state of being treated)",
+  "batch 2: reduces_mortality -> effect_on_mortality: the check did not confirm they are the same thing (reduces_mortality is a claim about an action, effect_on_mortality is a measure)",
+  "batch 2: cardiovascular_risk -> moderate_to_high: the check did not confirm they are the same thing (risk type vs. risk level)",
+  "batch 2: high_blood_pressure_burden -> burden_in_non_hypertensive: the check did not confirm they are the same thing (burden of high blood pressure vs. burden in non-hypertensives, which is a subset)",
+  "batch 2: blood_pressure_medication -> medication: the check did not confirm they are the same thing (specific blood pressure medication vs. generic medication)",
+  "batch 3: unawareness_of_hypertension -> unaware_of_hypertension: the check did not confirm they are the same thing (the sentences give different proportions (over 50% vs about 44%), so merging would change what each statement says)",
+  "batch 4: reach_blood_pressure_goals -> blood_pressure_goals: the check did not confirm they are the same thing ('reach_blood_pressure_goals' is an action (reaching the goals). 'blood_pressure_goals' is the goals themselves.)",
+  "across batches: cochrane_review -> cochrane_review_2020: the names differ in a number",
+  "across batches: eclampsia -> pre_eclampsia: the check did not confirm they are the same thing (eclampsia is a progression of pre-eclampsia, a distinct condition)",
+  "across batches: hard_pulse_disease -> fullness_disease: the check did not confirm they are the same thing (hard pulse disease and fullness disease are separate historical diseases)",
+  "across batches: potassium_ -> potassium_supplements: the check did not confirm they are the same thing (potassium_ is vague and may include potassium-enriched salts, not just supplements)",
+  "across batches: unaware_of_condition -> unaware_of_hypertension: the check did not confirm they are the same thing (unaware of condition is generic, not specific to hypertension)",
+  "across batches: nhlbi -> nhbpep: the check did not confirm they are the same thing (NHLBI and NHBPEP are distinct organizations/programs)",
+  "across batches: heart_strain_evidence -> heart_strain: the check did not confirm they are the same thing (evidence of strain vs the strain itself)"
+ ]
+}

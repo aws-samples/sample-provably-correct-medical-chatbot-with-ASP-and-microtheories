@@ -1,0 +1,7 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "world_hypertension_league -> whl: world_hypertension_league is used by more than one statement"
+ ]
+}

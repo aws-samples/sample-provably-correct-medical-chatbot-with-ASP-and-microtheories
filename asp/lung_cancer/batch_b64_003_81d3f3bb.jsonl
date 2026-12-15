@@ -1,0 +1,244 @@
+{"sid": 192, "stmt": "associated_with(kras_tumor_mutation,reduced_survival,lung_cancer)."}
+{"sid": 192, "stmt": "survival(lung_cancer,kras_tumor_mutation,reduced)."}
+{"sid": 193, "stmt": "causes(prognosis_uncertainty,stress,lung_cancer_patient) :- not -causes(prognosis_uncertainty,stress,lung_cancer_patient)."}
+{"sid": 193, "stmt": "causes(prognosis_uncertainty,stress,lung_cancer_family) :- not -causes(prognosis_uncertainty,stress,lung_cancer_family)."}
+{"sid": 193, "stmt": "makes_difficult(prognosis_uncertainty,future_planning,lung_cancer_patient) :- not -makes_difficult(prognosis_uncertainty,future_planning,lung_cancer_patient)."}
+{"sid": 193, "stmt": "makes_difficult(prognosis_uncertainty,future_planning,lung_cancer_family) :- not -makes_difficult(prognosis_uncertainty,future_planning,lung_cancer_family)."}
+{"sid": 193, "stmt": "uncertain(lung_cancer_prognosis)."}
+{"sid": 194, "stmt": "experiences(lung_cancer_remission_patient,fear_of_cancer_recurrence) :- not -experiences(lung_cancer_remission_patient,fear_of_cancer_recurrence)."}
+{"sid": 194, "stmt": "experiences(lung_cancer_remission_patient,fear_of_cancer_progression) :- not -experiences(lung_cancer_remission_patient,fear_of_cancer_progression)."}
+{"sid": 194, "stmt": "associated_with(fear_of_cancer_recurrence,poor_quality_of_life)."}
+{"sid": 194, "stmt": "associated_with(fear_of_cancer_recurrence,negative_mood)."}
+{"sid": 194, "stmt": "associated_with(fear_of_cancer_recurrence,functional_impairment)."}
+{"sid": 195, "stmt": "exacerbated_by(fear_of_cancer_recurrence,surveillance_imaging,frequent)."}
+{"sid": 195, "stmt": "exacerbated_by(fear_of_cancer_recurrence,surveillance_imaging,prolonged)."}
+{"sid": 195, "stmt": "exacerbated_by(fear_of_cancer_recurrence,cancer_risk_reminder,other)."}
+{"sid": 198, "stmt": "{ random(genetic_change) }."}
+{"sid": 198, "stmt": "induced_by(genetic_change,breathing_toxic_substances) :- not -induced_by(genetic_change,breathing_toxic_substances)."}
+{"sid": 198, "stmt": "example_of(cigarette_smoke,toxic_substance)."}
+{"sid": 199, "stmt": "affects(cancer_causing_genetic_change,cell_proliferation)."}
+{"sid": 199, "stmt": "affects(cancer_causing_genetic_change,apoptosis)."}
+{"sid": 199, "stmt": "affects(cancer_causing_genetic_change,dna_repair)."}
+{"sid": 200, "stmt": "causes(accumulated_genetic_changes,uncontrolled_growth,lung_cells) :- not -causes(accumulated_genetic_changes,uncontrolled_growth,lung_cells)."}
+{"sid": 200, "stmt": "forms(lung_cells,tumor)."}
+{"sid": 200, "stmt": "spreads_within(tumor,lung)."}
+{"sid": 200, "stmt": "spreads_beyond(tumor,lung)."}
+{"sid": 200, "stmt": "occurs_after(spreading_beyond_lung,spreading_within_lung)."}
+{"sid": 201, "stmt": "causes(tumor_growth_and_spread,symptom,lung_cancer)."}
+{"sid": 201, "stmt": "growth_rate(tumor,rampant)."}
+{"sid": 202, "stmt": "causes(spreading_lung_tumor,death,affected_individuals) :- unstopped(spreading_lung_tumor)."}
+{"sid": 203, "stmt": "major_contributor(tobacco_smoking,lung_cancer)."}
+{"sid": 203, "stmt": "causes_proportion(tobacco_smoking,lung_cancer,between,80,90,percent)."}
+{"sid": 204, "stmt": "risk_increases_with(lung_cancer,cigarette_quantity)."}
+{"sid": 205, "stmt": "caused_by(carcinogenic_effect,tobacco_smoke_chemical)."}
+{"sid": 205, "stmt": "causes(tobacco_smoke_chemical,dna_mutation,cells)."}
+{"sid": 205, "stmt": "increases_chance(dna_mutation,cancerous_transformation,cells)."}
+{"sid": 206, "stmt": "identifies_as_carcinogenic(iarc,tobacco_smoke_chemical,at_least,50,chemicals)."}
+{"sid": 206, "stmt": "most_potent(tobacco_specific_nitrosamines,tobacco_smoke_chemical)."}
+{"sid": 207, "stmt": "causes(carcinogen_exposure,dna_adduct)."}
+{"sid": 207, "stmt": "causes(carcinogen_exposure,oxidative_stress)."}
+{"sid": 207, "stmt": "causes(carcinogen_exposure,dna_strand_break)."}
+{"sid": 208, "stmt": "is_a(passive_smoking,exposure_to_tobacco_smoke)."}
+{"sid": 208, "stmt": "{ causes(passive_smoking,lung_cancer) }."}
+{"sid": 209, "stmt": "increased_risk(tobacco_smoker_cohabitant,lung_cancer,24,percent)."}
+{"sid": 210, "stmt": "causes_proportion(environmental_tobacco_smoke,lung_cancer_in_nonsmokers,17,percent)."}
+{"sid": 210, "stmt": "level(environmental_tobacco_smoke,high)."}
+{"sid": 210, "stmt": "estimated(causes_proportion(environmental_tobacco_smoke,lung_cancer_in_nonsmokers))."}
+{"sid": 211, "stmt": "{ risk_factor(vaping,lung_cancer) }."}
+{"sid": 211, "stmt": "lower_risk_than(vaping,cigarettes)."}
+{"sid": 211, "stmt": "research_needed(vaping,lung_cancer,2021)."}
+{"sid": 212, "stmt": "-known_associated(non_tobacco_smoking,lung_cancer)."}
+{"sid": 213, "stmt": "-seems_to_cause(marijuana_smoking,lung_cancer)."}
+{"sid": 213, "stmt": "tar_level(marijuana_smoke,high)."}
+{"sid": 213, "stmt": "contains(marijuana_smoke,known_carcinogen)."}
+{"sid": 214, "stmt": "-studied(cocaine_smoking,lung_cancer,2020)."}
+{"sid": 215, "stmt": "associated_with(toxic_chemical_exposure,increased_risk,lung_cancer)."}
+{"sid": 215, "stmt": "encountered_in(toxic_chemical,certain_occupation) :- not -encountered_in(toxic_chemical,certain_occupation)."}
+{"sid": 216, "stmt": "causes_proportion(occupational_carcinogen_exposure,lung_cancer,between,9,15,percent)."}
+{"sid": 217, "stmt": "example_of(asbestos,occupational_carcinogen)."}
+{"sid": 217, "stmt": "prominent(asbestos,occupational_carcinogen)."}
+{"sid": 217, "stmt": "causes(asbestos,lung_cancer,directly)."}
+{"sid": 217, "stmt": "causes(asbestos,lung_cancer,indirectly)."}
+{"sid": 217, "stmt": "causes_via(asbestos,lung_inflammation,lung_cancer)."}
+{"sid": 218, "stmt": "increases_risk(asbestos_exposure,lung_cancer)."}
+{"sid": 218, "stmt": "applies_to(increases_risk,asbestos,all_commercial_forms)."}
+{"sid": 218, "stmt": "risk_increases_with(lung_cancer,asbestos_exposure_time)."}
+{"sid": 219, "stmt": "synergistic_risk(asbestos,cigarette_smoking,lung_cancer)."}
+{"sid": 219, "stmt": "risk_level(smoker_with_asbestos_exposure,death_from_lung_cancer,much_higher)."}
+{"sid": 220, "stmt": "associated_with(radon_exposure,increased_risk,lung_cancer)."}
+{"sid": 220, "stmt": "is_a(radon,breakdown_product)."}
+{"sid": 220, "stmt": "source(radon,earth_radioactive_elements)."}
+{"sid": 220, "stmt": "occurs(radon,naturally)."}
+{"sid": 221, "stmt": "varies_with(radon_level,geography)."}
+{"sid": 222, "stmt": "greatest_exposure(underground_miners,radon)."}
+{"sid": 222, "stmt": "{ increases_risk(residential_radon_low_level,lung_cancer,occupants) }."}
+{"sid": 223, "stmt": "synergistic_risk(cigarette_smoking,radon_exposure,lung_cancer)."}
+{"sid": 223, "stmt": "similar_to(radon_exposure,asbestos)."}
+{"sid": 224, "stmt": "causes_proportion(radon_exposure,lung_cancer,between,3,14,percent)."}
+{"sid": 225, "stmt": "associated_with(arsenic,increased_risk,lung_cancer)."}
+{"sid": 225, "stmt": "used_in(arsenic,wood_preservation)."}
+{"sid": 225, "stmt": "used_in(arsenic,pesticide_application)."}
+{"sid": 225, "stmt": "used_in(arsenic,ore_smelting)."}
+{"sid": 225, "stmt": "associated_with(ionizing_radiation,increased_risk,lung_cancer)."}
+{"sid": 225, "stmt": "encountered_in(ionizing_radiation,uranium_mining)."}
+{"sid": 225, "stmt": "associated_with(vinyl_chloride,increased_risk,lung_cancer)."}
+{"sid": 225, "stmt": "encountered_in(vinyl_chloride,papermaking)."}
+{"sid": 225, "stmt": "associated_with(beryllium,increased_risk,lung_cancer)."}
+{"sid": 225, "stmt": "encountered_in(beryllium,jewelers)."}
+{"sid": 225, "stmt": "encountered_in(beryllium,ceramics_workers)."}
+{"sid": 225, "stmt": "encountered_in(beryllium,missile_technicians)."}
+{"sid": 225, "stmt": "encountered_in(beryllium,nuclear_reactor_workers)."}
+{"sid": 225, "stmt": "associated_with(chromium,increased_risk,lung_cancer)."}
+{"sid": 225, "stmt": "encountered_in(chromium,stainless_steel_production)."}
+{"sid": 225, "stmt": "encountered_in(chromium,welding)."}
+{"sid": 225, "stmt": "encountered_in(chromium,hide_tanning)."}
+{"sid": 225, "stmt": "associated_with(nickel,increased_risk,lung_cancer)."}
+{"sid": 225, "stmt": "encountered_in(nickel,electroplaters)."}
+{"sid": 225, "stmt": "encountered_in(nickel,glass_workers)."}
+{"sid": 225, "stmt": "encountered_in(nickel,metal_workers)."}
+{"sid": 225, "stmt": "encountered_in(nickel,welders)."}
+{"sid": 225, "stmt": "encountered_in(nickel,battery_makers)."}
+{"sid": 225, "stmt": "encountered_in(nickel,ceramics_makers)."}
+{"sid": 225, "stmt": "encountered_in(nickel,jewelry_makers)."}
+{"sid": 225, "stmt": "associated_with(diesel_exhaust,increased_risk,lung_cancer)."}
+{"sid": 225, "stmt": "encountered_in(diesel_exhaust,miners)."}
+{"sid": 225, "stmt": "proportion(occupational_chemical,associated_with_lung_cancer,several)."}
+{"sid": 226, "stmt": "increases_risk(air_pollution,lung_cancer)."}
+{"sid": 226, "stmt": "especially(increases_risk(particulate_matter,lung_cancer))."}
+{"sid": 226, "stmt": "released_by(particulate_matter,motor_vehicle_exhaust)."}
+{"sid": 226, "stmt": "released_by(particulate_matter,fossil_fuel_power_plant)."}
+{"sid": 227, "stmt": "linked_to(indoor_air_pollution,increased_risk,lung_cancer)."}
+{"sid": 227, "stmt": "source(indoor_air_pollution,wood_burning)."}
+{"sid": 227, "stmt": "source(indoor_air_pollution,charcoal_burning)."}
+{"sid": 227, "stmt": "source(indoor_air_pollution,crop_residue_burning)."}
+{"sid": 227, "stmt": "used_for(indoor_burning,cooking)."}
+{"sid": 227, "stmt": "used_for(indoor_burning,heating)."}
+{"sid": 228, "stmt": "classified_as(iarc,household_coal_emission,carcinogenic)."}
+{"sid": 228, "stmt": "classified_as(iarc,household_biomass_emission,probably_carcinogenic)."}
+{"sid": 229, "stmt": "increases_risk(inflammatory_lung_disease,lung_cancer)."}
+{"sid": 229, "stmt": "proportion(inflammatory_lung_disease,increases_lung_cancer_risk,several)."}
+{"sid": 230, "stmt": "strongest_association(copd,lung_cancer,inflammatory_lung_disease)."}
+{"sid": 230, "stmt": "highest_risk(lung_cancer,copd_patient,most_inflammation)."}
+{"sid": 230, "stmt": "reduced_risk(lung_cancer,copd_patient,inhaled_corticosteroid_treatment)."}
+{"sid": 231, "stmt": "associated_with(alpha_1_antitrypsin_deficiency,increased_risk,lung_cancer)."}
+{"sid": 231, "stmt": "associated_with(interstitial_fibrosis,increased_risk,lung_cancer)."}
+{"sid": 231, "stmt": "associated_with(scleroderma,increased_risk,lung_cancer)."}
+{"sid": 231, "stmt": "associated_with(chlamydia_pneumoniae_infection,increased_risk,lung_cancer)."}
+{"sid": 231, "stmt": "associated_with(tuberculosis,increased_risk,lung_cancer)."}
+{"sid": 231, "stmt": "associated_with(hiv_infection,increased_risk,lung_cancer)."}
+{"sid": 232, "stmt": "associated_with(epstein_barr_virus,lymphoepithelioma_like_carcinoma,asia)."}
+{"sid": 232, "stmt": "-associated_with(epstein_barr_virus,lymphoepithelioma_like_carcinoma,western_nations)."}
+{"sid": 232, "stmt": "is_a(lymphoepithelioma_like_carcinoma,lung_cancer)."}
+{"sid": 232, "stmt": "rare(lymphoepithelioma_like_carcinoma)."}
+{"sid": 233, "stmt": "studied_role(human_papillomavirus,lung_cancer,2020)."}
+{"sid": 233, "stmt": "studied_role(bk_virus,lung_cancer,2020)."}
+{"sid": 233, "stmt": "studied_role(jc_virus,lung_cancer,2020)."}
+{"sid": 233, "stmt": "studied_role(human_cytomegalovirus,lung_cancer,2020)."}
+{"sid": 233, "stmt": "studied_role(sv40,lung_cancer,2020)."}
+{"sid": 233, "stmt": "studied_role(measles_virus,lung_cancer,2020)."}
+{"sid": 233, "stmt": "studied_role(torque_teno_virus,lung_cancer,2020)."}
+{"sid": 233, "stmt": "evidence(infectious_agent_role,lung_cancer,inconclusive)."}
+{"sid": 234, "stmt": "{ more_susceptible(people_with_gene_combination,lung_cancer) }."}
+{"sid": 235, "stmt": "holds_after_controlling(relative_risk,occupational_exposure)."}
+{"sid": 235, "stmt": "holds_after_controlling(relative_risk,smoking_habit)."}
+{"sid": 236, "stmt": "identified_by(gwas,gene_variant,lung_cancer_risk)."}
+{"sid": 236, "stmt": "has_many(gwas,gene_variant,many)."}
+{"sid": 236, "stmt": "risk_increase(gene_variant,small)."}
+{"sid": 237, "stmt": "has_many(lung_cancer_risk_gene,variant,many)."}
+{"sid": 237, "stmt": "participates_in(lung_cancer_risk_gene,dna_repair)."}
+{"sid": 237, "stmt": "participates_in(lung_cancer_risk_gene,inflammation)."}
+{"sid": 237, "stmt": "participates_in(lung_cancer_risk_gene,cell_division_cycle)."}
+{"sid": 237, "stmt": "participates_in(lung_cancer_risk_gene,cellular_stress_response)."}
+{"sid": 237, "stmt": "participates_in(lung_cancer_risk_gene,chromatin_remodeling)."}
+{"sid": 237, "stmt": "involved_in(these_pathways,carcinogenesis)."}
+{"sid": 238, "stmt": "increases_risk(rare_germline_variation,lung_cancer,significantly)."}
+{"sid": 239, "stmt": "increases_risk(retinoblastoma,lung_cancer)."}
+{"sid": 239, "stmt": "increases_risk(li_fraumeni_syndrome,lung_cancer)."}
+{"sid": 239, "stmt": "is_a(retinoblastoma,rare_genetic_disorder)."}
+{"sid": 239, "stmt": "is_a(li_fraumeni_syndrome,rare_genetic_disorder)."}
+{"sid": 240, "stmt": "driver_of(sex_hormone_influence,sex_difference,lung_cancer_incidence)."}
+{"sid": 240, "stmt": "driver_of(tumor_cell_genetic_variation,sex_difference,lung_cancer_incidence)."}
+{"sid": 240, "stmt": "driver_of(immune_function_difference,sex_difference,lung_cancer_incidence)."}
+{"sid": 241, "stmt": "role_in(estrogen,lung_cancer_biology)."}
+{"sid": 241, "stmt": "role_in(progesterone,lung_cancer_biology)."}
+{"sid": 241, "stmt": "role_in(testosterone,lung_cancer_biology)."}
+{"sid": 242, "stmt": "{ affects(sex_biological_factor,susceptibility,lung_cancer) }."}
+{"sid": 242, "stmt": "{ contributes_to(sex_biological_factor,disparity_in_disease_development,males_females) }."}
+{"sid": 242, "stmt": "{ contributes_to(sex_biological_factor,disparity_in_progression,males_females) }."}
+{"sid": 242, "stmt": "{ contributes_to(sex_biological_factor,disparity_in_treatment_response,males_females) }."}
+{"sid": 243, "stmt": "triggered_by(lung_cancer,mutation)."}
+{"sid": 243, "stmt": "enables(mutation,endless_multiplication)."}
+{"sid": 243, "stmt": "enables(mutation,blood_vessel_growth_stimulation)."}
+{"sid": 243, "stmt": "enables(mutation,apoptosis_avoidance)."}
+{"sid": 243, "stmt": "enables(mutation,pro_growth_signal_generation)."}
+{"sid": 243, "stmt": "enables(mutation,anti_growth_signal_ignoring)."}
+{"sid": 243, "stmt": "enables(mutation,spread_into_surrounding_tissue)."}
+{"sid": 243, "stmt": "enables(mutation,metastasis)."}
+{"sid": 243, "stmt": "same_for(lung_cancer,all_cancers)."}
+{"sid": 244, "stmt": "{ acquired_through_different_mutations(tumor,endless_multiplication) }."}
+{"sid": 244, "stmt": "{ acquired_through_different_mutations(tumor,blood_vessel_growth_stimulation) }."}
+{"sid": 244, "stmt": "{ acquired_through_different_mutations(tumor,apoptosis_avoidance) }."}
+{"sid": 244, "stmt": "{ acquired_through_different_mutations(tumor,pro_growth_signal_generation) }."}
+{"sid": 244, "stmt": "{ acquired_through_different_mutations(tumor,anti_growth_signal_ignoring) }."}
+{"sid": 244, "stmt": "{ acquired_through_different_mutations(tumor,spread_or_metastasis) }."}
+{"sid": 244, "stmt": "activates(cancer_contributing_mutation,oncogene) :- not -activates(cancer_contributing_mutation,oncogene)."}
+{"sid": 244, "stmt": "inactivates(cancer_contributing_mutation,tumor_suppressor) :- not -inactivates(cancer_contributing_mutation,tumor_suppressor)."}
+{"sid": 245, "stmt": "is_a(driver_mutation,mutation)."}
+{"sid": 245, "stmt": "common_in(driver_mutation,lung_adenocarcinoma)."}
+{"sid": 245, "stmt": "contributes_disproportionately(driver_mutation,tumor_development)."}
+{"sid": 245, "stmt": "proportion(mutation,driver_mutation,some)."}
+{"sid": 246, "stmt": "occurs_in(driver_mutation,egfr) :- not -occurs_in(driver_mutation,egfr)."}
+{"sid": 246, "stmt": "occurs_in(driver_mutation,braf) :- not -occurs_in(driver_mutation,braf)."}
+{"sid": 246, "stmt": "occurs_in(driver_mutation,met) :- not -occurs_in(driver_mutation,met)."}
+{"sid": 246, "stmt": "occurs_in(driver_mutation,kras) :- not -occurs_in(driver_mutation,kras)."}
+{"sid": 246, "stmt": "occurs_in(driver_mutation,pik3ca) :- not -occurs_in(driver_mutation,pik3ca)."}
+{"sid": 246, "stmt": "is_a(egfr,receptor_tyrosine_kinase)."}
+{"sid": 246, "stmt": "is_a(braf,receptor_tyrosine_kinase)."}
+{"sid": 246, "stmt": "is_a(met,receptor_tyrosine_kinase)."}
+{"sid": 246, "stmt": "is_a(kras,receptor_tyrosine_kinase)."}
+{"sid": 246, "stmt": "is_a(pik3ca,receptor_tyrosine_kinase)."}
+{"sid": 247, "stmt": "driven_by(lung_adenocarcinoma,chromosomal_rearrangement)."}
+{"sid": 247, "stmt": "proportion(lung_adenocarcinoma,driven_by_rearrangement,some)."}
+{"sid": 247, "stmt": "results_in(chromosomal_rearrangement,overexpression,alk)."}
+{"sid": 247, "stmt": "results_in(chromosomal_rearrangement,overexpression,ros1)."}
+{"sid": 247, "stmt": "results_in(chromosomal_rearrangement,overexpression,ntrk)."}
+{"sid": 247, "stmt": "results_in(chromosomal_rearrangement,overexpression,ret)."}
+{"sid": 247, "stmt": "is_a(alk,tyrosine_kinase)."}
+{"sid": 247, "stmt": "is_a(ros1,tyrosine_kinase)."}
+{"sid": 247, "stmt": "is_a(ntrk,tyrosine_kinase)."}
+{"sid": 247, "stmt": "is_a(ret,tyrosine_kinase)."}
+{"sid": 248, "stmt": "driver_mutation_count(lung_tumor,1) :- not -driver_mutation_count(lung_tumor,1)."}
+{"sid": 249, "stmt": "{ has(sclc,driver_mutation) }."}
+{"sid": 249, "stmt": "has(sclc,tumor_suppressor_inactivating_mutation) :- not -has(sclc,tumor_suppressor_inactivating_mutation)."}
+{"sid": 249, "stmt": "inactivated(tumor_suppressor,p53,sclc)."}
+{"sid": 249, "stmt": "inactivated(tumor_suppressor,rb,sclc)."}
+{"sid": 250, "stmt": "lost(tumor_suppressor_gene_cluster,chromosome_3_short_arm,lung_cancer) :- not -lost(tumor_suppressor_gene_cluster,chromosome_3_short_arm,lung_cancer)."}
+{"sid": 251, "stmt": "reduces_risk(smoking_cessation,lung_cancer,smoker)."}
+{"sid": 251, "stmt": "greater_reduction_with(smoking_cessation,duration_without_smoking)."}
+{"sid": 252, "stmt": "-influences(self_help_program,smoking_cessation_success) :- not influences(self_help_program,smoking_cessation_success)."}
+{"sid": 252, "stmt": "little_influence(self_help_program,smoking_cessation_success)."}
+{"sid": 252, "stmt": "improves(combined_counseling_and_pharmacotherapy,cessation_rate)."}
+{"sid": 253, "stmt": "approved_by(fda,antidepressant_therapy,first_line,smoking_cessation)."}
+{"sid": 253, "stmt": "approved_by(fda,varenicline,first_line,smoking_cessation)."}
+{"sid": 253, "stmt": "is_a(varenicline,nicotine_replacement)."}
+{"sid": 254, "stmt": "recommended(clonidine,second_line,smoking_cessation)."}
+{"sid": 254, "stmt": "recommended(nortriptyline,second_line,smoking_cessation)."}
+{"sid": 255, "stmt": "proportion(lung_cancer_patient,attempts_to_quit_smoking,majority)."}
+{"sid": 255, "stmt": "proportion(lung_cancer_patient,succeeds_in_quitting_smoking,half)."}
+{"sid": 196, "stmt": "caused_by(lung_cancer,genetic_damage)."}
+{"sid": 196, "stmt": "damage_location(genetic_damage,dna)."}
+{"sid": 196, "stmt": "damage_site(genetic_damage,lung_cell)."}
+{"sid": 197, "stmt": "causes(genetic_damage,loss_of_function,tumor_suppressor_gene) :- not -causes(genetic_damage,loss_of_function,tumor_suppressor_gene)."}
+{"sid": 197, "stmt": "causes(genetic_damage,gain_of_function,oncogene) :- not -causes(genetic_damage,gain_of_function,oncogene)."}
+{"sid": 197, "stmt": "damage_site(genetic_damage,lung_cell)."}
+{"sid": 211, "stmt": "slow_development(lung_cancer,after_carcinogen_exposure)."}
+{"sid": 211, "stmt": "reason_research_needed(slow_development,lung_cancer)."}
+{"sid": 219, "stmt": "higher_than(smoker_asbestos_risk,expected_additive_risk)."}
+{"sid": 219, "stmt": "risk_of(smoker_asbestos_risk,smoker_with_asbestos,death_from_lung_cancer)."}
+{"sid": 219, "stmt": "risk_of(expected_additive_risk,sum_of_separate_risks,death_from_lung_cancer)."}
+{"sid": 235, "stmt": "relative_risk(close_relatives,lung_cancer,2,times)."}
+{"sid": 235, "stmt": "relative_risk_baseline(close_relatives,average_person)."}
+{"sid": 235, "stmt": "has_relation(close_relatives,lung_cancer_patient,close_family)."}
+{"sid": 250, "stmt": "occurs_early(lost_cluster,lung_cancer)."}
+{"sid": 250, "stmt": "is_a(lost_cluster,tumor_suppressor_gene_cluster)."}
+{"sid": 250, "stmt": "often(occurs_early(lost_cluster,lung_cancer))."}

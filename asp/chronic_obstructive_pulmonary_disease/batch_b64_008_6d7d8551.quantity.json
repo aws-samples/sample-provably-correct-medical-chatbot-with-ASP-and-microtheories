@@ -1,0 +1,12 @@
+{
+ "key": "919d469b7558",
+ "findings": [
+  {
+   "sid": 546,
+   "stmt": "has_many(procedure,lung_volume_reduction,several).",
+   "verdict": "different",
+   "sentence_counts": "procedures to reduce lung volume",
+   "statement_counts": "lung volume reduction items owned by procedure (second argument, lung_volume_reduction, is counted)"
+  }
+ ]
+}

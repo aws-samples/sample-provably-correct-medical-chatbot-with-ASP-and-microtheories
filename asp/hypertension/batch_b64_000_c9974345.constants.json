@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "both_sides_midline": "both_sides_of_midline",
+  "decreased_salt_intake": "reduced_dietary_salt",
+  "renal_artery_narrowing": "renal_artery_stenosis"
+ },
+ "refused": [
+  "exercise_training -> physical_exercise: the check did not confirm they are the same thing (Exercise training is structured training, while physical exercise is general activity, so they are not clearly identical)"
+ ]
+}

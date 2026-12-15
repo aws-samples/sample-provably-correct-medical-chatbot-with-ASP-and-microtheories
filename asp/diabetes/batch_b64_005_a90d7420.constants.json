@@ -1,0 +1,7 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "other_cats -> other_cat_breeds: the check did not confirm they are the same thing (other cats (non-overweight) vs other breeds (non-listed breeds); different comparison groups)"
+ ]
+}

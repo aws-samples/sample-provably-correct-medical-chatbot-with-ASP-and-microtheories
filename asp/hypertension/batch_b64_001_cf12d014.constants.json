@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "correct_measurement_technique": "proper_measurement_technique",
+  "sympathetic_abnormality": "sympathetic_nervous_system_abnormality",
+  "high_pulse_pressure": "increased_pulse_pressure"
+ },
+ "refused": [
+  "hyperkinetic_pattern -> hyperkinetic_borderline_hypertension: the check did not confirm they are the same thing (a pattern in general vs the specific hyperkinetic borderline hypertension subgroup)",
+  "multiple_readings -> blood_pressure_readings: the check did not confirm they are the same thing (multiple readings is a subset of blood pressure readings, and the names differ in number)"
+ ]
+}

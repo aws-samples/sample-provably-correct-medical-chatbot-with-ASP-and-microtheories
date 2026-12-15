@@ -1,0 +1,24 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diabetes": "diabetes_mellitus"
+ },
+ "refused": [
+  "deaths_per_year -> death: not both constants of these statements, or one is also a predicate name",
+  "thirst_increased -> thirst: the check did not confirm they are the same thing (increased thirst vs thirst in general)",
+  "hunger_extreme -> hunger: the check did not confirm they are the same thing (extreme hunger vs hunger in general)",
+  "urination_frequent -> urination: the check did not confirm they are the same thing (frequent urination vs urination in general)",
+  "weight_loss_unexplained -> weight_loss: the check did not confirm they are the same thing (unexplained weight loss vs weight loss)",
+  "patients -> patient: the check did not confirm they are the same thing (patients under 20 vs a single patient)",
+  "medical_emergency -> emergency: the check did not confirm they are the same thing (medical emergency vs the broader emergency category)",
+  "cardiovascular_disease -> cardiovascular_disorder: the check did not confirm they are the same thing (cardiovascular disease vs disorders of the cardiovascular system, which the statements treat as separate)",
+  "nerve_disorder -> nerve_damage: the check did not confirm they are the same thing (nerve disorder vs nerve damage)",
+  "eye_disorder -> eye: the check did not confirm they are the same thing (eye disorder vs the eye organ)",
+  "kidney_disorder -> kidney: the check did not confirm they are the same thing (disorder vs organ)",
+  "patient -> people: the check did not confirm they are the same thing (patients with symptoms vs genetically susceptible people)",
+  "twin_studies -> twin_rates: the check did not confirm they are the same thing (studies vs rates they report)",
+  "autoimmune_condition -> autoimmune_disorder_development: the check did not confirm they are the same thing (autoimmune condition vs disorder development)",
+  "sweet_smelling_semen -> sweet_smelling_urine: the check did not confirm they are the same thing (semen vs urine)",
+  "mild_symptom -> severe_effects: the check did not confirm they are the same thing (mild vs severe symptoms)"
+ ]
+}

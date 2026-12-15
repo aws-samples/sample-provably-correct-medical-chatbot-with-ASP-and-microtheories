@@ -1,0 +1,27 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "cid": "clinically_important_deterioration",
+  "ics": "inhaled_corticosteroid",
+  "sama": "short_acting_muscarinic_antagonist"
+ },
+ "refused": [
+  "mono_therapy -> monotherapy: not both constants of these statements, or one is also a predicate name",
+  "exacerbation_frequency -> reducing_exacerbation_frequency: not both constants of these statements, or one is also a predicate name",
+  "hospitalization_rate -> hospitalization: the check did not confirm they are the same thing (rate vs. event of hospitalization)",
+  "hospital_stay -> hospitalization: the check did not confirm they are the same thing (hospital stay length vs. hospitalization)",
+  "acute_exacerbation -> exacerbation: the check did not confirm they are the same thing (acute exacerbation is a subtype of exacerbation)",
+  "supplemental_oxygen_still_indicated -> supplemental_oxygen: the check did not confirm they are the same thing (a question of whether oxygen is indicated vs. the therapy itself)",
+  "exacerbation_duration -> exacerbation: the check did not confirm they are the same thing (duration of exacerbations vs. exacerbation itself)",
+  "inhaled_corticosteroid_use -> inhaled_corticosteroid: the check did not confirm they are the same thing (use of the drug vs. the drug)",
+  "systemic_corticosteroid -> corticosteroid: the check did not confirm they are the same thing (systemic is a subtype of corticosteroid)",
+  "corticosteroid_use -> corticosteroid: the check did not confirm they are the same thing (use of corticosteroid vs the drug class itself)",
+  "improved_outcomes -> outcomes: the check did not confirm they are the same thing (improved outcomes is a result; outcomes is the general measure)",
+  "all_corticosteroid_types -> corticosteroid: the check did not confirm they are the same thing (all types is a quantified group, not the general class)",
+  "corticosteroid_type -> corticosteroid: the check did not confirm they are the same thing (type of corticosteroid vs corticosteroid itself)",
+  "mild_cases -> mild: the check did not confirm they are the same thing (mild cases vs mild degree of effect)",
+  "severe_cases -> severe: the check did not confirm they are the same thing (severe cases vs severity adjective, different contexts)",
+  "copd_symptom -> symptom: the check did not confirm they are the same thing (COPD symptom is narrower than generic symptom)",
+  "tiotropium_benefit -> tiotropium: the check did not confirm they are the same thing (drug vs its benefit)"
+ ]
+}

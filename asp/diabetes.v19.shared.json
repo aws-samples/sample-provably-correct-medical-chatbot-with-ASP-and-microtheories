@@ -1,0 +1,14 @@
+{
+ "22": [
+  {
+   "stmt": "{ asymptomatic(diabetes_patient) }.",
+   "stored_under": 21
+  }
+ ],
+ "257": [
+  {
+   "stmt": "stated_by(thomas_willis,1684).",
+   "stored_under": 256
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "accompanies/2": "accompanied_by",
+ "cause_of/2": "causes",
+ "first_line_treatment/2": "first_line",
+ "increases_risk/2": "increased_risk",
+ "more_common/2": "more_common_in",
+ "unclear/1": "unknown"
+}

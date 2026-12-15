@@ -1,0 +1,225 @@
+{"sid": 0, "stmt": "is_a(diabetes_mellitus,endocrine_disease)."}
+{"sid": 0, "stmt": "known_as(diabetes_mellitus,diabetes)."}
+{"sid": 0, "stmt": "proportion(endocrine_diseases,diabetes_mellitus,group)."}
+{"sid": 0, "stmt": "known_as(diabetes_mellitus,diabetes) :- not -known_as(diabetes_mellitus,diabetes)."}
+{"sid": 0, "stmt": "characterized_by(diabetes_mellitus,blood_sugar,sustained_high)."}
+{"sid": 1, "stmt": "progresses(diabetes_mellitus,severity) :- not -progresses(diabetes_mellitus,severity)."}
+{"sid": 1, "stmt": "caused_by(diabetes_mellitus,insulin_production,reduced)."}
+{"sid": 1, "stmt": "produced_by(insulin,pancreas)."}
+{"sid": 1, "stmt": "is_a(insulin,hormone)."}
+{"sid": 1, "stmt": "caused_by(diabetes_mellitus,cell_response_to_insulin,unresponsive)."}
+{"sid": 2, "stmt": "symptom(polydipsia,diabetes_mellitus)."}
+{"sid": 2, "stmt": "symptom(polyuria,diabetes_mellitus)."}
+{"sid": 2, "stmt": "symptom(polyphagia,diabetes_mellitus)."}
+{"sid": 2, "stmt": "classic_symptom(polydipsia,diabetes_mellitus)."}
+{"sid": 2, "stmt": "classic_symptom(polyuria,diabetes_mellitus)."}
+{"sid": 2, "stmt": "classic_symptom(polyphagia,diabetes_mellitus)."}
+{"sid": 2, "stmt": "classic_symptom(weight_loss,diabetes_mellitus)."}
+{"sid": 2, "stmt": "classic_symptom(blurred_vision,diabetes_mellitus)."}
+{"sid": 2, "stmt": "thirst(polydipsia,excessive)."}
+{"sid": 2, "stmt": "urination(polyuria,excessive)."}
+{"sid": 2, "stmt": "hunger(polyphagia,excessive)."}
+{"sid": 3, "stmt": "{ complication(cardiovascular_disorder,diabetes_mellitus) } :- untreated(diabetes_mellitus)."}
+{"sid": 3, "stmt": "{ complication(eye_disorder,diabetes_mellitus) } :- untreated(diabetes_mellitus)."}
+{"sid": 3, "stmt": "{ complication(kidney_disorder,diabetes_mellitus) } :- untreated(diabetes_mellitus)."}
+{"sid": 3, "stmt": "{ complication(nerve_disorder,diabetes_mellitus) } :- untreated(diabetes_mellitus)."}
+{"sid": 3, "stmt": "proportion(diabetes_mellitus,health_complications,many)."}
+{"sid": 4, "stmt": "major_type(type_1_diabetes,diabetes_mellitus)."}
+{"sid": 4, "stmt": "major_type(type_2_diabetes,diabetes_mellitus)."}
+{"sid": 5, "stmt": "most_common_type(type_2_diabetes,diabetes_mellitus)."}
+{"sid": 6, "stmt": "most_common_treatment(insulin_replacement_therapy,type_1_diabetes)."}
+{"sid": 6, "stmt": "is_a(insulin_injection,insulin_replacement_therapy)."}
+{"sid": 6, "stmt": "{ manages(anti_diabetic_medication,type_2_diabetes) }."}
+{"sid": 6, "stmt": "{ manages(lifestyle_modification,type_2_diabetes) }."}
+{"sid": 6, "stmt": "example_of(metformin,anti_diabetic_medication)."}
+{"sid": 6, "stmt": "example_of(semaglutide,anti_diabetic_medication)."}
+{"sid": 6, "stmt": "example_of(tirzepatide,anti_diabetic_medication)."}
+{"sid": 7, "stmt": "is_a(gestational_diabetes,diabetes_mellitus)."}
+{"sid": 7, "stmt": "{ arises_during(gestational_diabetes,pregnancy) }."}
+{"sid": 7, "stmt": "resolves_after(gestational_diabetes,delivery) :- not -resolves_after(gestational_diabetes,delivery)."}
+{"sid": 7, "stmt": "timing(resolves_after,gestational_diabetes,shortly)."}
+{"sid": 8, "stmt": "is_a(type_1_diabetes,autoimmune_condition)."}
+{"sid": 8, "stmt": "attacks(immune_system,beta_cell)."}
+{"sid": 8, "stmt": "located_in(beta_cell,pancreas)."}
+{"sid": 8, "stmt": "prevents(immune_system_attack,insulin_production)."}
+{"sid": 9, "stmt": "present_from(type_1_diabetes,birth) :- not -present_from(type_1_diabetes,birth)."}
+{"sid": 9, "stmt": "develops_in(type_1_diabetes,early_life) :- not -develops_in(type_1_diabetes,early_life)."}
+{"sid": 10, "stmt": "occurs_when(type_2_diabetes,insulin_resistance)."}
+{"sid": 10, "stmt": "remains_in(glucose,bloodstream) :- insulin_resistance."}
+{"sid": 10, "stmt": "-absorbed_by(glucose,cells) :- insulin_resistance."}
+{"sid": 11, "stmt": "{ caused_by(diabetes_mellitus,genetic_condition) }."}
+{"sid": 11, "stmt": "example_of(monogenic_diabetes_syndrome,genetic_condition)."}
+{"sid": 11, "stmt": "example_of(neonatal_diabetes,monogenic_diabetes_syndrome)."}
+{"sid": 11, "stmt": "example_of(mody,monogenic_diabetes_syndrome)."}
+{"sid": 11, "stmt": "{ caused_by(diabetes_mellitus,pancreatic_disease) }."}
+{"sid": 11, "stmt": "example_of(pancreatitis,pancreatic_disease)."}
+{"sid": 11, "stmt": "{ caused_by(diabetes_mellitus,certain_medication) }."}
+{"sid": 11, "stmt": "{ caused_by(diabetes_mellitus,certain_chemical) }."}
+{"sid": 11, "stmt": "example_of(glucocorticoid,certain_medication)."}
+{"sid": 11, "stmt": "used_after(certain_medication,organ_transplantation)."}
+{"sid": 12, "stmt": "diagnosed_people(worldwide,diabetes_mellitus,200,million,1990)."}
+{"sid": 12, "stmt": "diagnosed_people(worldwide,diabetes_mellitus,828,million,2024)."}
+{"sid": 12, "stmt": "trend(diagnosed_people,diabetes_mellitus,increased_sharply)."}
+{"sid": 13, "stmt": "deaths_per_year(diabetes_mellitus,2000000)."}
+{"sid": 13, "stmt": "proportion(people_with_diabetes,unaware_of_condition,majority)."}
+{"sid": 13, "stmt": "proportion_at_least(people_with_diabetes,unaware_of_condition,above,50,percent)."}
+{"sid": 14, "stmt": "ratio(diabetes_mellitus,adults,1,7)."}
+{"sid": 14, "stmt": "proportion_of_cases(type_2_diabetes,diabetes_mellitus,above,95,percent)."}
+{"sid": 15, "stmt": "higher_than(diagnosed_people_current,projection_2045)."}
+{"sid": 15, "stmt": "projection(diabetes_mellitus,adults,783,million,2045)."}
+{"sid": 16, "stmt": "trend(prevalence,diabetes_mellitus,increasing)."}
+{"sid": 16, "stmt": "increase_degree(prevalence,low_middle_income_nations,most_dramatic)."}
+{"sid": 16, "stmt": "leading_cause_of_death(diabetes_mellitus,low_middle_income_nations,7)."}
+{"sid": 17, "stmt": "similar(diabetes_rate,women,men)."}
+{"sid": 18, "stmt": "expenditure(diabetes_healthcare,global,760,billion_usd,yearly)."}
+{"sid": 18, "stmt": "estimated(expenditure,diabetes_healthcare)."}
+{"sid": 19, "stmt": "common_symptom(increased_thirst,diabetes_mellitus)."}
+{"sid": 19, "stmt": "common_symptom(frequent_urination,diabetes_mellitus)."}
+{"sid": 19, "stmt": "common_symptom(extreme_hunger,diabetes_mellitus)."}
+{"sid": 19, "stmt": "common_symptom(unexplained_weight_loss,diabetes_mellitus)."}
+{"sid": 20, "stmt": "{ symptom(fatigue,diabetes_mellitus) }."}
+{"sid": 20, "stmt": "{ symptom(blurred_vision,diabetes_mellitus) }."}
+{"sid": 20, "stmt": "{ symptom(sweet_smelling_urine,diabetes_mellitus) }."}
+{"sid": 20, "stmt": "{ symptom(sweet_smelling_semen,diabetes_mellitus) }."}
+{"sid": 20, "stmt": "{ symptom(genital_itchiness,diabetes_mellitus) }."}
+{"sid": 20, "stmt": "due_to(genital_itchiness,candida_infection)."}
+{"sid": 20, "stmt": "non_specific(fatigue,diabetes_mellitus)."}
+{"sid": 21, "stmt": "proportion(people_with_diabetes,asymptomatic,half)."}
+{"sid": 21, "stmt": "{ asymptomatic(people_with_diabetes) }."}
+{"sid": 22, "stmt": "onset(type_1_diabetes,abrupt)."}
+{"sid": 22, "stmt": "follows(type_1_diabetes_onset,preclinical_phase)."}
+{"sid": 22, "stmt": "onset(type_2_diabetes,insidious)."}
+{"sid": 22, "stmt": "{ asymptomatic_for(type_2_diabetes_patient,many,years) }."}
+{"sid": 23, "stmt": "is_a(diabetic_ketoacidosis,medical_emergency)."}
+{"sid": 23, "stmt": "occurs_in(diabetic_ketoacidosis,type_1_diabetes) :- not -occurs_in(diabetic_ketoacidosis,type_1_diabetes)."}
+{"sid": 23, "stmt": "{ occurs_in(diabetic_ketoacidosis,type_2_diabetes) } :- longstanding(type_2_diabetes)."}
+{"sid": 23, "stmt": "{ occurs_in(diabetic_ketoacidosis,type_2_diabetes) } :- dysfunction(beta_cell,significant)."}
+{"sid": 24, "stmt": "production(ketone_body,excessive) :- present(diabetic_ketoacidosis)."}
+{"sid": 24, "stmt": "causes(ketone_body_excess,nausea)."}
+{"sid": 24, "stmt": "causes(ketone_body_excess,vomiting)."}
+{"sid": 24, "stmt": "causes(ketone_body_excess,abdominal_pain)."}
+{"sid": 24, "stmt": "causes(ketone_body_excess,acetone_breath)."}
+{"sid": 24, "stmt": "causes(ketone_body_excess,kussmaul_breathing)."}
+{"sid": 24, "stmt": "is_a(kussmaul_breathing,deep_breathing)."}
+{"sid": 24, "stmt": "causes(ketone_body_excess,decreased_consciousness) :- severe(diabetic_ketoacidosis)."}
+{"sid": 25, "stmt": "is_a(hyperosmolar_hyperglycemic_state,emergency)."}
+{"sid": 25, "stmt": "complication_of(hyperosmolar_hyperglycemic_state,diabetes_mellitus)."}
+{"sid": 25, "stmt": "characterized_by(hyperosmolar_hyperglycemic_state,dehydration)."}
+{"sid": 25, "stmt": "secondary_to(dehydration,hyperglycemia)."}
+{"sid": 25, "stmt": "severity(hyperglycemia,severe)."}
+{"sid": 25, "stmt": "results_in(hyperglycemia,hypernatremia)."}
+{"sid": 25, "stmt": "leads_to(hypernatremia,altered_mental_state)."}
+{"sid": 25, "stmt": "{ leads_to(hypernatremia,coma) }."}
+{"sid": 26, "stmt": "complication_of(hypoglycemia,insulin_treatment)."}
+{"sid": 26, "stmt": "used_in(insulin_treatment,diabetes_mellitus)."}
+{"sid": 27, "stmt": "{ symptom(sweating,hypoglycemia) }."}
+{"sid": 27, "stmt": "{ symptom(trembling,hypoglycemia) }."}
+{"sid": 27, "stmt": "{ symptom(palpitations,hypoglycemia) }."}
+{"sid": 27, "stmt": "severity(sweating,mild)."}
+{"sid": 27, "stmt": "severity(trembling,mild)."}
+{"sid": 27, "stmt": "severity(palpitations,mild)."}
+{"sid": 27, "stmt": "{ effect(impaired_cognition,hypoglycemia) }."}
+{"sid": 27, "stmt": "{ effect(confusion,hypoglycemia) }."}
+{"sid": 27, "stmt": "{ effect(seizures,hypoglycemia) }."}
+{"sid": 27, "stmt": "{ effect(coma,hypoglycemia) }."}
+{"sid": 27, "stmt": "{ effect(death,hypoglycemia) }."}
+{"sid": 27, "stmt": "rarity(death,hypoglycemia,rare)."}
+{"sid": 28, "stmt": "{ lowers(recurrent_hypoglycemia,glycemic_threshold) }."}
+{"sid": 28, "stmt": "{ -appear_before(mild_symptoms,cognitive_deterioration) } :- lowered(glycemic_threshold)."}
+{"sid": 29, "stmt": "{ sign_of(acanthosis_nigricans,insulin_resistance) }."}
+{"sid": 29, "stmt": "symptom(insulin_resistance,type_2_diabetes)."}
+{"sid": 30, "stmt": "long_term_complication(vascular_damage,diabetes_mellitus)."}
+{"sid": 30, "stmt": "level(vascular_damage,macrovascular)."}
+{"sid": 30, "stmt": "level(vascular_damage,microvascular)."}
+{"sid": 31, "stmt": "risk_multiplier(diabetes_mellitus,cardiovascular_disease,2)."}
+{"sid": 31, "stmt": "proportion_of_deaths(people_with_diabetes,coronary_artery_disease,about,75,percent)."}
+{"sid": 32, "stmt": "macrovascular_morbidity(stroke,diabetes_mellitus)."}
+{"sid": 32, "stmt": "macrovascular_morbidity(peripheral_artery_disease,diabetes_mellitus)."}
+{"sid": 33, "stmt": "affects(microvascular_disease,eyes)."}
+{"sid": 33, "stmt": "affects(microvascular_disease,kidneys)."}
+{"sid": 33, "stmt": "affects(microvascular_disease,nerves)."}
+{"sid": 33, "stmt": "occurs_in(microvascular_disease,diabetes_mellitus)."}
+{"sid": 34, "stmt": "is_a(diabetic_retinopathy,retinal_damage)."}
+{"sid": 34, "stmt": "most_common_cause(diabetic_retinopathy,blindness,working_age_people)."}
+{"sid": 35, "stmt": "{ affects(diabetes_mellitus,eyes) }."}
+{"sid": 35, "stmt": "{ causes(diabetes_mellitus,cataract) }."}
+{"sid": 35, "stmt": "{ causes(diabetes_mellitus,glaucoma) }."}
+{"sid": 36, "stmt": "recommended_visit(people_with_diabetes,optometrist,1,yearly)."}
+{"sid": 36, "stmt": "recommended_visit(people_with_diabetes,ophthalmologist,1,yearly)."}
+{"sid": 37, "stmt": "major_cause(diabetic_nephropathy,chronic_kidney_disease)."}
+{"sid": 37, "stmt": "proportion_of_dialysis_patients(diabetic_nephropathy,united_states,above,50,percent)."}
+{"sid": 38, "stmt": "is_a(diabetic_neuropathy,nerve_damage)."}
+{"sid": 38, "stmt": "manifestation(sensory_loss,diabetic_neuropathy)."}
+{"sid": 38, "stmt": "manifestation(neuropathic_pain,diabetic_neuropathy)."}
+{"sid": 38, "stmt": "manifestation(autonomic_dysfunction,diabetic_neuropathy)."}
+{"sid": 38, "stmt": "example_of(postural_hypotension,autonomic_dysfunction)."}
+{"sid": 38, "stmt": "example_of(diarrhea,autonomic_dysfunction)."}
+{"sid": 38, "stmt": "example_of(erectile_dysfunction,autonomic_dysfunction)."}
+{"sid": 39, "stmt": "predisposes_to(pain_sensation_loss,trauma)."}
+{"sid": 39, "stmt": "{ leads_to(trauma,diabetic_foot_problem) }."}
+{"sid": 39, "stmt": "example_of(ulceration,diabetic_foot_problem)."}
+{"sid": 40, "stmt": "long_term_complication(hearing_loss,diabetes_mellitus)."}
+{"sid": 41, "stmt": "{ causal_link(type_2_diabetes,gallstones) }."}
+{"sid": 41, "stmt": "based_on(causal_link_evidence,extensive_data)."}
+{"sid": 42, "stmt": "higher_risk(people_with_diabetes,gallstones,people_without_diabetes)."}
+{"sid": 43, "stmt": "linked(cognitive_deficit,diabetes_mellitus)."}
+{"sid": 43, "stmt": "greater_risk(diabetic_individuals,cognitive_decline,non_diabetic_individuals)."}
+{"sid": 43, "stmt": "greater_rate(diabetic_individuals,cognitive_decline,non_diabetic_individuals)."}
+{"sid": 44, "stmt": "increases_risk(diabetes_mellitus,dementia)."}
+{"sid": 44, "stmt": "risk_higher_if(dementia,earlier_diagnosis) :- diagnosed(diabetes_mellitus,earlier)."}
+{"sid": 45, "stmt": "predisposes_to(diabetes_mellitus,falls,elderly)."}
+{"sid": 45, "stmt": "higher_risk_in(falls,insulin_treated_elderly) :- not -higher_risk_in(falls,insulin_treated_elderly)."}
+{"sid": 47, "stmt": "classified_by(diabetes_mellitus,who)."}
+{"sid": 47, "stmt": "category_count(diabetes_classification,6)."}
+{"sid": 48, "stmt": "variability(diabetes_mellitus,more_variable_than_thought)."}
+{"sid": 48, "stmt": "{ combination_of_forms(individuals_with_diabetes) }."}
+{"sid": 49, "stmt": "proportion_of_cases(type_1_diabetes,diabetes_mellitus,between,5,10,percent)."}
+{"sid": 49, "stmt": "most_common_type_diagnosed(type_1_diabetes,patients,age(below,20,years))."}
+{"sid": 49, "stmt": "-used(juvenile_onset_diabetes)."}
+{"sid": 49, "stmt": "{ onset_in(type_1_diabetes,adulthood) }."}
+{"sid": 49, "stmt": "reason_not_used(juvenile_onset_diabetes,adult_onset_possible)."}
+{"sid": 50, "stmt": "characterized_by(type_1_diabetes,beta_cell_loss)."}
+{"sid": 50, "stmt": "located_in(beta_cell,pancreatic_islets)."}
+{"sid": 50, "stmt": "produces(beta_cell,insulin)."}
+{"sid": 50, "stmt": "leads_to(beta_cell_loss,insulin_deficiency)."}
+{"sid": 50, "stmt": "severity(insulin_deficiency,severe)."}
+{"sid": 50, "stmt": "subtype(type_1_diabetes,immune_mediated)."}
+{"sid": 50, "stmt": "subtype(type_1_diabetes,idiopathic)."}
+{"sid": 50, "stmt": "cause(idiopathic,unknown)."}
+{"sid": 51, "stmt": "proportion(type_1_diabetes_cases,immune_mediated,majority)."}
+{"sid": 51, "stmt": "causes(t_cell_autoimmune_attack,beta_cell_loss)."}
+{"sid": 51, "stmt": "causes(beta_cell_loss,insulin_deficiency)."}
+{"sid": 52, "stmt": "blood_sugar(type_1_diabetes_patient,irregular) :- not -blood_sugar(type_1_diabetes_patient,irregular)."}
+{"sid": 52, "stmt": "blood_sugar(type_1_diabetes_patient,unpredictable) :- not -blood_sugar(type_1_diabetes_patient,unpredictable)."}
+{"sid": 52, "stmt": "due_to(irregular_blood_sugar,insulin,very_low)."}
+{"sid": 52, "stmt": "due_to(irregular_blood_sugar,counter_response_to_hypoglycemia,impaired)."}
+{"sid": 53, "stmt": "heritability(type_1_diabetes,partly)."}
+{"sid": 53, "stmt": "influences_risk(hla_genotype,type_1_diabetes)."}
+{"sid": 53, "stmt": "proportion(genes,influence_risk_type_1,multiple)."}
+{"sid": 54, "stmt": "{ triggers(environmental_factor,type_1_diabetes) } :- genetically_susceptible(P)."}
+{"sid": 54, "stmt": "example_of(viral_infection,environmental_factor)."}
+{"sid": 54, "stmt": "example_of(diet,environmental_factor)."}
+{"sid": 55, "stmt": "implicated_in(virus,type_1_diabetes)."}
+{"sid": 55, "stmt": "proportion(virus,implicated_in_type_1,several)."}
+{"sid": 55, "stmt": "-evidence(stringent,viruses_trigger_diabetes,humans)."}
+{"sid": 56, "stmt": "status(diabetes_genes,still_researched)."}
+{"sid": 56, "stmt": "narrowed_by(diabetes_genes,gene_mutation_investigation)."}
+{"sid": 56, "stmt": "related_to(gene_mutation,beta_cell_insulin_production)."}
+{"sid": 57, "stmt": "contributes_to(environmental_response_genes,genetic_risk,diabetes_mellitus)."}
+{"sid": 57, "stmt": "example_of(metabolism,environmental_response_genes)."}
+{"sid": 57, "stmt": "example_of(pregnancy_symptoms,environmental_response_genes)."}
+{"sid": 57, "stmt": "example_of(autoimmune_disorder_development,environmental_response_genes)."}
+{"sid": 58, "stmt": "tested(diabetes_occurrence,monozygotic_twins)."}
+{"sid": 58, "stmt": "tested(diabetes_occurrence,dizygotic_twins)."}
+{"sid": 58, "stmt": "gives_insight(twin_diabetes_rates,genetic_component)."}
+{"sid": 59, "stmt": "greater_chance(monozygotic_twins,dizygotic_twins,type_1_diabetes)."}
+{"sid": 60, "stmt": "greater_rate(sibling_diabetes,type_2_diabetes,type_1_diabetes)."}
+{"sid": 61, "stmt": "indicates(twin_sibling_data,environmental_factor,type_2_diabetes,large)."}
+{"sid": 61, "stmt": "indicates(twin_sibling_data,genetic_factor,type_1_diabetes,some)."}
+{"sid": 62, "stmt": "concordance_rate(type_1_diabetes,identical_twins,about,50,percent)."}
+{"sid": 63, "stmt": "-fully_genetic(type_1_diabetes)."}
+{"sid": 63, "stmt": "indicates(twin_studies,inherited_risk,type_1_diabetes,some)."}
+{"sid": 39, "stmt": "most_common_cause(diabetic_foot_problem,lower_limb_amputation)."}
+{"sid": 39, "stmt": "non_traumatic(lower_limb_amputation)."}
+{"sid": 62, "stmt": "defined_as(concordance_rate,percentage_both_twins_affected)."}
+{"sid": 62, "stmt": "applies_to(concordance_rate,identical_twins)."}

@@ -1,0 +1,30 @@
+{
+ "35": [
+  {
+   "stmt": "has_many(dementia_symptoms,stage,several).",
+   "stored_under": 3
+  }
+ ],
+ "271": [
+  {
+   "stmt": "risk_factor(smoking,dementia).",
+   "stored_under": 19
+  },
+  {
+   "stmt": "risk_factor(obesity,dementia).",
+   "stored_under": 19
+  }
+ ],
+ "532": [
+  {
+   "stmt": "cause_of(small_strokes,vascular_dementia).",
+   "stored_under": 531
+  }
+ ],
+ "560": [
+  {
+   "stmt": "is_a(ronald_reagan,former_us_president).",
+   "stored_under": 515
+  }
+ ]
+}

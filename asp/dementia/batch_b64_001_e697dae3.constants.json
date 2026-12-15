@@ -1,0 +1,32 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "trouble_finding_words": "difficulty_finding_words",
+  "late_stage": "severe_stage",
+  "pseudodementia": "depressive_cognitive_disorder",
+  "huntington_disease_dementia": "huntington_dementia",
+  "get_out_of_bed": "getting_out_of_bed",
+  "loss_of_smell": "anosmia",
+  "amyloid_pet_imaging": "amyloid_pet_scan"
+ },
+ "refused": [
+  "memory_difficulty -> memory_impairment: the check did not confirm they are the same thing (memory difficulty in early dementia vs. memory impairment in the middle stage; related but not clearly one entity)",
+  "word_retrieval -> difficulty_finding_words: the check did not confirm they are the same thing (word retrieval is the process; difficulty finding words is the problem with it)",
+  "holding_new_information_difficulty -> holding_new_information: the check did not confirm they are the same thing (holding new information vs. the difficulty of doing so)",
+  "hiv_associated_neurocognitive_disorder -> hiv_associated_dementia: the check did not confirm they are the same thing (HIV-associated neurocognitive disorder and HIV-associated dementia are different conditions; dementia is only the severe form)",
+  "extracellular_amyloid_plaque -> amyloid_plaque: the check did not confirm they are the same thing (extracellular plaque is a specific location-type of amyloid plaque; the merge would change the located_in meaning)",
+  "different_brain_regions -> affects_different_brain_regions: the check did not confirm they are the same thing (a region set versus the action of affecting them)",
+  "later_stage -> late_stage_dementia: the check did not confirm they are the same thing (generic later stage of Alzheimer's versus late-stage dementia)",
+  "csf_analysis -> csf: the check did not confirm they are the same thing (an analysis procedure versus the fluid itself)",
+  "blood_biomarker -> blood: the check did not confirm they are the same thing (a biomarker versus the blood medium)",
+  "repeating_things -> repeated_questions: the check did not confirm they are the same thing (repeating things versus repeated questions, a specific form in a different stage)",
+  "mild_neurocognitive_impairment_alzheimers -> mild_alzheimers_disease: the check did not confirm they are the same thing (mild NCI due to AD versus mild AD, separate conditions)",
+  "dementia_like_symptoms -> dementia: the check did not confirm they are the same thing (dementia-like symptoms are not dementia itself)",
+  "recognizing_familiar_people -> familiar_faces: the check did not confirm they are the same thing (recognizing people is an ability, faces are the thing recognized)",
+  "swallowing_difficulty -> swallowing: the check did not confirm they are the same thing (a difficulty versus the function itself)",
+  "person_affected -> late_stage_dementia_patient: the check did not confirm they are the same thing (generic affected person vs late-stage dementia patient group)",
+  "lewy_body_disease -> lewy_body_dementia: the check did not confirm they are the same thing (Lewy body disease vs Lewy body dementia; disease broader and the statements differ)",
+  "eating_changes -> eating: the check did not confirm they are the same thing (changes in eating vs eating itself)",
+  "liquidizing_food -> thick_puree: the check did not confirm they are the same thing (action of liquidizing vs resulting pur\u00e9e)"
+ ]
+}

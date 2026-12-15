@@ -1,0 +1,203 @@
+{"sid": 128, "stmt": "occurs_when(embolic_infarction,emboli_formed_elsewhere)."}
+{"sid": 128, "stmt": "located_in(emboli_formed_elsewhere,circulatory_system)."}
+{"sid": 128, "stmt": "formed_in(emboli,heart) :- not -formed_in(emboli,heart)."}
+{"sid": 128, "stmt": "consequence_of(emboli_formation_in_heart,atrial_fibrillation)."}
+{"sid": 128, "stmt": "{ formed_in(emboli,carotid_artery) }."}
+{"sid": 128, "stmt": "breaks_off(emboli,source_site)."}
+{"sid": 128, "stmt": "enters(emboli,cerebral_circulation)."}
+{"sid": 128, "stmt": "lodges_in(emboli,brain_blood_vessel)."}
+{"sid": 128, "stmt": "blocks(emboli,brain_blood_vessel)."}
+{"sid": 129, "stmt": "blocked(brain_blood_vessel,stroke)."}
+{"sid": 129, "stmt": "energy_level(brain,low)."}
+{"sid": 129, "stmt": "caused_by(low_energy_level,blocked_brain_blood_vessel)."}
+{"sid": 129, "stmt": "uses(brain,anaerobic_metabolism)."}
+{"sid": 129, "stmt": "location(anaerobic_metabolism,ischemic_brain_tissue)."}
+{"sid": 129, "stmt": "caused_by(anaerobic_metabolism_use,low_energy_level)."}
+{"sid": 130, "stmt": "produces(anaerobic_metabolism,atp,less)."}
+{"sid": 130, "stmt": "releases(anaerobic_metabolism,lactic_acid)."}
+{"sid": 130, "stmt": "by_product_of(lactic_acid,anaerobic_metabolism)."}
+{"sid": 131, "stmt": "is_a(lactic_acid,irritant)."}
+{"sid": 131, "stmt": "{ destroys(lactic_acid,cell) }."}
+{"sid": 131, "stmt": "is_a(lactic_acid,acid)."}
+{"sid": 131, "stmt": "disrupts(lactic_acid,acid_base_balance_brain)."}
+{"sid": 131, "stmt": "reason_for(destroys_cells,acid_nature_and_disruption)."}
+{"sid": 132, "stmt": "referred_to_as(ischemic_area,ischemic_penumbra)."}
+{"sid": 133, "stmt": "transitions(ischemic_penumbra,tissue_remodeling_damage,tissue_remodeling_repair)."}
+{"sid": 133, "stmt": "occurs_after(transition,initial_ischemic_event)."}
+{"sid": 134, "stmt": "depleted_in(oxygen,ischemic_brain_tissue)."}
+{"sid": 134, "stmt": "depleted_in(glucose,ischemic_brain_tissue)."}
+{"sid": 134, "stmt": "fails(production,high_energy_phosphate_compound)."}
+{"sid": 134, "stmt": "example_of(atp,high_energy_phosphate_compound)."}
+{"sid": 134, "stmt": "example_of(ion_pumping,energy_dependent_process)."}
+{"sid": 134, "stmt": "necessary_for(energy_dependent_process,tissue_cell_survival)."}
+{"sid": 135, "stmt": "sets_off(failure_atp_production,interrelated_events)."}
+{"sid": 135, "stmt": "sets_off(failure_energy_dependent_process,interrelated_events)."}
+{"sid": 135, "stmt": "leads_to(interrelated_events,cellular_injury)."}
+{"sid": 135, "stmt": "leads_to(interrelated_events,cell_death)."}
+{"sid": 136, "stmt": "major_cause(glutamate_release,neuronal_injury,ischemic_stroke)."}
+{"sid": 136, "stmt": "is_a(glutamate,excitatory_neurotransmitter)."}
+{"sid": 137, "stmt": "concentration(glutamate,outside_nervous_system_cells,low)."}
+{"sid": 137, "stmt": "normally(kept_by(glutamate_concentration,uptake_carrier))."}
+{"sid": 137, "stmt": "powered_by(uptake_carrier,ion_concentration_gradient)."}
+{"sid": 137, "stmt": "across(ion_concentration_gradient,cell_membrane)."}
+{"sid": 137, "stmt": "regulated_by(ion_concentration_gradient,sodium_ion,mainly)."}
+{"sid": 138, "stmt": "cuts_off(stroke,oxygen_supply)."}
+{"sid": 138, "stmt": "cuts_off(stroke,glucose_supply)."}
+{"sid": 138, "stmt": "powers(oxygen_and_glucose,ion_pump)."}
+{"sid": 138, "stmt": "maintains(ion_pump,ion_concentration_gradient)."}
+{"sid": 139, "stmt": "runs_down(transmembrane_ion_gradient,stroke)."}
+{"sid": 139, "stmt": "reverses(glutamate_transporter,direction)."}
+{"sid": 139, "stmt": "releases(glutamate_transporter,glutamate,extracellular_space)."}
+{"sid": 139, "stmt": "result_of(reversal_glutamate_transporter,gradient_run_down)."}
+{"sid": 140, "stmt": "acts_on(glutamate,receptor_nerve_cell)."}
+{"sid": 140, "stmt": "acts_on(glutamate,nmda_receptor,especially)."}
+{"sid": 140, "stmt": "produces(glutamate,calcium_influx)."}
+{"sid": 140, "stmt": "activates(calcium_influx,enzyme)."}
+{"sid": 140, "stmt": "digests(enzyme,protein)."}
+{"sid": 140, "stmt": "digests(enzyme,lipid)."}
+{"sid": 140, "stmt": "digests(enzyme,nuclear_material)."}
+{"sid": 141, "stmt": "{ leads_to(calcium_influx,mitochondrial_failure) }."}
+{"sid": 141, "stmt": "{ leads_to(mitochondrial_failure,energy_depletion) }."}
+{"sid": 141, "stmt": "{ triggers(mitochondrial_failure,programmed_cell_death) }."}
+{"sid": 142, "stmt": "induces(ischemia,oxygen_free_radical)."}
+{"sid": 142, "stmt": "induces(ischemia,reactive_oxygen_species)."}
+{"sid": 143, "stmt": "damages(oxygen_free_radical,cellular_element)."}
+{"sid": 143, "stmt": "damages(oxygen_free_radical,extracellular_element)."}
+{"sid": 143, "stmt": "damages(reactive_oxygen_species,cellular_element)."}
+{"sid": 143, "stmt": "damages(reactive_oxygen_species,extracellular_element)."}
+{"sid": 144, "stmt": "{ damages(oxygen_free_radical,endothelium) }."}
+{"sid": 144, "stmt": "{ damages(reactive_oxygen_species,endothelium) }."}
+{"sid": 145, "stmt": "same_for(ischemic_cascade,any_ischemic_tissue)."}
+{"sid": 145, "stmt": "referred_to_as(ischemic_processes,ischemic_cascade)."}
+{"sid": 146, "stmt": "vulnerability(brain_tissue,ischemia,especially_high)."}
+{"sid": 146, "stmt": "respiratory_reserve(brain_tissue,little)."}
+{"sid": 146, "stmt": "dependent_on(brain_tissue,aerobic_metabolism,completely)."}
+{"sid": 146, "stmt": "-dependent_on(most_other_organs,aerobic_metabolism,completely)."}
+{"sid": 147, "stmt": "possesses(brain,collateral_system)."}
+{"sid": 148, "stmt": "relies_on(collateral_system,connection_carotid_vertebral_arteries)."}
+{"sid": 148, "stmt": "connection_via(carotid_artery,vertebral_artery,circle_of_willis)."}
+{"sid": 148, "stmt": "relies_on(collateral_system,major_cerebral_hemisphere_arteries,lesser_extent)."}
+{"sid": 149, "stmt": "{ disrupts(circle_of_willis_variation,collateral_system) }."}
+{"sid": 149, "stmt": "{ disrupts(collateral_vessel_caliber,collateral_system) }."}
+{"sid": 149, "stmt": "{ disrupts(atherosclerosis,collateral_system) }."}
+{"sid": 149, "stmt": "example_of(atherosclerosis,acquired_arterial_lesion)."}
+{"sid": 149, "stmt": "{ disrupts(acquired_arterial_lesion,collateral_system) }."}
+{"sid": 149, "stmt": "increases_risk(collateral_system_disruption,brain_ischemia)."}
+{"sid": 150, "stmt": "depends_on(brain_damage_extent,ischemia_duration)."}
+{"sid": 150, "stmt": "depends_on(brain_damage_extent,ischemia_severity)."}
+{"sid": 151, "stmt": "causes(brain_ischemia_condition,neuron_death,some)."}
+{"sid": 151, "stmt": "duration(brain_ischemia,above,5,minutes)."}
+{"sid": 151, "stmt": "perfusion(brain,below,5,percent_of_normal)."}
+{"sid": 152, "stmt": "damage_speed(mild_ischemia,slow)."}
+{"sid": 152, "stmt": "{ time_to_destroy(brain_tissue,at_most,6,hours,mild_ischemia) }."}
+{"sid": 153, "stmt": "severity(ischemia,severe)."}
+{"sid": 153, "stmt": "duration(severe_ischemia,above,15,30,minutes)."}
+{"sid": 153, "stmt": "dies(affected_brain_tissue,all)."}
+{"sid": 153, "stmt": "leads_to(severe_ischemia,infarction)."}
+{"sid": 154, "stmt": "affects(temperature,rate_brain_damage)."}
+{"sid": 154, "stmt": "accelerates(hyperthermia,brain_damage)."}
+{"sid": 154, "stmt": "slows(hypothermia,brain_damage)."}
+{"sid": 154, "stmt": "affects(other_factor,rate_brain_damage)."}
+{"sid": 155, "stmt": "{ reduces(blood_flow_restoration,injury) }."}
+{"sid": 155, "stmt": "{ reverses(blood_flow_restoration,injury) }."}
+{"sid": 155, "stmt": "especially_effective(blood_flow_restoration,tissue_not_irreversibly_damaged)."}
+{"sid": 155, "stmt": "timing(blood_flow_restoration,prompt)."}
+{"sid": 156, "stmt": "important(blood_flow_restoration,penumbra,particularly)."}
+{"sid": 156, "stmt": "severity(penumbra,moderate)."}
+{"sid": 156, "stmt": "surrounds(penumbra,severe_ischemia_area)."}
+{"sid": 156, "stmt": "{ salvageable(penumbra) }."}
+{"sid": 156, "stmt": "reason_for(salvageable_penumbra,collateral_flow)."}
+{"sid": 157, "stmt": "classified_by(hemorrhagic_stroke,underlying_pathology)."}
+{"sid": 158, "stmt": "proportion(hemorrhagic_stroke_cause,listed_cause,some)."}
+{"sid": 158, "stmt": "causes(hypertensive_hemorrhage,hemorrhagic_stroke)."}
+{"sid": 158, "stmt": "causes(ruptured_aneurysm,hemorrhagic_stroke)."}
+{"sid": 158, "stmt": "causes(ruptured_av_fistula,hemorrhagic_stroke)."}
+{"sid": 158, "stmt": "causes(transformation_prior_ischemic_infarction,hemorrhagic_stroke)."}
+{"sid": 158, "stmt": "causes(drug_induced_bleeding,hemorrhagic_stroke)."}
+{"sid": 159, "stmt": "causes(hemorrhagic_stroke,tissue_injury)."}
+{"sid": 159, "stmt": "mechanism(tissue_injury,tissue_compression)."}
+{"sid": 159, "stmt": "caused_by(tissue_compression,expanding_hematoma)."}
+{"sid": 160, "stmt": "{ leads_to(hematoma_pressure,blood_supply_loss) }."}
+{"sid": 160, "stmt": "{ leads_to(blood_supply_loss,infarction) }."}
+{"sid": 160, "stmt": "has_effect(brain_hemorrhage_blood,direct_toxic_effect_vasculature) :- not -has_effect(brain_hemorrhage_blood,direct_toxic_effect_vasculature)."}
+{"sid": 161, "stmt": "contributes_to(inflammation,secondary_brain_injury)."}
+{"sid": 161, "stmt": "occurs_after(secondary_brain_injury,hemorrhage)."}
+{"sid": 162, "stmt": "diagnosed_by(stroke,neurological_examination)."}
+{"sid": 162, "stmt": "example_of(nihss,neurological_examination)."}
+{"sid": 162, "stmt": "diagnosed_by(stroke,ct_scan)."}
+{"sid": 162, "stmt": "performed_without(ct_scan,contrast_enhancement) :- not -performed_without(ct_scan,contrast_enhancement)."}
+{"sid": 162, "stmt": "diagnosed_by(stroke,mri_scan)."}
+{"sid": 162, "stmt": "diagnosed_by(stroke,doppler_ultrasound)."}
+{"sid": 162, "stmt": "diagnosed_by(stroke,arteriography)."}
+{"sid": 163, "stmt": "diagnosis_basis(stroke,clinical)."}
+{"sid": 163, "stmt": "assists(imaging_technique,stroke_diagnosis)."}
+{"sid": 164, "stmt": "assists(imaging_technique,subtype_determination)."}
+{"sid": 164, "stmt": "assists(imaging_technique,cause_determination)."}
+{"sid": 165, "stmt": "-used_commonly(blood_test,stroke_diagnosis)."}
+{"sid": 165, "stmt": "{ helps_find(blood_test,likely_cause) }."}
+{"sid": 166, "stmt": "{ helps_establish(autopsy,time_onset_to_death) }."}
+{"sid": 167, "stmt": "helps_evaluate(physical_examination,stroke_location)."}
+{"sid": 167, "stmt": "helps_evaluate(physical_examination,stroke_severity)."}
+{"sid": 167, "stmt": "includes(physical_examination,medical_history_of_symptoms)."}
+{"sid": 167, "stmt": "includes(physical_examination,neurological_status)."}
+{"sid": 168, "stmt": "{ gives_score(physical_examination,nih_stroke_scale) }."}
+{"sid": 169, "stmt": "context(diagnosis_ischemic_stroke,emergency_setting)."}
+{"sid": 170, "stmt": "context(diagnosis_hemorrhagic_stroke,emergency_setting)."}
+{"sid": 171, "stmt": "more_sensitive(mri_scan,chronic_hemorrhage)."}
+{"sid": 172, "stmt": "{ helpful_for(spect,stable_stroke_assessment) }."}
+{"sid": 172, "stmt": "{ helpful_for(pet_ct,stable_stroke_assessment) }."}
+{"sid": 172, "stmt": "is_a(spect,nuclear_medicine_scan)."}
+{"sid": 172, "stmt": "is_a(pet_ct,nuclear_medicine_scan)."}
+{"sid": 173, "stmt": "documents(spect,cerebral_blood_flow)."}
+{"sid": 173, "stmt": "shows(pet_fdg,cerebral_glucose_metabolism)."}
+{"sid": 174, "stmt": "{ -detects(ct_scan,ischemic_stroke) }."}
+{"sid": 174, "stmt": "especially_when(ct_scan_misses,small_stroke)."}
+{"sid": 174, "stmt": "especially_when(ct_scan_misses,recent_onset)."}
+{"sid": 174, "stmt": "especially_when(ct_scan_misses,brainstem_or_cerebellum)."}
+{"sid": 174, "stmt": "same_as(brainstem_or_cerebellum_stroke,posterior_circulation_infarct)."}
+{"sid": 175, "stmt": "better_at_detecting(mri,ct_scan,posterior_circulation_infarct)."}
+{"sid": 175, "stmt": "uses(mri,diffusion_weighted_imaging)."}
+{"sid": 176, "stmt": "used_more_for(ct_scan,ruling_out_stroke_mimic)."}
+{"sid": 176, "stmt": "used_more_for(ct_scan,detecting_bleeding)."}
+{"sid": 177, "stmt": "associated_with(leptomeningeal_collateral_circulation,better_outcome,recanalization_treatment)."}
+{"sid": 178, "stmt": "affects(cerebrovascular_reserve_capacity,stroke_outcome)."}
+{"sid": 178, "stmt": "defined_as_increase(cerebrovascular_reserve_capacity,cerebral_blood_flow,purposeful_stimulation)."}
+{"sid": 178, "stmt": "example_of(inhaled_carbon_dioxide,purposeful_stimulation)."}
+{"sid": 178, "stmt": "example_of(intravenous_acetazolamide,purposeful_stimulation)."}
+{"sid": 179, "stmt": "measured_by(cerebral_blood_flow_increase,pet_scan)."}
+{"sid": 179, "stmt": "measured_by(cerebral_blood_flow_increase,transcranial_doppler_sonography)."}
+{"sid": 181, "stmt": "{ performed(other_studies,cause_determination) } :- diagnosed(stroke)."}
+{"sid": 182, "stmt": "important(determine_peripheral_embolic_source,particularly)."}
+{"sid": 183, "stmt": "{ varies(test_selection) }."}
+{"sid": 184, "stmt": "used_for(listed_technique,cause_determination) :- not -used_for(listed_technique,cause_determination)."}
+{"sid": 185, "stmt": "{ identifies(ct_or_mri_contrast,brain_artery_abnormality) } :- hemorrhagic_stroke."}
+{"sid": 185, "stmt": "example_of(aneurysm,brain_artery_abnormality)."}
+{"sid": 185, "stmt": "{ identifies(ct_or_mri_contrast,other_bleeding_source) } :- hemorrhagic_stroke."}
+{"sid": 185, "stmt": "used_if_no_cause(structural_mri,ct_or_mri_contrast)."}
+{"sid": 186, "stmt": "{ performed(cerebral_angiography) } :- no_reason_identified."}
+{"sid": 186, "stmt": "requires(cerebral_angiography,intravascular_catheter_access)."}
+{"sid": 186, "stmt": "{ causes(cerebral_angiography,stroke) }."}
+{"sid": 186, "stmt": "{ causes(cerebral_angiography,insertion_site_complication) }."}
+{"sid": 186, "stmt": "reserved_for(cerebral_angiography,specific_situation)."}
+{"sid": 186, "stmt": "reason_for(reserved,risks)."}
+{"sid": 187, "stmt": "{ used_for(ct_or_mri_venography,cerebral_vein_examination) } :- suspected_venous_thrombosis."}
+{"sid": 188, "stmt": "misdiagnosis_rate(ischemic_stroke,between,2,26,percent)."}
+{"sid": 189, "stmt": "defined_as(stroke_chameleon,stroke_diagnosed_as_other)."}
+{"sid": 190, "stmt": "{ misdiagnosed_with(person_without_stroke,stroke) }."}
+{"sid": 191, "stmt": "bleeding_rate(thrombolytic,intracerebral,between,1,2,percent)."}
+{"sid": 191, "stmt": "lower_than(bleeding_rate_misdiagnosed,bleeding_rate_stroke_patient)."}
+{"sid": 134, "stmt": "leads_to(depletion,failure,production,high_energy_phosphate_compound)."}
+{"sid": 134, "stmt": "depleted(oxygen_or_glucose)."}
+{"sid": 134, "stmt": "leads_to(production_failure,energy_dependent_process_failure)."}
+{"sid": 146, "stmt": "reason_for(brain_vulnerability,little_respiratory_reserve)."}
+{"sid": 146, "stmt": "reason_for(brain_vulnerability,aerobic_dependence)."}
+{"sid": 147, "stmt": "compensates(collateral_system,inadequate_flow,single_artery)."}
+{"sid": 160, "stmt": "has_effect(brain_hemorrhage_blood,direct_toxic_effect,brain_tissue) :- not -has_effect(brain_hemorrhage_blood,direct_toxic_effect,brain_tissue)."}
+{"sid": 180, "stmt": "associated_with(leptomeningeal_collateral_circulation,reduced_reserve_capacity,cerebrovascular)."}
+{"sid": 180, "stmt": "condition_of(leptomeningeal_collateral_circulation,internal_carotid_obstruction,one_side)."}
+{"sid": 182, "stmt": "reason_for(importance,stroke_treatment)."}
+{"sid": 182, "stmt": "reason_for(importance,stroke_diagnosis)."}
+{"sid": 183, "stmt": "reason_for(test_selection_variation,cause_variation)."}
+{"sid": 183, "stmt": "varies_with(cause,stroke,age)."}
+{"sid": 183, "stmt": "varies_with(cause,stroke,comorbidity)."}
+{"sid": 183, "stmt": "varies_with(cause,stroke,clinical_presentation)."}

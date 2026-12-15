@@ -1,0 +1,27 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "american_academy_of_pediatrics": "aap",
+  "clinic_blood_pressure": "office_blood_pressure"
+ },
+ "refused": [
+  "office_blood_pressure_measurement -> office_blood_pressure: the check did not confirm they are the same thing (a measurement procedure and the blood pressure type measured)",
+  "cochrane_findings -> cochrane_review: the check did not confirm they are the same thing (the findings of a review and the review itself)",
+  "people_with_diabetes -> diabetes: the check did not confirm they are the same thing (people with diabetes and the condition diabetes)",
+  "elevated_blood_pressure -> high_blood_pressure: the check did not confirm they are the same thing (the sentences differ in scope: a defining term versus a term needing confirmation, so merging could change what they say)",
+  "jnc_8_experts -> jnc_8: the check did not confirm they are the same thing (the experts in the groups and the guideline body itself)",
+  "low_sodium_diet -> salt_reduction: the check did not confirm they are the same thing (a low sodium diet and reducing salt intake are not the same thing)",
+  "single_antihypertensive_medication -> medication: the check did not confirm they are the same thing (a single medication is narrower than medication in general)",
+  "effective_lifestyle_modification -> lifestyle_modification: the check did not confirm they are the same thing (effective lifestyle modification is narrower than lifestyle modification in general)",
+  "increased_dietary_potassium -> potassium: the check did not confirm they are the same thing (increasing intake vs the nutrient itself)",
+  "reduces_cardiovascular_disease -> preventing_cardiovascular_disease: the check did not confirm they are the same thing (a claim about reduction vs the outcome of prevention)",
+  "reduces_mortality -> mortality: the check did not confirm they are the same thing (reduction of mortality vs mortality itself)",
+  "experts -> expert_groups: the check did not confirm they are the same thing (some individual experts vs expert groups)",
+  "long_term_complications -> long_term_ill_health: the check did not confirm they are the same thing (complications vs ill-health risk, not clearly identical)",
+  "antihypertensive_medication_versus_placebo -> antihypertensive_medication: the check did not confirm they are the same thing (a comparison against placebo vs the medication itself)",
+  "high_hypertension -> hypertension: the check did not confirm they are the same thing (severe hypertension vs hypertension in general)",
+  "other_antihypertensives -> antihypertensive_medications: the check did not confirm they are the same thing (other antihypertensives are a subset of all of them)",
+  "blood_pressure_medication -> antihypertensive_medications: the check did not confirm they are the same thing (general blood pressure medication vs the antihypertensive class, unclear scope)",
+  "diastolic_blood_pressure -> systolic_or_diastolic: the check did not confirm they are the same thing (diastolic only vs systolic or diastolic)"
+ ]
+}

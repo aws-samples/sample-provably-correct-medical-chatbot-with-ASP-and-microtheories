@@ -1,0 +1,28 @@
+{
+ "id": "diabetes",
+ "questions_generated": 449,
+ "statements_rejected": 0,
+ "quantity_findings": 0,
+ "answer_evaluation": {
+  "questions": 50,
+  "correct": 46,
+  "incorrect": 2,
+  "no_answer": 2,
+  "accuracy": 0.92,
+  "file": "data/eval/diabetes-50.freq.jsonl"
+ },
+ "yesno_evaluation": {
+  "questions": 51,
+  "correct": 51,
+  "incorrect": 0,
+  "no_answer": 0,
+  "accuracy": 1.0,
+  "file": "data/eval/diabetes-51.yesno-freq.jsonl"
+ },
+ "faithfulness": {
+  "claim_coverage": 0.769,
+  "sentence_full_coverage": 0.553,
+  "statement_soundness": 0.856
+ },
+ "note": "Evaluation questions were generated from the same source sentences as the theory; they are not a held-out set."
+}

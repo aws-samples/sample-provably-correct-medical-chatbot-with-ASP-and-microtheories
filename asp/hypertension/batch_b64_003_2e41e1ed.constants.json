@@ -1,0 +1,8 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "apparent_resistant_hypertension": "pseudoresistant_hypertension",
+  "high_blood_pressure": "hypertension"
+ },
+ "refused": []
+}

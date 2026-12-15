@@ -1,0 +1,74 @@
+{
+ "within_batch": {
+  "0": {
+   "decreased_salt_intake": "reduced_salt_intake",
+   "physical_exercise": "exercise_training",
+   "people_with_hypertension": "hypertensive_people",
+   "renal_artery_narrowing": "renal_artery_stenosis"
+  },
+  "1": {
+   "ambulatory_monitoring": "ambulatory_blood_pressure_monitoring",
+   "pulse_pressure_high": "pulse_pressure_increased",
+   "hyperuricemia": "elevated_uric_acid"
+  },
+  "2": {
+   "lifestyle_modification": "lifestyle_changes",
+   "antihypertensive_medications": "antihypertensive_medication",
+   "office_blood_pressure_measurement": "office_blood_pressure"
+  },
+  "3": {},
+  "4": {}
+ },
+ "across_batches": {
+  "ace_inhibitor": "ace_inhibitors",
+  "angiotensin_receptor_blocker": "angiotensin_receptor_blockers",
+  "calcium_channel_blocker": "calcium_channel_blockers",
+  "beta_blocker": "beta_blockers",
+  "thiazide_diuretics": "thiazide_diuretic",
+  "high_blood_pressure": "hypertension",
+  "primary_hypertension": "essential_hypertension",
+  "ambulatory_monitoring": "ambulatory_blood_pressure_monitoring",
+  "clinic_blood_pressure": "office_blood_pressure",
+  "home_monitoring": "home_blood_pressure_monitoring",
+  "children_with_hypertension": "hypertension_in_children",
+  "sodium_intake_excessive": "excess_salt_intake",
+  "reduced_salt_intake": "reducing_salt_intake",
+  "low_birthweight": "low_birth_weight",
+  "hypertension_patients": "hypertensive_people",
+  "unaware_of_condition": "unaware_of_hypertension",
+  "world_hypertension_league": "whl",
+  "single_antihypertensive_medication": "single_medication",
+  "sympathetic_nervous_system_abnormality": "sympathetic_abnormality",
+  "apparent_resistant_hypertension": "pseudoresistant_hypertension",
+  "hypertension_in_pregnancy": "pregnancy_hypertension",
+  "dietary_approaches_hypertension": "dash_diet",
+  "increased_potassium_intake": "increasing_dietary_potassium",
+  "exercise_training": "exercise",
+  "global_population": "world_population"
+ },
+ "refused": [
+  "batch 1: home_blood_pressure_monitoring -> home_monitoring: the check did not confirm they are the same thing (home monitoring over 7 days vs generic home monitoring; the names may cover other durations or settings)",
+  "batch 2: cardiovascular_health -> cardiovascular_health_status: the check did not confirm they are the same thing (health vs. a status/measure of it; the sentences use them differently)",
+  "batch 2: lower_blood_pressure -> lowers_blood_pressure: the check did not confirm they are the same thing (goal 'lower blood pressure' vs. the action/claim 'lowers blood pressure')",
+  "batch 2: single_antihypertensive_medication -> single_medication: the check did not confirm they are the same thing (single_medication is generic, not specifically antihypertensive)",
+  "batch 3: world_hypertension_league -> whl: world_hypertension_league is used by more than one statement",
+  "batch 4: achieving_bp_control -> blood_pressure_control: the check did not confirm they are the same thing ('achieving_bp_control' is an action or goal. 'blood_pressure_control' is the state itself. The two statements use them in different roles, so a merge would change what they say.)",
+  "across batches: cochrane_reviews -> cochrane_review_2020: the names differ in a number",
+  "across batches: ambulatory_blood_pressure -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (a blood pressure measure vs the monitoring procedure)",
+  "across batches: avoid_potassium_supplements -> potassium_supplements: the check did not confirm they are the same thing (avoidance action vs the supplements)",
+  "across batches: nhlbi -> nhbpep: the check did not confirm they are the same thing (different organizations; NHLBI vs NHBPEP)",
+  "across batches: pulse_pressure_increased -> pulse_pressure: the check did not confirm they are the same thing (increased pulse pressure is a state of the measure, not the measure itself)",
+  "across batches: systolic_pressure_high -> systolic_pressure: the check did not confirm they are the same thing (high systolic pressure is a state, not the measurement)",
+  "across batches: confirm_hypertension_diagnosis -> hypertension_diagnosis: the check did not confirm they are the same thing (confirming the diagnosis is an action, not the diagnosis itself)",
+  "across batches: pre_existing_hypertension -> pregnancy_hypertension: the check did not confirm they are the same thing (pre-existing hypertension is a subtype of pregnancy hypertension)",
+  "across batches: detect_heart_muscle_thickening -> heart_muscle_thickening: the check did not confirm they are the same thing (detecting is an action, not the thickening)",
+  "across batches: unlabeled_people -> burden_unlabeled: the check did not confirm they are the same thing (people vs burden)",
+  "across batches: bloodletting -> leeches: the check did not confirm they are the same thing (bloodletting and leeches are distinct methods)",
+  "across batches: sodium_thiocyanate_use -> sodium_thiocyanate: the check did not confirm they are the same thing (the use of a chemical is not the chemical itself)",
+  "across batches: low_sodium_diet -> reduced_salt_intake: the check did not confirm they are the same thing (low sodium diet and reduced salt intake are related but not identical)",
+  "across batches: reduced_alcohol_intake -> increasing_alcohol_intake: the check did not confirm they are the same thing (reduced and increased alcohol intake are opposite)",
+  "across batches: target_organ_damage -> organ_damage: the check did not confirm they are the same thing (target organ damage in dogs differs from general organ damage)",
+  "across batches: us_adults -> united_states: the check did not confirm they are the same thing (US adults is a subset of the US population)",
+  "across batches: coronary_artery_disease -> heart_disease: the check did not confirm they are the same thing (coronary artery disease is a specific kind of heart disease, not the same entity)"
+ ]
+}

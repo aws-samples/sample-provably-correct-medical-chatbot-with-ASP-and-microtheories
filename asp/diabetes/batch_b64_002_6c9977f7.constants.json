@@ -1,0 +1,9 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diabetes_complications": "diabetes_complication",
+  "kidney": "kidneys",
+  "fasting_test": "fasting_glucose"
+ },
+ "refused": []
+}

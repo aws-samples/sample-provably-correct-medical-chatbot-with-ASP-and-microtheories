@@ -1,0 +1,235 @@
+{"sid": 64, "stmt": "{ includes(treatment_plan,plant_dominant_diet) }."}
+{"sid": 64, "stmt": "diet_component(plant_dominant_diet,protein,less)."}
+{"sid": 64, "stmt": "diet_component(plant_dominant_diet,salt,less)."}
+{"sid": 64, "stmt": "{ includes(treatment_plan,blood_pressure_medication) }."}
+{"sid": 64, "stmt": "{ includes(treatment_plan,blood_sugar_medication) }."}
+{"sid": 64, "stmt": "used_to(blood_pressure_medication,control_blood_pressure)."}
+{"sid": 64, "stmt": "used_to(blood_sugar_medication,control_blood_sugar)."}
+{"sid": 64, "stmt": "{ includes(treatment_plan,anti_inflammatory_drug) }."}
+{"sid": 64, "stmt": "property(anti_inflammatory_drug,newer)."}
+{"sid": 64, "stmt": "treatment_plan_for(treatment_plan,chronic_kidney_disease)."}
+{"sid": 65, "stmt": "{ focus_of(doctors,managing_heart_disease_risk) }."}
+{"sid": 65, "stmt": "{ focus_of(doctors,preventing_infection) }."}
+{"sid": 65, "stmt": "{ focus_of(doctors,avoiding_kidney_damage) }."}
+{"sid": 65, "stmt": "damage_kind(kidney_damage,further)."}
+{"sid": 66, "stmt": "{ needed(dialysis,chronic_kidney_disease,eventually) }."}
+{"sid": 66, "stmt": "{ helps(gradual_transition_to_dialysis,preserve_remaining_kidney_function) }."}
+{"sid": 67, "stmt": "ongoing(research,chronic_kidney_disease_management)."}
+{"sid": 67, "stmt": "used_to(research,improve_ckd_management)."}
+{"sid": 67, "stmt": "used_to(research,improve_patient_outcomes)."}
+{"sid": 68, "stmt": "recommended_as(acei,first_line_agent,chronic_kidney_disease)."}
+{"sid": 68, "stmt": "recommended_as(arb,first_line_agent,chronic_kidney_disease)."}
+{"sid": 68, "stmt": "recommended_because(acei,slows_kidney_function_decline)."}
+{"sid": 68, "stmt": "recommended_because(arb,slows_kidney_function_decline)."}
+{"sid": 68, "stmt": "found_to(acei,slow_kidney_function_decline)."}
+{"sid": 68, "stmt": "found_to(arb,slow_kidney_function_decline)."}
+{"sid": 69, "stmt": "compared_with(acei,placebo,chronic_kidney_disease)."}
+{"sid": 69, "stmt": "compared_with(arb,placebo,chronic_kidney_disease)."}
+{"sid": 69, "stmt": "major_cardiovascular_event(myocardial_infarction)."}
+{"sid": 69, "stmt": "major_cardiovascular_event(stroke)."}
+{"sid": 69, "stmt": "major_cardiovascular_event(heart_failure)."}
+{"sid": 69, "stmt": "major_cardiovascular_event(cardiovascular_death)."}
+{"sid": 71, "stmt": "decreases_risk(aggressive_blood_pressure_lowering,death,chronic_kidney_disease)."}
+{"sid": 72, "stmt": "{ negative_impact(obesity,chronic_kidney_disease) }."}
+{"sid": 72, "stmt": "{ increases_risk(obesity,ckd_progression_to_eskd) }."}
+{"sid": 72, "stmt": "compared_with(obesity,healthy_weight_controls,ckd_progression_to_eskd)."}
+{"sid": 72, "stmt": "{ hinders(obesity,kidney_transplant_eligibility,advanced_ckd) }."}
+{"sid": 73, "stmt": "example_of(high_calorie_beverage,obesity_risk_factor)."}
+{"sid": 73, "stmt": "more_likely(high_fructose_beverage_consumption,chronic_kidney_disease,60,percent)."}
+{"sid": 73, "stmt": "more_likely(high_calorie_beverage_consumption,chronic_kidney_disease,60,percent)."}
+{"sid": 74, "stmt": "{ cause_of(inflammation,kidney_damage_in_obesity) }."}
+{"sid": 74, "stmt": "{ cause_of(hemodynamic_alteration,kidney_damage_in_obesity) }."}
+{"sid": 74, "stmt": "{ cause_of(metabolic_alteration,kidney_damage_in_obesity) }."}
+{"sid": 74, "stmt": "main_driver(visceral_obesity,kidney_damage_in_obesity)."}
+{"sid": 75, "stmt": "includes(weight_management_intervention,lifestyle_intervention)."}
+{"sid": 75, "stmt": "includes(lifestyle_intervention,dietary_change)."}
+{"sid": 75, "stmt": "includes(lifestyle_intervention,physical_activity)."}
+{"sid": 75, "stmt": "includes(lifestyle_intervention,exercise)."}
+{"sid": 75, "stmt": "includes(lifestyle_intervention,behavioural_strategy)."}
+{"sid": 75, "stmt": "includes(weight_management_intervention,pharmacological_intervention)."}
+{"sid": 75, "stmt": "used_to(pharmacological_intervention,reduce_absorption)."}
+{"sid": 75, "stmt": "used_to(pharmacological_intervention,suppress_appetite)."}
+{"sid": 75, "stmt": "includes(weight_management_intervention,surgical_intervention)."}
+{"sid": 75, "stmt": "applies_to(weight_management_intervention,overweight_and_obese_adults,chronic_kidney_disease)."}
+{"sid": 76, "stmt": "{ helps(weight_management_intervention,lose_weight) }."}
+{"sid": 76, "stmt": "unknown(prevents(weight_management_intervention,death))."}
+{"sid": 76, "stmt": "unknown(prevents(weight_management_intervention,cardiovascular_event))."}
+{"sid": 77, "stmt": "recommended(individualised_weight_management_intervention)."}
+{"sid": 77, "stmt": "based_on(individualisation,patient_assessment)."}
+{"sid": 77, "stmt": "assessment_covers(patient_assessment,clinical_condition)."}
+{"sid": 77, "stmt": "assessment_covers(patient_assessment,motivation)."}
+{"sid": 77, "stmt": "assessment_covers(patient_assessment,preference)."}
+{"sid": 78, "stmt": "{ increases_risk(high_dietary_sodium_intake,hypertension) }."}
+{"sid": 78, "stmt": "{ increases_risk(high_dietary_sodium_intake,cardiovascular_disease) }."}
+{"sid": 79, "stmt": "investigated(dietary_salt_restriction,chronic_kidney_disease)."}
+{"sid": 80, "stmt": "{ lowers(reduced_dietary_salt_intake,systolic_blood_pressure,chronic_kidney_disease) }."}
+{"sid": 80, "stmt": "{ lowers(reduced_dietary_salt_intake,diastolic_blood_pressure,chronic_kidney_disease) }."}
+{"sid": 80, "stmt": "{ lowers(reduced_dietary_salt_intake,albuminuria,chronic_kidney_disease) }."}
+{"sid": 80, "stmt": "{ lowers(reduced_dietary_salt_intake,systolic_blood_pressure,dialysis_patient) }."}
+{"sid": 80, "stmt": "{ lowers(reduced_dietary_salt_intake,diastolic_blood_pressure,dialysis_patient) }."}
+{"sid": 80, "stmt": "{ lowers(reduced_dietary_salt_intake,albuminuria,dialysis_patient) }."}
+{"sid": 82, "stmt": "unknown(effect(salt_restriction,extracellular_fluid,chronic_kidney_disease))."}
+{"sid": 82, "stmt": "unknown(effect(salt_restriction,oedema,chronic_kidney_disease))."}
+{"sid": 82, "stmt": "unknown(effect(salt_restriction,total_body_weight_reduction,chronic_kidney_disease))."}
+{"sid": 83, "stmt": "{ improves(ehealth_intervention,dietary_sodium_intake) }."}
+{"sid": 83, "stmt": "{ improves(ehealth_intervention,fluid_management) }."}
+{"sid": 84, "stmt": "{ prevents(vascular_blockage,dialysis_therapy) }."}
+{"sid": 84, "stmt": "caused_by(vascular_blockage,clotting)."}
+{"sid": 84, "stmt": "applies_to(vascular_blockage,hemodialysis_patient,chronic_kidney_disease)."}
+{"sid": 85, "stmt": "contributes_to(omega_3_fatty_acid,eicosanoid_production)."}
+{"sid": 85, "stmt": "reduces(eicosanoid,clotting)."}
+{"sid": 85, "stmt": "-prevents(omega_3_fatty_acid,vascular_blockage)."}
+{"sid": 86, "stmt": "{ increases(oral_protein_supplement,serum_albumin,slightly) }."}
+{"sid": 86, "stmt": "applies_to(oral_protein_supplement,chronic_kidney_disease_patient,regular_consumption)."}
+{"sid": 86, "stmt": "especially_in(oral_protein_supplement,hemodialysis_patient)."}
+{"sid": 86, "stmt": "especially_in(oral_protein_supplement,malnourished_patient)."}
+{"sid": 87, "stmt": "{ increases(oral_protein_supplement,prealbumin_level) }."}
+{"sid": 87, "stmt": "{ increases(oral_protein_supplement,mid_arm_muscle_circumference) }."}
+{"sid": 88, "stmt": "indicator_of(prealbumin_level,nutritional_status)."}
+{"sid": 88, "stmt": "indicator_of(mid_arm_muscle_circumference,nutritional_status)."}
+{"sid": 88, "stmt": "indicator_of(serum_albumin,nutritional_status)."}
+{"sid": 88, "stmt": "unknown(affects(oral_protein_supplement,quality_of_life))."}
+{"sid": 88, "stmt": "unknown(affects(oral_protein_supplement,life_expectancy))."}
+{"sid": 88, "stmt": "unknown(affects(oral_protein_supplement,inflammation))."}
+{"sid": 88, "stmt": "unknown(affects(oral_protein_supplement,body_composition))."}
+{"sid": 89, "stmt": "{ more_helpful_than(iv_iron_therapy,oral_iron_supplement,reaching_target_hemoglobin) }."}
+{"sid": 90, "stmt": "{ more_likely(allergic_reaction,iv_iron_therapy) }."}
+{"sid": 91, "stmt": "higher_prevalence(chronic_kidney_disease,sleep_apnea,general_population)."}
+{"sid": 91, "stmt": "includes(sleep_apnea,obstructive_sleep_apnea)."}
+{"sid": 91, "stmt": "includes(sleep_apnea,central_sleep_apnea)."}
+{"sid": 92, "stmt": "associated_with(sleep_apnea_in_ckd,increased_risk,cardiovascular_event)."}
+{"sid": 92, "stmt": "associated_with(sleep_apnea_in_ckd,increased_risk,mortality)."}
+{"sid": 93, "stmt": "experience(chronic_kidney_disease_patient,sleep_disorder)."}
+{"sid": 93, "stmt": "unable_to(chronic_kidney_disease_patient,get_quality_sleep)."}
+{"sid": 94, "stmt": "{ helps(relaxation_technique,quality_sleep) }."}
+{"sid": 94, "stmt": "{ helps(exercise,quality_sleep) }."}
+{"sid": 94, "stmt": "{ helps(medication,quality_sleep) }."}
+{"sid": 94, "stmt": "applies_to(sleep_strategy,chronic_kidney_disease_patient)."}
+{"sid": 95, "stmt": "{ helps(exercise,sleep_regulation) }."}
+{"sid": 95, "stmt": "{ decreases(exercise,fatigue) }."}
+{"sid": 95, "stmt": "{ decreases(exercise,depression) }."}
+{"sid": 96, "stmt": "-proven_effective(relaxation_technique,sleep_disorder_treatment)."}
+{"sid": 96, "stmt": "-proven_effective(exercise,sleep_disorder_treatment)."}
+{"sid": 96, "stmt": "-proven_effective(medication,sleep_disorder_treatment)."}
+{"sid": 97, "stmt": "unknown(best_guidance,improve_sleep_quality)."}
+{"sid": 98, "stmt": "varies_between(referral_guideline,countries)."}
+{"sid": 99, "stmt": "defined_as(stage_4_ckd,egfr(below,30,ml_per_min))."}
+{"sid": 100, "stmt": "{ useful(nephrology_referral,ckd_stage_3) }."}
+{"sid": 100, "stmt": "useful_when(nephrology_referral,uacr(above,30,mg_per_mmol))."}
+{"sid": 100, "stmt": "useful_when(nephrology_referral,difficult_blood_pressure_control)."}
+{"sid": 100, "stmt": "useful_when(nephrology_referral,hematuria)."}
+{"sid": 100, "stmt": "useful_when(nephrology_referral,findings_suggesting_glomerular_disorder)."}
+{"sid": 101, "stmt": "benefit(early_nephrology_referral,education_on_preemptive_transplantation)."}
+{"sid": 102, "stmt": "required(kidney_replacement_therapy,stage_5_ckd) :- not -required(kidney_replacement_therapy,stage_5_ckd)."}
+{"sid": 102, "stmt": "form_of(kidney_replacement_therapy,dialysis)."}
+{"sid": 102, "stmt": "form_of(kidney_replacement_therapy,kidney_transplant)."}
+{"sid": 104, "stmt": "largely_synonymous(eskd,ckd_stage_5)."}
+{"sid": 104, "stmt": "-returns_to_normal(uremic_toxin_level,dialysis_treated_eskd)."}
+{"sid": 104, "stmt": "reason(dialysis_efficiency,not_that_efficient)."}
+{"sid": 105, "stmt": "{ -returns_to_normal(uremic_toxin_level,kidney_transplant) }."}
+{"sid": 105, "stmt": "{ -works_fully(transplanted_kidney) }."}
+{"sid": 106, "stmt": "normal(creatinine_level,working_transplanted_kidney) :- not -normal(creatinine_level,working_transplanted_kidney)."}
+{"sid": 107, "stmt": "activity(uremic_toxin,cytotoxic,various)."}
+{"sid": 107, "stmt": "molecular_weight(uremic_toxin,different)."}
+{"sid": 107, "stmt": "proportion(uremic_toxin,bound_to_protein,some)."}
+{"sid": 107, "stmt": "primarily_bound_to(uremic_toxin,albumin)."}
+{"sid": 108, "stmt": "classified_as(uremic_toxin,small_water_soluble_solute)."}
+{"sid": 108, "stmt": "classified_as(uremic_toxin,middle_molecular_weight_solute)."}
+{"sid": 108, "stmt": "classified_as(uremic_toxin,protein_bound_solute)."}
+{"sid": 112, "stmt": "increases_risk(chronic_kidney_disease,cardiovascular_disease)."}
+{"sid": 112, "stmt": "has_risk_factor(chronic_kidney_disease_patient,high_blood_lipids) :- not -has_risk_factor(chronic_kidney_disease_patient,high_blood_lipids)."}
+{"sid": 112, "stmt": "risk_factor_for(high_blood_lipids,heart_disease)."}
+{"sid": 113, "stmt": "prognosis(ckd_with_cardiovascular_disease,worse,cardiovascular_disease_only)."}
+{"sid": 114, "stmt": "higher_prevalence(chronic_kidney_disease,cardiovascular_disease,medicare_population)."}
+{"sid": 114, "stmt": "prevalence(chronic_kidney_disease,cardiovascular_disease,65,percent)."}
+{"sid": 114, "stmt": "prevalence(no_ckd,cardiovascular_disease,32,percent)."}
+{"sid": 114, "stmt": "population_age(medicare_population,age(above,66,years))."}
+{"sid": 115, "stmt": "worse_survival(chronic_kidney_disease,heart_attack,2,years)."}
+{"sid": 115, "stmt": "worse_survival(chronic_kidney_disease,atrial_fibrillation,2,years)."}
+{"sid": 115, "stmt": "worse_survival(chronic_kidney_disease,stroke,2,years)."}
+{"sid": 115, "stmt": "worse_survival(chronic_kidney_disease,transient_ischemic_attack,2,years)."}
+{"sid": 115, "stmt": "worse_survival(chronic_kidney_disease,heart_failure,2,years)."}
+{"sid": 115, "stmt": "worse_survival(chronic_kidney_disease,coronary_artery_disease,2,years)."}
+{"sid": 115, "stmt": "known_as(transient_ischemic_attack,mini_stroke)."}
+{"sid": 115, "stmt": "population_age(medicare_population,age(above,66,years))."}
+{"sid": 116, "stmt": "associated_with(rapidly_progressive_ckd,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(uncontrolled_hypertension,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(severe_electrolyte_abnormality,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(structural_kidney_abnormality,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(hereditary_kidney_disease,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(hematuria,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(recurrent_severe_kidney_stones,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(nephrotic_syndrome,poor_prognosis)."}
+{"sid": 116, "stmt": "associated_with(rapidly_progressive_ckd,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "associated_with(uncontrolled_hypertension,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "associated_with(severe_electrolyte_abnormality,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "associated_with(structural_kidney_abnormality,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "associated_with(hereditary_kidney_disease,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "associated_with(hematuria,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "associated_with(recurrent_severe_kidney_stones,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "associated_with(nephrotic_syndrome,rapid_progression_to_eskd)."}
+{"sid": 116, "stmt": "defined_as(rapidly_progressive_ckd,rapid_gfr_decline)."}
+{"sid": 116, "stmt": "defined_as(rapidly_progressive_ckd,increasing_albuminuria)."}
+{"sid": 116, "stmt": "urine_protein(nephrotic_syndrome,high)."}
+{"sid": 117, "stmt": "mortality(chronic_kidney_disease,all_cause,worse)."}
+{"sid": 117, "stmt": "increases_as(all_cause_mortality,kidney_function_decrease)."}
+{"sid": 118, "stmt": "leading_cause_of_death(cardiovascular_disease,chronic_kidney_disease)."}
+{"sid": 118, "stmt": "holds_regardless_of(leading_cause_of_death,progression_to_stage_5)."}
+{"sid": 119, "stmt": "can_maintain_indefinitely(kidney_replacement_therapy,chronic_kidney_disease_patient)."}
+{"sid": 119, "stmt": "prolongs_life(kidney_replacement_therapy,chronic_kidney_disease_patient)."}
+{"sid": 119, "stmt": "quality_of_life(kidney_replacement_therapy,negatively_affected)."}
+{"sid": 120, "stmt": "increases_survival(kidney_transplantation,stage_5_ckd_patient)."}
+{"sid": 120, "stmt": "compared_with(kidney_transplantation,other_options,survival)."}
+{"sid": 120, "stmt": "associated_with(kidney_transplantation,increased_short_term_mortality)."}
+{"sid": 120, "stmt": "caused_by(increased_short_term_mortality,surgical_complication)."}
+{"sid": 121, "stmt": "{ associated_with(high_intensity_home_hemodialysis,improved_survival) }."}
+{"sid": 121, "stmt": "{ associated_with(high_intensity_home_hemodialysis,improved_quality_of_life) }."}
+{"sid": 121, "stmt": "compared_with(high_intensity_home_hemodialysis,conventional_hemodialysis,three_times_weekly)."}
+{"sid": 121, "stmt": "compared_with(high_intensity_home_hemodialysis,peritoneal_dialysis,none)."}
+{"sid": 121, "stmt": "excludes(comparison,transplantation)."}
+{"sid": 122, "stmt": "increased_risk(eskd_patient,cancer,overall)."}
+{"sid": 123, "stmt": "risk_level(cancer,eskd_patient,particularly_high,younger_people)."}
+{"sid": 123, "stmt": "risk_trend(cancer,eskd_patient,diminishes_gradually,age)."}
+{"sid": 125, "stmt": "common(growth_failure)."}
+{"sid": 125, "stmt": "complication(growth_failure,chronic_kidney_disease,children_and_adolescents)."}
+{"sid": 127, "stmt": "treatable_with(growth_failure,nutritional_support)."}
+{"sid": 127, "stmt": "treatable_with(growth_failure,medication)."}
+{"sid": 127, "stmt": "example_of(growth_hormone,medication)."}
+{"sid": 127, "stmt": "applies_to(growth_failure_treatment,children_with_ckd)."}
+{"sid": 68, "stmt": "decline_rate(kidney_function,more_rapid,not_on_agent)."}
+{"sid": 68, "stmt": "not_on(population,acei)."}
+{"sid": 68, "stmt": "not_on(population,arb)."}
+{"sid": 69, "stmt": "found_to(acei,reduce_risk,major_cardiovascular_event)."}
+{"sid": 69, "stmt": "found_to(arb,reduce_risk,major_cardiovascular_event)."}
+{"sid": 70, "stmt": "{ superior_to(acei,arb,protection_against,kidney_failure_progression,chronic_kidney_disease) }."}
+{"sid": 70, "stmt": "{ superior_to(acei,arb,protection_against,death_any_cause,chronic_kidney_disease) }."}
+{"sid": 81, "stmt": "proportion(chronic_kidney_disease_patient,low_blood_pressure,some)."}
+{"sid": 81, "stmt": "condition_of(low_blood_pressure,salt_intake,lower)."}
+{"sid": 81, "stmt": "{ symptom(dizziness,low_blood_pressure) }."}
+{"sid": 93, "stmt": "caused_by(inability_to_sleep,sleep_disorder)."}
+{"sid": 93, "stmt": "inability_to_sleep(chronic_kidney_disease_patient,quality_sleep)."}
+{"sid": 99, "stmt": "proportion(guideline,nephrology_referral_stage_4,most)."}
+{"sid": 99, "stmt": "required_by(nephrology_referral,stage_4_ckd)."}
+{"sid": 99, "stmt": "defined_as(stage_4_ckd,egfr_decline(above,3,ml_per_min_year))."}
+{"sid": 100, "stmt": "useful_when(nephrology_referral,findings_suggesting,secondary_disease)."}
+{"sid": 100, "stmt": "amenable_to(secondary_disease,specific_treatment)."}
+{"sid": 101, "stmt": "benefit(early_nephrology_referral,education,kidney_replacement_therapy)."}
+{"sid": 101, "stmt": "benefit(early_nephrology_referral,timely_workup,arteriovenous_fistula)."}
+{"sid": 101, "stmt": "benefit(early_nephrology_referral,timely_placement,arteriovenous_fistula)."}
+{"sid": 101, "stmt": "applies_to(arteriovenous_fistula,chronic_kidney_disease_patient,future_hemodialysis)."}
+{"sid": 103, "stmt": "proportion(uremic_toxin,accumulate_in_blood,many)."}
+{"sid": 103, "stmt": "occurs_in(uremic_toxin_accumulation,chronic_kidney_disease)."}
+{"sid": 109, "stmt": "improves_removal(high_flux_hemodialysis,uremic_toxin,water_soluble_small)."}
+{"sid": 109, "stmt": "improves_removal(long_hemodialysis,uremic_toxin,water_soluble_small)."}
+{"sid": 109, "stmt": "improves_removal(frequent_hemodialysis,uremic_toxin,water_soluble_small)."}
+{"sid": 109, "stmt": "improves_removal(increased_blood_dialysate_flow,uremic_toxin,water_soluble_small)."}
+{"sid": 110, "stmt": "removes_more_effectively(high_flux_hemodialysis,uremic_toxin,middle_molecule)."}
+{"sid": 110, "stmt": "removes_more_effectively(hemodiafiltration,uremic_toxin,middle_molecule)."}
+{"sid": 110, "stmt": "removes_more_effectively(hemofiltration,uremic_toxin,middle_molecule)."}
+{"sid": 111, "stmt": "limited_ability(conventional_dialysis,removal,protein_bound_uremic_toxin)."}
+{"sid": 124, "stmt": "recommends_against(medical_specialty_organization,routine_cancer_screening,limited_life_expectancy)."}
+{"sid": 124, "stmt": "cause_of(eskd,limited_life_expectancy)."}
+{"sid": 124, "stmt": "recommended_because(no_routine_cancer_screening,no_improved_outcomes)."}
+{"sid": 126, "stmt": "shorter_than(child_with_ckd,children,97,percent)."}
+{"sid": 126, "stmt": "matched_on(children,age)."}
+{"sid": 126, "stmt": "matched_on(children,sex)."}

@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "lifestyle_modification": "lifestyle_changes",
+  "antihypertensive_medications": "antihypertensive_medication",
+  "office_blood_pressure_measurement": "office_blood_pressure"
+ },
+ "refused": [
+  "cardiovascular_health -> cardiovascular_health_status: the check did not confirm they are the same thing (health vs. a status/measure of it; the sentences use them differently)",
+  "lower_blood_pressure -> lowers_blood_pressure: the check did not confirm they are the same thing (goal 'lower blood pressure' vs. the action/claim 'lowers blood pressure')",
+  "single_antihypertensive_medication -> single_medication: the check did not confirm they are the same thing (single_medication is generic, not specifically antihypertensive)"
+ ]
+}

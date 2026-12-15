@@ -1,0 +1,26 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "facial_drooping": "facial_droop",
+  "idiopathic_stroke": "cryptogenic_stroke",
+  "mini_stroke": "transient_ischemic_attack",
+  "oxford_classification": "ocsp",
+  "bamford_classification": "ocsp",
+  "cerebrovascular_accident": "stroke"
+ },
+ "refused": [
+  "tia -> transient_ischemic_attack: tia is used by more than one statement",
+  "diabetes -> diabetes_mellitus: not both constants of these statements, or one is also a predicate name",
+  "lack_of_blood_flow -> blood_supply: the check did not confirm they are the same thing (lack of blood flow is the cause, and blood supply is the thing that decreases)",
+  "severe_headache -> thunderclap_headache: the check did not confirm they are the same thing (thunderclap headache is a specific kind of severe headache)",
+  "acute_ischemic_stroke -> ischemic_stroke: the check did not confirm they are the same thing (acute ischemic stroke is the acute phase and ischemic stroke is the general type)",
+  "blood_vessel_blockage -> small_vessel_blockage: the check did not confirm they are the same thing (small vessel blockage is a subtype of blood vessel blockage)",
+  "interrupted_blood_supply -> blood_supply: the check did not confirm they are the same thing (interruption of blood supply is an event, and blood supply is the thing interrupted)",
+  "ruptured_brain_aneurysm -> intracranial_aneurysm: the check did not confirm they are the same thing (a ruptured aneurysm is a different state from an aneurysm in general)",
+  "speech_difficulty -> problems_speaking: the check did not confirm they are the same thing (speech difficulty vs problems understanding or speaking; the second also covers understanding)",
+  "posterior_circulation_stroke -> poci: the check did not confirm they are the same thing (a stroke vs the infarct class POCI)",
+  "embolism -> cardioembolism: the check did not confirm they are the same thing (embolism in general vs an embolism originating in the heart)",
+  "stroke_association -> national_stroke_association: the check did not confirm they are the same thing (Stroke Association (UK) vs American National Stroke Association are different organizations)",
+  "clinical_symptoms -> initial_symptoms: the check did not confirm they are the same thing (clinical symptoms vs initial symptoms differ in scope and timing)"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "lower_respiratory_tract_infection",
+ "questions_generated": 76,
+ "statements_rejected": 0,
+ "quantity_findings": 0,
+ "answer_evaluation": {
+  "questions": 20,
+  "correct": 19,
+  "incorrect": 1,
+  "no_answer": 0,
+  "accuracy": 0.95,
+  "file": "data/eval/lower_respiratory_tract_infection-20.top10.jsonl"
+ },
+ "yesno_evaluation": null,
+ "faithfulness": null,
+ "note": "Evaluation questions were generated from the same source sentences as the theory; they are not a held-out set."
+}

@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "highest_income_communities -> highest_income: the check did not confirm they are the same thing (highest_income is the same group in the same sentence, but I can't confirm the two names are interchangeable. The KEEP statement is about the group of communities, and the merge also changes the 'higher_than' fact's arguments.)",
+  "lowest_income_communities -> lowest_income: the check did not confirm they are the same thing (Same case as item 0. The merge could blur the link between the lowest-income communities and the rate.)",
+  "high_income_countries -> high_income: the check did not confirm they are the same thing (The statements come from different sentences and use different framings (gap widened vs prevalence rose faster). Not clearly the same entity.)",
+  "honey_sweet -> honey_sweet_taste: the check did not confirm they are the same thing (honey_sweet is the Latin meaning of the word. honey_sweet_taste is a urine finding (glycosuria).)",
+  "low_lower_middle_income -> low_middle_income: the check did not confirm they are the same thing ('Low and lower middle income' is a narrower World Bank grouping than 'low and middle income'.)",
+  "mental_health -> mental_health_issues: the check did not confirm they are the same thing (mental_health is the general field. mental_health_issues are problems within it.)"
+ ]
+}

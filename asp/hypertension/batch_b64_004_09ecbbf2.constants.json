@@ -1,0 +1,7 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "achieving_bp_control -> blood_pressure_control: the check did not confirm they are the same thing ('achieving_bp_control' is an action or goal. 'blood_pressure_control' is the state itself. The two statements use them in different roles, so a merge would change what they say.)"
+ ]
+}

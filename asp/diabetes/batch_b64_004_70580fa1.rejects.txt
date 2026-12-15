@@ -1,0 +1,1 @@
+s304	constant has 5 words, at most 4 allowed; split it into arguments or statements: er_visit_rate_low_income	higher_than(er_visit_rate_low_income,er_visit_rate_high_income).

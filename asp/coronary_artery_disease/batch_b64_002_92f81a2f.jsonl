@@ -1,0 +1,182 @@
+{"sid": 128, "stmt": "{ preventable(cardiovascular_disease) }."}
+{"sid": 128, "stmt": "preventable_share(cardiovascular_disease,at_most,90,percent)."}
+{"sid": 128, "stmt": "preventable_if(cardiovascular_disease,established_risk_factors_avoided)."}
+{"sid": 129, "stmt": "prevention_involves(coronary_artery_disease,physical_exercise)."}
+{"sid": 129, "stmt": "amount(physical_exercise,adequate)."}
+{"sid": 129, "stmt": "prevention_involves(coronary_artery_disease,obesity_decrease)."}
+{"sid": 129, "stmt": "prevention_involves(coronary_artery_disease,high_blood_pressure_treatment)."}
+{"sid": 129, "stmt": "prevention_involves(coronary_artery_disease,healthy_diet)."}
+{"sid": 129, "stmt": "prevention_involves(coronary_artery_disease,cholesterol_decrease)."}
+{"sid": 129, "stmt": "prevention_involves(coronary_artery_disease,smoking_cessation)."}
+{"sid": 130, "stmt": "equally_effective(medication,exercise,roughly)."}
+{"sid": 130, "stmt": "effective_for_preventing(medication,coronary_artery_disease)."}
+{"sid": 130, "stmt": "effective_for_preventing(exercise,coronary_artery_disease)."}
+{"sid": 131, "stmt": "risk_reduction(physical_activity,coronary_artery_disease,25,percent,about)."}
+{"sid": 131, "stmt": "physical_activity_level(physical_activity,high)."}
+{"sid": 132, "stmt": "key_measure_for(lifes_essential_8,cardiovascular_health,improving)."}
+{"sid": 132, "stmt": "key_measure_for(lifes_essential_8,cardiovascular_health,maintaining)."}
+{"sid": 132, "stmt": "defined_by(lifes_essential_8,aha)."}
+{"sid": 133, "stmt": "added_factor(aha,sleep,heart_health)."}
+{"sid": 133, "stmt": "added_in_year(aha,sleep,2022)."}
+{"sid": 134, "stmt": "proportion(guideline,recommends_combining_preventive_strategies,most)."}
+{"sid": 135, "stmt": "found_by(cochrane_review_2015,counseling_and_education,some_evidence_of_help)."}
+{"sid": 135, "stmt": "{ helps(counseling_and_education,high_risk_groups) }."}
+{"sid": 135, "stmt": "purpose(counseling_and_education,behavioral_change)."}
+{"sid": 135, "stmt": "published_in_year(cochrane_review_2015,2015)."}
+{"sid": 136, "stmt": "-shows_effect(cochrane_review_2015,counseling_and_education,mortality)."}
+{"sid": 136, "stmt": "-shows_effect(cochrane_review_2015,counseling_and_education,cardiovascular_events)."}
+{"sid": 136, "stmt": "evidence_level(counseling_and_education,mortality,insufficient)."}
+{"sid": 136, "stmt": "evidence_level(counseling_and_education,cardiovascular_events,insufficient)."}
+{"sid": 137, "stmt": "evidence_level(tight_blood_sugar_control,cardiac_risk,little)."}
+{"sid": 137, "stmt": "setting(tight_blood_sugar_control,diabetes_mellitus)."}
+{"sid": 137, "stmt": "appears_to_decrease(improved_sugar_control,kidney_failure)."}
+{"sid": 137, "stmt": "appears_to_decrease(improved_sugar_control,blindness)."}
+{"sid": 138, "stmt": "published_in(study_2024,lancet_diabetes_endocrinology)."}
+{"sid": 138, "stmt": "published_in_year(study_2024,2024)."}
+{"sid": 138, "stmt": "more_effective_for(ogtt,hba1c,detecting_dysglycemia)."}
+{"sid": 138, "stmt": "population(study_2024,coronary_artery_disease_patient)."}
+{"sid": 139, "stmt": "strong_predictor(post_load_glucose(at_least,9,mmol_per_l,2,hours),cardiovascular_outcomes)."}
+{"sid": 139, "stmt": "significant_predictor(hba1c(at_least,59,tenth_percent),cardiovascular_outcomes)."}
+{"sid": 139, "stmt": "-independently_associated(hba1c(at_least,59,tenth_percent),cardiovascular_outcomes)."}
+{"sid": 139, "stmt": "condition(hba1c,combined_with_ogtt)."}
+{"sid": 140, "stmt": "decreases_risk(fruit_vegetable_diet,cardiovascular_disease)."}
+{"sid": 140, "stmt": "decreases_risk(fruit_vegetable_diet,death)."}
+{"sid": 140, "stmt": "diet_level(fruit_vegetable_diet,high)."}
+{"sid": 141, "stmt": "risk(vegetarians,heart_disease,lower)."}
+{"sid": 141, "stmt": "{ reason(risk(vegetarians,heart_disease,lower),fruit_vegetable_consumption) }."}
+{"sid": 141, "stmt": "consumption(vegetarians,fruits_and_vegetables,greater)."}
+{"sid": 142, "stmt": "decreases_risk(mediterranean_diet,cardiovascular_disease)."}
+{"sid": 142, "stmt": "decreases_risk(mediterranean_diet,death)."}
+{"sid": 142, "stmt": "decreases_risk(high_fiber_diet,cardiovascular_disease)."}
+{"sid": 142, "stmt": "decreases_risk(high_fiber_diet,death)."}
+{"sid": 143, "stmt": "causes(trans_fat,atherosclerosis_precursor)."}
+{"sid": 143, "stmt": "increases_risk(trans_fat,coronary_artery_disease)."}
+{"sid": 143, "stmt": "found_in(trans_fat,hydrogenated_products)."}
+{"sid": 143, "stmt": "found_in(trans_fat,margarine) :- not -found_in(trans_fat,margarine)."}
+{"sid": 144, "stmt": "-beneficial(omega_3_supplementation,preventing_cardiovascular_disease)."}
+{"sid": 144, "stmt": "-beneficial(omega_3_supplementation,preventing_myocardial_infarction)."}
+{"sid": 144, "stmt": "-beneficial(omega_3_supplementation,preventing_sudden_cardiac_death)."}
+{"sid": 145, "stmt": "is_a(secondary_prevention,preventing_further_sequelae)."}
+{"sid": 145, "stmt": "applies_to(secondary_prevention,established_coronary_artery_disease)."}
+{"sid": 146, "stmt": "lifestyle_change_for(effective_lifestyle_changes,coronary_artery_disease_prevention)."}
+{"sid": 147, "stmt": "example_of(walking,aerobic_exercise)."}
+{"sid": 147, "stmt": "example_of(jogging,aerobic_exercise)."}
+{"sid": 147, "stmt": "example_of(swimming,aerobic_exercise)."}
+{"sid": 148, "stmt": "{ decreases(aerobic_exercise,blood_pressure) }."}
+{"sid": 148, "stmt": "{ decreases(aerobic_exercise,ldl_cholesterol) }."}
+{"sid": 148, "stmt": "timeframe(aerobic_exercise,over_time)."}
+{"sid": 149, "stmt": "increases(aerobic_exercise,hdl_cholesterol)."}
+{"sid": 150, "stmt": "beneficial(exercise)."}
+{"sid": 150, "stmt": "unclear(doctors_should_counsel_exercise)."}
+{"sid": 151, "stmt": "found_by(uspstf,counseling_on_exercise,insufficient_evidence)."}
+{"sid": 151, "stmt": "-reviewed(uspstf,effectiveness_of_physical_activity)."}
+{"sid": 151, "stmt": "reviewed(uspstf,effectiveness_of_counseling)."}
+{"sid": 152, "stmt": "recommends(aha,doctors_counsel_exercise)."}
+{"sid": 152, "stmt": "based_on(aha_recommendation,non_systematic_review)."}
+{"sid": 153, "stmt": "common(psychological_symptoms,coronary_heart_disease_patient)."}
+{"sid": 154, "stmt": "{ offered(psychological_treatment,after_cardiac_events) }."}
+{"sid": 154, "stmt": "has_many(cardiac_event_care,psychological_treatment,many)."}
+{"sid": 155, "stmt": "-changes(psychological_treatment,mortality)."}
+{"sid": 155, "stmt": "-changes(psychological_treatment,revascularization_risk)."}
+{"sid": 157, "stmt": "{ helps(antibiotics,coronary_disease_patient) }."}
+{"sid": 157, "stmt": "{ reduces_risk(antibiotics,heart_attack) }."}
+{"sid": 157, "stmt": "{ reduces_risk(antibiotics,stroke) }."}
+{"sid": 157, "stmt": "suggested_by(early_studies,antibiotics)."}
+{"sid": 158, "stmt": "found_harmful(cochrane_meta_analysis_2021,antibiotics,secondary_prevention)."}
+{"sid": 158, "stmt": "increases(antibiotics,mortality)."}
+{"sid": 158, "stmt": "increases(antibiotics,stroke)."}
+{"sid": 158, "stmt": "published_in_year(cochrane_meta_analysis_2021,2021)."}
+{"sid": 160, "stmt": "found_link(systematic_review,coronary_heart_disease,brain_dysfunction)."}
+{"sid": 160, "stmt": "population(brain_dysfunction_link,females)."}
+{"sid": 161, "stmt": "precursor_for(cardiovascular_disease,dementia)."}
+{"sid": 161, "stmt": "example_of(coronary_heart_disease,cardiovascular_disease)."}
+{"sid": 161, "stmt": "example_of(alzheimers_disease,dementia)."}
+{"sid": 161, "stmt": "should_have(coronary_heart_disease_patient,neuropsychological_assessment)."}
+{"sid": 162, "stmt": "has_many(coronary_artery_disease,treatment_option,several)."}
+{"sid": 163, "stmt": "recommended_target(coronary_artery_disease,blood_pressure(below,140,90,mmhg))."}
+{"sid": 164, "stmt": "should_not_be(coronary_artery_disease,diastolic_blood_pressure(below,60,mmhg))."}
+{"sid": 166, "stmt": "decreases_risk(aspirin,myocardial_infarction)."}
+{"sid": 166, "stmt": "-changes(aspirin,overall_death_risk)."}
+{"sid": 166, "stmt": "population(aspirin_effect,no_previous_heart_disease)."}
+{"sid": 167, "stmt": "purpose(aspirin,preventing_heart_disease)."}
+{"sid": 167, "stmt": "{ includes(increased_risk_adults,postmenopausal_females) }."}
+{"sid": 167, "stmt": "risk_factor(coronary_heart_disease,high_blood_pressure)."}
+{"sid": 167, "stmt": "risk_factor(coronary_heart_disease,diabetes_mellitus)."}
+{"sid": 167, "stmt": "because(aspirin_recommendation,no_death_risk_change)."}
+{"sid": 168, "stmt": "outweigh_most_favorably(aspirin_benefits,harms,high_risk_people)."}
+{"sid": 168, "stmt": "defined_as(high_cardiovascular_risk,risk(5,years,at_least,3,percent))."}
+{"sid": 168, "stmt": "{ worth_risk(aspirin,lower_risk_people) }."}
+{"sid": 169, "stmt": "reduces_more(clopidogrel_plus_aspirin,aspirin_alone,cardiovascular_events)."}
+{"sid": 169, "stmt": "population(clopidogrel_plus_aspirin_benefit,stemi_patient)."}
+{"sid": 169, "stmt": "synonym(clopidogrel_plus_aspirin,dual_antiplatelet_therapy)."}
+{"sid": 171, "stmt": "-changes(clopidogrel_plus_aspirin,death_risk)."}
+{"sid": 172, "stmt": "-affects(clopidogrel_plus_aspirin_duration(above,12,months),death_risk)."}
+{"sid": 172, "stmt": "population(clopidogrel_plus_aspirin_duration,stent_patient)."}
+{"sid": 173, "stmt": "mortality_benefit(revascularization,acute_coronary_syndrome)."}
+{"sid": 174, "stmt": "-better_than(percutaneous_revascularization,medical_therapy_alone) :- not better_than(percutaneous_revascularization,medical_therapy_alone)."}
+{"sid": 174, "stmt": "population(percutaneous_revascularization,stable_ischaemic_heart_disease)."}
+{"sid": 175, "stmt": "better_than(coronary_artery_bypass_graft,percutaneous_coronary_intervention) :- not -better_than(coronary_artery_bypass_graft,percutaneous_coronary_intervention)."}
+{"sid": 175, "stmt": "population(coronary_artery_bypass_graft,multivessel_coronary_artery_disease)."}
+{"sid": 177, "stmt": "safe(hybrid_coronary_revascularization)."}
+{"sid": 177, "stmt": "feasible(hybrid_coronary_revascularization)."}
+{"sid": 177, "stmt": "{ advantages_over(hybrid_coronary_revascularization,conventional_cabg) }."}
+{"sid": 177, "stmt": "more_expensive(hybrid_coronary_revascularization,conventional_cabg)."}
+{"sid": 178, "stmt": "leading_cause_of_death(coronary_artery_disease,globally)."}
+{"sid": 178, "stmt": "deaths(coronary_artery_disease,globally,above,7,million)."}
+{"sid": 178, "stmt": "as_of_year(deaths,2010)."}
+{"sid": 179, "stmt": "deaths(coronary_artery_disease,worldwide,52,tenth_million)."}
+{"sid": 179, "stmt": "as_of_year(deaths_earlier,1990)."}
+{"sid": 179, "stmt": "increased_from(deaths_2010,deaths_1990)."}
+{"sid": 180, "stmt": "{ affects(coronary_artery_disease,any_age) }."}
+{"sid": 180, "stmt": "more_common_with_age(coronary_artery_disease,dramatically)."}
+{"sid": 180, "stmt": "multiplier(coronary_artery_disease,3,per_decade)."}
+{"sid": 181, "stmt": "more_often_affected(coronary_artery_disease,males,females)."}
+{"sid": 182, "stmt": "reported_by(statement_182,who)."}
+{"sid": 183, "stmt": "biggest_killer(ischemic_heart_disease,world)."}
+{"sid": 183, "stmt": "share_of_deaths(ischemic_heart_disease,13,percent)."}
+{"sid": 184, "stmt": "largest_increase_in_deaths(ischemic_heart_disease,since_2000)."}
+{"sid": 184, "stmt": "increase(ischemic_heart_disease,deaths,27,tenth_million)."}
+{"sid": 184, "stmt": "deaths(ischemic_heart_disease,world,91,tenth_million)."}
+{"sid": 184, "stmt": "as_of_year(deaths_ischemic,2021)."}
+{"sid": 185, "stmt": "estimated_share(south_asia,cardiovascular_disease_burden,60,percent)."}
+{"sid": 185, "stmt": "share_of_population(south_asia,world,20,percent)."}
+{"sid": 186, "stmt": "{ secondary_to(south_asia_burden,genetic_predisposition) }."}
+{"sid": 186, "stmt": "{ secondary_to(south_asia_burden,environmental_factors) }."}
+{"sid": 187, "stmt": "working_with(indian_heart_association,world_heart_federation)."}
+{"sid": 187, "stmt": "purpose(indian_heart_association,raise_awareness)."}
+{"sid": 188, "stmt": "leading_cause_of_death(coronary_artery_disease,males_united_states)."}
+{"sid": 188, "stmt": "leading_cause_of_death(coronary_artery_disease,females_united_states)."}
+{"sid": 188, "stmt": "deaths_per_year(coronary_artery_disease,united_states,600000,approximately)."}
+{"sid": 190, "stmt": "most_common_death_reason(coronary_artery_disease,males,age(above,20,years))."}
+{"sid": 190, "stmt": "most_common_death_reason(coronary_artery_disease,females,age(above,20,years))."}
+{"sid": 191, "stmt": "patients_analysed(meta_analysis,2111882)."}
+{"sid": 191, "stmt": "incidence(coronary_artery_disease,breast_cancer_survivors,429,hundredth_per_1000_person_years)."}
+{"sid": 191, "stmt": "confidence_interval(incidence,95,percent,309,594,hundredths)."}
+{"sid": 147, "stmt": "{ reduces_risk(aerobic_exercise,mortality) }."}
+{"sid": 147, "stmt": "risk_of(mortality,coronary_artery_disease)."}
+{"sid": 155, "stmt": "-changes(psychological_treatment,myocardial_infarction,non_fatal)."}
+{"sid": 156, "stmt": "topic(antibiotics,secondary_prevention)."}
+{"sid": 156, "stmt": "prevention_of(secondary_prevention,coronary_heart_disease)."}
+{"sid": 159, "stmt": "-supported(antibiotics,secondary_prevention)."}
+{"sid": 159, "stmt": "prevention_of(secondary_prevention,coronary_heart_disease)."}
+{"sid": 165, "stmt": "recommended_first_line(beta_blocker,coronary_artery_disease)."}
+{"sid": 165, "stmt": "recommended_first_line(beta_blocker,blood_pressure)."}
+{"sid": 167, "stmt": "recommended_only_in(aspirin,adults,cardiovascular_risk,increased)."}
+{"sid": 167, "stmt": "{ includes(increased_risk_adults,males) }."}
+{"sid": 167, "stmt": "age_group(males,age(above,40,years))."}
+{"sid": 167, "stmt": "{ includes(increased_risk_adults,younger_people) }."}
+{"sid": 167, "stmt": "risk_factor(coronary_heart_disease,family_history)."}
+{"sid": 167, "stmt": "history_of(family_history,heart_disease)."}
+{"sid": 170, "stmt": "evidence_level(dual_antiplatelet_therapy,high_risk_group,weak)."}
+{"sid": 170, "stmt": "has_condition(high_risk_group,acute_event,none)."}
+{"sid": 171, "stmt": "population(dual_antiplatelet_therapy,high_risk_group)."}
+{"sid": 176, "stmt": "reduced_rate(off_pump_revascularization,postoperative_stroke)."}
+{"sid": 176, "stmt": "technique_type(off_pump_revascularization,no_touch)."}
+{"sid": 176, "stmt": "comparable_to(off_pump_revascularization,percutaneous_coronary_intervention)."}
+{"sid": 189, "stmt": "ratio(healthy_males,coronary_artery_disease,1,2)."}
+{"sid": 189, "stmt": "age(healthy_males,age(at_least,40,years))."}
+{"sid": 189, "stmt": "ratio(healthy_females,coronary_artery_disease,1,3)."}
+{"sid": 189, "stmt": "age(healthy_females,age(at_least,40,years))."}
+{"sid": 167, "stmt": "has_risk_factor(younger_people,high_blood_pressure)."}
+{"sid": 167, "stmt": "has_risk_factor(younger_people,family_history)."}
+{"sid": 167, "stmt": "has_risk_factor(younger_people,diabetes_mellitus)."}

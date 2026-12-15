@@ -1,0 +1,8 @@
+{
+ "115": [
+  {
+   "stmt": "population_age(medicare_population,age(above,66,years)).",
+   "stored_under": 114
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "key": "5c608a8e21a3",
+ "findings": [
+  {
+   "sid": 391,
+   "stmt": "has_many(clinic,adopter,many).",
+   "verdict": "different",
+   "sentence_counts": "clinics and hospitals adopting the devices",
+   "statement_counts": "adopters owned by a clinic (has_many counts the adopter, the second argument)"
+  },
+  {
+   "sid": 391,
+   "stmt": "has_many(hospital,adopter,many).",
+   "verdict": "different",
+   "sentence_counts": "clinics and hospitals adopting the devices",
+   "statement_counts": "adopters owned by a hospital (has_many counts the adopter, the second argument)"
+  }
+ ]
+}

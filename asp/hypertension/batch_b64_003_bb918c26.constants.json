@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "hypertensive_population": "hypertension_patients",
+  "apparent_resistant_hypertension": "pseudoresistant_hypertension"
+ },
+ "refused": [
+  "african_american_adults -> african_american_adults_us: the check did not confirm they are the same thing"
+ ]
+}

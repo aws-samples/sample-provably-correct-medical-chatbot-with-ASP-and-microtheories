@@ -1,0 +1,12 @@
+{
+ "key": "4fa78c251368",
+ "findings": [
+  {
+   "sid": 470,
+   "stmt": "has_many(basic_plan,priority_goal,4).",
+   "verdict": "none",
+   "sentence_counts": "No quantity word is present. The sentence gives a number, four priority goals, which is not one of the listed quantity words.",
+   "statement_counts": "priority goals of the basic plan, with the number 4 in the quantity slot"
+  }
+ ]
+}

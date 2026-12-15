@@ -1,0 +1,33 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "malnutrition_related_diabetes_mellitus": "malnutrition_related_diabetes",
+  "maturity_onset_young_diabetes": "mody",
+  "breakdown_of_glycogen": "glycogen_breakdown",
+  "macrosomia_injury_risk": "injury_from_macrosomia",
+  "increased_insulin_antagonist_hormones": "excess_insulin_antagonistic_hormones",
+  "pregnancies": "pregnancy",
+  "single_gene_mutations": "single_gene_mutation"
+ },
+ "refused": [
+  "type_1_diabetes_in_adults -> lada: the names differ in a number",
+  "insulin_resistant_type_1 -> type_2_family_history_type_1: the names differ in a number",
+  "high_birth_weight -> macrosomia: the check did not confirm they are the same thing (the finding (macrosomia) and its definition as a measure are close, but the merge would collapse a synonym statement into a self-synonym, so I am not merging)",
+  "insulin_receptor_insensitivity -> insulin_receptor: the check did not confirm they are the same thing (receptor insensitivity is a defect, not the receptor itself)",
+  "insulin_production_defects -> decreased_insulin_production: the check did not confirm they are the same thing (defects in production are a different claim from decreased production, and the two come from different conditions)",
+  "inadequate_insulin_responsiveness -> tissue_insulin_responsiveness: the check did not confirm they are the same thing (inadequate responsiveness is a deficit, not responsiveness in general)",
+  "normal_insulin_levels -> normal: the check did not confirm they are the same thing (a specific normal level is not the generic value normal)",
+  "lifestyle_factors -> lifestyle_interventions: the check did not confirm they are the same thing (risk factors are not interventions)",
+  "pregnant_women -> pregnancy: the check did not confirm they are the same thing (pregnant women are people, pregnancy is a state)",
+  "defective_gene -> single_gene_mutation: the check did not confirm they are the same thing (defective gene differs from single-gene mutation in meaning)",
+  "glucose_uptake_from_blood -> insulin_regulates_glucose_uptake: the check did not confirm they are the same thing (a process versus a claim that insulin regulates it)",
+  "glucose_regulation -> glucose_uptake_from_blood: the check did not confirm they are the same thing (general glucose regulation is broader than glucose uptake from blood)",
+  "glucose_storage_as_glycogen -> storage: the check did not confirm they are the same thing (glycogen storage is a specific kind of storage)",
+  "most_body_cells -> body_cells: the check did not confirm they are the same thing (most cells differs from all body cells)",
+  "two_thirds -> most_body_cells: the check did not confirm they are the same thing (a fraction is not the same as most cells)",
+  "insulin_dependent_absorption -> insulin_regulates_glucose_uptake: the check did not confirm they are the same thing (insulin-dependent absorption vs insulin's regulatory role; different claims)",
+  "physical_inactivity -> stress: the check did not confirm they are the same thing (different lifestyle factors)",
+  "malnutrition_related_diabetes -> malnutrition: the check did not confirm they are the same thing (a diabetes type vs its cause (malnutrition))",
+  "dietary_changes -> dietary_interventions: the check did not confirm they are the same thing (dietary changes in gestational diabetes management vs dietary interventions in postpartum screening; contexts differ)"
+ ]
+}

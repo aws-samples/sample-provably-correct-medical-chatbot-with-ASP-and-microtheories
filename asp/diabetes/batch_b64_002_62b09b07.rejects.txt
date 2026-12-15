@@ -1,0 +1,12 @@
+s136	constant has 5 words, at most 4 allowed; split it into arguments or statements: any_one_of_listed_criteria	diagnosed_by(diabetes_mellitus,any_one_of_listed_criteria).
+s138	constant has 5 words, at most 4 allowed; split it into arguments or statements: glucose_tolerance_test_time_commitment	preferable_because(fasting_glucose,glucose_tolerance_test_time_commitment).
+s149	constant has 5 words, at most 4 allowed; split it into arguments or statements: diet_rich_in_whole_grains	effective_dietary_change(diabetes_mellitus,diet_rich_in_whole_grains).
+s163	constant has 6 words, at most 4 allowed; split it into arguments or statements: complications_less_common_when_well_managed	important_because(learning_about_diabetes,complications_less_common_when_well_managed).
+s167	constant has 5 words, at most 4 allowed; split it into arguments or statements: reduce_diabetic_foot_ulcer_risk	used_to(specialized_footwear,reduce_diabetic_foot_ulcer_risk).
+s169	constant has 5 words, at most 4 allowed; split it into arguments or statements: similar_results_to_general_population	insufficient_evidence(self_management_interventions,similar_results_to_general_population).
+s170	constant has 5 words, at most 4 allowed; split it into arguments or statements: keep_short_term_blood_glucose	goal(keep_short_term_blood_glucose,within_acceptable_bounds).
+s170	constant has 5 words, at most 4 allowed; split it into arguments or statements: keep_long_term_blood_glucose	goal(keep_long_term_blood_glucose,within_acceptable_bounds).
+s175	constant has 6 words, at most 4 allowed; split it into arguments or statements: type_2_diabetes_patients_not_meeting_targets	viable_approach(low_carbohydrate_diet,type_2_diabetes_patients_not_meeting_targets).
+s175	constant has 6 words, at most 4 allowed; split it into arguments or statements: type_2_diabetes_patients_not_meeting_targets	viable_approach(very_low_carbohydrate_diet,type_2_diabetes_patients_not_meeting_targets).
+s178	constant has 5 words, at most 4 allowed; split it into arguments or statements: health_related_quality_of_life	-reported(cochrane_review_2020_studies,health_related_quality_of_life).
+s183	constant has 5 words, at most 4 allowed; split it into arguments or statements: children_with_two_risk_factors	screening_group(children_with_two_risk_factors).

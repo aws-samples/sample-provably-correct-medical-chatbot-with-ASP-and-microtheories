@@ -1,0 +1,27 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "clinic_blood_pressure": "office_blood_pressure",
+  "dietary_approaches_hypertension": "dash_diet",
+  "hypertension_in_children": "children_hypertension"
+ },
+ "refused": [
+  "office_blood_pressure_measurement -> office_blood_pressure: the check did not confirm they are the same thing (the measurement procedure differs from the blood pressure category)",
+  "high_blood_pressure -> elevated_blood_pressure: the check did not confirm they are the same thing (high and elevated blood pressure could differ in meaning and context; not clearly identical)",
+  "lowers_blood_pressure -> lower_blood_pressure: the check did not confirm they are the same thing (lowers is a claimed effect; lower is a recommended goal)",
+  "individual_antihypertensive_medication -> single_medication: the check did not confirm they are the same thing (an individual medication is not the same as a single medication in general)",
+  "antihypertensive_medications -> antihypertensive: the check did not confirm they are the same thing (the plural collective of medications differs from a single class)",
+  "other_antihypertensives -> antihypertensive_medications: the check did not confirm they are the same thing (other antihypertensives are a subset, which excludes beta-blockers)",
+  "preventing_cardiovascular_disease -> prevents_cardiovascular_disease_alone: the check did not confirm they are the same thing (a prevention goal differs from the claim that something prevents CVD alone)",
+  "child_hypertension_diagnosis -> children_hypertension: the check did not confirm they are the same thing (diagnosis confirmation vs definition of hypertension in children)",
+  "elderly -> older_moderate_high_risk: the check did not confirm they are the same thing (elderly in general vs older people with moderate-high risk)",
+  "cardiovascular_health -> cardiovascular_health_status: the check did not confirm they are the same thing (cardiovascular health vs a health status level)",
+  "increasing_dietary_potassium -> potassium: the check did not confirm they are the same thing (an action of increasing intake vs the nutrient itself)",
+  "bp_measurement_each_visit -> bp_measurement: the check did not confirm they are the same thing (recommendation for each visit vs measurement generally)",
+  "low_sodium_diet -> reducing_dietary_salt: the check did not confirm they are the same thing (low sodium diet vs reducing salt intake; not clearly identical)",
+  "lack_of_data -> missing_rct_results: the check did not confirm they are the same thing (lack of data vs missing RCT results)",
+  "patient -> people_with_hypertension: the check did not confirm they are the same thing (patient measuring vs people with hypertension)",
+  "review -> cochrane_review: the check did not confirm they are the same thing (a 2003 review vs a specific Cochrane review)",
+  "population_strategies_required -> population_strategies: the check did not confirm they are the same thing (claim of requirement vs the strategies themselves)"
+ ]
+}

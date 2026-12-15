@@ -1,0 +1,12 @@
+{
+ "key": "37e7cf94d698",
+ "findings": [
+  {
+   "sid": 118,
+   "stmt": "has_many(dietary_supplement,diarrhea_causing_product,many).",
+   "verdict": "different",
+   "sentence_counts": "dietary supplements that cause diarrhea",
+   "statement_counts": "diarrhea-causing products that dietary supplements have (counted per supplement as owner)"
+  }
+ ]
+}

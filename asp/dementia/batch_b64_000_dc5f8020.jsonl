@@ -1,0 +1,228 @@
+{"sid": 0, "stmt": "is_a(dementia,syndrome)."}
+{"sid": 0, "stmt": "associated_with(dementia,neurodegenerative_disease) :- not -associated_with(dementia,neurodegenerative_disease)."}
+{"sid": 0, "stmt": "example_of(alzheimers_disease,neurodegenerative_disease)."}
+{"sid": 0, "stmt": "characterized_by(dementia,cognitive_decline,general)."}
+{"sid": 1, "stmt": "involves(cognitive_decline,memory_problem) :- not -involves(cognitive_decline,memory_problem)."}
+{"sid": 1, "stmt": "involves(cognitive_decline,thinking_problem) :- not -involves(cognitive_decline,thinking_problem)."}
+{"sid": 1, "stmt": "involves(cognitive_decline,behavior_problem) :- not -involves(cognitive_decline,behavior_problem)."}
+{"sid": 1, "stmt": "involves(cognitive_decline,motor_control_problem) :- not -involves(cognitive_decline,motor_control_problem)."}
+{"sid": 2, "stmt": "symptom(memory_impairment,dementia)."}
+{"sid": 2, "stmt": "symptom(thought_pattern_disruption,dementia)."}
+{"sid": 2, "stmt": "common_symptom(emotional_problem,dementia)."}
+{"sid": 2, "stmt": "common_symptom(language_difficulty,dementia)."}
+{"sid": 2, "stmt": "symptom_degree(motivation,dementia,decreased)."}
+{"sid": 2, "stmt": "common_symptom(decreased_motivation,dementia)."}
+{"sid": 3, "stmt": "{ described_as(dementia_symptoms,continuum) }."}
+{"sid": 3, "stmt": "has_many(dementia_symptoms,stage,several)."}
+{"sid": 4, "stmt": "curable(dementia,false)."}
+{"sid": 4, "stmt": "-curable(dementia)."}
+{"sid": 4, "stmt": "is_a(dementia,progressive_disorder)."}
+{"sid": 4, "stmt": "severity_range(dementia,mild,major)."}
+{"sid": 4, "stmt": "has_many(dementia,subtype,many)."}
+{"sid": 5, "stmt": "significant_effect(dementia,individual_with_dementia)."}
+{"sid": 5, "stmt": "significant_effect(dementia,caregiver)."}
+{"sid": 5, "stmt": "significant_effect(dementia,social_relationship)."}
+{"sid": 6, "stmt": "-same_as(dementia,age_related_cognitive_decline)."}
+{"sid": 6, "stmt": "change(age_related_cognitive_decline,intelligence,none)."}
+{"sid": 7, "stmt": "most_common_form(alzheimers_disease,dementia)."}
+{"sid": 8, "stmt": "{ caused_by(dementia,brain_injury) }."}
+{"sid": 8, "stmt": "{ caused_by(dementia,stroke) }."}
+{"sid": 9, "stmt": "described_as(dementia,spectrum_of_disorders)."}
+{"sid": 9, "stmt": "subtype_of(parkinsons_disease_dementia,dementia)."}
+{"sid": 9, "stmt": "caused_by(parkinsons_disease_dementia,parkinsons_disease)."}
+{"sid": 9, "stmt": "subtype_of(huntingtons_disease_dementia,dementia)."}
+{"sid": 9, "stmt": "caused_by(huntingtons_disease_dementia,huntingtons_disease)."}
+{"sid": 9, "stmt": "subtype_of(vascular_dementia,dementia)."}
+{"sid": 9, "stmt": "caused_by(vascular_dementia,vascular_disease)."}
+{"sid": 9, "stmt": "subtype_of(hiv_dementia,dementia)."}
+{"sid": 9, "stmt": "caused_by(hiv_dementia,hiv_infection)."}
+{"sid": 9, "stmt": "subtype_of(frontotemporal_dementia,dementia)."}
+{"sid": 9, "stmt": "caused_by(frontotemporal_dementia,frontotemporal_lobar_degeneration)."}
+{"sid": 9, "stmt": "subtype_of(dementia_with_lewy_bodies,dementia)."}
+{"sid": 9, "stmt": "caused_by(dementia_with_lewy_bodies,lewy_body_disease)."}
+{"sid": 9, "stmt": "subtype_of(prion_disease_dementia,dementia)."}
+{"sid": 9, "stmt": "caused_by(prion_disease_dementia,prion_disease)."}
+{"sid": 10, "stmt": "{ subtype_based_on(neurodegenerative_dementia,misfolded_protein_pathology) }."}
+{"sid": 10, "stmt": "example_of(synucleinopathy,misfolded_protein_pathology)."}
+{"sid": 10, "stmt": "example_of(tauopathy,misfolded_protein_pathology)."}
+{"sid": 11, "stmt": "known_as(coexistence_of_dementia_types,mixed_dementia)."}
+{"sid": 12, "stmt": "basis_of_diagnosis(dementia,illness_history) :- not -basis_of_diagnosis(dementia,illness_history)."}
+{"sid": 12, "stmt": "basis_of_diagnosis(dementia,cognitive_testing) :- not -basis_of_diagnosis(dementia,cognitive_testing)."}
+{"sid": 12, "stmt": "basis_of_diagnosis(dementia,imaging) :- not -basis_of_diagnosis(dementia,imaging)."}
+{"sid": 13, "stmt": "{ helps_determine(imaging,dementia_subtype) }."}
+{"sid": 13, "stmt": "{ helps_exclude(imaging,other_cause_of_dementia) }."}
+{"sid": 14, "stmt": "used_to_rule_out(blood_test,reversible_cause_of_dementia) :- not -used_to_rule_out(blood_test,reversible_cause_of_dementia)."}
+{"sid": 14, "stmt": "example_of(hypothyroidism,reversible_cause_of_dementia)."}
+{"sid": 14, "stmt": "is_a(hypothyroidism,underactive_thyroid)."}
+{"sid": 15, "stmt": "{ identifies(fluid_biomarker,alzheimers_disease) }."}
+{"sid": 15, "stmt": "detected_in(fluid_biomarker,cerebrospinal_fluid)."}
+{"sid": 15, "stmt": "detected_in(fluid_biomarker,blood)."}
+{"sid": 16, "stmt": "{ detects(pet_scan,amyloid_beta) }."}
+{"sid": 16, "stmt": "{ detects(pet_scan,tau) }."}
+{"sid": 16, "stmt": "hallmark_feature(amyloid_beta,alzheimers_disease)."}
+{"sid": 16, "stmt": "hallmark_feature(tau,alzheimers_disease)."}
+{"sid": 16, "stmt": "is_a(amyloid_beta,intrinsically_disordered_protein)."}
+{"sid": 16, "stmt": "is_a(tau,intrinsically_disordered_protein)."}
+{"sid": 17, "stmt": "greatest_risk_factor(aging,dementia)."}
+{"sid": 17, "stmt": "-normal_part_of(dementia,aging_process)."}
+{"sid": 18, "stmt": "influenced_by(dementia_risk_factor,cultural_factor)."}
+{"sid": 18, "stmt": "influenced_by(dementia_risk_factor,socio_environmental_factor)."}
+{"sid": 18, "stmt": "influenced_by(dementia_diagnosis,cultural_factor)."}
+{"sid": 18, "stmt": "influenced_by(dementia_diagnosis,socio_environmental_factor)."}
+{"sid": 18, "stmt": "influenced_by(caregiving_practice,cultural_factor)."}
+{"sid": 18, "stmt": "influenced_by(caregiving_practice,socio_environmental_factor)."}
+{"sid": 19, "stmt": "risk_factor(smoking,dementia)."}
+{"sid": 19, "stmt": "risk_factor(obesity,dementia)."}
+{"sid": 19, "stmt": "modifiable_by(smoking,lifestyle_change)."}
+{"sid": 19, "stmt": "modifiable_by(obesity,lifestyle_change)."}
+{"sid": 19, "stmt": "proportion(dementia_risk_factor,modifiable_by_lifestyle,several)."}
+{"sid": 20, "stmt": "higher_risk(women,dementia,men)."}
+{"sid": 21, "stmt": "proportion(people_diagnosed_with_dementia,women,two_thirds)."}
+{"sid": 21, "stmt": "location(proportion_of_women,united_states)."}
+{"sid": 21, "stmt": "ratio(people_diagnosed_with_dementia,women,2,3)."}
+{"sid": 22, "stmt": "driven_by(higher_risk_in_women,genetics)."}
+{"sid": 22, "stmt": "driven_by(higher_risk_in_women,biology)."}
+{"sid": 22, "stmt": "driven_by(higher_risk_in_women,longer_lifespan)."}
+{"sid": 23, "stmt": "leading_cause_of_death(dementia,worldwide,7)."}
+{"sid": 23, "stmt": "as_of_year(leading_cause_of_death,2025)."}
+{"sid": 23, "stmt": "new_cases(dementia,10,million,yearly)."}
+{"sid": 24, "stmt": "leading_cause_of_death(dementia,united_kingdom,1)."}
+{"sid": 25, "stmt": "main_cause_of_disability(dementia,age(above,65,years))."}
+{"sid": 26, "stmt": "-known_cure(dementia)."}
+{"sid": 27, "stmt": "used_in(acetylcholinesterase_inhibitor,dementia_subtype) :- not -used_in(acetylcholinesterase_inhibitor,dementia_subtype)."}
+{"sid": 27, "stmt": "proportion(dementia_subtype,uses_acetylcholinesterase_inhibitor,some)."}
+{"sid": 27, "stmt": "example_of(donepezil,acetylcholinesterase_inhibitor)."}
+{"sid": 27, "stmt": "{ beneficial_in(acetylcholinesterase_inhibitor,mild_stage) }."}
+{"sid": 27, "stmt": "{ beneficial_in(acetylcholinesterase_inhibitor,moderate_stage) }."}
+{"sid": 27, "stmt": "{ overall_benefit(acetylcholinesterase_inhibitor,minor) }."}
+{"sid": 28, "stmt": "has_many(dementia,quality_of_life_measure,many)."}
+{"sid": 29, "stmt": "{ benefit(cognitive_behavioral_therapy,depression_symptom,some) }."}
+{"sid": 30, "stmt": "{ varies_between(dementia_symptoms,individual) }."}
+{"sid": 30, "stmt": "{ varies_by(dementia_symptoms,subtype) }."}
+{"sid": 30, "stmt": "varies_most(dementia_symptoms,early_stage)."}
+{"sid": 30, "stmt": "similar(dementia_symptoms,end_stage,all_types)."}
+{"sid": 31, "stmt": "{ grouped_into(dementia_symptoms,cognitive) }."}
+{"sid": 31, "stmt": "{ grouped_into(dementia_symptoms,neuropsychiatric) }."}
+{"sid": 31, "stmt": "{ grouped_into(dementia_symptoms,motor) }."}
+{"sid": 31, "stmt": "includes(neuropsychiatric,behavioral)."}
+{"sid": 31, "stmt": "includes(neuropsychiatric,psychological)."}
+{"sid": 32, "stmt": "relates_to(cognitive_symptom,affected_brain_area)."}
+{"sid": 33, "stmt": "includes(cognitive_symptom,memory) :- not -includes(cognitive_symptom,memory)."}
+{"sid": 33, "stmt": "includes(cognitive_symptom,language) :- not -includes(cognitive_symptom,language)."}
+{"sid": 33, "stmt": "common(language_symptom)."}
+{"sid": 33, "stmt": "includes(cognitive_symptom,attention) :- not -includes(cognitive_symptom,attention)."}
+{"sid": 33, "stmt": "includes(cognitive_symptom,problem_solving) :- not -includes(cognitive_symptom,problem_solving)."}
+{"sid": 33, "stmt": "includes(cognitive_symptom,perception_and_orientation) :- not -includes(cognitive_symptom,perception_and_orientation)."}
+{"sid": 34, "stmt": "sign(wandering,dementia)."}
+{"sid": 34, "stmt": "sign(forgetting_close_person_name,dementia)."}
+{"sid": 34, "stmt": "sign(forgetting_old_memories,dementia)."}
+{"sid": 34, "stmt": "sign(forgetting_to_pay_bills,dementia)."}
+{"sid": 35, "stmt": "progression_rate(dementia_symptoms,continuous)."}
+{"sid": 35, "stmt": "has_many(dementia_symptoms,stage,several)."}
+{"sid": 36, "stmt": "progression_rate(dementia,slow) :- not -progression_rate(dementia,slow)."}
+{"sid": 36, "stmt": "precedes(brain_deterioration,apparent_signs)."}
+{"sid": 36, "stmt": "proportion(dementia_types,slowly_progressive,most)."}
+{"sid": 37, "stmt": "major_feature(neuropsychiatric_symptom,dementia)."}
+{"sid": 37, "stmt": "affects_proportion(neuropsychiatric_symptom,dementia_cases,above,90,percent)."}
+{"sid": 37, "stmt": "occurs_at(neuropsychiatric_symptom,different_stages)."}
+{"sid": 38, "stmt": "early_symptom(neuropsychiatric_symptom,dementia) :- not -early_symptom(neuropsychiatric_symptom,dementia)."}
+{"sid": 38, "stmt": "presents_as(neuropsychiatric_symptom,mild_behavioral_impairment)."}
+{"sid": 38, "stmt": "{ reflects(mild_behavioral_impairment,dementia_subtype) }."}
+{"sid": 39, "stmt": "relates_to_diagnosis(personality_change,frontotemporal_dementia)."}
+{"sid": 39, "stmt": "relates_to_diagnosis(disinhibition,frontotemporal_dementia)."}
+{"sid": 39, "stmt": "first_symptom(personality_change,frontotemporal_dementia)."}
+{"sid": 39, "stmt": "first_symptom(disinhibition,frontotemporal_dementia)."}
+{"sid": 39, "stmt": "found_by(relation,study)."}
+{"sid": 40, "stmt": "-cognitive_impairment(mild_behavioral_impairment)."}
+{"sid": 40, "stmt": "-recognized_as(mild_behavioral_impairment,dementia)."}
+{"sid": 40, "stmt": "{ indicator_of(mild_behavioral_impairment,mild_cognitive_impairment) }."}
+{"sid": 40, "stmt": "is_a(mild_cognitive_impairment,predementia_type)."}
+{"sid": 41, "stmt": "{ transitional_state(mild_behavioral_impairment,dementia) }."}
+{"sid": 42, "stmt": "{ behavioral_symptom(agitation,dementia) }."}
+{"sid": 42, "stmt": "{ behavioral_symptom(restlessness,dementia) }."}
+{"sid": 42, "stmt": "{ behavioral_symptom(inappropriate_behavior,dementia) }."}
+{"sid": 42, "stmt": "{ behavioral_symptom(disinhibition,dementia) }."}
+{"sid": 42, "stmt": "{ behavioral_symptom(verbal_aggression,dementia) }."}
+{"sid": 42, "stmt": "{ behavioral_symptom(physical_aggression,dementia) }."}
+{"sid": 43, "stmt": "{ psychological_symptom(depression,dementia) }."}
+{"sid": 43, "stmt": "{ psychological_symptom(hallucination,dementia) }."}
+{"sid": 43, "stmt": "{ psychological_symptom(delusion,dementia) }."}
+{"sid": 43, "stmt": "{ psychological_symptom(apathy,dementia) }."}
+{"sid": 43, "stmt": "{ psychological_symptom(anxiety,dementia) }."}
+{"sid": 44, "stmt": "common(personality_change_in_dementia)."}
+{"sid": 44, "stmt": "personality_change(dementia,neuroticism,increased)."}
+{"sid": 44, "stmt": "personality_change(dementia,conscientiousness,decreased)."}
+{"sid": 45, "stmt": "{ motor_symptom(gait_change,dementia) }."}
+{"sid": 45, "stmt": "{ motor_symptom(repetitive_movement,dementia) }."}
+{"sid": 45, "stmt": "{ motor_symptom(parkinsonism,dementia) }."}
+{"sid": 45, "stmt": "{ motor_symptom(seizure,dementia) }."}
+{"sid": 46, "stmt": "{ responsible_for(gait_change,fall) }."}
+{"sid": 47, "stmt": "known_as(inability_to_relax_muscles,paratonia)."}
+{"sid": 47, "stmt": "is_a(paratonia,induced_motor_dysfunction)."}
+{"sid": 47, "stmt": "proportion(dementia_patient,has_paratonia,most)."}
+{"sid": 48, "stmt": "correlated_with(motor_impairment,cognitive_impairment)."}
+{"sid": 48, "stmt": "main_cause_of(motor_impairment,disability)."}
+{"sid": 48, "stmt": "main_cause_of(motor_impairment,dependency)."}
+{"sid": 49, "stmt": "{ leads_to(paratonia,fixed_posture) }."}
+{"sid": 49, "stmt": "condition(paratonia,advanced_dementia)."}
+{"sid": 49, "stmt": "involves(fixed_posture,contracted_muscle)."}
+{"sid": 49, "stmt": "{ leads_to(fixed_posture,broken_skin) }."}
+{"sid": 49, "stmt": "{ leads_to(fixed_posture,infection) }."}
+{"sid": 49, "stmt": "{ causes(paratonia,pain_on_movement) }."}
+{"sid": 51, "stmt": "described_in_stages(dementia,3) :- not -described_in_stages(dementia,3)."}
+{"sid": 51, "stmt": "stage_of(early,dementia)."}
+{"sid": 51, "stmt": "stage_of(middle,dementia)."}
+{"sid": 51, "stmt": "stage_of(late,dementia)."}
+{"sid": 51, "stmt": "alias(early,mild)."}
+{"sid": 51, "stmt": "alias(middle,moderate)."}
+{"sid": 51, "stmt": "alias(late,severe)."}
+{"sid": 52, "stmt": "scale_stages(detailed_scale,dementia,5)."}
+{"sid": 52, "stmt": "scale_stages(detailed_scale,dementia,7)."}
+{"sid": 53, "stmt": "{ included_stage(prodromal_stage,dementia) }."}
+{"sid": 53, "stmt": "alias(prodromal_stage,pre_dementia_stage)."}
+{"sid": 54, "stmt": "{ precedes(preclinical_stage,prodromal_stage) }."}
+{"sid": 54, "stmt": "condition(preclinical_stage,alzheimers_disease)."}
+{"sid": 55, "stmt": "identified_by(preclinical_stage,alzheimers_brain_changes)."}
+{"sid": 55, "stmt": "{ -develops_into(preclinical_stage,dementia) }."}
+{"sid": 56, "stmt": "classed_as(preclinical_stage,clinical_stage_1)."}
+{"sid": 56, "stmt": "as_of_year(classed_as,2024)."}
+{"sid": 57, "stmt": "used_to_assess(global_deterioration_scale,dementia_stage)."}
+{"sid": 57, "stmt": "scale_stages(global_deterioration_scale,dementia,7)."}
+{"sid": 57, "stmt": "appears_at_stage(mild_dementia,global_deterioration_scale,4)."}
+{"sid": 58, "stmt": "used_in_relation_to(brief_cognitive_rating_scale,global_deterioration_scale)."}
+{"sid": 58, "stmt": "used_in_relation_to(functional_assessment_staging_tool,global_deterioration_scale)."}
+{"sid": 59, "stmt": "is_a(brief_cognitive_rating_scale,quick_assessment)."}
+{"sid": 59, "stmt": "coincides_with(brief_cognitive_rating_scale,global_deterioration_scale)."}
+{"sid": 60, "stmt": "axes_count(brief_cognitive_rating_scale,5)."}
+{"sid": 60, "stmt": "axis(brief_cognitive_rating_scale,concentration)."}
+{"sid": 60, "stmt": "axis(brief_cognitive_rating_scale,recent_memory)."}
+{"sid": 60, "stmt": "axis(brief_cognitive_rating_scale,past_memory)."}
+{"sid": 60, "stmt": "axis(brief_cognitive_rating_scale,orientation)."}
+{"sid": 60, "stmt": "axis(brief_cognitive_rating_scale,functioning)."}
+{"sid": 60, "stmt": "axis(brief_cognitive_rating_scale,self_care)."}
+{"sid": 61, "stmt": "emphasis(functional_assessment_staging_tool,daily_living_functioning,more)."}
+{"sid": 62, "stmt": "used_to_assess(clinical_dementia_rating,dementia_stage)."}
+{"sid": 62, "stmt": "originally_designed_for(clinical_dementia_rating,alzheimers_disease)."}
+{"sid": 62, "stmt": "areas_count(clinical_dementia_rating,6)."}
+{"sid": 62, "stmt": "evaluates(clinical_dementia_rating,memory)."}
+{"sid": 62, "stmt": "evaluates(clinical_dementia_rating,judgement)."}
+{"sid": 62, "stmt": "evaluates(clinical_dementia_rating,problem_solving)."}
+{"sid": 62, "stmt": "evaluates(clinical_dementia_rating,personal_care)."}
+{"sid": 63, "stmt": "is_a(prodromal_stage,mild_cognitive_impairment_stage)."}
+{"sid": 63, "stmt": "stage_of(prodromal_stage,pre_dementia)."}
+{"sid": 63, "stmt": "{ includes(prodromal_stage,mild_behavioral_impairment) }."}
+{"sid": 0, "stmt": "affects(cognitive_decline,ability,perform_everyday_activities)."}
+{"sid": 17, "stmt": "proportion(people,show_no_dementia_signs,many)."}
+{"sid": 17, "stmt": "age_restriction(people,age(at_least,90,years))."}
+{"sid": 28, "stmt": "{ improves(quality_of_life_measure,quality_of_life,patient) }."}
+{"sid": 28, "stmt": "{ improves(quality_of_life_measure,quality_of_life,caregiver) }."}
+{"sid": 34, "stmt": "sign(getting_lost,dementia)."}
+{"sid": 34, "stmt": "location(getting_lost,familiar_neighborhood)."}
+{"sid": 34, "stmt": "sign(unusual_word_use,dementia)."}
+{"sid": 34, "stmt": "refers_to(unusual_word_use,familiar_object)."}
+{"sid": 34, "stmt": "sign(task_incompletion,dementia)."}
+{"sid": 34, "stmt": "manner(task_incompletion,independently)."}
+{"sid": 50, "stmt": "-same_as(paratonia,lewy_body_motor_disorder)."}
+{"sid": 51, "stmt": "pattern(dementia_stages,progressive_impairment)."}
+{"sid": 51, "stmt": "impairment_type(dementia_stages,cognitive)."}
+{"sid": 51, "stmt": "impairment_type(dementia_stages,functional)."}

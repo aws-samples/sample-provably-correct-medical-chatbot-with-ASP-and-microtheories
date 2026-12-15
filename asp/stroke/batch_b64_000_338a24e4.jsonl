@@ -1,0 +1,198 @@
+{"sid": 0, "stmt": "is_a(stroke,medical_condition)."}
+{"sid": 0, "stmt": "alias(stroke,cerebrovascular_accident)."}
+{"sid": 0, "stmt": "reduced(blood_flow,brain_part) :- stroke_occurs(stroke)."}
+{"sid": 0, "stmt": "blocked(blood_flow,brain_part) :- stroke_occurs(stroke)."}
+{"sid": 0, "stmt": "causes(stroke,cell_death)."}
+{"sid": 1, "stmt": "has_type(stroke,ischemic_stroke)."}
+{"sid": 1, "stmt": "has_type(stroke,hemorrhagic_stroke)."}
+{"sid": 1, "stmt": "main_type(stroke,ischemic_stroke)."}
+{"sid": 1, "stmt": "main_type(stroke,hemorrhagic_stroke)."}
+{"sid": 1, "stmt": "due_to(ischemic_stroke,lack_of_blood_flow)."}
+{"sid": 1, "stmt": "due_to(hemorrhagic_stroke,bleeding)."}
+{"sid": 2, "stmt": "causes(ischemic_stroke,brain_part_stops_functioning)."}
+{"sid": 2, "stmt": "causes(hemorrhagic_stroke,brain_part_stops_functioning)."}
+{"sid": 3, "stmt": "{ symptom(facial_drooping,stroke) }."}
+{"sid": 3, "stmt": "{ symptom(problems_understanding,stroke) }."}
+{"sid": 3, "stmt": "{ symptom(problems_speaking,stroke) }."}
+{"sid": 3, "stmt": "{ symptom(dizziness,stroke) }."}
+{"sid": 3, "stmt": "{ symptom(vision_loss_one_side,stroke) }."}
+{"sid": 4, "stmt": "appears_soon_after(symptom,stroke) :- not -appears_soon_after(symptom,stroke)."}
+{"sid": 5, "stmt": "alias(transient_ischemic_attack,tia)."}
+{"sid": 5, "stmt": "alias(transient_ischemic_attack,mini_stroke)."}
+{"sid": 6, "stmt": "{ associated_with(hemorrhagic_stroke,severe_headache) }."}
+{"sid": 7, "stmt": "{ permanent(symptom,stroke) }."}
+{"sid": 8, "stmt": "{ long_term_complication(pneumonia,stroke) }."}
+{"sid": 8, "stmt": "{ long_term_complication(loss_of_bladder_control,stroke) }."}
+{"sid": 9, "stmt": "risk_factor(high_blood_pressure,stroke)."}
+{"sid": 9, "stmt": "biggest_risk_factor(high_blood_pressure,stroke)."}
+{"sid": 10, "stmt": "risk_factor(high_cholesterol,stroke)."}
+{"sid": 10, "stmt": "risk_factor(smoking,stroke)."}
+{"sid": 10, "stmt": "risk_factor(obesity,stroke)."}
+{"sid": 10, "stmt": "risk_factor(diabetes_mellitus,stroke)."}
+{"sid": 10, "stmt": "risk_factor(tia,stroke)."}
+{"sid": 10, "stmt": "risk_factor(atrial_fibrillation,stroke)."}
+{"sid": 10, "stmt": "risk_factor(air_pollution,stroke)."}
+{"sid": 11, "stmt": "caused_by(ischemic_stroke,blood_vessel_blockage) :- not -caused_by(ischemic_stroke,blood_vessel_blockage)."}
+{"sid": 11, "stmt": "has_less_common_cause(ischemic_stroke)."}
+{"sid": 12, "stmt": "caused_by(hemorrhagic_stroke,bleeding_into_brain)."}
+{"sid": 12, "stmt": "caused_by(hemorrhagic_stroke,bleeding_between_brain_membranes)."}
+{"sid": 13, "stmt": "{ caused_by(bleeding,ruptured_brain_aneurysm) }."}
+{"sid": 13, "stmt": "causes(bleeding,hemorrhagic_stroke)."}
+{"sid": 14, "stmt": "diagnosed_by(stroke,physical_exam) :- not -diagnosed_by(stroke,physical_exam)."}
+{"sid": 14, "stmt": "supported_by(diagnosis,medical_imaging)."}
+{"sid": 14, "stmt": "example_of(ct_scan,medical_imaging)."}
+{"sid": 14, "stmt": "example_of(mri_scan,medical_imaging)."}
+{"sid": 15, "stmt": "can_rule_out(ct_scan,bleeding)."}
+{"sid": 15, "stmt": "{ -can_rule_out(ct_scan,ischemia) }."}
+{"sid": 15, "stmt": "-shows_up_on(early_ischemia,ct_scan) :- not shows_up_on(early_ischemia,ct_scan)."}
+{"sid": 16, "stmt": "{ causes(low_blood_sugar,symptoms_similar_to_stroke) }."}
+{"sid": 17, "stmt": "prevention(stroke,decreasing_risk_factors)."}
+{"sid": 17, "stmt": "prevention(stroke,carotid_surgery)."}
+{"sid": 17, "stmt": "prevention(stroke,anticoagulant_medication)."}
+{"sid": 17, "stmt": "used_when(carotid_surgery,problematic_carotid_narrowing)."}
+{"sid": 17, "stmt": "used_when(anticoagulant_medication,atrial_fibrillation)."}
+{"sid": 18, "stmt": "{ recommended_for(aspirin,stroke_prevention) }."}
+{"sid": 18, "stmt": "{ recommended_for(statin,stroke_prevention) }."}
+{"sid": 19, "stmt": "is_a(stroke,medical_emergency)."}
+{"sid": 20, "stmt": "sometimes_benefits_from(hemorrhagic_stroke,surgery)."}
+{"sid": 20, "stmt": "{ benefits_from(hemorrhagic_stroke,surgery) }."}
+{"sid": 21, "stmt": "called(recovery_treatment,stroke_rehabilitation)."}
+{"sid": 21, "stmt": "ideally_takes_place_in(stroke_rehabilitation,stroke_unit)."}
+{"sid": 21, "stmt": "-available(stroke_unit,much_of_world)."}
+{"sid": 22, "stmt": "recorded_cases(stroke,worldwide,132,tenth_million,2023)."}
+{"sid": 22, "stmt": "fatal_cases(ischemic_stroke,worldwide,32,tenth_million,2023)."}
+{"sid": 22, "stmt": "fatal_cases(hemorrhagic_stroke,worldwide,35,tenth_million,2023)."}
+{"sid": 23, "stmt": "cause_of_death_rank(stroke,2,worldwide)."}
+{"sid": 23, "stmt": "ranked_after(stroke,ischemic_heart_disease)."}
+{"sid": 23, "stmt": "survivors(stroke,worldwide,105,million)."}
+{"sid": 24, "stmt": "ratio(stroke,age(above,65,years),2,3)."}
+{"sid": 25, "stmt": "has_type(stroke,ischemic_stroke)."}
+{"sid": 25, "stmt": "has_type(stroke,hemorrhagic_stroke)."}
+{"sid": 26, "stmt": "caused_by(ischemic_stroke,interrupted_blood_supply)."}
+{"sid": 26, "stmt": "caused_by(hemorrhagic_stroke,blood_vessel_rupture)."}
+{"sid": 26, "stmt": "caused_by(hemorrhagic_stroke,abnormal_vascular_structure)."}
+{"sid": 27, "stmt": "share(ischemic_stroke,stroke,87,percent)."}
+{"sid": 27, "stmt": "share(hemorrhagic_stroke,stroke,13,percent)."}
+{"sid": 28, "stmt": "{ develops_in(bleeding,ischemia) }."}
+{"sid": 28, "stmt": "called(bleeding_in_ischemia,hemorrhagic_transformation)."}
+{"sid": 30, "stmt": "defined_by_in_year(who,stroke,1970)."}
+{"sid": 30, "stmt": "defined_as(stroke,neurological_deficit_cerebrovascular_cause,persists_beyond(24,hours))."}
+{"sid": 30, "stmt": "defined_as(stroke,neurological_deficit_cerebrovascular_cause,interrupted_by_death(within,24,hours))."}
+{"sid": 30, "stmt": "old_word(stroke,centuries)."}
+{"sid": 31, "stmt": "intended_to_reflect(who_definition,reversibility_of_tissue_damage)."}
+{"sid": 31, "stmt": "time_frame_chosen(who_definition,24,hours,arbitrarily)."}
+{"sid": 32, "stmt": "divides(time_limit(24,hours),stroke,transient_ischemic_attack)."}
+{"sid": 32, "stmt": "is_a(transient_ischemic_attack,related_syndrome)."}
+{"sid": 32, "stmt": "resolves_completely(transient_ischemic_attack,within,24,hours)."}
+{"sid": 33, "stmt": "available(early_treatment,reduce_severity)."}
+{"sid": 33, "stmt": "prefer_term(many,brain_attack)."}
+{"sid": 33, "stmt": "prefer_term(many,acute_ischemic_cerebrovascular_syndrome)."}
+{"sid": 33, "stmt": "modeled_after(brain_attack,heart_attack)."}
+{"sid": 33, "stmt": "modeled_after(acute_ischemic_cerebrovascular_syndrome,acute_coronary_syndrome)."}
+{"sid": 33, "stmt": "used_to_reflect(alternative_terminology,urgency_of_symptoms)."}
+{"sid": 33, "stmt": "used_to_reflect(alternative_terminology,need_to_act_swiftly)."}
+{"sid": 34, "stmt": "decreased(blood_supply,brain_part) :- stroke_occurs(ischemic_stroke)."}
+{"sid": 34, "stmt": "leads_to(decreased_blood_supply,brain_tissue_dysfunction)."}
+{"sid": 35, "stmt": "has_many(decreased_blood_supply,reason,4)."}
+{"sid": 36, "stmt": "is_a(cryptogenic_stroke,stroke)."}
+{"sid": 36, "stmt": "alias(cryptogenic_stroke,idiopathic_stroke)."}
+{"sid": 36, "stmt": "lacks(cryptogenic_stroke,obvious_explanation)."}
+{"sid": 37, "stmt": "share(cryptogenic_stroke,ischemic_stroke,between,30,40,percent)."}
+{"sid": 38, "stmt": "exists(classification_system,acute_ischemic_stroke)."}
+{"sid": 39, "stmt": "alias(ocsp,bamford_classification)."}
+{"sid": 39, "stmt": "alias(ocsp,oxford_classification)."}
+{"sid": 39, "stmt": "relies_on(ocsp,initial_symptoms,primarily)."}
+{"sid": 40, "stmt": "classified_as(ischemic_stroke,tacI) :- extent_symptoms(total_anterior)."}
+{"sid": 40, "stmt": "class_of(tacI,ocsp)."}
+{"sid": 40, "stmt": "class_of(paci,ocsp)."}
+{"sid": 40, "stmt": "class_of(laci,ocsp)."}
+{"sid": 40, "stmt": "class_of(poci,ocsp)."}
+{"sid": 40, "stmt": "based_on(ocsp,symptom_extent)."}
+{"sid": 41, "stmt": "predicts(ocsp_class,stroke_extent)."}
+{"sid": 41, "stmt": "predicts(ocsp_class,affected_brain_area)."}
+{"sid": 41, "stmt": "predicts(ocsp_class,underlying_cause)."}
+{"sid": 41, "stmt": "predicts(ocsp_class,prognosis)."}
+{"sid": 42, "stmt": "based_on(toast,clinical_symptoms)."}
+{"sid": 42, "stmt": "based_on(toast,further_investigations)."}
+{"sid": 43, "stmt": "classifies_by(toast,stroke,cause)."}
+{"sid": 45, "stmt": "toast_cause(cardioembolism)."}
+{"sid": 46, "stmt": "toast_cause(small_vessel_blockage)."}
+{"sid": 47, "stmt": "toast_cause(other_determined_cause)."}
+{"sid": 48, "stmt": "toast_cause(undetermined_cause)."}
+{"sid": 48, "stmt": "includes(undetermined_cause,two_possible_causes)."}
+{"sid": 48, "stmt": "includes(undetermined_cause,no_cause_identified)."}
+{"sid": 48, "stmt": "includes(undetermined_cause,incomplete_investigation)."}
+{"sid": 49, "stmt": "high_risk(stimulant_user,ischemic_stroke)."}
+{"sid": 49, "stmt": "example_of(cocaine,stimulant)."}
+{"sid": 49, "stmt": "example_of(methamphetamine,stimulant)."}
+{"sid": 50, "stmt": "main_type_count(hemorrhagic_stroke,2)."}
+{"sid": 51, "stmt": "is_a(hemorrhagic_stroke,intracranial_hemorrhage)."}
+{"sid": 51, "stmt": "-is_a(epidural_hematoma,hemorrhagic_stroke)."}
+{"sid": 51, "stmt": "-is_a(subdural_hematoma,hemorrhagic_stroke)."}
+{"sid": 51, "stmt": "is_a(epidural_hematoma,intracranial_hemorrhage)."}
+{"sid": 51, "stmt": "is_a(subdural_hematoma,intracranial_hemorrhage)."}
+{"sid": 51, "stmt": "is_a(dura_mater,meninges_outer_layer)."}
+{"sid": 51, "stmt": "location(subdural_hematoma,subdural_space)."}
+{"sid": 52, "stmt": "{ background_of(hemorrhagic_stroke,cerebral_amyloid_angiopathy) }."}
+{"sid": 52, "stmt": "{ background_of(hemorrhagic_stroke,cerebral_arteriovenous_malformation) }."}
+{"sid": 52, "stmt": "{ background_of(hemorrhagic_stroke,intracranial_aneurysm) }."}
+{"sid": 52, "stmt": "{ causes(vessel_alteration,intraparenchymal_hemorrhage) }."}
+{"sid": 52, "stmt": "{ causes(vessel_alteration,subarachnoid_hemorrhage) }."}
+{"sid": 53, "stmt": "causes(hemorrhagic_stroke,specific_symptoms) :- not -causes(hemorrhagic_stroke,specific_symptoms)."}
+{"sid": 53, "stmt": "reveals(hemorrhagic_stroke,previous_head_injury) :- not -reveals(hemorrhagic_stroke,previous_head_injury)."}
+{"sid": 53, "stmt": "causes(subarachnoid_hemorrhage,thunderclap_headache)."}
+{"sid": 53, "stmt": "severity(thunderclap_headache,severe)."}
+{"sid": 54, "stmt": "proposed(recognition_systems,stroke)."}
+{"sid": 55, "stmt": "likely_identifies(face_weakness,stroke)."}
+{"sid": 55, "stmt": "likely_identifies(arm_drift,stroke)."}
+{"sid": 55, "stmt": "likely_identifies(abnormal_speech,stroke)."}
+{"sid": 55, "stmt": "likelihood_ratio(stroke,55,tenths,at_least_one_finding)."}
+{"sid": 56, "stmt": "likelihood_ratio(stroke,39,hundredths,no_findings,decreased)."}
+{"sid": 57, "stmt": "-perfect_finding(face_weakness,stroke)."}
+{"sid": 57, "stmt": "-perfect_finding(arm_drift,stroke)."}
+{"sid": 57, "stmt": "-perfect_finding(abnormal_speech,stroke)."}
+{"sid": 57, "stmt": "evaluated(findings,rapidly_and_easily)."}
+{"sid": 57, "stmt": "valuable(findings,acute_setting,very)."}
+{"sid": 58, "stmt": "mnemonic(fast,stroke_warning_signs)."}
+{"sid": 58, "stmt": "component(fast,facial_droop)."}
+{"sid": 58, "stmt": "component(fast,arm_weakness)."}
+{"sid": 58, "stmt": "component(fast,speech_difficulty)."}
+{"sid": 58, "stmt": "advocated_by(fast,department_of_health_uk)."}
+{"sid": 58, "stmt": "advocated_by(fast,stroke_association)."}
+{"sid": 58, "stmt": "advocated_by(fast,american_stroke_association)."}
+{"sid": 58, "stmt": "advocated_by(fast,national_stroke_association)."}
+{"sid": 59, "stmt": "reliability(fast,posterior_circulation_stroke,lower)."}
+{"sid": 60, "stmt": "adds(be_fast,balance)."}
+{"sid": 60, "stmt": "adds(be_fast,eyesight)."}
+{"sid": 60, "stmt": "is_a(be_fast,revised_mnemonic)."}
+{"sid": 60, "stmt": "proposed_to(be_fast,address_shortcoming_of_fast)."}
+{"sid": 60, "stmt": "proposed_to(be_fast,improve_early_detection)."}
+{"sid": 61, "stmt": "scale_for(lapss,prehospital_stroke_detection)."}
+{"sid": 61, "stmt": "scale_for(cpss,prehospital_stroke_detection)."}
+{"sid": 61, "stmt": "based_on(fast,cpss)."}
+{"sid": 62, "stmt": "recommended_by(lapss,professional_guidelines)."}
+{"sid": 62, "stmt": "recommended_by(cpss,professional_guidelines)."}
+{"sid": 62, "stmt": "recommended_by(fast,professional_guidelines)."}
+{"sid": 63, "stmt": "important(early_recognition,stroke,emergency_room_patients)."}
+{"sid": 63, "stmt": "expedites(early_recognition,diagnostic_testing)."}
+{"sid": 63, "stmt": "expedites(early_recognition,treatment)."}
+{"sid": 3, "stmt": "{ symptom(inability_to_walk,stroke) }."}
+{"sid": 3, "stmt": "{ symptom(inability_to_move,stroke) }."}
+{"sid": 3, "stmt": "{ symptom(inability_to_feel,stroke) }."}
+{"sid": 3, "stmt": "affected_side(inability_to_walk,one_side)."}
+{"sid": 3, "stmt": "affected_side(inability_to_move,one_side)."}
+{"sid": 3, "stmt": "affected_side(inability_to_feel,one_side)."}
+{"sid": 5, "stmt": "defined_as(transient_ischemic_attack,symptom_duration(below,24,hours))."}
+{"sid": 5, "stmt": "is_a(transient_ischemic_attack,stroke)."}
+{"sid": 20, "stmt": "{ treatable_by(ischemic_stroke,clot_breaking_drug) }."}
+{"sid": 20, "stmt": "treatable_when(ischemic_stroke,clot_breaking_drug,detected_within(between,3,45,tenth_hours))."}
+{"sid": 29, "stmt": "unknown(proportion,hemorrhagic_stroke,starts_as,ischemic_stroke)."}
+{"sid": 44, "stmt": "cause(stroke,large_artery_atherosclerosis)."}
+{"sid": 44, "stmt": "cause_type(large_artery_atherosclerosis,thrombosis)."}
+{"sid": 44, "stmt": "cause_type(large_artery_atherosclerosis,embolism)."}
+{"sid": 51, "stmt": "defined_as(intracranial_hemorrhage,blood_accumulation)."}
+{"sid": 51, "stmt": "location(blood_accumulation,cranial_vault)."}
+{"sid": 51, "stmt": "location(epidural_hematoma,skull_dura_mater_gap)."}
+{"sid": 51, "stmt": "bleeding_between(epidural_hematoma,skull,dura_mater)."}
+{"sid": 58, "stmt": "component(fast,time)."}
+{"sid": 58, "stmt": "purpose(time,call_emergency_services)."}

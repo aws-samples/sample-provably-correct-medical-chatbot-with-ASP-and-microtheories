@@ -1,0 +1,1 @@
+s226	possibly takes exactly one atom	possibly(diabetes_care_mainly_outside_hospitals,countries_with_general_practitioner_system).

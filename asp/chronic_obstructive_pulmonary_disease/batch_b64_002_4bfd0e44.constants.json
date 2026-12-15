@@ -1,0 +1,22 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "type_2_pathway_activation": "type_2_immune_pathway_activation",
+  "variety_of_copd_causes": "variation_in_copd_causes",
+  "tobacco_related_copd": "copd_c",
+  "copd_category": "etiotype",
+  "physical_inactivity": "low_physical_activity"
+ },
+ "refused": [
+  "biomass_copd -> pollution_associated_copd: the check did not confirm they are the same thing (biomass COPD and pollution-associated COPD are listed as separate components, though both are tied to COPD-P)",
+  "smoking_exposure -> smoking_during_early_life: the check did not confirm they are the same thing (general smoking exposure vs smoking during early life of the child)",
+  "marijuana_smoking -> chronic_marijuana_smoking: the check did not confirm they are the same thing (marijuana smoking in general vs chronic marijuana smoking)",
+  "small_air_sac -> alveolus_wall: the check did not confirm they are the same thing (air sac vs the wall of the alveolus)",
+  "cadmium_fumes -> cadmium_dust: the check did not confirm they are the same thing (fumes vs dust are different exposures)",
+  "excessive_protease_release -> protease_release: the check did not confirm they are the same thing (excessive release vs release in general)",
+  "inhaled_smoke -> tobacco: the check did not confirm they are the same thing (smoke inhaled vs tobacco substance)",
+  "hookah_use -> water_pipe_smoking: the check did not confirm they are the same thing (hookah and water-pipe are listed as separate methods)",
+  "indoor_pollutant_exposure -> outdoor_pollutant_exposure: the check did not confirm they are the same thing (Indoor and outdoor exposure are distinct)",
+  "ace2_expression_upregulation -> ace2: the check did not confirm they are the same thing (The receptor differs from the upregulation of its expression)"
+ ]
+}

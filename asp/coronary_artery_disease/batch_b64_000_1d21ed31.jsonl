@@ -1,0 +1,236 @@
+{"sid": 0, "stmt": "is_a(coronary_artery_disease,heart_disease)."}
+{"sid": 0, "stmt": "also_called(coronary_artery_disease,coronary_heart_disease)."}
+{"sid": 0, "stmt": "also_called(coronary_artery_disease,ischemic_heart_disease)."}
+{"sid": 0, "stmt": "abbreviation(cad,coronary_artery_disease)."}
+{"sid": 0, "stmt": "abbreviation(chd,coronary_heart_disease)."}
+{"sid": 0, "stmt": "abbreviation(ihd,ischemic_heart_disease)."}
+{"sid": 0, "stmt": "located_in(atheromatous_plaque,heart_arteries)."}
+{"sid": 1, "stmt": "most_common(coronary_artery_disease,cardiovascular_disease)."}
+{"sid": 2, "stmt": "{ causes(coronary_artery_disease,stable_angina) }."}
+{"sid": 2, "stmt": "{ causes(coronary_artery_disease,unstable_angina) }."}
+{"sid": 2, "stmt": "{ causes(coronary_artery_disease,myocardial_ischemia) }."}
+{"sid": 2, "stmt": "{ causes(coronary_artery_disease,myocardial_infarction) }."}
+{"sid": 3, "stmt": "common(symptom_of(angina,coronary_artery_disease))."}
+{"sid": 3, "stmt": "is_a(angina,chest_pain)."}
+{"sid": 3, "stmt": "is_a(angina,chest_discomfort)."}
+{"sid": 3, "stmt": "{ travels_to(angina,shoulder) }."}
+{"sid": 3, "stmt": "{ travels_to(angina,arm) }."}
+{"sid": 3, "stmt": "{ travels_to(angina,back) }."}
+{"sid": 3, "stmt": "{ travels_to(angina,neck) }."}
+{"sid": 3, "stmt": "{ travels_to(angina,jaw) }."}
+{"sid": 4, "stmt": "{ feels_like(angina,heartburn) }."}
+{"sid": 5, "stmt": "occurs_with(stable_angina_symptoms,exercise)."}
+{"sid": 5, "stmt": "occurs_with(stable_angina_symptoms,emotional_stress)."}
+{"sid": 5, "stmt": "duration(stable_angina_symptoms,below,few,minutes)."}
+{"sid": 5, "stmt": "improves_with(stable_angina_symptoms,rest)."}
+{"sid": 6, "stmt": "{ symptom_of(shortness_of_breath,coronary_artery_disease) }."}
+{"sid": 6, "stmt": "{ asymptomatic(coronary_artery_disease) }."}
+{"sid": 7, "stmt": "proportion(coronary_artery_disease_cases,first_sign_heart_attack,many)."}
+{"sid": 8, "stmt": "complication(heart_failure,coronary_artery_disease)."}
+{"sid": 8, "stmt": "complication(abnormal_heart_rhythm,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(high_blood_pressure,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(smoking,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(diabetes_mellitus,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(lack_of_exercise,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(obesity,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(high_blood_cholesterol,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(poor_diet,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(depression,coronary_artery_disease)."}
+{"sid": 9, "stmt": "risk_factor(excessive_alcohol_consumption,coronary_artery_disease)."}
+{"sid": 10, "stmt": "{ helps_diagnose(electrocardiogram,coronary_artery_disease) }."}
+{"sid": 10, "stmt": "{ helps_diagnose(cardiac_stress_testing,coronary_artery_disease) }."}
+{"sid": 10, "stmt": "{ helps_diagnose(coronary_computed_tomographic_angiography,coronary_artery_disease) }."}
+{"sid": 10, "stmt": "{ helps_diagnose(coronary_angiogram,coronary_artery_disease) }."}
+{"sid": 10, "stmt": "{ helps_diagnose(other_tests,coronary_artery_disease) }."}
+{"sid": 11, "stmt": "reduces_risk(healthy_diet,coronary_artery_disease)."}
+{"sid": 11, "stmt": "reduces_risk(regular_exercise,coronary_artery_disease)."}
+{"sid": 11, "stmt": "reduces_risk(healthy_weight,coronary_artery_disease)."}
+{"sid": 11, "stmt": "reduces_risk(not_smoking,coronary_artery_disease)."}
+{"sid": 12, "stmt": "{ reduces_risk(diabetes_medication,coronary_artery_disease) }."}
+{"sid": 12, "stmt": "{ reduces_risk(high_cholesterol_medication,coronary_artery_disease) }."}
+{"sid": 12, "stmt": "{ reduces_risk(high_blood_pressure_medication,coronary_artery_disease) }."}
+{"sid": 13, "stmt": "reduces_incidence(statin,coronary_artery_disease_sequelae)."}
+{"sid": 13, "stmt": "part_of(statin,primary_prevention)."}
+{"sid": 15, "stmt": "is_a(aspirin,antiplatelet)."}
+{"sid": 15, "stmt": "additional_treatment(antiplatelet,coronary_artery_disease)."}
+{"sid": 15, "stmt": "additional_treatment(beta_blocker,coronary_artery_disease)."}
+{"sid": 15, "stmt": "additional_treatment(nitroglycerin,coronary_artery_disease)."}
+{"sid": 16, "stmt": "{ used_in(percutaneous_coronary_intervention,severe_coronary_artery_disease) }."}
+{"sid": 16, "stmt": "{ used_in(coronary_artery_bypass_surgery,severe_coronary_artery_disease) }."}
+{"sid": 17, "stmt": "unclear(improves(percutaneous_coronary_intervention,life_expectancy,stable_coronary_artery_disease))."}
+{"sid": 17, "stmt": "unclear(improves(coronary_artery_bypass_surgery,life_expectancy,stable_coronary_artery_disease))."}
+{"sid": 17, "stmt": "unclear(decreases(percutaneous_coronary_intervention,heart_attack_risk,stable_coronary_artery_disease))."}
+{"sid": 17, "stmt": "unclear(decreases(coronary_artery_bypass_surgery,heart_attack_risk,stable_coronary_artery_disease))."}
+{"sid": 18, "stmt": "affected_people(coronary_artery_disease,110,million,2015)."}
+{"sid": 18, "stmt": "deaths(coronary_artery_disease,89,tenth_million,2015)."}
+{"sid": 19, "stmt": "share_of_deaths(coronary_artery_disease,156,tenth_percent)."}
+{"sid": 19, "stmt": "most_common_cause_of_death(coronary_artery_disease,globally)."}
+{"sid": 20, "stmt": "decreased(death_risk(coronary_artery_disease),given_age,between,1980,2010)."}
+{"sid": 20, "stmt": "especially(decreased(death_risk(coronary_artery_disease)),developed_countries)."}
+{"sid": 21, "stmt": "decreased(case_number(coronary_artery_disease),given_age,between,1990,2010)."}
+{"sid": 22, "stmt": "prevalence(coronary_artery_disease,united_states,age(above,65,years),20,percent,2010)."}
+{"sid": 22, "stmt": "prevalence(coronary_artery_disease,united_states,age(between,45,64,years),7,percent,2010)."}
+{"sid": 22, "stmt": "prevalence(coronary_artery_disease,united_states,age(between,18,45,years),13,tenth_percent,2010)."}
+{"sid": 22, "stmt": "higher_than(rate(coronary_artery_disease,males),rate(coronary_artery_disease,females))."}
+{"sid": 23, "stmt": "most_common(chest_pain_with_activity,symptom)."}
+{"sid": 23, "stmt": "occurs_at(chest_pain_with_activity,activity)."}
+{"sid": 23, "stmt": "occurs_at(chest_pain_with_activity,after_eating)."}
+{"sid": 23, "stmt": "occurs_at(chest_pain_with_activity,predictable_times)."}
+{"sid": 23, "stmt": "termed(chest_pain_with_activity,stable_angina)."}
+{"sid": 23, "stmt": "associated_with(stable_angina,arterial_narrowing)."}
+{"sid": 24, "stmt": "includes(angina,chest_tightness)."}
+{"sid": 24, "stmt": "includes(angina,heaviness)."}
+{"sid": 24, "stmt": "includes(angina,pressure)."}
+{"sid": 24, "stmt": "includes(angina,numbness)."}
+{"sid": 24, "stmt": "includes(angina,fullness)."}
+{"sid": 24, "stmt": "includes(angina,squeezing)."}
+{"sid": 26, "stmt": "{ precedes(unstable_angina,myocardial_infarction) }."}
+{"sid": 28, "stmt": "sign_of(angina,myocardial_infarction)."}
+{"sid": 28, "stmt": "sign_of(shortness_of_breath,myocardial_infarction)."}
+{"sid": 28, "stmt": "sign_of(sweating,myocardial_infarction)."}
+{"sid": 28, "stmt": "sign_of(nausea,myocardial_infarction)."}
+{"sid": 28, "stmt": "sign_of(vomiting,myocardial_infarction)."}
+{"sid": 28, "stmt": "sign_of(lightheadedness,myocardial_infarction)."}
+{"sid": 28, "stmt": "crucial(immediate_emergency_medical_services,myocardial_infarction)."}
+{"sid": 28, "stmt": "synonym(heart_attack,myocardial_infarction)."}
+{"sid": 29, "stmt": "reduces(coronary_artery_narrowing,oxygen_rich_blood_supply,heart)."}
+{"sid": 29, "stmt": "condition(advanced,coronary_artery_disease)."}
+{"sid": 29, "stmt": "more_pronounced_during(reduced_blood_supply,strenuous_activity)."}
+{"sid": 29, "stmt": "increased(oxygen_demand,heart,strenuous_activity)."}
+{"sid": 29, "stmt": "heart_rate(heart,faster,strenuous_activity)."}
+{"sid": 30, "stmt": "proportion(coronary_artery_disease_patients,severe_symptoms,some)."}
+{"sid": 30, "stmt": "proportion(coronary_artery_disease_patients,no_symptoms,some)."}
+{"sid": 31, "stmt": "differs(symptoms_in_females,symptoms_in_males,coronary_artery_disease)."}
+{"sid": 31, "stmt": "most_common_symptom(shortness_of_breath,females)."}
+{"sid": 32, "stmt": "more_common_in(extreme_fatigue,females,males)."}
+{"sid": 32, "stmt": "more_common_in(sleep_disturbance,females,males)."}
+{"sid": 32, "stmt": "more_common_in(indigestion,females,males)."}
+{"sid": 32, "stmt": "more_common_in(anxiety,females,males)."}
+{"sid": 34, "stmt": "{ experienced_by(chest_burning_pain_pressure,females) }."}
+{"sid": 34, "stmt": "less_common_in(chest_burning_pain_pressure,females,males)."}
+{"sid": 35, "stmt": "later_onset(females,males,10,years) :- not -later_onset(females,males,10,years)."}
+{"sid": 36, "stmt": "less_likely(females,recognize_symptoms)."}
+{"sid": 36, "stmt": "less_likely(females,seek_treatment)."}
+{"sid": 37, "stmt": "characterized_by(coronary_artery_disease,heart_problems)."}
+{"sid": 37, "stmt": "result_of(heart_problems,atherosclerosis)."}
+{"sid": 38, "stmt": "is_a(atherosclerosis,arteriosclerosis)."}
+{"sid": 38, "stmt": "is_a(atherosclerosis,chronic_arterial_inflammation)."}
+{"sid": 38, "stmt": "causes(atherosclerosis,artery_hardening)."}
+{"sid": 38, "stmt": "causes(atherosclerosis,cholesterol_plaque_accumulation)."}
+{"sid": 38, "stmt": "synonym(cholesterol_plaque,atheromatous_plaque)."}
+{"sid": 39, "stmt": "risk_factor_for(high_blood_pressure,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(smoking,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(diabetes_mellitus,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(lack_of_exercise,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(obesity,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(high_blood_cholesterol,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(poor_diet,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(depression,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(family_history,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(psychological_stress,atherosclerosis)."}
+{"sid": 39, "stmt": "risk_factor_for(excessive_alcohol_consumption,atherosclerosis)."}
+{"sid": 39, "stmt": "well_determined(risk_factor,atherosclerosis)."}
+{"sid": 40, "stmt": "risk_factor_for(dyslipidemia,atherosclerosis)."}
+{"sid": 40, "stmt": "risk_factor_for(overweight,atherosclerosis)."}
+{"sid": 41, "stmt": "proportion(coronary_artery_disease_cases,linked_to_genetics,half)."}
+{"sid": 42, "stmt": "studied_risk_factor(high_serum_fibrinogen,coronary_artery_disease)."}
+{"sid": 42, "stmt": "studied_risk_factor(high_c_reactive_protein,coronary_artery_disease)."}
+{"sid": 42, "stmt": "studied_risk_factor(chronic_inflammatory_condition,coronary_artery_disease)."}
+{"sid": 42, "stmt": "studied_risk_factor(hypovitaminosis_d,coronary_artery_disease)."}
+{"sid": 42, "stmt": "studied_risk_factor(high_lipoprotein_a,coronary_artery_disease)."}
+{"sid": 42, "stmt": "studied_risk_factor(serum_homocysteine,coronary_artery_disease)."}
+{"sid": 43, "stmt": "associated_share(smoking,coronary_artery_disease,36,percent)."}
+{"sid": 43, "stmt": "associated_share(obesity,coronary_artery_disease,20,percent)."}
+{"sid": 44, "stmt": "multiplies_risk(smoking,coronary_artery_disease,2,cigarettes_per_day,1)."}
+{"sid": 45, "stmt": "associated_share(lack_of_exercise,coronary_artery_disease,between,7,12,percent)."}
+{"sid": 46, "stmt": "{ increases_risk(agent_orange,coronary_artery_disease) }."}
+{"sid": 47, "stmt": "independent_risk_factor(rheumatoid_arthritis,coronary_artery_disease)."}
+{"sid": 47, "stmt": "independent_risk_factor(systemic_lupus_erythematosus,coronary_artery_disease)."}
+{"sid": 47, "stmt": "independent_risk_factor(psoriasis,coronary_artery_disease)."}
+{"sid": 47, "stmt": "independent_risk_factor(psoriatic_arthritis,coronary_artery_disease)."}
+{"sid": 47, "stmt": "is_a(rheumatoid_arthritis,rheumatologic_disease)."}
+{"sid": 47, "stmt": "is_a(systemic_lupus_erythematosus,rheumatologic_disease)."}
+{"sid": 47, "stmt": "is_a(psoriasis,rheumatologic_disease)."}
+{"sid": 47, "stmt": "is_a(psoriatic_arthritis,rheumatologic_disease)."}
+{"sid": 48, "stmt": "role(job_stress,coronary_artery_disease,minor)."}
+{"sid": 48, "stmt": "associated_share(job_stress,coronary_artery_disease,3,percent)."}
+{"sid": 49, "stmt": "increases(blood_vessel_diameter,females_without_work_stress)."}
+{"sid": 49, "stmt": "decreases(atherosclerosis_progression,females_without_work_stress)."}
+{"sid": 49, "stmt": "source(one_study)."}
+{"sid": 50, "stmt": "decreases(blood_vessel_diameter,females_high_work_stress)."}
+{"sid": 50, "stmt": "increases(atherosclerosis_progression,females_high_work_stress,significantly)."}
+{"sid": 51, "stmt": "includes(air_pollution,indoor)."}
+{"sid": 51, "stmt": "includes(air_pollution,outdoor)."}
+{"sid": 52, "stmt": "varies_by(air_pollution_share,region)."}
+{"sid": 53, "stmt": "air_pollution_share(highly_developed_areas,10,percent)."}
+{"sid": 53, "stmt": "air_pollution_share(southern_africa,40,percent)."}
+{"sid": 53, "stmt": "air_pollution_share(east_africa,40,percent)."}
+{"sid": 53, "stmt": "air_pollution_share(west_africa,40,percent)."}
+{"sid": 53, "stmt": "air_pollution_share(south_asia,40,percent)."}
+{"sid": 54, "stmt": "key_risk_factor(fine_particle_pollution,coronary_artery_disease)."}
+{"sid": 54, "stmt": "comes_from(fine_particle_pollution,fossil_fuel_burning,mostly)."}
+{"sid": 55, "stmt": "increases_risk(trans_unsaturated_fat,atherosclerosis)."}
+{"sid": 55, "stmt": "increases_risk(saturated_fat,atherosclerosis)."}
+{"sid": 55, "stmt": "present_in(trans_unsaturated_fat,processed_food)."}
+{"sid": 55, "stmt": "made_with(processed_food,partially_hydrogenated_oil)."}
+{"sid": 55, "stmt": "derived_from(saturated_fat,animal_source,largely)."}
+{"sid": 56, "stmt": "narrows(plaque_buildup,arterial_lumen)."}
+{"sid": 57, "stmt": "caused_by(reduced_heart_blood_supply,atherosclerosis)."}
+{"sid": 58, "stmt": "heritability(coronary_artery_disease,between,40,60,percent)."}
+{"sid": 59, "stmt": "identified_loci(genome_wide_association_studies,coronary_artery_disease,above,160)."}
+{"sid": 60, "stmt": "{ marker_of(foxp1,regulatory_t_cell) }."}
+{"sid": 60, "stmt": "{ marker_of(icosl,regulatory_t_cell) }."}
+{"sid": 60, "stmt": "{ marker_of(ikzf4,regulatory_t_cell) }."}
+{"sid": 60, "stmt": "{ marker_of(smyd3,regulatory_t_cell) }."}
+{"sid": 60, "stmt": "{ marker_of(trim28,regulatory_t_cell) }."}
+{"sid": 60, "stmt": "{ marker_of(tcf3,regulatory_t_cell) }."}
+{"sid": 60, "stmt": "associated_with(foxp1,coronary_artery_disease)."}
+{"sid": 60, "stmt": "associated_with(icosl,coronary_artery_disease)."}
+{"sid": 60, "stmt": "associated_with(ikzf4,coronary_artery_disease)."}
+{"sid": 60, "stmt": "associated_with(smyd3,coronary_artery_disease)."}
+{"sid": 60, "stmt": "associated_with(trim28,coronary_artery_disease)."}
+{"sid": 60, "stmt": "associated_with(tcf3,coronary_artery_disease)."}
+{"sid": 60, "stmt": "reduced_in(regulatory_t_cell,coronary_artery_disease)."}
+{"sid": 61, "stmt": "mostly_related_to(rna_changes,ciliary_transcript,coronary_artery_disease)."}
+{"sid": 61, "stmt": "mostly_related_to(rna_changes,endocytic_transcript,coronary_artery_disease)."}
+{"sid": 61, "stmt": "related_to(ciliary_transcript,immune_synapse)."}
+{"sid": 61, "stmt": "related_to(endocytic_transcript,immune_synapse)."}
+{"sid": 62, "stmt": "most_differentially_expressed(fibromodulin,coronary_artery_disease)."}
+{"sid": 62, "stmt": "fold_increase(fibromodulin,coronary_artery_disease,28,tenths)."}
+{"sid": 62, "stmt": "found_in(fibromodulin,connective_tissue,mainly)."}
+{"sid": 62, "stmt": "modulator_of(fibromodulin,tgf_beta_signaling_pathway)."}
+{"sid": 63, "stmt": "{ -related_to(rna_changes,immune_synapse) }."}
+{"sid": 0, "stmt": "reduces(atheromatous_plaque,blood_flow,cardiac_muscle)."}
+{"sid": 0, "stmt": "involves(coronary_artery_disease,blood_flow_reduction,cardiac_muscle)."}
+{"sid": 0, "stmt": "caused_by(blood_flow_reduction,atheromatous_plaque,cardiac_muscle)."}
+{"sid": 9, "stmt": "risk_factor(family_history,coronary_artery_disease)."}
+{"sid": 9, "stmt": "history_of_condition(family_history,premature_cardiovascular_disease)."}
+{"sid": 13, "stmt": "evidence_for_efficacy(screening,early_detection,limited)."}
+{"sid": 13, "stmt": "target_of(early_detection,coronary_artery_disease)."}
+{"sid": 13, "stmt": "applies_to(screening,low_risk_individuals)."}
+{"sid": 13, "stmt": "symptom_status(low_risk_individuals,asymptomatic)."}
+{"sid": 14, "stmt": "same_measures(treatment,prevention,coronary_artery_disease)."}
+{"sid": 15, "stmt": "{ recommended_for(antiplatelet,treatment,coronary_artery_disease) }."}
+{"sid": 15, "stmt": "{ recommended_for(beta_blocker,treatment,coronary_artery_disease) }."}
+{"sid": 15, "stmt": "{ recommended_for(nitroglycerin,treatment,coronary_artery_disease) }."}
+{"sid": 25, "stmt": "termed(angina,unstable)."}
+{"sid": 25, "stmt": "changes_in(angina,intensity)."}
+{"sid": 25, "stmt": "changes_in(angina,character)."}
+{"sid": 25, "stmt": "changes_in(angina,frequency)."}
+{"sid": 27, "stmt": "proportion(emergency_adults,pain_due_to_cad,30,percent)."}
+{"sid": 27, "stmt": "presents_with(emergency_adults,unclear_pain_cause)."}
+{"sid": 27, "stmt": "presents_at(emergency_adults,emergency_department)."}
+{"sid": 27, "stmt": "cause_of_pain(coronary_artery_disease,emergency_adults)."}
+{"sid": 33, "stmt": "proportion(female_cad_patients,irregular_heartbeat,some)."}
+{"sid": 33, "stmt": "proportion(female_cad_patients,dizziness,some)."}
+{"sid": 33, "stmt": "proportion(female_cad_patients,sweating,some)."}
+{"sid": 33, "stmt": "proportion(female_cad_patients,nausea,some)."}
+{"sid": 33, "stmt": "has_disease(female_cad_patients,coronary_artery_disease)."}
+{"sid": 51, "stmt": "associated_share(air_pollution,cad_deaths,28,percent)."}
+{"sid": 51, "stmt": "cause_of_death(cad_deaths,coronary_artery_disease)."}
+{"sid": 56, "stmt": "promotes(linear_configuration,fat_deposition,vascular_endothelium)."}
+{"sid": 56, "stmt": "leads_to(fat_deposition,plaque_buildup,vascular_endothelium)."}
+{"sid": 57, "stmt": "consistent_with(reduced_heart_blood_supply,cad_development)."}
+{"sid": 57, "stmt": "development_of(cad_development,coronary_artery_disease)."}
+{"sid": 63, "stmt": "{ -related_to(cad_rna_changes,immune_synapse) }."}
+{"sid": 63, "stmt": "associated_with(cad_rna_changes,coronary_artery_disease)."}

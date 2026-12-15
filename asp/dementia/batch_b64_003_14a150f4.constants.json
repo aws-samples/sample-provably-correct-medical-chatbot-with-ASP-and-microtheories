@@ -1,0 +1,18 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "hand": "hiv_associated_neurocognitive_disorder",
+  "integrated_cognitive_assessment": "cognica",
+  "informant_cognitive_decline_questionnaire": "iqcode",
+  "neuropsychiatric_inventory": "npi",
+  "hearing_loss": "hearing_impairment"
+ },
+ "refused": [
+  "excessive_alcohol_use -> alcohol_use: the check did not confirm they are the same thing (excessive alcohol use is a degree of alcohol use; merging drops the qualifier)",
+  "pseudodementia -> depressive_cognitive_disorder: the check did not confirm they are the same thing (old name vs. new name in a previously-known-as fact; merging makes it self-referential)",
+  "visual_impairment -> untreated_visual_impairment: the check did not confirm they are the same thing (untreated visual impairment is narrower than visual impairment)",
+  "ldl_cholesterol -> high_ldl_cholesterol: the check did not confirm they are the same thing (high LDL cholesterol is a narrower state than LDL cholesterol)",
+  "blood_pressure -> high_blood_pressure: the check did not confirm they are the same thing (blood pressure is a measure; high blood pressure is a condition)",
+  "brain_damage -> alcohol_related_brain_damage: the check did not confirm they are the same thing (general brain damage vs. the alcohol-related kind)"
+ ]
+}

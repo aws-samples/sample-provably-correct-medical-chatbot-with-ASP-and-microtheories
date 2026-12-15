@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "office_blood_pressure_measurement -> office_blood_pressure: the check did not confirm they are the same thing (measurement procedure vs the blood pressure value/type; KEEP is also tied to guideline thresholds)",
+  "cochrane_lower_target_finding -> lower_target_finding: the check did not confirm they are the same thing (DROP is the finding about applicability to other populations; KEEP is the general finding. Merging would change what each statement says)",
+  "lifestyle_modification -> lifestyle_changes: the check did not confirm they are the same thing (DROP is a modification in a specific guideline context; KEEP is a broad set of lifestyle changes with many statements. Not clearly identical)",
+  "blood_pressure_medication -> antihypertensive_medication: the check did not confirm they are the same thing (blood pressure medication in general vs the antihypertensive class; the evidence statements about children would transfer)",
+  "medication -> antihypertensive_medication: the check did not confirm they are the same thing (generic medication is broader than antihypertensive medication)"
+ ]
+}

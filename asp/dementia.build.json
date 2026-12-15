@@ -1,0 +1,83 @@
+{
+ "id": "dementia",
+ "title": "Dementia",
+ "topic": "Dementia",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Dementia",
+ "wikiproject": "Template:WikiProject Medicine",
+ "stages": [
+  {
+   "stage": "decontext",
+   "completed_at": "2026-12-09T01:48:48.527996+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 5.5945,
+   "kiro_usd": 0.22378,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "qa",
+   "completed_at": "2026-12-09T01:58:43.159043+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 8.922585,
+   "kiro_usd": 0.356903,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "formalize",
+   "completed_at": "2026-12-09T02:12:06.322920+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 12.413415,
+   "kiro_usd": 0.496537,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "roles",
+   "completed_at": "2026-12-09T02:16:24.687269+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 4.994269,
+   "kiro_usd": 0.199771,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:50:06.448975+00:00",
+   "success": false,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:57:59.744256+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ],
+ "costs": {
+  "kiro_credits": 31.924769,
+  "kiro_usd": 1.276991,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ }
+}

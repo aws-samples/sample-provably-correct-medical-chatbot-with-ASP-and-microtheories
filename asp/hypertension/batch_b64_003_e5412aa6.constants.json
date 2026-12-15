@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "antihypertensive_drugs": "antihypertensive_drug",
+  "pseudoresistant_hypertension": "apparent_resistant_hypertension"
+ },
+ "refused": [
+  "hypertensive_population -> hypertension_patients: the check did not confirm they are the same thing (hypertensive population vs hypertension patients; statements differ (above 50% vs almost half), so the merge would conflate distinct claims)",
+  "autonomic_hyperactivity -> autonomic_nervous_system_activity: the check did not confirm they are the same thing (hyperactivity vs activity of the autonomic nervous system; a degree difference, and the DROP statement names the effect (neurogenic hypertension))",
+  "medium_income_countries -> middle_income_countries: the check did not confirm they are the same thing (medium income and middle income appear in different sentences with different scopes (all income levels vs low and middle))",
+  "unaware_of_condition -> unaware_of_hypertension: the check did not confirm they are the same thing (the generic unawareness of condition differs from the specific unawareness of hypertension, and they come from different claims)"
+ ]
+}

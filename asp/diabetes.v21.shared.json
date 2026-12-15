@@ -1,0 +1,42 @@
+{
+ "19": [
+  {
+   "stmt": "symptom(polydipsia,diabetes_mellitus) :- not -symptom(polydipsia,diabetes_mellitus).",
+   "stored_under": 2
+  },
+  {
+   "stmt": "symptom(polyphagia,diabetes_mellitus) :- not -symptom(polyphagia,diabetes_mellitus).",
+   "stored_under": 2
+  }
+ ],
+ "73": [
+  {
+   "stmt": "most_common_type(type_2_diabetes,diabetes_mellitus).",
+   "stored_under": 5
+  }
+ ],
+ "128": [
+  {
+   "stmt": "release_from(insulin,beta_cell).",
+   "stored_under": 126
+  }
+ ],
+ "264": [
+  {
+   "stmt": "isolated_and_purified(frederick_banting,insulin).",
+   "stored_under": 263
+  },
+  {
+   "stmt": "isolated_and_purified(charles_best,insulin).",
+   "stored_under": 263
+  },
+  {
+   "stmt": "identified_in_year(insulin_isolation,1921).",
+   "stored_under": 263
+  },
+  {
+   "stmt": "identified_in_year(insulin_purification,1922).",
+   "stored_under": 263
+  }
+ ]
+}

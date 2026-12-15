@@ -1,0 +1,12 @@
+{
+ "key": "d20265ac0826",
+ "findings": [
+  {
+   "sid": 30,
+   "stmt": "proportion(coronary_artery_disease_patients,no_symptoms,some).",
+   "verdict": "different",
+   "sentence_counts": "people (patients) who get severe symptoms; the 'some' does not apply to those with no symptoms, who are 'others'",
+   "statement_counts": "coronary artery disease patients with no symptoms"
+  }
+ ]
+}

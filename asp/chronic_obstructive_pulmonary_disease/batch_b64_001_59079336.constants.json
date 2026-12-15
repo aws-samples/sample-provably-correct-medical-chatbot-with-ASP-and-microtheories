@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "emphysema_symptom": "symptoms_of_emphysema",
+  "aco_phenotype": "asthma_copd_overlap"
+ },
+ "refused": [
+  "neutrophil_centric_inflammasome_pathway -> t2_low_copd: the names differ in a number"
+ ]
+}

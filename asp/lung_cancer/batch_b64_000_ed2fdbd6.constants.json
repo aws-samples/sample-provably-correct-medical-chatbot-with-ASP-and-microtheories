@@ -1,0 +1,18 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "cancerous_cells": "cancer_cells",
+  "paraneoplastic_syndrome_of_skin": "skin_paraneoplastic_syndrome",
+  "paraneoplastic_syndrome_of_kidney": "kidney_paraneoplastic_syndrome",
+  "quit_smoking": "quitting_smoking",
+  "blood_in_cough": "cough_up_blood",
+  "high_blood_calcium": "hypercalcemia"
+ },
+ "refused": [
+  "inappropriate_hormone_release -> hormone_release: the check did not confirm they are the same thing (inappropriate release is a specific subset of hormone release)",
+  "ct -> ct_scan: the check did not confirm they are the same thing (ct is the modality, ct_scan is a specific procedure and its findings; merging would blur them)",
+  "brain_scan_mri -> mri: the check did not confirm they are the same thing (brain scan with MRI is an application of MRI, not MRI itself)",
+  "lung_collapse -> atelectasis: the check did not confirm they are the same thing (merging makes is_a(atelectasis,atelectasis); the statement's content is lost)",
+  "pneumonia -> consolidation: the check did not confirm they are the same thing (consolidation is a finding and pneumonia is a disease; merging would create a self-referential is_a)"
+ ]
+}

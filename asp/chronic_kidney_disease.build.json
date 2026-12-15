@@ -1,0 +1,72 @@
+{
+ "id": "chronic_kidney_disease",
+ "title": "Chronic kidney disease",
+ "topic": "Chronic kidney disease",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Chronic_kidney_disease",
+ "wikiproject": "Template:WikiProject Medicine",
+ "stages": [
+  {
+   "stage": "decontext",
+   "completed_at": "2026-12-09T02:08:15.996807+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 1.688491,
+   "kiro_usd": 0.06754,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "qa",
+   "completed_at": "2026-12-09T02:11:15.490210+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 2.617881,
+   "kiro_usd": 0.104715,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "formalize",
+   "completed_at": "2026-12-09T02:16:28.333278+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 4.754673,
+   "kiro_usd": 0.190187,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "roles",
+   "completed_at": "2026-12-09T02:17:45.023910+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 1.460281,
+   "kiro_usd": 0.058411,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:54:45.047497+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ],
+ "costs": {
+  "kiro_credits": 10.521326,
+  "kiro_usd": 0.420853,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ }
+}

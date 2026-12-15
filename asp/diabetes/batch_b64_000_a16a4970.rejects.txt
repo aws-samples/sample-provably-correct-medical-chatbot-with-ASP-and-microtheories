@@ -1,0 +1,2 @@
+s31	constant has 5 words, at most 4 allowed; split it into arguments or statements: percent_of_deaths_due_to	approximate(percent_of_deaths_due_to,75).
+s39	constant has 5 words, at most 4 allowed; split it into arguments or statements: non_traumatic_lower_limb_amputation	most_common_cause(diabetic_foot_problem,non_traumatic_lower_limb_amputation).

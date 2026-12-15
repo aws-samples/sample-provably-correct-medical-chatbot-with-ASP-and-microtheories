@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "hypertensive_population": "hypertension_patient",
+  "apparent_resistant_hypertension": "pseudoresistant_hypertension",
+  "unawareness_of_hypertension": "unaware_of_hypertension",
+  "unaware_of_condition": "unaware_of_hypertension"
+ },
+ "refused": []
+}

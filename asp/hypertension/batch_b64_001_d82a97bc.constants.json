@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "syndrome_x": "metabolic_syndrome",
+  "high_pressure": "high_blood_pressure",
+  "peripheral_resistance_rise_hypertension": "peripheral_resistance_rise"
+ },
+ "refused": [
+  "elevated_blood_pressure -> hypertension: the check did not confirm they are the same thing",
+  "high_pulse_pressure -> increased_pulse_pressure: the check did not confirm they are the same thing",
+  "ambulatory_blood_pressure_monitors -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing",
+  "home_blood_pressure_machines -> home_monitoring: the check did not confirm they are the same thing"
+ ]
+}

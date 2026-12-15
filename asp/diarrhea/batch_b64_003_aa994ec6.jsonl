@@ -1,0 +1,130 @@
+{"sid": 192, "stmt": "recommends(who,never_withhold_food,diarrhea)."}
+{"sid": 192, "stmt": "recommends(who,never_dilute_usual_foods,diarrhea)."}
+{"sid": 192, "stmt": "subject_of(never_dilute_usual_foods,child)."}
+{"sid": 193, "stmt": "recommends(who,continue_breastfeeding,diarrhea)."}
+{"sid": 193, "stmt": "always(continue_breastfeeding)."}
+{"sid": 194, "stmt": "recommends(cdc,never_withhold_food,cholera)."}
+{"sid": 194, "stmt": "recommends(cdc,never_dilute_usual_foods,cholera)."}
+{"sid": 194, "stmt": "recommends(cdc,continue_breastfeeding,cholera)."}
+{"sid": 194, "stmt": "same_recommendation_as(cdc,who,cholera)."}
+{"sid": 195, "stmt": "chooses_more(breastfed_infants_with_diarrhea,breastfeeding) :- not -chooses_more(breastfed_infants_with_diarrhea,breastfeeding)."}
+{"sid": 195, "stmt": "recommends_encouraging(breastfeeding,breastfed_infants_with_diarrhea)."}
+{"sid": 196, "stmt": "{ useful_for(lactose_free_diet,speed_recovery) }."}
+{"sid": 196, "stmt": "applies_to(lactose_free_diet,young_children_with_diarrhea)."}
+{"sid": 196, "stmt": "-breast_fed(young_children_with_diarrhea)."}
+{"sid": 196, "stmt": "lives_in(young_children_with_diarrhea,developed_world)."}
+{"sid": 197, "stmt": "{ helps_with(soluble_fiber,diarrhea) }."}
+{"sid": 197, "stmt": "{ worsens(insoluble_fiber,diarrhea) }."}
+{"sid": 198, "stmt": "classified_into(antidiarrheal_agent,antimotility)."}
+{"sid": 198, "stmt": "classified_into(antidiarrheal_agent,antisecretory)."}
+{"sid": 198, "stmt": "classified_into(antidiarrheal_agent,adsorbent)."}
+{"sid": 198, "stmt": "classified_into(antidiarrheal_agent,anti_infectious)."}
+{"sid": 198, "stmt": "group_count(antidiarrheal_agent,4)."}
+{"sid": 199, "stmt": "beneficial_in(antibiotic,acute_diarrhea_types)."}
+{"sid": 199, "stmt": "-used(antibiotic,diarrhea) :- not used(antibiotic,diarrhea)."}
+{"sid": 199, "stmt": "exception_situation(antibiotic,specific_situations)."}
+{"sid": 200, "stmt": "{ increases_risk(antibiotic,hemolytic_uremic_syndrome) }."}
+{"sid": 201, "stmt": "{ beneficial(antibiotic,diarrhea,resource_poor_countries) }."}
+{"sid": 202, "stmt": "developing_resistance(some_bacteria,antibiotic)."}
+{"sid": 202, "stmt": "particularly(developing_resistance,shigella)."}
+{"sid": 203, "stmt": "{ causes(antibiotic,diarrhea) }."}
+{"sid": 203, "stmt": "most_common_adverse_effect(antibiotic_associated_diarrhea,general_antibiotic)."}
+{"sid": 204, "stmt": "decreases(bismuth_compound,bowel_movement_number,travelers_diarrhea)."}
+{"sid": 204, "stmt": "-decreases(bismuth_compound,illness_length,travelers_diarrhea)."}
+{"sid": 204, "stmt": "brand_name(bismuth_compound,pepto_bismol)."}
+{"sid": 205, "stmt": "effective_for(loperamide,stool_number_reduction)."}
+{"sid": 205, "stmt": "-effective_for(loperamide,diarrhea_duration_reduction)."}
+{"sid": 205, "stmt": "is_a(loperamide,anti_motility_agent)."}
+{"sid": 206, "stmt": "used_only_if(anti_motility_agent,-present(bloody_diarrhea))."}
+{"sid": 206, "stmt": "example_of(loperamide,anti_motility_agent)."}
+{"sid": 207, "stmt": "is_a(diosmectite,natural_clay)."}
+{"sid": 207, "stmt": "composition(diosmectite,aluminomagnesium_silicate)."}
+{"sid": 207, "stmt": "effective_for(diosmectite,acute_diarrhea,children)."}
+{"sid": 207, "stmt": "proportion(diosmectite_effects,chronic_functional_diarrhea,some)."}
+{"sid": 207, "stmt": "has_some_effect(diosmectite,chronic_functional_diarrhea)."}
+{"sid": 207, "stmt": "has_some_effect(diosmectite,radiation_induced_diarrhea)."}
+{"sid": 207, "stmt": "has_some_effect(diosmectite,chemotherapy_induced_diarrhea)."}
+{"sid": 208, "stmt": "is_a(kaopectate,adsorbent)."}
+{"sid": 208, "stmt": "used_for(kaopectate,diarrhea,mild)."}
+{"sid": 209, "stmt": "is_a(racecadotril,antisecretory)."}
+{"sid": 209, "stmt": "{ treats(racecadotril,diarrhea,children) }."}
+{"sid": 209, "stmt": "{ treats(racecadotril,diarrhea,adults) }."}
+{"sid": 210, "stmt": "tolerability(racecadotril,better_than,loperamide)."}
+{"sid": 210, "stmt": "causes_less(racecadotril,constipation,loperamide)."}
+{"sid": 210, "stmt": "causes_less(racecadotril,flatulence,loperamide)."}
+{"sid": 211, "stmt": "benefit(racecadotril,acute_diarrhea,children,little)."}
+{"sid": 212, "stmt": "example_of(cholestyramine,bile_acid_sequestrant)."}
+{"sid": 213, "stmt": "indicated(therapeutic_trial,bile_acid_sequestrant,chronic_diarrhea) :- -diagnosable(bile_acid_malabsorption,specific_test)."}
+{"sid": 213, "stmt": "example_of(sehcat_retention,specific_test)."}
+{"sid": 214, "stmt": "improved(green_banana,recovery,children_with_diarrhea)."}
+{"sid": 214, "stmt": "reduced(green_banana,dehydration,children_with_diarrhea)."}
+{"sid": 214, "stmt": "prevented(green_banana,prolonged_diarrhea,children_with_diarrhea)."}
+{"sid": 215, "stmt": "produced_in(short_chain_fatty_acid,colon)."}
+{"sid": 215, "stmt": "produced_from(short_chain_fatty_acid,resistant_starch)."}
+{"sid": 215, "stmt": "enhances(short_chain_fatty_acid,colonic_water_absorption)."}
+{"sid": 215, "stmt": "enhances(short_chain_fatty_acid,colonic_electrolyte_absorption)."}
+{"sid": 216, "stmt": "{ benefits(zinc_supplementation,children_with_diarrhea) }."}
+{"sid": 216, "stmt": "age(children_with_diarrhea,above,6,months)."}
+{"sid": 216, "stmt": "applies_in(zinc_supplementation,high_malnourishment_areas)."}
+{"sid": 216, "stmt": "applies_in(zinc_supplementation,high_zinc_deficiency_areas)."}
+{"sid": 217, "stmt": "supports(zinc_benefit,who_guidelines_for_zinc)."}
+{"sid": 217, "stmt": "age(children_with_diarrhea,above,6,months)."}
+{"sid": 217, "stmt": "-supports(zinc_benefit,who_guidelines_for_zinc,very_young)."}
+{"sid": 218, "stmt": "concludes(cochrane_review,probiotic_little_difference,diarrhea_lasting)."}
+{"sid": 218, "stmt": "year(cochrane_review,2020)."}
+{"sid": 218, "stmt": "duration(diarrhea,at_least,2,days)."}
+{"sid": 218, "stmt": "-proof(probiotic,reduces,diarrhea_duration)."}
+{"sid": 219, "stmt": "{ prevents(lactobacillus,antibiotic_associated_diarrhea,adults) }."}
+{"sid": 219, "stmt": "{ -prevents(lactobacillus,antibiotic_associated_diarrhea,children) }."}
+{"sid": 219, "stmt": "is_a(lactobacillus,probiotic)."}
+{"sid": 220, "stmt": "improves(lactase_enzyme,diarrhea_symptoms,lactose_intolerance) :- not -improves(lactase_enzyme,diarrhea_symptoms,lactose_intolerance)."}
+{"sid": 220, "stmt": "taken_with(lactase_enzyme,dairy_product)."}
+{"sid": 221, "stmt": "cases(diarrhea,worldwide,2004,25,tenth_billion)."}
+{"sid": 221, "stmt": "deaths(diarrhea,children,age(below,5,years),2004,15,tenth_million)."}
+{"sid": 221, "stmt": "resulted_in(diarrhea_cases,child_deaths)."}
+{"sid": 222, "stmt": "greater_than_half(diarrhea_cases_2004,africa,south_asia)."}
+{"sid": 223, "stmt": "deaths(diarrhea,children,age(below,5,years),2004,15,tenth_million)."}
+{"sid": 223, "stmt": "death_rate(gastroenteritis,1980,45,tenth_million)."}
+{"sid": 223, "stmt": "lower_than(deaths_2004,deaths_1980)."}
+{"sid": 224, "stmt": "leading_cause_of_infant_mortality(diarrhea,second,16,percent)."}
+{"sid": 224, "stmt": "leading_cause_of_infant_mortality(pneumonia,first,17,percent)."}
+{"sid": 224, "stmt": "remains(diarrhea,second_leading_cause)."}
+{"sid": 225, "stmt": "proportion(childhood_diarrhea_cases,developing_world,majority)."}
+{"sid": 225, "stmt": "cases(childhood_diarrhea,africa,696,million)."}
+{"sid": 225, "stmt": "cases(childhood_diarrhea,asia,12,tenth_billion)."}
+{"sid": 225, "stmt": "cases(childhood_diarrhea,rest_of_world,480,million)."}
+{"sid": 225, "stmt": "greater_than_half(childhood_diarrhea_cases,africa,asia)."}
+{"sid": 226, "stmt": "deaths(infectious_diarrhea,children,age(below,5,years),2011,7,tenth_million)."}
+{"sid": 226, "stmt": "lost_school_days(infectious_diarrhea,250,million)."}
+{"sid": 227, "stmt": "share_of_deaths(diarrheal_disease,americas,age(between,1,59,months),10,percent)."}
+{"sid": 227, "stmt": "share_of_deaths(diarrheal_disease,south_east_asia,313,tenth_percent)."}
+{"sid": 228, "stmt": "estimated_share_of_child_mortality(diarrheal_disease,developing_countries,21,percent)."}
+{"sid": 229, "stmt": "reported_by(who,diarrheal_death_decline)."}
+{"sid": 229, "stmt": "decreased(deaths_diarrhoeal_diseases,45,percent)."}
+{"sid": 229, "stmt": "rank_of_cause_of_death(diarrhoeal_disease,2000,6)."}
+{"sid": 229, "stmt": "rank_of_cause_of_death(diarrhoeal_disease,2021,13)."}
+{"sid": 230, "stmt": "{ increases(climate_change,diarrhoeal_disease) }."}
+{"sid": 231, "stmt": "increases_with(bacteria_proliferation,ambient_temperature)."}
+{"sid": 231, "stmt": "increases_with(bacteria_proliferation,heavy_rainfall)."}
+{"sid": 231, "stmt": "increases_with(bacteria_proliferation,flooding)."}
+{"sid": 231, "stmt": "causes(bacteria,diarrhoeal_disease)."}
+{"sid": 232, "stmt": "{ affects(heavy_rainfall,pathogen_transmission) }."}
+{"sid": 232, "stmt": "{ affects(flooding,pathogen_transmission) }."}
+{"sid": 232, "stmt": "{ impacts(heavy_rainfall,sanitation_infrastructure) }."}
+{"sid": 232, "stmt": "{ impacts(heavy_rainfall,drinking_water_treatment_infrastructure) }."}
+{"sid": 232, "stmt": "{ contaminates(heavy_rainfall,drinking_water_source) }."}
+{"sid": 232, "stmt": "{ contaminates(heavy_rainfall,food_product) }."}
+{"sid": 233, "stmt": "best_known_in(diarrhea,humans)."}
+{"sid": 233, "stmt": "affects(diarrhea,other_species)."}
+{"sid": 233, "stmt": "proportion(species,affected_by_diarrhea,many)."}
+{"sid": 233, "stmt": "notably_affects(diarrhea,primates)."}
+{"sid": 234, "stmt": "protects_against(cecal_appendix,diarrhea,young_primates) :- not -protects_against(cecal_appendix,diarrhea,young_primates)."}
+{"sid": 234, "stmt": "condition(cecal_appendix,present)."}
+{"sid": 200, "stmt": "infected_with(person,escherichia_coli_o157_h7)."}
+{"sid": 200, "stmt": "{ increases_risk(antibiotic,hemolytic_uremic_syndrome) } :- infected_with(person,escherichia_coli_o157_h7)."}
+{"sid": 212, "stmt": "{ effective_for(bile_acid_sequestrant,chronic_diarrhea) }."}
+{"sid": 212, "stmt": "cause(chronic_diarrhea,bile_acid_malabsorption)."}
+{"sid": 215, "stmt": "attributed_to(green_banana_benefit,short_chain_fatty_acid)."}
+{"sid": 215, "stmt": "produced_by(short_chain_fatty_acid,green_banana)."}
+{"sid": 222, "stmt": "proportion(diarrhea_cases_2004,in_africa,majority)."}
+{"sid": 222, "stmt": "proportion(diarrhea_cases_2004,in_south_asia,majority)."}

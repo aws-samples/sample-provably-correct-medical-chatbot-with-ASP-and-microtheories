@@ -1,0 +1,17 @@
+{
+ "id": "chronic_obstructive_pulmonary_disease",
+ "questions_generated": 744,
+ "statements_rejected": 0,
+ "quantity_findings": 2,
+ "answer_evaluation": {
+  "questions": 20,
+  "correct": 17,
+  "incorrect": 2,
+  "no_answer": 1,
+  "accuracy": 0.85,
+  "file": "data/eval/chronic_obstructive_pulmonary_disease-20.top10.jsonl"
+ },
+ "yesno_evaluation": null,
+ "faithfulness": null,
+ "note": "Evaluation questions were generated from the same source sentences as the theory; they are not a held-out set."
+}

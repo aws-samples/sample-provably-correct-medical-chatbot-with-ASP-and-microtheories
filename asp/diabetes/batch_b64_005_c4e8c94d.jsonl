@@ -1,0 +1,23 @@
+{"sid": 320, "stmt": "usually_most_commonly_affected_by(middle_aged_animal,diabetes_mellitus)."}
+{"sid": 321, "stmt": "more_likely_affected(female_dog,male_dog,\"twice as likely\")."}
+{"sid": 321, "stmt": "sometimes_more_prone(male_cat,female_cat)."}
+{"sid": 322, "stmt": "may_be_affected(all_breeds,diabetes_mellitus,\"dogs and cats\")."}
+{"sid": 322, "stmt": "particularly_likely_to_develop(small_dog_breed,diabetes_mellitus)."}
+{"sid": 322, "stmt": "particularly_likely_to_develop(miniature_poodle,diabetes_mellitus)."}
+{"sid": 323, "stmt": "strikingly_similar(feline_diabetes,human_type_2_diabetes)."}
+{"sid": 324, "stmt": "higher_risk(burmese,diabetes_mellitus,\"than other cat breeds\")."}
+{"sid": 324, "stmt": "higher_risk(russian_blue,diabetes_mellitus,\"than other cat breeds\")."}
+{"sid": 324, "stmt": "higher_risk(abyssinian,diabetes_mellitus,\"than other cat breeds\")."}
+{"sid": 324, "stmt": "higher_risk(norwegian_forest_cat,diabetes_mellitus,\"than other cat breeds\")."}
+{"sid": 325, "stmt": "higher_risk(overweight_cat,diabetes_mellitus,\"than other cats\")."}
+{"sid": 326, "stmt": "may_relate_to(symptom_of_diabetes_in_cats,fluid_loss)."}
+{"sid": 326, "stmt": "may_relate_to(symptom_of_diabetes_in_cats,polyuria)."}
+{"sid": 326, "stmt": "may_have_course(diabetes_in_cats,insidious)."}
+{"sid": 327, "stmt": "more_prone_to(diabetic_animal,infection)."}
+{"sid": 328, "stmt": "much_rarer_in(long_term_complication_of_diabetes,animal,\"than in humans\")."}
+{"sid": 329, "stmt": "similar_in(treatment_principles_of_diabetes,animal,human)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_in_animals,weight_loss)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_in_animals,oral_antidiabetics)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_in_animals,subcutaneous_insulin)."}
+{"sid": 329, "stmt": "similar_in(emergency_management_of_diabetes,animal,human)."}
+{"sid": 329, "stmt": "emergency_example(diabetes_mellitus,ketoacidosis)."}

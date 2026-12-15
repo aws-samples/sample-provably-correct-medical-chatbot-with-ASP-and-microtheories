@@ -1,0 +1,183 @@
+{"sid": 64, "stmt": "{ subtle(signs_and_symptoms,prodromal_stage,dementia) }."}
+{"sid": 64, "stmt": "apparent_only_in_hindsight(signs_and_symptoms,prodromal_stage) :- not -apparent_only_in_hindsight(signs_and_symptoms,prodromal_stage)."}
+{"sid": 65, "stmt": "{ progresses_to(mild_cognitive_impairment,dementia_subtype) }."}
+{"sid": 65, "stmt": "brain_changes(mild_cognitive_impairment,long_duration)."}
+{"sid": 65, "stmt": "symptoms_stage(mild_cognitive_impairment,just_beginning)."}
+{"sid": 65, "stmt": "-affects(mild_cognitive_impairment,daily_function)."}
+{"sid": 66, "stmt": "diagnosis_becomes(mild_cognitive_impairment,causative_dementia_subtype) :- progresses_to(mild_cognitive_impairment,dementia_subtype)."}
+{"sid": 67, "stmt": "{ has_symptom(mild_cognitive_impairment,memory_problem) }."}
+{"sid": 67, "stmt": "{ has_symptom(mild_cognitive_impairment,trouble_finding_words) }."}
+{"sid": 67, "stmt": "can_do(mild_cognitive_impairment,solve_everyday_problems)."}
+{"sid": 67, "stmt": "can_do(mild_cognitive_impairment,handle_life_affairs)."}
+{"sid": 68, "stmt": "relisted_as(mild_cognitive_impairment,mild_neurocognitive_disorder,dsm_5)."}
+{"sid": 68, "stmt": "relisted_as(mild_cognitive_impairment,mild_neurocognitive_disorder,icd_11)."}
+{"sid": 68, "stmt": "milder_form_of(mild_neurocognitive_disorder,major_neurocognitive_disorder)."}
+{"sid": 68, "stmt": "is_a(major_neurocognitive_disorder,dementia)."}
+{"sid": 69, "stmt": "-always_progresses_to(mild_cognitive_impairment,dementia)."}
+{"sid": 69, "stmt": "{ resolves(symptoms,mild_cognitive_impairment) }."}
+{"sid": 70, "stmt": "noticeable_to_others(symptoms,early_stage,dementia)."}
+{"sid": 70, "stmt": "interferes_with(symptoms,daily_activities,early_stage,dementia)."}
+{"sid": 70, "stmt": "help_needed(early_stage,dementia,some)."}
+{"sid": 71, "stmt": "good_practice(discuss_advance_care_planning,early_stage,dementia)."}
+{"sid": 71, "stmt": "good_practice(discuss_advance_directives,early_stage,dementia)."}
+{"sid": 72, "stmt": "affects(dementia_subtype,different_brain_regions)."}
+{"sid": 72, "stmt": "varied_between_individuals(symptoms,early_stage,dementia)."}
+{"sid": 72, "stmt": "caused_by(varied_between_individuals,affects_different_brain_regions)."}
+{"sid": 73, "stmt": "symptom(memory_difficulty,early_dementia) :- not -symptom(memory_difficulty,early_dementia)."}
+{"sid": 73, "stmt": "{ symptom(language_problem,early_dementia) }."}
+{"sid": 74, "stmt": "{ difficult(managing_finances,early_dementia) }."}
+{"sid": 75, "stmt": "{ sign(repeating_things,early_dementia) }."}
+{"sid": 75, "stmt": "{ sign(personality_changes,early_dementia) }."}
+{"sid": 76, "stmt": "more_pronounced(symptoms,middle_stage,dementia)."}
+{"sid": 76, "stmt": "more_support_needed(daily_activities,middle_stage,dementia)."}
+{"sid": 77, "stmt": "worsens(memory_impairment,middle_stage,dementia)."}
+{"sid": 77, "stmt": "{ needed(frequent_reminders,middle_stage,dementia) }."}
+{"sid": 78, "stmt": "{ difficulty(recognizing_familiar_people,middle_stage,dementia) }."}
+{"sid": 79, "stmt": "more_difficult(holding_new_information,middle_stage,dementia)."}
+{"sid": 79, "stmt": "causes(holding_new_information_difficulty,repeated_questions)."}
+{"sid": 80, "stmt": "{ problem(word_retrieval,middle_stage,dementia) }."}
+{"sid": 80, "stmt": "{ symptom(forgetting_mid_sentence,middle_stage,dementia) }."}
+{"sid": 80, "stmt": "{ harder(following_speech,middle_stage,dementia) }."}
+{"sid": 81, "stmt": "evident(lack_of_insight,neurodegenerative_dementia)."}
+{"sid": 82, "stmt": "turn_inward(late_stage_dementia_patient) :- not -turn_inward(late_stage_dementia_patient)."}
+{"sid": 82, "stmt": "needs_assistance(late_stage_dementia_patient,personal_care,most_or_all) :- not -needs_assistance(late_stage_dementia_patient,personal_care,most_or_all)."}
+{"sid": 82, "stmt": "synonym(late_stage,severe_stage)."}
+{"sid": 84, "stmt": "{ wander(late_stage_dementia_patient) } :- unsupervised(late_stage_dementia_patient)."}
+{"sid": 84, "stmt": "{ fall(late_stage_dementia_patient) } :- unsupervised(late_stage_dementia_patient)."}
+{"sid": 84, "stmt": "{ fails_to_recognize(late_stage_dementia_patient,common_danger) } :- unsupervised(late_stage_dementia_patient)."}
+{"sid": 84, "stmt": "{ fails_to_realize(late_stage_dementia_patient,need_bathroom) } :- unsupervised(late_stage_dementia_patient)."}
+{"sid": 84, "stmt": "{ incontinent(late_stage_dementia_patient) } :- unsupervised(late_stage_dementia_patient)."}
+{"sid": 84, "stmt": "example_of(hot_stove,common_danger)."}
+{"sid": 85, "stmt": "{ prominent_feature(urinary_incontinence,late_stage_dementia) }."}
+{"sid": 85, "stmt": "{ prominent_feature(fecal_incontinence,late_stage_dementia) }."}
+{"sid": 85, "stmt": "challenging_for(incontinence,person_affected)."}
+{"sid": 85, "stmt": "challenging_for(incontinence,caregiver)."}
+{"sid": 86, "stmt": "{ unwilling(late_stage_dementia_patient,get_out_of_bed) }."}
+{"sid": 86, "stmt": "{ needs_assistance(late_stage_dementia_patient,getting_out_of_bed,some) }."}
+{"sid": 87, "stmt": "{ struggles_with(late_stage_dementia_patient,walking) }."}
+{"sid": 88, "stmt": "no_longer_recognizes(late_stage_dementia_patient,familiar_faces) :- not -no_longer_recognizes(late_stage_dementia_patient,familiar_faces)."}
+{"sid": 89, "stmt": "more_common(sleep_disturbance,late_stage_dementia)."}
+{"sid": 89, "stmt": "worsens(sleep_disturbance,late_stage_dementia)."}
+{"sid": 90, "stmt": "occurs_in(eating_changes,late_stage_dementia) :- not -occurs_in(eating_changes,late_stage_dementia)."}
+{"sid": 91, "stmt": "needed_for(cognitive_awareness,eating)."}
+{"sid": 91, "stmt": "needed_for(cognitive_awareness,swallowing)."}
+{"sid": 91, "stmt": "{ causes(progressive_cognitive_decline,eating_difficulty) }."}
+{"sid": 91, "stmt": "{ causes(progressive_cognitive_decline,swallowing_difficulty) }."}
+{"sid": 92, "stmt": "{ causes(eating_difficulty,food_refusal) }."}
+{"sid": 92, "stmt": "{ causes(eating_difficulty,choking) }."}
+{"sid": 92, "stmt": "required(feeding_help,eating_difficulty) :- not -required(feeding_help,eating_difficulty)."}
+{"sid": 93, "stmt": "{ liquidized_into(food,thick_puree) }."}
+{"sid": 93, "stmt": "used_to(liquidizing_food,ease_feeding)."}
+{"sid": 94, "stmt": "-recommended(feeding_tube,dementia)."}
+{"sid": 94, "stmt": "has_many(feeding_tube,complication,many)."}
+{"sid": 94, "stmt": "has_many(feeding_tube,unwanted_consequence,many)."}
+{"sid": 94, "stmt": "recommended_against_because(feeding_tube,complication)."}
+{"sid": 95, "stmt": "{ occurs_in(paradoxical_lucidity,dementia) }."}
+{"sid": 95, "stmt": "is_a(paradoxical_lucidity,transient_recovery_mental_clarity)."}
+{"sid": 95, "stmt": "unexpected(paradoxical_lucidity)."}
+{"sid": 95, "stmt": "proportion(dementia_cases,paradoxical_lucidity,some)."}
+{"sid": 96, "stmt": "{ manifests_before_death(terminal_lucidity,dementia) }."}
+{"sid": 97, "stmt": "proportion(dementia_type,neurodegenerative_disease,most)."}
+{"sid": 97, "stmt": "is_a(alzheimers_disease,neurodegenerative_disease)."}
+{"sid": 97, "stmt": "is_a(lewy_body_dementia,neurodegenerative_disease)."}
+{"sid": 97, "stmt": "is_a(frontotemporal_dementia,neurodegenerative_disease)."}
+{"sid": 97, "stmt": "most_common(alzheimers_disease,dementia_type)."}
+{"sid": 97, "stmt": "cardinal_feature(protein_misfolding,neurodegenerative_dementia)."}
+{"sid": 98, "stmt": "next_most_common(vascular_dementia,dementia_type,alzheimers_disease)."}
+{"sid": 98, "stmt": "is_a(vascular_dementia,cerebrovascular_disease)."}
+{"sid": 99, "stmt": "main_primary_type(alzheimers_disease,dementia)."}
+{"sid": 99, "stmt": "main_primary_type(lewy_body_dementia,dementia)."}
+{"sid": 99, "stmt": "main_primary_type(frontotemporal_dementia,dementia)."}
+{"sid": 99, "stmt": "main_primary_type(vascular_dementia,dementia)."}
+{"sid": 100, "stmt": "secondary_to(huntington_dementia,huntington_disease)."}
+{"sid": 100, "stmt": "secondary_to(hiv_associated_dementia,hiv)."}
+{"sid": 100, "stmt": "secondary_type(huntington_dementia,dementia)."}
+{"sid": 100, "stmt": "secondary_type(hiv_associated_dementia,dementia)."}
+{"sid": 101, "stmt": "different_causes(dementia_type)."}
+{"sid": 101, "stmt": "different_risk_factors(dementia_type)."}
+{"sid": 102, "stmt": "characterized_by(dementia,neuron_loss)."}
+{"sid": 102, "stmt": "characterized_by(dementia,functioning_loss)."}
+{"sid": 102, "stmt": "caused_by(functioning_loss,neuron_loss)."}
+{"sid": 103, "stmt": "formerly_called(depressive_cognitive_disorder,pseudodementia)."}
+{"sid": 103, "stmt": "describes(depressive_cognitive_disorder,dementia_like_symptoms)."}
+{"sid": 103, "stmt": "secondary_to(depressive_cognitive_disorder,psychiatric_condition)."}
+{"sid": 103, "stmt": "especially_secondary_to(depressive_cognitive_disorder,clinical_depression)."}
+{"sid": 104, "stmt": "develops_from(secondary_dementia,another_condition)."}
+{"sid": 104, "stmt": "includes(secondary_dementia,chronic_traumatic_encephalopathy)."}
+{"sid": 104, "stmt": "includes(secondary_dementia,huntington_disease_dementia)."}
+{"sid": 104, "stmt": "includes(secondary_dementia,hiv_associated_neurocognitive_disorder)."}
+{"sid": 104, "stmt": "includes(secondary_dementia,prion_disease)."}
+{"sid": 104, "stmt": "includes(secondary_dementia,alcohol_use_disorder)."}
+{"sid": 105, "stmt": "caused_by(alzheimers_dementia,alzheimers_disease)."}
+{"sid": 105, "stmt": "proportion_of_cases(alzheimers_dementia,dementia,between,60,70,percent)."}
+{"sid": 105, "stmt": "scope(proportion_of_cases,worldwide)."}
+{"sid": 106, "stmt": "part_of(alzheimers_disease,mixed_dementia) :- not -part_of(alzheimers_disease,mixed_dementia)."}
+{"sid": 106, "stmt": "mixed_with(alzheimers_disease,vascular_dementia) :- not -mixed_with(alzheimers_disease,vascular_dementia)."}
+{"sid": 106, "stmt": "{ mixed_with(alzheimers_disease,lewy_body_dementia) }."}
+{"sid": 107, "stmt": "most_common(mixed_dementia,dementia_type)."}
+{"sid": 108, "stmt": "has_stage(alzheimers_disease,preclinical_stage)."}
+{"sid": 108, "stmt": "asymptomatic(preclinical_stage,alzheimers_disease)."}
+{"sid": 108, "stmt": "shows_evidence_of(preclinical_stage,alzheimers_pathology)."}
+{"sid": 109, "stmt": "{ precedes(preclinical_stage,prodromal_stage,alzheimers_disease) }."}
+{"sid": 109, "stmt": "symptoms_apparent(prodromal_stage,alzheimers_disease)."}
+{"sid": 110, "stmt": "recognized_as(anosmia,long_prodromal_stage,alzheimers_disease)."}
+{"sid": 110, "stmt": "synonym(anosmia,loss_of_smell)."}
+{"sid": 111, "stmt": "{ varies_among_individuals(symptoms,alzheimers_disease) }."}
+{"sid": 112, "stmt": "first_sign(memory_problem,alzheimers_disease) :- not -first_sign(memory_problem,alzheimers_disease)."}
+{"sid": 113, "stmt": "{ cognitive_impairment(difficulty_finding_words,alzheimers_disease) }."}
+{"sid": 113, "stmt": "{ cognitive_impairment(visuospatial_difficulty,alzheimers_disease) }."}
+{"sid": 113, "stmt": "{ cognitive_impairment(impaired_reasoning,alzheimers_disease) }."}
+{"sid": 113, "stmt": "{ cognitive_impairment(impaired_judgment,alzheimers_disease) }."}
+{"sid": 114, "stmt": "{ feature(hallucinations,middle_stage,alzheimers_disease) }."}
+{"sid": 115, "stmt": "more_severe(symptoms,later_stage,alzheimers_disease)."}
+{"sid": 115, "stmt": "includes(later_stage_symptoms,greater_confusion)."}
+{"sid": 115, "stmt": "includes(later_stage_symptoms,behavior_change)."}
+{"sid": 116, "stmt": "evident(lack_of_insight,alzheimers_disease)."}
+{"sid": 117, "stmt": "hallmark_feature(amyloid_beta_deposit,alzheimers_disease)."}
+{"sid": 117, "stmt": "located_in(amyloid_beta_deposit,extracellular_amyloid_plaque)."}
+{"sid": 117, "stmt": "hallmark_feature(neurofibrillary_tangle,alzheimers_disease)."}
+{"sid": 117, "stmt": "located_in(neurofibrillary_tangle,intracellular_space)."}
+{"sid": 117, "stmt": "formed_by(neurofibrillary_tangle,hyperphosphorylated_tau)."}
+{"sid": 118, "stmt": "{ affects(trem2_malfunction,microglia_debris_clearance) }."}
+{"sid": 118, "stmt": "allows(trem2_malfunction,debris_buildup)."}
+{"sid": 118, "stmt": "allows(trem2_malfunction,plaque_buildup)."}
+{"sid": 119, "stmt": "is_a(astrocyte,glial_cell)."}
+{"sid": 119, "stmt": "recruited_to(astrocyte,clear_debris)."}
+{"sid": 119, "stmt": "{ faulty(astrocyte) } :- trem2_malfunction."}
+{"sid": 119, "stmt": "builds_up_around(astrocyte,neuron)."}
+{"sid": 119, "stmt": "builds_up_around(microglia,neuron)."}
+{"sid": 119, "stmt": "causes(astrocyte_microglia_buildup,chronic_inflammation)."}
+{"sid": 119, "stmt": "damages(chronic_inflammation,neuron)."}
+{"sid": 120, "stmt": "{ detectable_in(amyloid_plaque,preclinical_stage) }."}
+{"sid": 120, "stmt": "{ detectable_in(neurofibrillary_tangle,preclinical_stage) }."}
+{"sid": 120, "stmt": "detectable_before_symptom_onset(preclinical_stage,alzheimers_disease,decades)."}
+{"sid": 121, "stmt": "definitive_diagnosis_only_by(alzheimers_disease,autopsy_brain_tissue,before,2000)."}
+{"sid": 122, "stmt": "available_for(csf_analysis,ad_biomarker_detection)."}
+{"sid": 122, "stmt": "taken_lead(blood_biomarker,ad_biomarker_detection)."}
+{"sid": 123, "stmt": "proposed_biomarker(flotillin,early_alzheimers_disease)."}
+{"sid": 123, "stmt": "{ detectable_in(flotillin,csf) }."}
+{"sid": 123, "stmt": "{ detectable_in(flotillin,blood) }."}
+{"sid": 124, "stmt": "developed_for(finger_prick_blood_test,early_alzheimers_disease)."}
+{"sid": 124, "stmt": "biomarker_of(p_tau_217,finger_prick_blood_test)."}
+{"sid": 125, "stmt": "{ helps_diagnose(neuroimaging,dementia) }."}
+{"sid": 125, "stmt": "{ helps_differentiate(neuroimaging,dementia_type) }."}
+{"sid": 125, "stmt": "{ shows_stage(neuroimaging,dementia) }."}
+{"sid": 125, "stmt": "proportion(neuroimaging_technique,helps_diagnose_dementia,several)."}
+{"sid": 126, "stmt": "is_a(mri,neuroimaging_technique)."}
+{"sid": 126, "stmt": "is_a(ct_scan,neuroimaging_technique)."}
+{"sid": 126, "stmt": "is_a(amyloid_pet_scan,neuroimaging_technique)."}
+{"sid": 126, "stmt": "uses_tracer(amyloid_pet_scan,pittsburgh_compound_b)."}
+{"sid": 126, "stmt": "uses_tracer(amyloid_pet_scan,florbetapir)."}
+{"sid": 127, "stmt": "made_possible(amyloid_pet_imaging,anti_amyloid_immunotherapy)."}
+{"sid": 127, "stmt": "example_of(donanemab,anti_amyloid_immunotherapy)."}
+{"sid": 127, "stmt": "example_of(lecanemab,anti_amyloid_immunotherapy)."}
+{"sid": 127, "stmt": "used_for(anti_amyloid_immunotherapy,mild_neurocognitive_impairment_alzheimers)."}
+{"sid": 127, "stmt": "used_for(anti_amyloid_immunotherapy,mild_alzheimers_disease)."}
+{"sid": 66, "stmt": "example_of(minor_neurocognitive_disorder,causative_dementia_subtype)."}
+{"sid": 66, "stmt": "subtype_of(minor_neurocognitive_disorder,lewy_body_disease)."}
+{"sid": 75, "stmt": "{ sign(getting_lost,early_dementia) }."}
+{"sid": 75, "stmt": "location(getting_lost,new_places)."}
+{"sid": 83, "stmt": "needed(supervision,late_stage_dementia_patient) :- not -needed(supervision,late_stage_dementia_patient)."}
+{"sid": 83, "stmt": "supervision_duration(supervision,24,hours,daily)."}
+{"sid": 83, "stmt": "used_to(supervision,meet_basic_needs)."}
+{"sid": 83, "stmt": "used_to(supervision,ensure_personal_safety)."}

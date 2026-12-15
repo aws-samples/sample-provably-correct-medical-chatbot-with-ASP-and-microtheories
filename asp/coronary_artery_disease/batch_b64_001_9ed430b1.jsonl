@@ -1,0 +1,252 @@
+{"sid": 64, "stmt": "most_down_regulated(nebulette,transcript)."}
+{"sid": 64, "stmt": "down_regulation(nebulette,24,tenths,fold)."}
+{"sid": 64, "stmt": "found_in(nebulette,cardiac_muscle)."}
+{"sid": 64, "stmt": "is_a(nebulette,cytolinker)."}
+{"sid": 64, "stmt": "connects(nebulette,actin)."}
+{"sid": 64, "stmt": "connects(nebulette,desmin)."}
+{"sid": 64, "stmt": "used_to(nebulette,facilitate_cytoskeletal_function)."}
+{"sid": 64, "stmt": "used_to(nebulette,facilitate_vesicular_movement)."}
+{"sid": 65, "stmt": "modulated_by(endocytic_pathway,tubulin)."}
+{"sid": 65, "stmt": "modulated_by(endocytic_pathway,fidgetin)."}
+{"sid": 65, "stmt": "is_a(tubulin,microtubule_protein)."}
+{"sid": 65, "stmt": "key_protein(tubulin,microtubule)."}
+{"sid": 65, "stmt": "is_a(fidgetin,tubulin_severing_enzyme)."}
+{"sid": 65, "stmt": "marker_for(fidgetin,cardiovascular_risk)."}
+{"sid": 65, "stmt": "identified_by(fidgetin,genome_wide_association_study)."}
+{"sid": 66, "stmt": "{ modulated_by(protein_recycling,siah3) }."}
+{"sid": 66, "stmt": "{ modulated_by(protein_recycling,marchf10) }."}
+{"sid": 66, "stmt": "is_a(siah3,proteasomal_regulator)."}
+{"sid": 66, "stmt": "is_a(marchf10,ubiquitin_ligase)."}
+{"sid": 68, "stmt": "partner_of(stereocilin,mesothelin)."}
+{"sid": 68, "stmt": "is_a(mesothelin,super_helical_protein)."}
+{"sid": 68, "stmt": "modulated_in(mesothelin_transcript,coronary_artery_disease)."}
+{"sid": 69, "stmt": "is_a(dcdc2,double_cortin_protein)."}
+{"sid": 69, "stmt": "modulates(dcdc2,ciliary_length)."}
+{"sid": 70, "stmt": "proportion(transcript,related_to_differentiation_control,many)."}
+{"sid": 71, "stmt": "co_regulator_for(butyrophilin,t_cell_activation)."}
+{"sid": 72, "stmt": "modulates(fibromodulin,tgf_beta_signaling_pathway)."}
+{"sid": 72, "stmt": "primary_determinant_of(tgf_beta_signaling_pathway,treg_differentiation)."}
+{"sid": 73, "stmt": "concurrent_change(bmpr1b_rna,tgf_beta_pathway)."}
+{"sid": 73, "stmt": "reflects_impact_on(bmpr1b_rna,tgf_beta_pathway)."}
+{"sid": 73, "stmt": "member_of(bone_morphogenic_protein,tgf_beta_superfamily)."}
+{"sid": 73, "stmt": "impacts(bone_morphogenic_protein,treg_differentiation)."}
+{"sid": 73, "stmt": "is_a(bmpr1b,bmp_receptor_1b)."}
+{"sid": 74, "stmt": "element_of(tmem98,wnt_signaling_pathway)."}
+{"sid": 74, "stmt": "element_of(nrcam,wnt_signaling_pathway)."}
+{"sid": 74, "stmt": "element_of(sfrp5,wnt_signaling_pathway)."}
+{"sid": 74, "stmt": "element_of(shisa2,wnt_signaling_pathway)."}
+{"sid": 74, "stmt": "major_determinant_of(wnt_signaling_pathway,treg_differentiation)."}
+{"sid": 75, "stmt": "occurs_when(coronary_artery_disease,atherosclerosis,coronary_artery_lining) :- not -occurs_when(coronary_artery_disease,atherosclerosis,coronary_artery_lining)."}
+{"sid": 75, "stmt": "supplies(coronary_artery,heart_muscle,blood)."}
+{"sid": 75, "stmt": "lining(coronary_artery,smooth)."}
+{"sid": 75, "stmt": "lining(coronary_artery,elastic)."}
+{"sid": 76, "stmt": "hardens(artery_lining,atherosclerosis)."}
+{"sid": 76, "stmt": "stiffens(artery_lining,atherosclerosis)."}
+{"sid": 76, "stmt": "accumulates(artery_lining,calcium,atherosclerosis)."}
+{"sid": 76, "stmt": "accumulates(artery_lining,fatty_lipid,atherosclerosis)."}
+{"sid": 76, "stmt": "accumulates(artery_lining,abnormal_inflammatory_cell,atherosclerosis)."}
+{"sid": 76, "stmt": "forms(atherosclerosis,atheromatous_plaque)."}
+{"sid": 77, "stmt": "{ plays_role(calcium_phosphate_deposit,stiffening_arteries) }."}
+{"sid": 77, "stmt": "{ plays_role(calcium_phosphate_deposit,inducing_early_coronary_arteriosclerosis) }."}
+{"sid": 77, "stmt": "same_as(calcium_phosphate,hydroxyapatite)."}
+{"sid": 78, "stmt": "{ seen_in(calcium_phosphate_deposit,metastatic_calciphylaxis) }."}
+{"sid": 78, "stmt": "occurs_in(metastatic_calciphylaxis,chronic_kidney_disease)."}
+{"sid": 78, "stmt": "occurs_in(metastatic_calciphylaxis,hemodialysis)."}
+{"sid": 79, "stmt": "has_condition(chronic_kidney_disease_patient,kidney_dysfunction)."}
+{"sid": 79, "stmt": "has_condition(hemodialysis_patient,kidney_dysfunction)."}
+{"sid": 79, "stmt": "death_share(chronic_kidney_disease_patient,coronary_artery_disease,almost,50,percent)."}
+{"sid": 79, "stmt": "death_share(hemodialysis_patient,coronary_artery_disease,almost,50,percent)."}
+{"sid": 80, "stmt": "{ thought_of_as(plaque,large_pimple) }."}
+{"sid": 80, "stmt": "protrudes_into(plaque,artery_channel)."}
+{"sid": 81, "stmt": "{ has_plaque_count(coronary_artery_disease_patient,between,1,2) }."}
+{"sid": 81, "stmt": "{ has_plaque_count(coronary_artery_disease_patient,at_least,24) }."}
+{"sid": 81, "stmt": "{ distributed_throughout(plaque,coronary_artery) }."}
+{"sid": 82, "stmt": "more_severe_form(chronic_total_occlusion,coronary_artery_disease)."}
+{"sid": 82, "stmt": "defined_as(chronic_total_occlusion,complete_obstruction_duration(above,3,months))."}
+{"sid": 82, "stmt": "abbreviation(cto,chronic_total_occlusion)."}
+{"sid": 84, "stmt": "{ dies_from(heart_muscle_cell,lack_of_oxygen) }."}
+{"sid": 84, "stmt": "called(heart_muscle_cell_death,myocardial_infarction)."}
+{"sid": 84, "stmt": "commonly_called(myocardial_infarction,heart_attack)."}
+{"sid": 85, "stmt": "leads_to(myocardial_infarction,heart_muscle_damage)."}
+{"sid": 85, "stmt": "leads_to(myocardial_infarction,heart_muscle_death)."}
+{"sid": 85, "stmt": "leads_to(myocardial_infarction,heart_muscle_scarring)."}
+{"sid": 85, "stmt": "-regrowth(heart_muscle_cell,myocardial_infarction)."}
+{"sid": 86, "stmt": "leads_to(transient_ischemia,ventricular_arrhythmia)."}
+{"sid": 86, "stmt": "{ terminates_in(ventricular_arrhythmia,ventricular_fibrillation) }."}
+{"sid": 86, "stmt": "dangerous(ventricular_fibrillation)."}
+{"sid": 86, "stmt": "leads_to(ventricular_fibrillation,death) :- not -leads_to(ventricular_fibrillation,death)."}
+{"sid": 87, "stmt": "is_a(microvascular_angina,angina_pectoris)."}
+{"sid": 87, "stmt": "symptom(microvascular_angina,chest_pain)."}
+{"sid": 87, "stmt": "symptom(microvascular_angina,chest_discomfort)."}
+{"sid": 87, "stmt": "observed_during(absence_of_blockage,angiogram)."}
+{"sid": 88, "stmt": "cause_unknown(microvascular_angina)."}
+{"sid": 88, "stmt": "exactness(cause_unknown,exact)."}
+{"sid": 89, "stmt": "explanation(microvascular_angina,microvascular_dysfunction)."}
+{"sid": 89, "stmt": "explanation(microvascular_angina,epicardial_atherosclerosis)."}
+{"sid": 90, "stmt": "more_likely(microvascular_angina,females,males)."}
+{"sid": 90, "stmt": "-understood(reason_for_sex_difference,microvascular_angina)."}
+{"sid": 90, "stmt": "{ plays_role(female_hormone,microvascular_angina) }."}
+{"sid": 90, "stmt": "{ plays_role(female_specific_risk_factor,microvascular_angina) }."}
+{"sid": 92, "stmt": "first_investigation(coronary_artery_disease,electrocardiogram)."}
+{"sid": 92, "stmt": "applies_to(first_investigation,stable_angina)."}
+{"sid": 92, "stmt": "applies_to(first_investigation,acute_coronary_syndrome)."}
+{"sid": 93, "stmt": "{ performed_when_suspected(chest_x_ray,coronary_artery_disease) }."}
+{"sid": 93, "stmt": "{ performed_when_suspected(blood_test,coronary_artery_disease) }."}
+{"sid": 93, "stmt": "{ performed_when_suspected(resting_echocardiography,coronary_artery_disease) }."}
+{"sid": 94, "stmt": "proportion(non_invasive_test,diagnoses_coronary_artery_disease,several)."}
+{"sid": 94, "stmt": "applies_to(non_invasive_test,stable_symptomatic_patient)."}
+{"sid": 94, "stmt": "depends_on(test_choice,risk_profile_pre_assessment)."}
+{"sid": 95, "stmt": "includes(noninvasive_imaging,diagnosing_coronary_artery_disease)."}
+{"sid": 96, "stmt": "includes(noninvasive_imaging,computed_tomography_angiography)."}
+{"sid": 96, "stmt": "includes(noninvasive_imaging,positron_emission_tomography)."}
+{"sid": 96, "stmt": "includes(noninvasive_imaging,spect)."}
+{"sid": 96, "stmt": "includes(noninvasive_imaging,stress_echocardiography)."}
+{"sid": 96, "stmt": "same_as(spect,nuclear_stress_test)."}
+{"sid": 96, "stmt": "same_as(spect,myocardial_scintigraphy)."}
+{"sid": 96, "stmt": "is_a(computed_tomography_angiography,anatomical_imaging)."}
+{"sid": 96, "stmt": "best_test_for(computed_tomography_angiography,low_risk_profile_patient)."}
+{"sid": 96, "stmt": "used_to(computed_tomography_angiography,rule_out)."}
+{"sid": 96, "stmt": "is_a(spect,functional_noninvasive_method)."}
+{"sid": 96, "stmt": "is_a(nuclear_stress_test,functional_noninvasive_method)."}
+{"sid": 96, "stmt": "is_a(myocardial_scintigraphy,functional_noninvasive_method)."}
+{"sid": 96, "stmt": "is_a(stress_echocardiography,functional_noninvasive_method)."}
+{"sid": 96, "stmt": "better_for(functional_noninvasive_method,rule_in) :- not -better_for(functional_noninvasive_method,rule_in)."}
+{"sid": 97, "stmt": "inferior_to(exercise_ecg,noninvasive_imaging)."}
+{"sid": 97, "stmt": "inferior_to(stress_test,noninvasive_imaging)."}
+{"sid": 97, "stmt": "recommended_because(noninvasive_imaging,false_negative_risk)."}
+{"sid": 97, "stmt": "recommended_because(noninvasive_imaging,false_positive_risk)."}
+{"sid": 98, "stmt": "-recommended(noninvasive_imaging,asymptomatic_low_risk_individual)."}
+{"sid": 99, "stmt": "{ used_when(invasive_coronary_angiography,noninvasive_testing_inconclusive) }."}
+{"sid": 100, "stmt": "previously_known_as(microvascular_angina,cardiac_syndrome_x)."}
+{"sid": 100, "stmt": "rare(cardiac_syndrome_x)."}
+{"sid": 100, "stmt": "more_common_in(cardiac_syndrome_x,females)."}
+{"sid": 100, "stmt": "diagnosis_type(microvascular_angina,exclusion)."}
+{"sid": 101, "stmt": "same_tests_used(microvascular_angina,coronary_artery_disease) :- not -same_tests_used(microvascular_angina,coronary_artery_disease)."}
+{"sid": 102, "stmt": "most_common_manifestation(stable_angina,ischemic_heart_disease)."}
+{"sid": 102, "stmt": "associated_with(stable_angina,quality_of_life,reduced)."}
+{"sid": 102, "stmt": "associated_with(stable_angina,mortality,increased)."}
+{"sid": 103, "stmt": "caused_by(stable_angina,epicardial_coronary_stenosis)."}
+{"sid": 103, "stmt": "results_in(epicardial_coronary_stenosis,blood_flow,reduced)."}
+{"sid": 103, "stmt": "results_in(epicardial_coronary_stenosis,oxygen_supply_to_myocardium,reduced)."}
+{"sid": 104, "stmt": "is_a(stable_angina,short_term_chest_pain)."}
+{"sid": 104, "stmt": "occurs_during(stable_angina,physical_exertion)."}
+{"sid": 105, "stmt": "{ used_to(cardiac_stress_test,induce_symptom) }."}
+{"sid": 105, "stmt": "{ used_to(cardiac_stress_test,detect_change) }."}
+{"sid": 105, "stmt": "uses(cardiac_stress_test,electrocardiography)."}
+{"sid": 105, "stmt": "uses(cardiac_stress_test,echocardiography)."}
+{"sid": 105, "stmt": "uses(cardiac_stress_test,scintigraphy)."}
+{"sid": 105, "stmt": "uses(echocardiography,ultrasound_of_heart)."}
+{"sid": 106, "stmt": "{ used_to(coronary_angiography,identify_coronary_stenosis) } :- insufficient_blood_supply(heart_part)."}
+{"sid": 106, "stmt": "{ used_to(coronary_angiography,identify_suitability_for_angioplasty) } :- insufficient_blood_supply(heart_part)."}
+{"sid": 107, "stmt": "{ used_to(nitroglycerine,alleviate_acute_symptom) } :- case_severity(stable_angina,minor_to_moderate)."}
+{"sid": 107, "stmt": "{ used_to(nitroglycerine,prevent_angina_onset) } :- case_severity(stable_angina,minor_to_moderate)."}
+{"sid": 107, "stmt": "used_before(nitroglycerine,exertion)."}
+{"sid": 108, "stmt": "used_to(sublingual_nitroglycerine,relieve_acute_angina_attack) :- not -used_to(sublingual_nitroglycerine,relieve_acute_angina_attack)."}
+{"sid": 108, "stmt": "used_to(sublingual_nitroglycerine,complement_anti_anginal_treatment) :- not -used_to(sublingual_nitroglycerine,complement_anti_anginal_treatment)."}
+{"sid": 108, "stmt": "applies_to(complement_anti_anginal_treatment,refractory_recurrent_angina_patient)."}
+{"sid": 109, "stmt": "forms(nitroglycerine,nitric_oxide)."}
+{"sid": 109, "stmt": "is_a(nitric_oxide,free_radical)."}
+{"sid": 109, "stmt": "activates(nitric_oxide,guanylate_cyclase)."}
+{"sid": 109, "stmt": "stimulates(guanylate_cyclase,cyclic_gmp_release)."}
+{"sid": 110, "stmt": "stimulates(nitric_oxide_signaling,smooth_muscle_relaxation)."}
+{"sid": 110, "stmt": "results_in(smooth_muscle_relaxation,vasodilation)."}
+{"sid": 111, "stmt": "same_as(stable_coronary_artery_disease,stable_ischemic_heart_disease) :- not -same_as(stable_coronary_artery_disease,stable_ischemic_heart_disease)."}
+{"sid": 111, "stmt": "abbreviation(scad,stable_coronary_artery_disease)."}
+{"sid": 111, "stmt": "abbreviation(sihd,stable_ischemic_heart_disease)."}
+{"sid": 112, "stmt": "identified_in_year(monograph_2015,2015)."}
+{"sid": 112, "stmt": "chief_manifestation(stable_angina,stable_ischemic_heart_disease)."}
+{"sid": 112, "stmt": "chief_manifestation(stable_angina,stable_coronary_artery_disease)."}
+{"sid": 113, "stmt": "exists(clinical_practice_guideline,us,stable_ischemic_heart_disease)."}
+{"sid": 113, "stmt": "exists(clinical_practice_guideline,europe,stable_ischemic_heart_disease)."}
+{"sid": 114, "stmt": "applies_to(troponin_association,asymptomatic_aortic_stenosis_patient)."}
+{"sid": 114, "stmt": "-has(troponin_association_patient,coronary_artery_disease)."}
+{"sid": 114, "stmt": "event_type(ischemic_cardiac_event,myocardial_infarction)."}
+{"sid": 114, "stmt": "event_type(ischemic_cardiac_event,percutaneous_coronary_intervention)."}
+{"sid": 114, "stmt": "event_type(ischemic_cardiac_event,coronary_artery_bypass_surgery)."}
+{"sid": 115, "stmt": "takes_place_in(acute_coronary_syndrome_diagnosis,emergency_department) :- not -takes_place_in(acute_coronary_syndrome_diagnosis,emergency_department)."}
+{"sid": 115, "stmt": "{ performed_sequentially(ecg,acute_coronary_syndrome_diagnosis) }."}
+{"sid": 115, "stmt": "used_to(sequential_ecg,identify_evolving_change)."}
+{"sid": 115, "stmt": "indicates(evolving_change,ongoing_heart_muscle_damage)."}
+{"sid": 116, "stmt": "clear_cut(acute_coronary_syndrome_diagnosis,st_segment_elevation)."}
+{"sid": 116, "stmt": "strongly_indicative_of(st_segment_elevation,acute_myocardial_infarction)."}
+{"sid": 116, "stmt": "called(st_segment_elevation,stemi)."}
+{"sid": 116, "stmt": "treated_as(stemi,emergency)."}
+{"sid": 116, "stmt": "treated_with(stemi,urgent_coronary_angiography)."}
+{"sid": 116, "stmt": "treated_with(stemi,percutaneous_coronary_intervention)."}
+{"sid": 116, "stmt": "treated_with(stemi,thrombolysis)."}
+{"sid": 116, "stmt": "treatment_choice(stemi,whichever_available)."}
+{"sid": 116, "stmt": "is_a(percutaneous_coronary_intervention,angioplasty)."}
+{"sid": 116, "stmt": "context(st_segment_elevation,severe_typical_chest_pain)."}
+{"sid": 117, "stmt": "detected_by(heart_damage,cardiac_marker) :- -present(st_segment_elevation)."}
+{"sid": 117, "stmt": "is_a(cardiac_marker,blood_test)."}
+{"sid": 118, "stmt": "attributed_to(chest_pain,nstemi) :- evidence_of(heart_damage)."}
+{"sid": 119, "stmt": "used_term(unstable_angina) :- -evidence_of(heart_damage)."}
+{"sid": 120, "stmt": "necessitates(acute_coronary_syndrome_diagnosis,hospital_admission) :- not -necessitates(acute_coronary_syndrome_diagnosis,hospital_admission)."}
+{"sid": 120, "stmt": "necessitates(acute_coronary_syndrome_diagnosis,close_observation) :- not -necessitates(acute_coronary_syndrome_diagnosis,close_observation)."}
+{"sid": 120, "stmt": "location(close_observation,coronary_care_unit)."}
+{"sid": 120, "stmt": "used_to(close_observation,monitor_complication)."}
+{"sid": 120, "stmt": "example_of(cardiac_arrhythmia,complication)."}
+{"sid": 120, "stmt": "defined_as(cardiac_arrhythmia,heart_rate_irregularity)."}
+{"sid": 121, "stmt": "{ used_to(stress_testing,identify_coronary_artery_disease) }."}
+{"sid": 121, "stmt": "{ used_to(angiography,identify_coronary_artery_disease) }."}
+{"sid": 121, "stmt": "{ used_to(stress_testing,treat_coronary_artery_disease) }."}
+{"sid": 121, "stmt": "{ used_to(angiography,treat_coronary_artery_disease) }."}
+{"sid": 121, "stmt": "applies_to(stress_testing,nstemi_patient)."}
+{"sid": 121, "stmt": "applies_to(stress_testing,unstable_angina_patient)."}
+{"sid": 121, "stmt": "depends_on(test_choice,risk_assessment)."}
+{"sid": 122, "stmt": "exists(risk_assessment_system,coronary_artery_disease,various)."}
+{"sid": 122, "stmt": "differs_in(risk_assessment_system,variable_emphasis)."}
+{"sid": 123, "stmt": "example_of(framingham_score,risk_assessment_system)."}
+{"sid": 123, "stmt": "used_in(framingham_score,framingham_heart_study)."}
+{"sid": 124, "stmt": "based_on(framingham_score,age,mainly)."}
+{"sid": 124, "stmt": "based_on(framingham_score,gender,mainly)."}
+{"sid": 124, "stmt": "based_on(framingham_score,diabetes,mainly)."}
+{"sid": 124, "stmt": "based_on(framingham_score,total_cholesterol,mainly)."}
+{"sid": 124, "stmt": "based_on(framingham_score,hdl_cholesterol,mainly)."}
+{"sid": 124, "stmt": "based_on(framingham_score,tobacco_smoking,mainly)."}
+{"sid": 124, "stmt": "based_on(framingham_score,systolic_blood_pressure,mainly)."}
+{"sid": 125, "stmt": "framingham_risk_score(younger_adults,age(between,18,39,years),below,between,10,12,percent)."}
+{"sid": 126, "stmt": "is_a(polygenic_score,risk_assessment_system)."}
+{"sid": 126, "stmt": "used_for(polygenic_score,coronary_artery_disease)."}
+{"sid": 127, "stmt": "relative_risk_higher(incident_coronary_event,high_genetic_risk,low_genetic_risk,91,percent)."}
+{"sid": 127, "stmt": "source(relative_risk_higher,one_study)."}
+{"sid": 67, "stmt": "proportion(modulated_transcript,related_to_ciliary_function,several)."}
+{"sid": 67, "stmt": "related_to(modulated_transcript,ciliary_length)."}
+{"sid": 67, "stmt": "related_to(modulated_transcript,ciliary_function)."}
+{"sid": 67, "stmt": "location(modulated_transcript,ciliary_aspect)."}
+{"sid": 67, "stmt": "part_of(ciliary_aspect,immune_synapse)."}
+{"sid": 70, "stmt": "proportion(transcript,related_to_t_cell,many)."}
+{"sid": 70, "stmt": "related_to(transcript,t_cell_function)."}
+{"sid": 70, "stmt": "location(transcript,signaling_pathway)."}
+{"sid": 70, "stmt": "part_of(signaling_pathway,immune_synapse)."}
+{"sid": 74, "stmt": "proportion(transcript,wnt_pathway_element,several)."}
+{"sid": 77, "stmt": "location(calcium_phosphate_deposit,muscular_layer)."}
+{"sid": 77, "stmt": "part_of(muscular_layer,blood_vessel)."}
+{"sid": 80, "stmt": "causes(plaque,blood_flow_obstruction)."}
+{"sid": 80, "stmt": "degree(blood_flow_obstruction,partial)."}
+{"sid": 83, "stmt": "causes(coronary_artery_disease,blood_flow_limitation) :- not -causes(coronary_artery_disease,blood_flow_limitation)."}
+{"sid": 83, "stmt": "affects(blood_flow_limitation,heart_muscle_cell)."}
+{"sid": 83, "stmt": "results_in(blood_flow_limitation,ischemia)."}
+{"sid": 83, "stmt": "defined_as(ischemia,cell_starvation)."}
+{"sid": 83, "stmt": "caused_by(cell_starvation,oxygen_lack)."}
+{"sid": 86, "stmt": "{ induces(coronary_artery_narrowing,transient_ischemia) }."}
+{"sid": 86, "stmt": "duration(coronary_artery_narrowing,chronic)."}
+{"sid": 86, "stmt": "degree(coronary_artery_narrowing,high_grade)."}
+{"sid": 87, "stmt": "-sign(microvascular_angina,blockage)."}
+{"sid": 87, "stmt": "location(blockage,larger_coronary_artery)."}
+{"sid": 91, "stmt": "depends_on(coronary_artery_disease_diagnosis,symptom_nature,largely)."}
+{"sid": 91, "stmt": "depends_on(coronary_artery_disease_diagnosis,imaging,largely)."}
+{"sid": 99, "stmt": "{ used_when(invasive_coronary_angiography,noninvasive_testing_high_risk) }."}
+{"sid": 99, "stmt": "risk_type(noninvasive_testing_high_risk,event)."}
+{"sid": 104, "stmt": "caused_by(stable_angina,oxygen_imbalance)."}
+{"sid": 104, "stmt": "between(oxygen_imbalance,myocardial_oxygen_supply,metabolic_oxygen_demand)."}
+{"sid": 105, "stmt": "uses(scintigraphy,radionuclide_uptake)."}
+{"sid": 105, "stmt": "location(radionuclide_uptake,heart_muscle)."}
+{"sid": 106, "stmt": "{ used_to(coronary_angiography,identify_bypass_suitability) } :- insufficient_blood_supply(heart_part)."}
+{"sid": 110, "stmt": "results_in(vasodilation,improved_blood_flow)."}
+{"sid": 110, "stmt": "location(improved_blood_flow,heart_region)."}
+{"sid": 110, "stmt": "affected_by(heart_region,atherosclerotic_plaque)."}
+{"sid": 114, "stmt": "associated_with(troponin_t(above,14,pg_per_ml),ischemic_cardiac_event_rate,increased)."}
+{"sid": 114, "stmt": "period(ischemic_cardiac_event_rate,5,years)."}
+{"sid": 125, "stmt": "applies_to(framingham_risk_score_result,baseline_risk_decile)."}
+{"sid": 125, "stmt": "scope(baseline_risk_decile,all)."}

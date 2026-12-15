@@ -1,0 +1,17 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "loose_bowel_movement": "liquid_bowel_movement",
+  "elderly": "older_adults",
+  "diarrheal_disease": "diarrhea"
+ },
+ "refused": [
+  "shigella_spp -> shigella: not both constants of these statements, or one is also a predicate name",
+  "dehydration -> severe_dehydration: the check did not confirm they are the same thing (severe dehydration is a degree of dehydration)",
+  "bacterial_infection -> bacteria: the check did not confirm they are the same thing (an infection is not the organism that causes it)",
+  "shigellosis -> shigella: the check did not confirm they are the same thing (a disease is not its causative organism)",
+  "diarrhea_defense_mechanism -> defense_mechanism: the check did not confirm they are the same thing (a specific mechanism and a generic one)",
+  "evolved_expulsion_defense_mechanism -> defense_mechanism: the check did not confirm they are the same thing (a specific evolved expulsion mechanism and a generic one)",
+  "long_term_care -> long_term_care_facility: the check did not confirm they are the same thing (care is a service and a facility is a place)"
+ ]
+}

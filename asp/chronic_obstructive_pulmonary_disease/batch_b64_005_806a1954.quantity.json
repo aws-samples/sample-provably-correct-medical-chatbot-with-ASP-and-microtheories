@@ -1,0 +1,12 @@
+{
+ "key": "b037e673021e",
+ "findings": [
+  {
+   "sid": 379,
+   "stmt": "has_many(place,smoking_ban,many).",
+   "verdict": "different",
+   "sentence_counts": "places that have instituted smoking bans",
+   "statement_counts": "smoking bans that places have"
+  }
+ ]
+}

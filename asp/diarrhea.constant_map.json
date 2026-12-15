@@ -1,0 +1,57 @@
+{
+ "within_batch": {
+  "0": {
+   "diarrhea_with_blood": "bloody_diarrhea",
+   "ors": "oral_rehydration_solution",
+   "gastroenteritis": "intestinal_infection"
+  },
+  "1": {
+   "loose_bowel_movement": "liquid_bowel_movement",
+   "elderly": "older_adults",
+   "diarrheal_disease": "diarrhea"
+  },
+  "2": {
+   "wash": "water_sanitation_hygiene",
+   "child_with_diarrhea": "children_with_diarrhea"
+  },
+  "3": {
+   "developing_world": "developing_countries",
+   "in_south_asia": "south_asia"
+  }
+ },
+ "across_batches": {
+  "diarrhoea": "diarrhea",
+  "diarrhoeal_disease": "diarrheal_disease",
+  "crohn_disease": "crohns_disease",
+  "e_coli_o157_h7": "escherichia_coli_o157_h7",
+  "ors": "oral_rehydration_solution",
+  "awd": "watery_acute_diarrhea",
+  "wash": "water_sanitation_hygiene",
+  "improved_wash": "water_sanitation_hygiene",
+  "co_phenotrope": "lomotil",
+  "loose_bowel_movement": "liquid_bowel_movement"
+ },
+ "refused": [
+  "batch 0: diarrheal_disease -> diarrhea: the check did not confirm they are the same thing (a disease category is not the same as the symptom/condition diarrhea; the merge could change meaning)",
+  "batch 1: shigella_spp -> shigella: not both constants of these statements, or one is also a predicate name",
+  "batch 1: dehydration -> severe_dehydration: the check did not confirm they are the same thing (severe dehydration is a degree of dehydration)",
+  "batch 1: bacterial_infection -> bacteria: the check did not confirm they are the same thing (an infection is not the organism that causes it)",
+  "batch 1: shigellosis -> shigella: the check did not confirm they are the same thing (a disease is not its causative organism)",
+  "batch 1: diarrhea_defense_mechanism -> defense_mechanism: the check did not confirm they are the same thing (a specific mechanism and a generic one)",
+  "batch 1: evolved_expulsion_defense_mechanism -> defense_mechanism: the check did not confirm they are the same thing (a specific evolved expulsion mechanism and a generic one)",
+  "batch 1: long_term_care -> long_term_care_facility: the check did not confirm they are the same thing (care is a service and a facility is a place)",
+  "batch 2: diarrheal_disease -> diarrhea: the check did not confirm they are the same thing (diarrheal disease (infection category) vs the symptom diarrhea; kept conservative)",
+  "batch 2: improved_sanitation -> improved_sanitation_access: the check did not confirm they are the same thing (improved sanitation vs access to improved sanitation; the first is a general measure and the second is the provision of access, so the meaning differs)",
+  "across batches: no_water_purification -> no_water_filtration: the check did not confirm they are the same thing (purification and filtration are different processes)",
+  "across batches: oral_rehydration_therapy -> rehydration: the check did not confirm they are the same thing (oral therapy is a kind of rehydration; rehydration also intravenous)",
+  "across batches: continued_feeding -> continued_eating: the check did not confirm they are the same thing (feeding vs eating; eating also used for cholera adults, different wording scope)",
+  "across batches: continued_breastfeeding -> continue_breastfeeding: the check did not confirm they are the same thing (continuing breastfeeding until age 2 differs from continuing during diarrhea)",
+  "across batches: hand_washing_with_soap -> hand_washing: the check did not confirm they are the same thing (hand washing with soap is a specific kind of hand washing)",
+  "across batches: diarrheal_death_decline -> deaths_diarrhoeal_diseases: the check did not confirm they are the same thing (a decline in deaths differs from the deaths themselves)",
+  "across batches: clean_water -> clean_plain_water: the check did not confirm they are the same thing (clean water as an ORS component differs from plain water given as a fluid)",
+  "across batches: homemade_solution -> homemade_ors: the check did not confirm they are the same thing (homemade solutions is generic; homemade ORS is a specific recipe)",
+  "across batches: vomiting_episode -> vomiting: the check did not confirm they are the same thing (a vomiting episode differs from vomiting in general)",
+  "across batches: child -> children: the check did not confirm they are the same thing (singular child in specific contexts differs from children as a group)",
+  "across batches: ill_individual -> malnourished_individual: the check did not confirm they are the same thing (ill and malnourished are distinct groups; merging would collapse two populations into one)"
+ ]
+}

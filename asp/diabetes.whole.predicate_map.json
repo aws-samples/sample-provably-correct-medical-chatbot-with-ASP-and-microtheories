@@ -1,0 +1,12 @@
+{
+ "associated_with_increased_risk/2": "increases_risk",
+ "caused_by/2": "due_to",
+ "common_symptom/2": "classic_symptom",
+ "decreases_risk/2": "decreases",
+ "definition/2": "defined_as",
+ "disappears_after_delivery/1": "improves_after_delivery",
+ "increases_risk_of/2": "increases_risk",
+ "prevalence_count/3": "prevalence",
+ "result/2": "results_in",
+ "sign_of/2": "sign"
+}

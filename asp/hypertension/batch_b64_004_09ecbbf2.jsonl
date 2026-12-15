@@ -1,0 +1,40 @@
+{"sid": 256, "stmt": "most_common(high_blood_pressure,chronic_medical_problem,prompting_visits,primary_health_care_providers)."}
+{"sid": 256, "stmt": "location(high_blood_pressure,united_states)."}
+{"sid": 257, "stmt": "includes_cost(high_blood_pressure,direct)."}
+{"sid": 257, "stmt": "includes_cost(high_blood_pressure,indirect)."}
+{"sid": 257, "stmt": "cost(high_blood_pressure,2010,\"76.6\",billion_usd)."}
+{"sid": 258, "stmt": "location(hypertension_statistics,united_states)."}
+{"sid": 258, "stmt": "aware_of_condition(people_with_hypertension,80,percent)."}
+{"sid": 258, "stmt": "takes_medication(people_with_hypertension,antihypertensive_medication,71,percent)."}
+{"sid": 258, "stmt": "adequately_controls(people_aware_of_hypertension,hypertension,48,percent)."}
+{"sid": 258, "stmt": "only(adequately_controls(people_aware_of_hypertension,hypertension))."}
+{"sid": 259, "stmt": "{ hampered_by(management_of_hypertension,inadequate_diagnosis) }."}
+{"sid": 259, "stmt": "{ hampered_by(management_of_hypertension,inadequate_treatment) }."}
+{"sid": 259, "stmt": "{ hampered_by(management_of_hypertension,inadequate_control) }."}
+{"sid": 260, "stmt": "obstacle(blood_pressure_control,resistance_to_multiple_medications)."}
+{"sid": 260, "stmt": "purpose(multiple_medications,reach_blood_pressure_goals)."}
+{"sid": 261, "stmt": "challenge(people_with_hypertension,adhering_to_medical_schedules)."}
+{"sid": 261, "stmt": "challenge(people_with_hypertension,making_lifestyle_changes)."}
+{"sid": 262, "stmt": "{ achievable(blood_pressure_goals) }."}
+{"sid": 262, "stmt": "reduces(lowering_blood_pressure,development_of_debilitating_conditions)."}
+{"sid": 263, "stmt": "discourages(cost_of_hypertension_medication,continuing_medication)."}
+{"sid": 263, "stmt": "proportion(patients,discouraged_from_continuing_medication,many)."}
+{"sid": 264, "stmt": "indicates(systolic_blood_pressure(above,150,mmhg),hypertension,cats)."}
+{"sid": 264, "stmt": "first_line_treatment(amlodipine,hypertension,cats) :- not -first_line_treatment(amlodipine,hypertension,cats)."}
+{"sid": 265, "stmt": "hypertensive(C) :- species(C,cats); systolic_blood_pressure_of(C,above,170,mmhg)."}
+{"sid": 266, "stmt": "{ needs_monitoring(C,systolic_blood_pressure(below,160,mmhg)) } :- species(C,cats), has_condition(C,kidney_disease)."}
+{"sid": 266, "stmt": "{ needs_monitoring(C,systolic_blood_pressure(below,160,mmhg)) } :- species(C,cats), has_condition(C,retina_detachment)."}
+{"sid": 267, "stmt": "differs_between_breeds(normal_blood_pressure,dogs,substantially)."}
+{"sid": 267, "stmt": "diagnosed(hypertension,dogs,systolic_blood_pressure(above,160,mmhg)) :- not -diagnosed(hypertension,dogs,systolic_blood_pressure(above,160,mmhg))."}
+{"sid": 267, "stmt": "particularly_diagnosed_if(hypertension,dogs,systolic_blood_pressure(above,160,mmhg),target_organ_damage)."}
+{"sid": 268, "stmt": "treats(renin_angiotensin_system_inhibitors,hypertension,dogs) :- not -treats(renin_angiotensin_system_inhibitors,hypertension,dogs)."}
+{"sid": 268, "stmt": "treats(calcium_channel_blockers,hypertension,dogs) :- not -treats(calcium_channel_blockers,hypertension,dogs)."}
+{"sid": 257, "stmt": "estimated_cost(american_heart_association,high_blood_pressure,direct_and_indirect,2010,\"76.6\",billion_usd)."}
+{"sid": 260, "stmt": "obstacle(health_care_providers,achieving_bp_control)."}
+{"sid": 262, "stmt": "reduces_risk(lowering_blood_pressure,death,heart_disease)."}
+{"sid": 262, "stmt": "reduces_risk(lowering_blood_pressure,death,stroke)."}
+{"sid": 262, "stmt": "reduces_cost(lowering_blood_pressure,advanced_medical_care)."}
+{"sid": 262, "stmt": "most_important(reduces_risk(lowering_blood_pressure,death,heart_disease))."}
+{"sid": 268, "stmt": "{ indicated_for(other_drugs,hypertension,dogs) }."}
+{"sid": 268, "stmt": "cause_of(specific_conditions,high_blood_pressure)."}
+{"sid": 268, "stmt": "indicated_condition(other_drugs,specific_conditions)."}

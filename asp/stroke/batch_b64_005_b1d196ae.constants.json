@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "swallowing_problem": "dysphagia",
+  "significant_adverse_event": "significant_adverse_effect"
+ },
+ "refused": [
+  "physical_exercise -> exercise: the check did not confirm they are the same thing (exercise is broader; physical_exercise is a specific kind in rehabilitation)"
+ ]
+}

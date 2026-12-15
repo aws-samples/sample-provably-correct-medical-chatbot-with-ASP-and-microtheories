@@ -1,0 +1,16 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "endocrine_diseases": "endocrine_disease",
+  "emergency": "medical_emergency"
+ },
+ "refused": [
+  "increased_thirst -> polydipsia: the check did not confirm they are the same thing (polydipsia is excessive thirst; 'increased' differs in degree and the symptom is a medical term)",
+  "frequent_urination -> polyuria: the check did not confirm they are the same thing (frequent vs excessive urination differ in degree)",
+  "extreme_hunger -> polyphagia: the check did not confirm they are the same thing (extreme hunger vs excessive hunger; polyphagia is a distinct term with extra statements)",
+  "nerve_disorder -> nerve_damage: the check did not confirm they are the same thing (nerve disorder is broader than nerve damage)",
+  "genetic_component -> genetic_factor: the check did not confirm they are the same thing (component of diabetes vs factor in type 1)",
+  "inherited_risk -> genetic_risk: the check did not confirm they are the same thing (inherited risk from twin studies vs genetic risk from genes)",
+  "t_cell_autoimmune_attack -> immune_system_attack: the check did not confirm they are the same thing (T cell attack is a specific immune attack)"
+ ]
+}

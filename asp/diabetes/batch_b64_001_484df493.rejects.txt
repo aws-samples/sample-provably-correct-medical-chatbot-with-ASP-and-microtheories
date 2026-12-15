@@ -1,0 +1,17 @@
+s65	constant has 5 words, at most 4 allowed; split it into arguments or statements: type_1_diabetes_in_adults	diagnostic_term(lada,type_1_diabetes_in_adults).
+s65	constant has 5 words, at most 4 allowed; split it into arguments or statements: latent_autoimmune_diabetes_of_adults	full_name(lada,latent_autoimmune_diabetes_of_adults).
+s66	constant has 6 words, at most 4 allowed; split it into arguments or statements: use_term_type_1_5_diabetes	proportion(people,use_term_type_1_5_diabetes,some).
+s68	constant has 5 words, at most 4 allowed; split it into arguments or statements: higher_than_type_1_diabetes	insulin_production(lada_adults,higher_than_type_1_diabetes).
+s75	constant has 5 words, at most 4 allowed; split it into arguments or statements: progression_prediabetes_to_type_2	possibly(slowed_by(progression_prediabetes_to_type_2,lifestyle_changes)).
+s75	constant has 5 words, at most 4 allowed; split it into arguments or statements: progression_prediabetes_to_type_2	possibly(reversed_by(progression_prediabetes_to_type_2,lifestyle_changes)).
+s75	constant has 5 words, at most 4 allowed; split it into arguments or statements: progression_prediabetes_to_type_2	possibly(slowed_by(progression_prediabetes_to_type_2,insulin_sensitizing_medication)).
+s75	constant has 5 words, at most 4 allowed; split it into arguments or statements: progression_prediabetes_to_type_2	possibly(reversed_by(progression_prediabetes_to_type_2,insulin_sensitizing_medication)).
+s75	constant has 5 words, at most 4 allowed; split it into arguments or statements: progression_prediabetes_to_type_2	possibly(slowed_by(progression_prediabetes_to_type_2,glucose_production_reducing_medication)).
+s75	constant has 5 words, at most 4 allowed; split it into arguments or statements: progression_prediabetes_to_type_2	possibly(reversed_by(progression_prediabetes_to_type_2,glucose_production_reducing_medication)).
+s100	constant has 5 words, at most 4 allowed; split it into arguments or statements: maturity_onset_diabetes_of_young	full_name(mody,maturity_onset_diabetes_of_young).
+s115	constant has 5 words, at most 4 allowed; split it into arguments or statements: type_1_diabetic_insulin_resistant	definition(double_diabetes,type_1_diabetic_insulin_resistant).
+s115	constant has 7 words, at most 4 allowed; split it into arguments or statements: type_1_diabetic_family_history_type_2	definition(double_diabetes,type_1_diabetic_family_history_type_2).
+s118	constant has 5 words, at most 4 allowed; split it into arguments or statements: confusion_with_other_type_3	rejected_because(type_3_diabetes,confusion_with_other_type_3).
+s123	constant has 5 words, at most 4 allowed; split it into arguments or statements: glucose_generation_from_non_carbohydrate	definition(gluconeogenesis,glucose_generation_from_non_carbohydrate).
+s125	constant has 5 words, at most 4 allowed; split it into arguments or statements: glucose_transport_into_fat_cells	possibly(stimulates(insulin,glucose_transport_into_fat_cells)).
+s125	constant has 5 words, at most 4 allowed; split it into arguments or statements: glucose_transport_into_muscle_cells	possibly(stimulates(insulin,glucose_transport_into_muscle_cells)).

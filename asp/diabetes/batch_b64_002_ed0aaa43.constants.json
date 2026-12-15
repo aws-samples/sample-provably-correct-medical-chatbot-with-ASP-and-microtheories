@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "lack_of_regular_exercise": "physical_inactivity",
+  "smoking": "tobacco_smoking",
+  "high_fiber_diet": "diet_rich_in_fiber"
+ },
+ "refused": [
+  "tobacco_use -> tobacco_smoking: the check did not confirm they are the same thing"
+ ]
+}

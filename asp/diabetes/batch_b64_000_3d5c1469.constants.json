@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "patients -> patient: the check did not confirm they are the same thing (plural group vs a single patient in a specific condition; merging changes the meaning)",
+  "cardiovascular_disorder -> cardiovascular_disease: the check did not confirm they are the same thing (a disorder of the cardiovascular system (complication) vs cardiovascular disease as a risk outcome; related but not clearly the same)",
+  "genetic_factor -> genetic_component: the check did not confirm they are the same thing (a genetic factor in type 1 vs the genetic component of diabetes in twin studies; different scope)",
+  "earlier_projection -> projection: the check did not confirm they are the same thing ('earlier projection' is a specific earlier one; 'projection' is generic and also carries the 783 million figure)"
+ ]
+}

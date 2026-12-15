@@ -1,0 +1,11 @@
+{
+ "cause_of/2": "causes",
+ "decreased_risk/2": "decreases_risk",
+ "diagnosed_count/4": "estimated_cases",
+ "due_to/2": "because_of",
+ "greater_risk/2": "higher_risk",
+ "hallmark_of/2": "hallmark",
+ "increases_risk/2": "increased_risk",
+ "lead_to/2": "leads_to",
+ "storage_form_of/2": "storage_form"
+}

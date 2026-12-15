@@ -1,0 +1,1 @@
+s248	constant has 5 words, at most 4 allowed; split it into arguments or statements: developed_after_second_world_war	proportion(agent,developed_after_second_world_war,several).

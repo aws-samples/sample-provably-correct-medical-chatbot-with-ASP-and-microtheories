@@ -1,0 +1,209 @@
+{"sid": 256, "stmt": "evident_from(experiments_among_chymists,\"manifold experiments\")."}
+{"sid": 256, "stmt": "effect_of_mingling(salts_of_different_kind,acid,\"sharpness of both is rebated or lost\")."}
+{"sid": 256, "stmt": "example_of_salt_kind(fixed,salts_of_different_kind)."}
+{"sid": 256, "stmt": "example_of_salt_kind(volatile,salts_of_different_kind)."}
+{"sid": 256, "stmt": "-salt(urine_of_diabetes_patient,\"at all\")."}
+{"sid": 256, "stmt": "-reason_to_wonder(urine_of_diabetes_patient_not_salt)."}
+{"sid": 256, "stmt": "explained_by(not_salt(urine_of_diabetes_patient),mingling_of_salts_with_acid)."}
+{"sid": 257, "stmt": "sweet(urine_of_diabetes_patient,\"wonderfully sweet, like Sugar or Honey\")."}
+{"sid": 257, "stmt": "-easy_to_explain(why_urine_of_diabetes_patient_sweet)."}
+{"sid": 258, "stmt": "quoted_author(thomas_willis,\"1684\")."}
+{"sid": 259, "stmt": "earliest_surviving_work_with_detailed_reference(aretaeus_of_cappadocia,diabetes)."}
+{"sid": 259, "stmt": "date_of_work(aretaeus_of_cappadocia,\"2nd or early 3rd century CE\")."}
+{"sid": 260, "stmt": "described(aretaeus_of_cappadocia,symptoms_of_diabetes)."}
+{"sid": 260, "stmt": "described(aretaeus_of_cappadocia,course_of_diabetes)."}
+{"sid": 260, "stmt": "attributed_to(aretaeus_of_cappadocia,diabetes,moisture)."}
+{"sid": 260, "stmt": "attributed_to(aretaeus_of_cappadocia,diabetes,coldness)."}
+{"sid": 260, "stmt": "reflects_belief_in(aretaeus_of_cappadocia,pneumatic_school)."}
+{"sid": 261, "stmt": "hypothesized_correlation(aretaeus_of_cappadocia,diabetes,other_diseases)."}
+{"sid": 261, "stmt": "discussed_differential_diagnosis(aretaeus_of_cappadocia,diabetes,snakebite)."}
+{"sid": 261, "stmt": "provokes(snakebite,excessive_thirst)."}
+{"sid": 262, "stmt": "unknown_in_west_until(work_of_aretaeus_of_cappadocia,\"1552\")."}
+{"sid": 262, "stmt": "published(first_latin_edition_of_aretaeus_of_cappadocia,venice,\"1552\")."}
+{"sid": 263, "stmt": "identified_as_separate_conditions(two_types_of_diabetes,sushruta,\"400-500 CE\")."}
+{"sid": 263, "stmt": "identified_as_separate_conditions(two_types_of_diabetes,charaka,\"400-500 CE\")."}
+{"sid": 263, "stmt": "nationality(sushruta,indian)."}
+{"sid": 263, "stmt": "nationality(charaka,indian)."}
+{"sid": 263, "stmt": "associated_with(first_type_of_diabetes,youth)."}
+{"sid": 263, "stmt": "associated_with(second_type_of_diabetes,being_overweight)."}
+{"sid": 263, "stmt": "first_identification_of_two_types(sushruta_and_charaka)."}
+{"sid": 264, "stmt": "-effective_treatment_developed(diabetes,\"before early 20th century\")."}
+{"sid": 264, "stmt": "isolated_and_purified(frederick_banting,insulin,\"1921 and 1922\")."}
+{"sid": 264, "stmt": "isolated_and_purified(charles_best,insulin,\"1921 and 1922\")."}
+{"sid": 264, "stmt": "nationality(frederick_banting,canadian)."}
+{"sid": 264, "stmt": "nationality(charles_best,canadian)."}
+{"sid": 264, "stmt": "enabled_effective_treatment(isolation_of_insulin,diabetes)."}
+{"sid": 265, "stmt": "followed_by(isolation_and_purification_of_insulin,development_of_nph,\"1940s\")."}
+{"sid": 265, "stmt": "isolated_and_purified(frederick_banting,insulin,\"1921 and 1922\")."}
+{"sid": 265, "stmt": "isolated_and_purified(charles_best,insulin,\"1921 and 1922\")."}
+{"sid": 265, "stmt": "long_acting(nph)."}
+{"sid": 265, "stmt": "type_of(nph,insulin)."}
+{"sid": 266, "stmt": "etymology(diabetes,latin_diabetes)."}
+{"sid": 266, "stmt": "etymology(latin_diabetes,ancient_greek_diabetes)."}
+{"sid": 266, "stmt": "pronunciation(diabetes,\"/\u02ccda\u026a.\u0259\u02c8bi\u02d0ti\u02d0z/\")."}
+{"sid": 266, "stmt": "pronunciation(diabetes,\"/\u02ccda\u026a.\u0259\u02c8bi\u02d0t\u026as/\")."}
+{"sid": 266, "stmt": "meaning(ancient_greek_diabetes,\"a passer through; a siphon\",\"literal\")."}
+{"sid": 267, "stmt": "used_word_as_name_of_disease(aretaeus_of_cappadocia,diabetes,\"2nd century CE\")."}
+{"sid": 267, "stmt": "intended_meaning(diabetes,\"excessive discharge of urine\")."}
+{"sid": 267, "stmt": "nationality(aretaeus_of_cappadocia,ancient_greek)."}
+{"sid": 267, "stmt": "occupation(aretaeus_of_cappadocia,physician)."}
+{"sid": 268, "stmt": "ultimate_etymology(diabetes,greek_diabainein)."}
+{"sid": 268, "stmt": "meaning(greek_diabainein,\"to pass through\",\"literal\")."}
+{"sid": 268, "stmt": "composed_of(greek_diabainein,dia)."}
+{"sid": 268, "stmt": "composed_of(greek_diabainein,bainein)."}
+{"sid": 268, "stmt": "meaning(dia,\"through\",\"literal\")."}
+{"sid": 268, "stmt": "meaning(bainein,\"to go\",\"literal\")."}
+{"sid": 269, "stmt": "first_recorded_in_english(diabetes,\"diabete\",\"medical text around 1425\")."}
+{"sid": 270, "stmt": "etymology(mellitus,classical_latin_mellitus)."}
+{"sid": 270, "stmt": "pronunciation(mellitus,\"/m\u0259\u02c8la\u026at\u0259s/\")."}
+{"sid": 270, "stmt": "pronunciation(mellitus,\"/\u02c8m\u025bl\u026at\u0259s/\")."}
+{"sid": 270, "stmt": "meaning(classical_latin_mellitus,\"sweetened with honey\",\"literal\")."}
+{"sid": 270, "stmt": "meaning(classical_latin_mellitus,\"honey-sweet\",\"literal\")."}
+{"sid": 270, "stmt": "root_of(mel,classical_latin_mellitus)."}
+{"sid": 270, "stmt": "meaning(mel,\"honey\",\"latin\")."}
+{"sid": 270, "stmt": "meaning(mel,\"sweetness\",\"more generally\")."}
+{"sid": 270, "stmt": "meaning(mel,\"pleasant thing\",\"more generally\")."}
+{"sid": 270, "stmt": "suffixed_with(mel,itus)."}
+{"sid": 270, "stmt": "type_of(itus,adjective_forming_suffix)."}
+{"sid": 270, "stmt": "similar_to(itus,english_ish)."}
+{"sid": 270, "stmt": "similar_to(itus,english_al)."}
+{"sid": 270, "stmt": "similar_to(itus,english_ite)."}
+{"sid": 271, "stmt": "added_word(thomas_willis,mellitus,diabetes,\"1675\")."}
+{"sid": 271, "stmt": "reason_for_naming(honey_sweet_taste_of_urine,mellitus)."}
+{"sid": 271, "stmt": "noticed(thomas_willis,honey_sweet_taste_of_urine,diabetes_mellitus)."}
+{"sid": 271, "stmt": "name_for(glycosuria,honey_sweet_taste_of_urine)."}
+{"sid": 271, "stmt": "contrasted_with(diabetes_mellitus,diabetes_insipidus)."}
+{"sid": 271, "stmt": "meaning(insipidus,\"tasteless\",\"i.e.\")."}
+{"sid": 271, "stmt": "noticed_taste_in_diabetic_urine(ancient_greeks,\"millennia prior\")."}
+{"sid": 271, "stmt": "noticed_taste_in_diabetic_urine(ancient_chinese,\"millennia prior\")."}
+{"sid": 271, "stmt": "noticed_taste_in_diabetic_urine(ancient_egyptians,\"millennia prior\")."}
+{"sid": 271, "stmt": "noticed_taste_in_diabetic_urine(ancient_indians,\"millennia prior\")."}
+{"sid": 272, "stmt": "result_of(st_vincent_declaration,international_efforts_to_improve_care_of_diabetes)."}
+{"sid": 272, "stmt": "date_of(st_vincent_declaration,\"1989\")."}
+{"sid": 273, "stmt": "important(improving_care_of_diabetes,quality_of_life)."}
+{"sid": 273, "stmt": "important(improving_care_of_diabetes,life_expectancy)."}
+{"sid": 273, "stmt": "important(improving_care_of_diabetes,economic_reasons)."}
+{"sid": 273, "stmt": "shown(expenses_due_to_diabetes,major_drain_on_health_resources)."}
+{"sid": 273, "stmt": "shown(expenses_due_to_diabetes,major_drain_on_productivity_related_resources)."}
+{"sid": 273, "stmt": "affects_resources_of(diabetes,healthcare_systems)."}
+{"sid": 273, "stmt": "affects_resources_of(diabetes,governments)."}
+{"sid": 274, "stmt": "established(several_countries,national_diabetes_programmes)."}
+{"sid": 274, "stmt": "purpose(national_diabetes_programmes,improve_treatment_of_diabetes)."}
+{"sid": 274, "stmt": "proportion(national_diabetes_programmes,\"more and less successful\",\"varied success\")."}
+{"sid": 275, "stmt": "definition(diabetes_stigma,\"negative attitudes, judgment, discrimination, or prejudice against people with diabetes\")."}
+{"sid": 276, "stmt": "stems_from(diabetes_stigma,idea_diabetes_resulted_from_poor_lifestyle) :- not -stems_from(diabetes_stigma,idea_diabetes_resulted_from_poor_lifestyle)."}
+{"sid": 276, "stmt": "stems_from(diabetes_stigma,idea_diabetes_resulted_from_unhealthy_food_choices) :- not -stems_from(diabetes_stigma,idea_diabetes_resulted_from_unhealthy_food_choices)."}
+{"sid": 276, "stmt": "particularly_applies_to(idea,type_2_diabetes)."}
+{"sid": 276, "stmt": "other_causal_factor(genetics,diabetes)."}
+{"sid": 276, "stmt": "other_causal_factor(social_determinants_of_health,diabetes)."}
+{"sid": 277, "stmt": "seen_in(diabetes_stigma,different_cultures)."}
+{"sid": 277, "stmt": "seen_in(diabetes_stigma,different_contexts)."}
+{"sid": 278, "stmt": "scenario_of(diabetes_stigma,diabetes_status_affecting_marriage_proposals)."}
+{"sid": 278, "stmt": "scenario_of(diabetes_stigma,diabetes_status_affecting_workplace_employment)."}
+{"sid": 278, "stmt": "scenario_of(diabetes_stigma,diabetes_status_affecting_social_standing_in_communities)."}
+{"sid": 279, "stmt": "seen_internally(diabetes_stigma,people_with_diabetes)."}
+{"sid": 279, "stmt": "{ has_negative_beliefs_about_self(people_with_diabetes) }."}
+{"sid": 280, "stmt": "associated_with(self_stigma,higher_diabetes_specific_distress) :- not -associated_with(self_stigma,higher_diabetes_specific_distress)."}
+{"sid": 280, "stmt": "associated_with(self_stigma,lower_self_efficacy) :- not -associated_with(self_stigma,lower_self_efficacy)."}
+{"sid": 280, "stmt": "associated_with(self_stigma,higher_rates_of_depression) :- not -associated_with(self_stigma,higher_rates_of_depression)."}
+{"sid": 280, "stmt": "associated_with(self_stigma,poorer_provider_patient_interactions_during_diabetes_care) :- not -associated_with(self_stigma,poorer_provider_patient_interactions_during_diabetes_care)."}
+{"sid": 281, "stmt": "varies_widely(diabetes_burden,\"between and within countries\")."}
+{"sid": 281, "stmt": "varies_widely(access_to_care,\"between and within countries\")."}
+{"sid": 282, "stmt": "rose_faster(diabetes_prevalence,low_and_middle_income_countries,high_income_countries,\"1990-2022\")."}
+{"sid": 283, "stmt": "proportion(adults_aged_30_and_over_with_diabetes,not_taking_medication,\"more than half\")."}
+{"sid": 283, "stmt": "year(not_taking_medication_finding,\"2022\")."}
+{"sid": 283, "stmt": "lowest(treatment_coverage,low_and_middle_income_countries,\"2022\")."}
+{"sid": 284, "stmt": "estimated_by(pooled_analysis_of_population_based_studies,\"1,108 studies\")."}
+{"sid": 284, "stmt": "treatment_not_increased_enough(most_countries,\"keep pace with rising prevalence\")."}
+{"sid": 284, "stmt": "especially(treatment_not_increased_enough,low_and_middle_income_countries)."}
+{"sid": 284, "stmt": "widened(gap_in_treatment_coverage_between_countries,women,\"56 percentage points in 1990\",\"78 percentage points in 2022\")."}
+{"sid": 284, "stmt": "widened(gap_in_treatment_coverage_between_countries,men,\"43 percentage points in 1990\",\"71 percentage points in 2022\")."}
+{"sid": 284, "stmt": "reported_by(who,\"2021\",essential_diabetes_medicines_available_in_about_half_of_facilities_in_low_and_lower_middle_income_countries)."}
+{"sid": 284, "stmt": "availability_of_essential_diabetes_medicines(low_and_lower_middle_income_countries,\"about half of facilities\")."}
+{"sid": 284, "stmt": "availability_of_essential_diabetes_medicines(global,\"about 80% of facilities\")."}
+{"sid": 285, "stmt": "estimated_by(international_diabetes_federation,\"252 million adults aged 20-79 unaware they had diabetes\",\"2024\")."}
+{"sid": 286, "stmt": "differs_between(diabetes_risk,ethnic_groups)."}
+{"sid": 287, "stmt": "develops_earlier_in_life(type_2_diabetes,south_asian_people) :- not -develops_earlier_in_life(type_2_diabetes,south_asian_people)."}
+{"sid": 287, "stmt": "develops_at_normal_bmi(type_2_diabetes,south_asian_people) :- not -develops_at_normal_bmi(type_2_diabetes,south_asian_people)."}
+{"sid": 288, "stmt": "study_of(british_pakistani_and_british_bangladeshi_participants)."}
+{"sid": 288, "stmt": "diagnosed_earlier(high_genetic_risk_of_insulin_deficiency_and_unfavourable_fat_distribution,type_2_diabetes,\"about 8 years\",\"compared to low genetic risk\")."}
+{"sid": 288, "stmt": "diagnosed_at_lower_bmi(high_genetic_risk_of_insulin_deficiency_and_unfavourable_fat_distribution,type_2_diabetes,\"about 3 kg/m2\",\"compared to low genetic risk\")."}
+{"sid": 289, "stmt": "documented_disparity(type_2_diabetes_risk,indigenous_peoples)."}
+{"sid": 290, "stmt": "likelihood_ratio(first_nations_adults_australia,non_indigenous_adults,\"2.8 times\",\"report diabetes or high blood sugar\",\"2018-19\")."}
+{"sid": 290, "stmt": "prevalence_reported(first_nations_adults_australia,diabetes_or_high_blood_sugar,\"17%\")."}
+{"sid": 290, "stmt": "prevalence_reported(non_indigenous_adults_australia,diabetes_or_high_blood_sugar,\"6.1%\")."}
+{"sid": 290, "stmt": "higher_rates(first_nations_adults_australia,remote_areas)."}
+{"sid": 291, "stmt": "associated_with(socioeconomic_disadvantage,higher_diabetes_risk,\"many settings\")."}
+{"sid": 292, "stmt": "meta_analysis(studies,\"23\",\"2011\")."}
+{"sid": 292, "stmt": "associated_with(lower_education,higher_incidence_of_type_2_diabetes,\"relative risk roughly 1.3 to 1.4\")."}
+{"sid": 292, "stmt": "associated_with(lower_occupation,higher_incidence_of_type_2_diabetes,\"relative risk roughly 1.3 to 1.4\")."}
+{"sid": 292, "stmt": "associated_with(lower_income,higher_incidence_of_type_2_diabetes,\"relative risk roughly 1.3 to 1.4\")."}
+{"sid": 292, "stmt": "limited(data_from_low_and_middle_income_countries)."}
+{"sid": 293, "stmt": "less_consistent(relationship_between_socioeconomic_disadvantage_and_diabetes_risk,elsewhere)."}
+{"sid": 293, "stmt": "{ associated_with(lower_education,higher_prevalence,china) }."}
+{"sid": 293, "stmt": "unclear(income_association,china)."}
+{"sid": 293, "stmt": "unclear(occupation_association,china)."}
+{"sid": 293, "stmt": "noted_by_authors(opposite_pattern,some_rapidly_developing_low_and_middle_income_countries)."}
+{"sid": 294, "stmt": "differs(diabetes_patterns,men_and_women)."}
+{"sid": 294, "stmt": "differs(diabetes_patterns,region)."}
+{"sid": 295, "stmt": "prevalence(diabetes_age_standardised,\"13.9%\",\"women worldwide 2022\")."}
+{"sid": 295, "stmt": "prevalence(diabetes_age_standardised,\"14.3%\",\"men worldwide 2022\")."}
+{"sid": 295, "stmt": "similar(prevalence_in_women_and_men,\"2022\")."}
+{"sid": 295, "stmt": "higher_prevalence_in(men,most_high_income_western_countries)."}
+{"sid": 295, "stmt": "higher_prevalence_in(women,most_of_sub_saharan_africa)."}
+{"sid": 295, "stmt": "higher_prevalence_in(women,latin_america_and_caribbean)."}
+{"sid": 295, "stmt": "higher_treatment_coverage_in(women,most_high_income_western_countries)."}
+{"sid": 295, "stmt": "higher_treatment_coverage_in(women,latin_america_and_caribbean)."}
+{"sid": 295, "stmt": "higher_treatment_coverage_in(men,most_of_sub_saharan_africa)."}
+{"sid": 296, "stmt": "source(review,\"2023\")."}
+{"sid": 296, "stmt": "diagnosed_at_younger_age(men,type_2_diabetes) :- not -diagnosed_at_younger_age(men,type_2_diabetes)."}
+{"sid": 296, "stmt": "diagnosed_at_lower_bmi(men,type_2_diabetes) :- not -diagnosed_at_lower_bmi(men,type_2_diabetes)."}
+{"sid": 296, "stmt": "higher_relative_risk(women_with_type_2_diabetes,cardiovascular_disease_and_death,men)."}
+{"sid": 296, "stmt": "higher_absolute_cardiovascular_mortality(men)."}
+{"sid": 296, "stmt": "less_likely_to_receive(women,guideline_recommended_cardiovascular_risk_reduction)."}
+{"sid": 296, "stmt": "particularly(less_likely_to_receive,younger_women)."}
+{"sid": 297, "stmt": "higher_prevalence(racial_and_ethnic_minorities,diabetes,non_minority_individuals)."}
+{"sid": 298, "stmt": "chance_of_type_2_diabetes(us_adults_overall,\"40%\")."}
+{"sid": 298, "stmt": "chance_of_type_2_diabetes(hispanic_latino_adults,\"more than 50%\")."}
+{"sid": 299, "stmt": "more_likely_diagnosed(african_americans,diabetes,white_americans,\"much more likely\")."}
+{"sid": 300, "stmt": "increased_risk(asians,diabetes)."}
+{"sid": 300, "stmt": "develops_at_lower_bmi(diabetes,asians,\"compared to other races\")."}
+{"sid": 300, "stmt": "because(differences_in_visceral_fat,develops_at_lower_bmi)."}
+{"sid": 301, "stmt": "develops_at_younger_age(diabetes,asians,\"compared to other groups\")."}
+{"sid": 301, "stmt": "develops_at_lower_body_fat(diabetes,asians,\"compared to other groups\")."}
+{"sid": 302, "stmt": "highly_underreported(diabetes,asian_american_people)."}
+{"sid": 302, "stmt": "undiagnosed_fraction(asian_american_people,\"1 in 3\")."}
+{"sid": 302, "stmt": "undiagnosed_fraction(nation_average,\"1 in 5\")."}
+{"sid": 303, "stmt": "more_likely_unemployed(people_with_diabetes_with_neuropathic_symptoms,\"twice as likely\",\"compared to those without symptoms\")."}
+{"sid": 303, "stmt": "example_of_neuropathic_symptom(numbness_or_tingling_in_feet_or_hands)."}
+{"sid": 304, "stmt": "er_visit_rate(diabetes_related,lowest_income_communities,\"526 per 10,000 population\",\"2010 US\")."}
+{"sid": 304, "stmt": "er_visit_rate(diabetes_related,highest_income_communities,\"236 per 10,000 population\",\"2010 US\")."}
+{"sid": 305, "stmt": "proportion(diabetes_related_er_visits,uninsured,\"approximately 9.4%\")."}
+{"sid": 306, "stmt": "worse_experiences(women,diabetes,men)."}
+{"sid": 306, "stmt": "worse_experiences(women,diabetes_care,men)."}
+{"sid": 307, "stmt": "more_mental_health_issues(women,diabetes)."}
+{"sid": 307, "stmt": "example(eating_disorders,mental_health_issues)."}
+{"sid": 308, "stmt": "more_likely_housebound(women,\"three times\",\"societal pressures on people with diabetes\")."}
+{"sid": 309, "stmt": "seek_more_medical_help(women)."}
+{"sid": 309, "stmt": "receive_less_help(women,men_same_race_and_economic_class)."}
+{"sid": 310, "stmt": "struggle_with_diabetes_care(transgender_people)."}
+{"sid": 310, "stmt": "report_less_preferential_treatment(transgender_people,non_transgender_people)."}
+{"sid": 311, "stmt": "replaced_term(type_1_diabetes,childhood_onset_diabetes)."}
+{"sid": 311, "stmt": "replaced_term(type_1_diabetes,juvenile_diabetes)."}
+{"sid": 311, "stmt": "replaced_term(type_1_diabetes,insulin_dependent_diabetes_mellitus)."}
+{"sid": 312, "stmt": "replaced_term(type_2_diabetes,adult_onset_diabetes)."}
+{"sid": 312, "stmt": "replaced_term(type_2_diabetes,obesity_related_diabetes)."}
+{"sid": 312, "stmt": "replaced_term(type_2_diabetes,noninsulin_dependent_diabetes_mellitus)."}
+{"sid": 313, "stmt": "-agreed_standard_nomenclature(types_beyond_type_1_and_type_2)."}
+{"sid": 314, "stmt": "{ known_as(diabetes_mellitus,sugar_diabetes) }."}
+{"sid": 314, "stmt": "used_to(sugar_diabetes,differentiate_diabetes_mellitus_from_diabetes_insipidus)."}
+{"sid": 315, "stmt": "-related(diabetes_insipidus,diabetes_mellitus)."}
+{"sid": 315, "stmt": "{ mimics(diabetes_insipidus,diabetes_mellitus) }."}
+{"sid": 316, "stmt": "{ occurs_in(diabetes,mammals) }."}
+{"sid": 316, "stmt": "{ occurs_in(diabetes,reptiles) }."}
+{"sid": 317, "stmt": "-develops(birds,diabetes)."}
+{"sid": 317, "stmt": "reason(birds_unusually_high_tolerance_for_elevated_blood_glucose,-develops(birds,diabetes))."}
+{"sid": 318, "stmt": "{ develops(amphibians,diabetes) }."}
+{"sid": 318, "stmt": "indication_strength(amphibians_develop_diabetes,\"some indication\")."}
+{"sid": 319, "stmt": "most_commonly_encountered_in(diabetes,dogs)."}
+{"sid": 319, "stmt": "most_commonly_encountered_in(diabetes,cats)."}

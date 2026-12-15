@@ -1,0 +1,203 @@
+{"sid": 320, "stmt": "proportion(function_return_after_stroke,seen_in_first_months,most)."}
+{"sid": 320, "stmt": "occurs_in(function_return_after_stroke,first_few_months)."}
+{"sid": 320, "stmt": "falls_off(improvement,after_first_months) :- not -falls_off(improvement,after_first_months)."}
+{"sid": 320, "stmt": "considered_closed(rehabilitation_window,after,6,months)."}
+{"sid": 320, "stmt": "considered_by(rehabilitation_window_closed,us_state_rehabilitation_units)."}
+{"sid": 320, "stmt": "considered_by(rehabilitation_window_closed,others)."}
+{"sid": 320, "stmt": "chance(further_improvement,after_window,little)."}
+{"sid": 321, "stmt": "reported_by(stroke_patient,continued_improvement_for_years)."}
+{"sid": 321, "stmt": "regains(stroke_patient,writing)."}
+{"sid": 321, "stmt": "regains(stroke_patient,walking)."}
+{"sid": 321, "stmt": "regains(stroke_patient,running)."}
+{"sid": 321, "stmt": "regains(stroke_patient,talking)."}
+{"sid": 321, "stmt": "strengthens(stroke_patient,writing)."}
+{"sid": 321, "stmt": "strengthens(stroke_patient,walking)."}
+{"sid": 321, "stmt": "strengthens(stroke_patient,running)."}
+{"sid": 321, "stmt": "strengthens(stroke_patient,talking)."}
+{"sid": 322, "stmt": "should_continue(stroke_patient,daily_rehabilitation_exercise,daily)."}
+{"sid": 322, "stmt": "part_of(daily_rehabilitation_exercise,daily_routine)."}
+{"sid": 323, "stmt": "-complete_recovery(stroke) :- not complete_recovery(stroke)."}
+{"sid": 323, "stmt": "{ complete_recovery(stroke) }."}
+{"sid": 323, "stmt": "proportion(stroke_patient,improve_to_some_extent,most)."}
+{"sid": 323, "stmt": "helps(proper_diet,brain_recovery)."}
+{"sid": 323, "stmt": "helps(exercise,brain_recovery)."}
+{"sid": 323, "stmt": "known(helps(proper_diet,brain_recovery))."}
+{"sid": 323, "stmt": "known(helps(exercise,brain_recovery))."}
+{"sid": 324, "stmt": "unproven(cognitive_rehabilitation,increasing_independence)."}
+{"sid": 325, "stmt": "{ beneficial_effect(cognitive_rehabilitation,neglect_tests,immediate) }."}
+{"sid": 326, "stmt": "-supported_by_evidence(rehabilitation_approach,spatial_neglect)."}
+{"sid": 328, "stmt": "evidence_level(driving_simulator_training,improving_road_sign_recognition,limited)."}
+{"sid": 328, "stmt": "improves(driving_simulator_training,road_sign_recognition)."}
+{"sid": 329, "stmt": "evidence_quality(rehabilitation_and_driving_skills,low)."}
+{"sid": 329, "stmt": "requires_further_research(rehabilitation_and_driving_skills,large_participant_numbers)."}
+{"sid": 330, "stmt": "evidence_certainty(yoga,significant_benefit_in_balance,uncertain)."}
+{"sid": 330, "stmt": "evidence_certainty(yoga,significant_benefit_in_strength,uncertain)."}
+{"sid": 330, "stmt": "evidence_certainty(yoga,significant_benefit_in_endurance,uncertain)."}
+{"sid": 330, "stmt": "evidence_certainty(yoga,significant_benefit_in_pain,uncertain)."}
+{"sid": 331, "stmt": "{ reduces(yoga,anxiety) }."}
+{"sid": 331, "stmt": "{ included_in(yoga,patient_centred_stroke_rehabilitation) }."}
+{"sid": 332, "stmt": "requires_further_research(yoga,benefits_in_stroke_rehabilitation)."}
+{"sid": 332, "stmt": "requires_further_research(yoga,safety_in_stroke_rehabilitation)."}
+{"sid": 333, "stmt": "evidence_quality(action_observation,low)."}
+{"sid": 333, "stmt": "is_a(action_observation,physiotherapy)."}
+{"sid": 333, "stmt": "intended_to(action_observation,improve_neural_plasticity)."}
+{"sid": 333, "stmt": "acts_through(action_observation,mirror_neuron_system)."}
+{"sid": 333, "stmt": "{ benefit(action_observation,some) }."}
+{"sid": 333, "stmt": "-has_effect(action_observation,significant_adverse_effect)."}
+{"sid": 333, "stmt": "{ -clinically_significant(benefit_of_action_observation) }."}
+{"sid": 333, "stmt": "requires_further_research(action_observation,benefit)."}
+{"sid": 334, "stmt": "evidence_certainty(cognitive_rehabilitation,effectiveness_for_attention_deficit,uncertain)."}
+{"sid": 335, "stmt": "{ immediate_effect(cognitive_rehabilitation,attention) }."}
+{"sid": 335, "stmt": "evidence_quality(cognitive_rehabilitation_attention_findings,low_to_moderate)."}
+{"sid": 335, "stmt": "study_number(cognitive_rehabilitation_attention_findings,small)."}
+{"sid": 337, "stmt": "compared_with(motor_imagery,other_therapy)."}
+{"sid": 338, "stmt": "-improves(motor_imagery,motor_function_after_stroke)."}
+{"sid": 338, "stmt": "-causes(motor_imagery,significant_adverse_event) :- not causes(motor_imagery,significant_adverse_event)."}
+{"sid": 339, "stmt": "evidence_quality(motor_imagery,low)."}
+{"sid": 339, "stmt": "requires_further_research(motor_imagery,effect_on_walking_endurance)."}
+{"sid": 340, "stmt": "overlapping_expertise(physical_therapy,occupational_therapy)."}
+{"sid": 340, "stmt": "focuses_on(physical_therapy,joint_range_of_motion)."}
+{"sid": 340, "stmt": "focuses_on(physical_therapy,strength)."}
+{"sid": 340, "stmt": "method(physical_therapy,exercise)."}
+{"sid": 340, "stmt": "method(physical_therapy,relearning_functional_tasks)."}
+{"sid": 340, "stmt": "functional_task(bed_mobility)."}
+{"sid": 340, "stmt": "functional_task(transferring)."}
+{"sid": 340, "stmt": "functional_task(walking)."}
+{"sid": 340, "stmt": "functional_task(other_gross_motor_function)."}
+{"sid": 340, "stmt": "relearned_in(functional_task,physical_therapy)."}
+{"sid": 341, "stmt": "{ improves(physiotherapist,awareness_of_hemiplegic_side) }."}
+{"sid": 341, "stmt": "{ improves(physiotherapist,use_of_hemiplegic_side) }."}
+{"sid": 343, "stmt": "emphasis(stroke_rehabilitation,functional_task) :- not -emphasis(stroke_rehabilitation,functional_task)."}
+{"sid": 343, "stmt": "emphasis(stroke_rehabilitation,patient_goal) :- not -emphasis(stroke_rehabilitation,patient_goal)."}
+{"sid": 344, "stmt": "employs(physiotherapist,constraint_induced_movement_therapy)."}
+{"sid": 344, "stmt": "used_to(constraint_induced_movement_therapy,promote_motor_learning)."}
+{"sid": 345, "stmt": "relearns(stroke_patient,use_of_hemiplegic_limb,through_continuous_practice)."}
+{"sid": 345, "stmt": "adapts(stroke_patient,hemiplegic_limb,through_continuous_practice)."}
+{"sid": 345, "stmt": "creates(constraint_induced_movement_therapy,lasting_change)."}
+{"sid": 346, "stmt": "effective_for(physical_therapy,function_recovery_after_stroke)."}
+{"sid": 346, "stmt": "effective_for(physical_therapy,mobility_recovery_after_stroke)."}
+{"sid": 347, "stmt": "is_a(eating,activity_of_daily_living)."}
+{"sid": 347, "stmt": "is_a(drinking,activity_of_daily_living)."}
+{"sid": 347, "stmt": "is_a(dressing,activity_of_daily_living)."}
+{"sid": 347, "stmt": "is_a(bathing,activity_of_daily_living)."}
+{"sid": 347, "stmt": "is_a(cooking,activity_of_daily_living)."}
+{"sid": 347, "stmt": "is_a(reading,activity_of_daily_living)."}
+{"sid": 347, "stmt": "is_a(writing,activity_of_daily_living)."}
+{"sid": 347, "stmt": "is_a(toileting,activity_of_daily_living)."}
+{"sid": 348, "stmt": "motor_decline(stroke_survivor,both_arms) :- not -motor_decline(stroke_survivor,both_arms)."}
+{"sid": 348, "stmt": "more_impaired(stroke_survivor,one_arm) :- not -more_impaired(stroke_survivor,one_arm)."}
+{"sid": 349, "stmt": "under_study(stroke_survivor,strengthen_less_impaired_arm)."}
+{"sid": 350, "stmt": "approach_for(physical_therapy,urinary_incontinence)."}
+{"sid": 350, "stmt": "approach_for(cognitive_therapy,urinary_incontinence)."}
+{"sid": 350, "stmt": "approach_for(specialized_intervention,urinary_incontinence)."}
+{"sid": 350, "stmt": "effectiveness(approaches,urinary_incontinence_after_stroke,unclear)."}
+{"sid": 351, "stmt": "involves(spasticity_treatment,early_mobilization) :- not -involves(spasticity_treatment,early_mobilization)."}
+{"sid": 351, "stmt": "performed_by(early_mobilization,physiotherapist) :- not -performed_by(early_mobilization,physiotherapist)."}
+{"sid": 351, "stmt": "combined_with(early_mobilization,elongation_of_spastic_muscles)."}
+{"sid": 352, "stmt": "associated_with(rhythmic_rotational_pattern,affected_limb)."}
+{"sid": 353, "stmt": "used_to(lengthened_positioning,prevent_contracture)."}
+{"sid": 353, "stmt": "used_to(lengthened_positioning,prevent_skin_breakdown)."}
+{"sid": 353, "stmt": "used_to(lengthened_positioning,prevent_limb_disuse)."}
+{"sid": 353, "stmt": "used_with(lengthened_positioning,splint)."}
+{"sid": 353, "stmt": "used_to(splint,stabilize_joint)."}
+{"sid": 354, "stmt": "{ relieves(cold_ice_wrap,spasticity,briefly) }."}
+{"sid": 354, "stmt": "{ relieves(ice_pack,spasticity,briefly) }."}
+{"sid": 354, "stmt": "reduces(cold_ice_wrap,neural_firing_rate,temporarily)."}
+{"sid": 354, "stmt": "reduces(ice_pack,neural_firing_rate,temporarily)."}
+{"sid": 355, "stmt": "{ suggested_for(physical_therapy,sexual_dysfunction_after_stroke) }."}
+{"sid": 356, "stmt": "used_with_success(vibration,spasticity,some)."}
+{"sid": 357, "stmt": "improves(electrical_stimulation,muscle_strength_after_stroke)."}
+{"sid": 358, "stmt": "benefit(cyclical_electrical_stimulation,increasing_strength,moderate)."}
+{"sid": 358, "stmt": "compared_with(cyclical_electrical_stimulation,no_treatment)."}
+{"sid": 358, "stmt": "{ additional_benefit(functional_electrical_stimulation,task_practice,small) }."}
+{"sid": 359, "stmt": "increases_with_age(vision_problem_prevalence,stroke_patient)."}
+{"sid": 359, "stmt": "effect_certainty(intervention,age_related_visual_problem,uncertain)."}
+{"sid": 362, "stmt": "appropriate_for(speech_and_language_therapy,dysarthria)."}
+{"sid": 362, "stmt": "appropriate_for(speech_and_language_therapy,apraxia_of_speech)."}
+{"sid": 362, "stmt": "appropriate_for(speech_and_language_therapy,aphasia)."}
+{"sid": 362, "stmt": "appropriate_for(speech_and_language_therapy,cognitive_communication_impairment)."}
+{"sid": 362, "stmt": "appropriate_for(speech_and_language_therapy,swallowing_problem)."}
+{"sid": 363, "stmt": "improves(speech_and_language_therapy,functional_communication_in_aphasia)."}
+{"sid": 363, "stmt": "improves(speech_and_language_therapy,reading_in_aphasia)."}
+{"sid": 363, "stmt": "improves(speech_and_language_therapy,writing_in_aphasia)."}
+{"sid": 363, "stmt": "improves(speech_and_language_therapy,expressive_language_in_aphasia)."}
+{"sid": 364, "stmt": "leads_to(higher_intensity_therapy,better_functional_communication,significantly)."}
+{"sid": 364, "stmt": "leads_to(higher_dose_therapy,better_functional_communication,significantly)."}
+{"sid": 364, "stmt": "leads_to(longer_duration_therapy,better_functional_communication,significantly)."}
+{"sid": 364, "stmt": "{ more_likely_dropout(high_intensity_therapy) }."}
+{"sid": 364, "stmt": "therapy_intensity(high_intensity_therapy,up_to,15,hours,weekly)."}
+{"sid": 366, "stmt": "most_improvement(speech_and_language_therapy,weekly_dose,between,2,5,hours)."}
+{"sid": 366, "stmt": "most_improvement(speech_and_language_therapy,days_per_week,between,4,5,days)."}
+{"sid": 368, "stmt": "effective(speech_and_language_therapy,online_video_delivery)."}
+{"sid": 369, "stmt": "depends_on(aphasia_therapy_recovery,recency_of_stroke)."}
+{"sid": 369, "stmt": "depends_on(aphasia_therapy_recovery,age_of_person)."}
+{"sid": 370, "stmt": "greatest_improvement(aphasia_therapy,start_within,1,months)."}
+{"sid": 371, "stmt": "needed_more(aphasia_therapy,start_after,3,months)."}
+{"sid": 371, "stmt": "needed_more(aphasia_therapy,start_after,6,months)."}
+{"sid": 371, "stmt": "{ improves(aphasia_therapy,symptom,late_start) }."}
+{"sid": 372, "stmt": "most_likely_to_improve(aphasia_patient,age(below,55,years))."}
+{"sid": 372, "stmt": "{ improves_with_therapy(aphasia_patient,age(above,75,years)) }."}
+{"sid": 373, "stmt": "{ problem(stroke_patient,dysphagia) }."}
+{"sid": 373, "stmt": "{ causes(dysphagia,swallowed_material_in_lungs) }."}
+{"sid": 373, "stmt": "{ causes(dysphagia,aspiration_pneumonia) }."}
+{"sid": 374, "stmt": "{ improves_with_time(dysphagia) }."}
+{"sid": 374, "stmt": "{ inserted(nasogastric_tube,during_interim) }."}
+{"sid": 374, "stmt": "enables(nasogastric_tube,liquid_food_into_stomach)."}
+{"sid": 375, "stmt": "passed_if(peg_tube,swallowing_unsafe)."}
+{"sid": 375, "stmt": "{ remains_indefinitely(peg_tube) }."}
+{"sid": 376, "stmt": "results(swallowing_therapy,mixed,2018)."}
+{"sid": 377, "stmt": "is_a(wheelchair,assistive_technology)."}
+{"sid": 377, "stmt": "is_a(walker,assistive_technology)."}
+{"sid": 377, "stmt": "is_a(cane,assistive_technology)."}
+{"sid": 379, "stmt": "{ reduces(stroke,general_fitness) }."}
+{"sid": 380, "stmt": "{ reduces(reduced_fitness,rehabilitation_capacity) }."}
+{"sid": 380, "stmt": "{ reduces(reduced_fitness,general_health) }."}
+{"sid": 381, "stmt": "safe(physical_exercise,stroke_rehabilitation)."}
+{"sid": 382, "stmt": "{ improves(cardiorespiratory_fitness_training,walking_speed) }."}
+{"sid": 382, "stmt": "{ improves(cardiorespiratory_fitness_training,walking_tolerance) }."}
+{"sid": 382, "stmt": "{ improves(cardiorespiratory_fitness_training,walking_independence) }."}
+{"sid": 382, "stmt": "{ improves(cardiorespiratory_fitness_training,balance) }."}
+{"sid": 321, "stmt": "proportion(stroke_patient,continue_improving,some)."}
+{"sid": 321, "stmt": "improvement_duration(stroke_patient,years)."}
+{"sid": 324, "stmt": "evidence_certainty(cognitive_rehabilitation,neglect_disabling_effect,uncertain)."}
+{"sid": 324, "stmt": "purpose(cognitive_rehabilitation,reduce_neglect_effect)."}
+{"sid": 325, "stmt": "evidence_level(cognitive_rehabilitation,neglect_test_benefit,limited)."}
+{"sid": 327, "stmt": "evidence_certainty(rehabilitation,driving_skill,uncertain)."}
+{"sid": 327, "stmt": "setting(driving_skill,on_road)."}
+{"sid": 327, "stmt": "condition_of(driving_skill,stroke)."}
+{"sid": 330, "stmt": "evidence_quality(yoga,low)."}
+{"sid": 330, "stmt": "evidence_certainty(yoga,quality_of_life_benefit,uncertain)."}
+{"sid": 330, "stmt": "evidence_certainty(yoga,disability_score_benefit,uncertain)."}
+{"sid": 336, "stmt": "requires_further_research(cognitive_rehabilitation,attention_effect)."}
+{"sid": 336, "stmt": "sustained_in(attention_effect,daily_task)."}
+{"sid": 337, "stmt": "supports_evidence(latest_evidence,motor_imagery,walking_speed_benefit)."}
+{"sid": 337, "stmt": "duration_of_benefit(walking_speed_benefit,short_term)."}
+{"sid": 339, "stmt": "requires_further_research(motor_imagery,personal_assistance_dependence)."}
+{"sid": 342, "stmt": "involves(stroke_rehabilitation,strong_movement_ability)."}
+{"sid": 342, "stmt": "involves(stroke_rehabilitation,task_performance_ability)."}
+{"sid": 342, "stmt": "pattern_of(task_performance_ability,normal)."}
+{"sid": 349, "stmt": "under_study(stroke_survivor,impaired_arm_focus)."}
+{"sid": 351, "stmt": "combined_with(early_mobilization,sustained_stretching)."}
+{"sid": 351, "stmt": "performed_in(sustained_stretching,different_position)."}
+{"sid": 352, "stmt": "achieves(rhythmic_rotational_pattern,range_motion_improvement) :- not -achieves(rhythmic_rotational_pattern,range_motion_improvement)."}
+{"sid": 352, "stmt": "stage_of(range_motion_improvement,initial)."}
+{"sid": 353, "stmt": "should_be(affected_limb,lengthened_position)."}
+{"sid": 353, "stmt": "applies_after(lengthened_position,full_range_motion)."}
+{"sid": 353, "stmt": "performed_after(lengthened_position,therapist_achievement)."}
+{"sid": 356, "stmt": "used_with_success(antagonist_muscle_stimulation,spasticity,some)."}
+{"sid": 360, "stmt": "uncertain(stroke_patient_response,eye_problem_treatment)."}
+{"sid": 360, "stmt": "compared_with(stroke_patient_response,general_population)."}
+{"sid": 361, "stmt": "requires_further_research(eye_problem_treatment,evidence)."}
+{"sid": 361, "stmt": "evidence_quality(eye_problem_treatment,very_low)."}
+{"sid": 365, "stmt": "necessary_for(speech_language_therapy,best_recovery,between,20,50,hours)."}
+{"sid": 367, "stmt": "improves_further(home_task_practice,recovery)."}
+{"sid": 367, "stmt": "combined_with(home_task_practice,speech_language_therapy)."}
+{"sid": 368, "stmt": "effective(speech_language_therapy,trained_family_delivery)."}
+{"sid": 377, "stmt": "{ beneficial(assistive_technology) }."}
+{"sid": 377, "stmt": "beneficial(assistive_technology) :- not -beneficial(assistive_technology)."}
+{"sid": 378, "stmt": "proportion(mobility_problem_after_stroke,improved_by_orthosis,many)."}
+{"sid": 383, "stmt": "evidence_amount(exercise_death_data,inadequate)."}
+{"sid": 383, "stmt": "evidence_amount(exercise_dependence_data,inadequate)."}
+{"sid": 383, "stmt": "evidence_amount(exercise_disability_data,inadequate)."}
+{"sid": 347, "stmt": "involved_in(occupational_therapy,training,activity_of_daily_living)."}
+{"sid": 347, "stmt": "used_to(training,relearn,activity_of_daily_living)."}

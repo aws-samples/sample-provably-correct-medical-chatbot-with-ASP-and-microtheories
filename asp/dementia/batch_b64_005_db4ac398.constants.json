@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "caretaker": "caregiver"
+ },
+ "refused": [
+  "self_reported -> self_reported_pcom: the check did not confirm they are the same thing (self-reported is a type; the other is a PCOM completed by the person)",
+  "proxy_reported -> proxy_reported_pcom: the check did not confirm they are the same thing (type label vs. a specific PCOM entity with usage facts)",
+  "person_with_dementia -> dementia_patient: the check did not confirm they are the same thing (the specific person completing the PCOM vs. dementia patients as a group)",
+  "carer -> caregiver: the check did not confirm they are the same thing (the carer's role in a singing program vs. the caregiver's role in pain cues and communication)",
+  "non_pharmacological_intervention -> non_pharmacological_approach: the check did not confirm they are the same thing (intervention vs. approach, with different statements attached)",
+  "some_london_hospitals -> london_hospital: the check did not confirm they are the same thing (some hospitals vs. the hospital)"
+ ]
+}

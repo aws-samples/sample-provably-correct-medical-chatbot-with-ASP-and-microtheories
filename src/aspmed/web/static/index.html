@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A provably-correct medical knowledge demo based on Answer Set Programming and micro-theories</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --mute:#5d6b7c; --line:#d9dee5; --code:#f1f3f6;
+          --accent:#1f6feb; --ok:#1a7f37; --warn:#9a6700; --bad:#b42318; --mark:#fff3bf; }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--ink); }
+  #app { width:100%; min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
+  header { display:flex; gap:16px; align-items:center; padding:10px 20px; background:var(--card); border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; }
+  .about-open { width:28px; height:28px; padding:3px; display:grid; place-items:center; border:0; background:transparent; color:var(--mute); }
+  .about-open:hover { color:var(--accent); }
+  .about-open svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; }
+  dialog { width:min(640px,calc(100vw - 32px)); max-height:calc(100vh - 48px); padding:0; border:1px solid var(--line); border-radius:10px; color:var(--ink); background:var(--card); box-shadow:0 20px 60px rgba(0,0,0,.25); }
+  dialog::backdrop { background:rgba(20,28,38,.58); }
+  .about-head { display:flex; align-items:center; gap:12px; padding:14px 18px; border-bottom:1px solid var(--line); }
+  .about-head h2 { margin:0; font-size:18px; }
+  .about-head button { margin-left:auto; width:32px; height:32px; padding:0; font-size:20px; }
+  .about-body { padding:16px 18px 20px; overflow:auto; }
+  .about-body h3 { margin:18px 0 5px; font-size:15px; }
+  .about-body h3:first-child { margin-top:0; }
+  .about-body p { margin:5px 0; }
+  .about-body code { background:var(--code); padding:1px 4px; border-radius:3px; }
+  .statistics-actions { display:flex; justify-content:flex-end; margin-top:12px; }
+  .spacer { flex:1; }
+  input, select, button { font:inherit; }
+  input[type=text], input[type=password], input[type=email], input[type=search], select { padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; color:var(--ink); }
+  button { padding:6px 14px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; color:var(--ink); }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button:disabled { opacity:.5; cursor:default; }
+  button:focus-visible, input:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+  nav { display:flex; align-items:flex-end; gap:4px; padding:6px 12px 0 20px; background:var(--card); border-bottom:1px solid var(--line); overflow-x:auto; overflow-y:hidden; }
+  nav > button, .tab-wrap > button { position:relative; border:0; border-radius:0; padding:10px 14px; background:none; white-space:nowrap; z-index:2; }
+  nav [role=tab][aria-selected=true] { font-weight:700; }
+  .tab-wrap { position:relative; display:flex; align-items:stretch; flex:none; }
+  .tab-wrap.active { margin-bottom:-1px; background:var(--bg); border:1px solid var(--line); border-bottom-color:var(--bg); border-radius:10px 10px 0 0; box-shadow:0 -5px 12px rgba(28,36,48,.13); z-index:3; }
+  /* The shadows on these rounded outside blocks cut concave fillets into the attached tab. */
+  .tab-wrap.active::before, .tab-wrap.active::after { content:""; position:absolute; bottom:0; width:12px; height:12px; pointer-events:none; }
+  .tab-wrap.active::before { left:-13px; border-bottom-right-radius:10px; box-shadow:5px 5px 0 4px var(--bg); }
+  .tab-wrap.active::after { right:-13px; border-bottom-left-radius:10px; box-shadow:-5px 5px 0 4px var(--bg); }
+  .tab-wrap > [role=tab] { padding-right:5px; }
+  .tab-wrap > .tab-close { padding:9px 8px 10px 4px; color:var(--mute); font-size:18px; line-height:1; }
+  .tab-wrap > .tab-close:hover { color:var(--bad); }
+  .tab-wrap.active > button { background:transparent; }
+  .tab-spacer { flex:1 0 12px; }
+  nav > .tab-add { position:sticky; right:0; flex:none; align-self:center; width:30px; height:30px; margin:0 0 5px 6px; padding:0; border:1px solid var(--line); border-radius:6px; background:var(--card); font-size:20px; line-height:1; z-index:4; }
+  nav > .tab-add:disabled { color:var(--mute); }
+  .theory-choices { display:grid; gap:6px; }
+  .theory-choices button { text-align:left; }
+  .uber-wrap:not(.active) { margin:0 10px 4px 0; border-radius:999px; }
+  .uber-wrap:not(.active) > .uber-tab { padding:5px 4px 5px 14px; border:0; border-radius:999px 0 0 999px; color:var(--accent); background:transparent; font-weight:650; }
+  .uber-wrap.active { margin-right:10px; border-color:transparent; }
+  .uber-wrap.active > .uber-tab { padding-right:4px; color:var(--accent); border:0; box-shadow:none; }
+  .uber-wrap > .uber-info { align-self:center; width:28px; padding:6px 9px 6px 2px; border:0; background:transparent; color:var(--accent); font-size:14px; line-height:1; }
+  .uber-wrap > .uber-info:hover { color:var(--ink); }
+  .uber-wrap:not(.active) > .uber-info { border-radius:0 999px 999px 0; }
+  .disclaimer { padding:7px 20px; border-bottom:1px solid var(--line); background:var(--mark); color:var(--ink); font-size:12px; text-align:center; }
+  main { width:100%; max-width:1200px; flex:1 1 auto; min-height:0; display:flex; flex-direction:column; margin:0 auto; padding:8px 20px 24px; }
+  .hidden { display:none !important; }
+  .clipboard-fallback { position:fixed; opacity:0; }
+  .bar { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:6px; }
+  .hint { color:var(--mute); font-size:13px; }
+  .view-controls { display:flex; align-items:center; gap:8px; }
+  .switch { display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--card); }
+  .switch button { border:0; border-radius:0; padding:6px 16px; background:none; }
+  .switch button + button { border-left:1px solid var(--line); }
+  .switch button[aria-pressed=true] { background:var(--accent); color:#fff; font-weight:700; box-shadow:inset 0 -3px 0 rgba(255,255,255,.85); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  #view-chat { flex:1 1 auto; min-height:0; display:flex; flex-direction:column; }
+  .routed-mode-hint { margin:0 0 10px; padding:0 12px; }
+  .theory-info { margin-bottom:12px; }
+  .theory-info h2 { margin:0 0 10px; font-size:16px; }
+  .info-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px 18px; margin:0; }
+  .info-grid div { min-width:0; }
+  .info-grid dt { display:flex; align-items:center; gap:4px; color:var(--mute); font-size:12px; }
+  .metric-help { width:18px; height:18px; padding:0; display:grid; place-items:center; border:0; border-radius:50%; background:transparent; color:var(--mute); font-size:14px; line-height:1; }
+  .metric-help:hover { color:var(--accent); }
+  .metric-explanation { white-space:pre-line; }
+  .info-grid dd { margin:1px 0 0; font-weight:600; overflow-wrap:anywhere; }
+  .info-note { margin:10px 0 0; color:var(--mute); font-size:12px; }
+  #log { height:auto; min-height:240px; flex:1 1 auto; overflow-y:auto; padding:12px; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  .msg { position:relative; margin:0 0 12px; max-width:92%; padding:8px 72px 8px 12px; border-radius:10px; word-wrap:break-word; }
+  .msg.user { margin-left:auto; width:fit-content; background:var(--accent); color:#fff; white-space:pre-wrap; }
+  .msg.bot { background:#eef1f5; }
+  .msg.trace { margin-left:10em; max-width:calc(92% - 10em); border:1px solid var(--line); background:var(--code); }
+  .msg.status { padding-right:12px; }
+  .msg.answer .bubble-body { white-space:normal; }
+  .answer-markdown > :first-child { margin-top:0; }
+  .answer-markdown > :last-child { margin-bottom:0; }
+  .answer-markdown p, .answer-markdown ul, .answer-markdown ol, .answer-markdown blockquote, .answer-markdown pre { margin:7px 0; }
+  .answer-markdown h1, .answer-markdown h2, .answer-markdown h3, .answer-markdown h4, .answer-markdown h5, .answer-markdown h6 { margin:10px 0 5px; font-size:15px; line-height:1.35; }
+  .answer-markdown ul, .answer-markdown ol { padding-left:22px; }
+  .answer-markdown blockquote { padding-left:10px; border-left:3px solid var(--line); color:var(--mute); }
+  .answer-markdown code { padding:1px 4px; border-radius:3px; background:var(--code); }
+  .answer-markdown pre code { padding:0; background:transparent; }
+  .answer-markdown a { color:var(--accent); }
+  .bubble-heading { margin:0 0 7px; font-size:13px; font-weight:700; }
+  .copy-bubble { position:absolute; top:6px; right:6px; width:30px; height:30px; padding:7px; display:grid; place-items:center; background:transparent; border:0; }
+  .copy-bubble svg { width:16px; height:16px; fill:currentColor; }
+  .msg.user .copy-bubble { color:#fff; background:transparent; border:0; }
+  .trace-details > summary { cursor:pointer; font-weight:700; padding:2px 0; }
+  .trace-content { margin-top:8px; }
+  .agent-search { position:relative; padding-left:30px; }
+  .agent-search::before { content:""; position:absolute; left:1px; top:2px; width:17px; height:17px; border:2px solid var(--ok); border-radius:50%; }
+  .agent-search::after { content:""; position:absolute; left:7px; top:8px; width:5px; height:5px; background:var(--ok); border-radius:50%; }
+  .agent-search.pending::before { border-color:var(--accent); }
+  .agent-search.pending::after { background:var(--accent); }
+  .agent-search.pending .agent-search-answer { color:var(--mute); }
+  .agent-search-question { font-size:14px; font-weight:650; color:var(--ink); }
+  .agent-search-answer { margin:8px 0 0 12px; padding:9px 11px; border-left:2px solid var(--accent); border-radius:0 7px 7px 0; background:var(--card); }
+  .agent-search-answer-label { color:var(--mute); font-size:12px; font-weight:650; }
+  .agent-search-source { margin-top:5px; color:var(--mute); font-size:11px; }
+  .agent-tool-details { padding:3px 0 6px 12px; }
+  .cost-list { margin:3px 0 8px; padding-left:20px; color:var(--mute); font-size:12px; }
+  .copy-bubble.copied { color:var(--ok); border-color:var(--ok); }
+  .label { margin:10px 0 3px; font-size:12px; font-weight:600; color:var(--mute); text-transform:uppercase; letter-spacing:.03em; }
+  pre, code, .stmt { font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  pre { margin:0; background:var(--card); border:1px solid var(--line); padding:8px 10px; border-radius:6px; overflow:auto; max-height:260px; white-space:pre-wrap; word-break:break-word; }
+  .note { font-size:13px; margin-top:6px; }
+  .note.warn { color:var(--warn); } .note.bad { color:var(--bad); }
+  details { margin-top:8px; font-size:13px; }
+  details summary { cursor:pointer; color:var(--mute); }
+  .why { margin:8px 0 0; padding:8px 10px; background:var(--card); border:1px solid var(--line); border-radius:6px; }
+  .why .stmt { display:block; }
+  .why .sent { color:var(--mute); margin-top:2px; }
+  .why button { padding:0 6px; font-size:12px; margin-right:6px; }
+  form.ask { display:flex; flex:0 0 auto; gap:8px; margin-top:10px; }
+  form.ask input { flex:1; min-width:180px; }
+  form.ask select { width:min(calc(15vw + 2em),calc(150px + 2em)); min-width:calc(130px + 2em); appearance:none; padding-right:2.5em;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%235d6b7c' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-size:.7em .5em; background-position:right 1em center; }
+  #program, #sourceDoc { background:var(--card); border:1px solid var(--line); border-radius:8px; height:68vh; overflow:auto; }
+  #program { padding:6px 0; }
+  .sentence { padding:6px 14px; border-bottom:1px solid var(--line); }
+  .sentence:last-child { border-bottom:0; }
+  .sentence.marked { background:var(--mark); }
+  .sentence .text { color:var(--mute); font-size:13px; }
+  .sentence .stmt { display:block; white-space:pre-wrap; word-break:break-word; }
+  .source-table { border-collapse:collapse; width:100%; table-layout:fixed; }
+  .source-table caption { text-align:left; padding:10px 12px; color:var(--mute); font-size:13px; border-bottom:1px solid var(--line); }
+  .source-table th { position:sticky; top:0; z-index:1; background:var(--code); text-align:left; }
+  .source-table th, .source-table td { padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .source-table th:nth-child(-n+2), .source-table td:nth-child(-n+2) { width:calc((100% - 140px)/2); }
+  .source-table th:last-child, .source-table td:last-child { width:140px; text-align:right; }
+  .source-table td { white-space:pre-wrap; overflow-wrap:anywhere; }
+  .source-table .same { color:var(--mute); }
+  .view-in-theory { white-space:nowrap; padding:4px 8px; font-size:12px; }
+  #filter { flex:1; min-width:220px; }
+  @media (max-width:700px) {
+    .msg.trace { margin-left:2em; max-width:calc(100% - 2em); }
+    form.ask { flex-wrap:wrap; }
+    form.ask select { width:100%; order:3; }
+    .source-table { table-layout:auto; }
+    .source-table th, .source-table td { min-width:260px; }
+    .source-table th:last-child, .source-table td:last-child { min-width:130px; }
+  }
+  #login { max-width:340px; margin:12vh auto; }
+  .err { color:var(--bad); min-height:1.4em; }
+</style>
+</head>
+<body>
+
+<div id="login" class="card hidden">
+  <h2>Sign in</h2>
+  <p>Continue to the secure Cognito sign-in page. Password and authenticator challenges stay with Cognito.</p>
+  <p class="err" id="loginErr"></p>
+  <button id="loginButton" class="primary" type="button">Continue to sign in</button>
+</div>
+
+<div id="app" class="hidden">
+  <header>
+    <h1>A provably-correct medical knowledge demo based on Answer Set Programming and micro-theories</h1>
+    <button id="aboutOpen" class="about-open" type="button" aria-label="About this project" title="About this project">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+    </button>
+    <span class="spacer"></span>
+    <button id="statisticsOpen" type="button" disabled>Statistics</button>
+    <span class="hint" id="who"></span>
+    <button id="signout">Sign out</button>
+  </header>
+  <nav id="tabs" role="tablist" aria-label="Theories"></nav>
+  <div class="disclaimer" role="note">Research demonstration only; not medical advice. Do not use this output to diagnose, treat, or make clinical decisions. Consult a qualified healthcare professional. For an emergency, contact local emergency services.</div>
+
+  <main>
+    <div class="bar">
+      <span class="spacer"></span>
+      <div id="viewControls" class="view-controls">
+        <div class="switch" role="group" aria-label="View">
+          <button id="showChat" type="button" aria-pressed="true">Chatbot</button>
+          <button id="showProgram" type="button" aria-pressed="false">Theory</button>
+          <button id="showSource" type="button" aria-pressed="false">Source document</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="view-chat">
+      <div id="routedModeHint" class="hint routed-mode-hint hidden">Need a more thorough answer? Try Agentic Chat, which can split the question into several searches and take longer.</div>
+      <div id="log" aria-live="polite"></div>
+      <form class="ask" id="askForm">
+        <input id="q" type="text" maxlength="500" autocomplete="off" required aria-label="Question">
+        <button class="primary" id="send" type="submit">Ask</button>
+        <select id="lucky" aria-label="Suggested questions" title="Choose any question generated from this source document">
+          <option value="">I'm feeling lucky</option>
+        </select>
+      </form>
+    </section>
+
+    <section id="view-program" class="hidden">
+      <div id="theoryInfo" class="card theory-info"></div>
+      <div class="bar">
+        <input id="filter" type="search" placeholder="Filter by word, predicate or sentence number (s23)" aria-label="Filter the theory">
+        <span class="hint" id="shown"></span>
+      </div>
+      <div id="program"></div>
+    </section>
+
+    <section id="view-source" class="hidden">
+      <div id="sourceDoc"></div>
+    </section>
+  </main>
+</div>
+
+<dialog id="aboutDialog" aria-labelledby="aboutTitle">
+  <div class="about-head">
+    <h2 id="aboutTitle">About medical micro-theories in clingo</h2>
+    <button id="aboutClose" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="about-body">
+    <h3>What this project does</h3>
+    <p>It turns medical Wikipedia pages into inspectable formal micro-theories. A language model writes facts and rules from each sentence. Another model turns a question into a query, clingo proves the answer from the micro-theory, and a final model writes that answer in ordinary language.</p>
+    <p>The chatbot can orchestrate potentially thousands of topic-specific micro-theories to answer a question, selecting the relevant micro-theories and combining their supported results.</p>
+    <h3>What is Answer Set Programming?</h3>
+    <p>Answer Set Programming (ASP) is a declarative logic language. Instead of spelling out an algorithm, the micro-theory states facts, rules, exceptions and constraints. The clingo solver computes what follows from them.</p>
+    <h3>Why use it here?</h3>
+    <p><strong>Meaning is explicit.</strong> Every statement remains beside its source sentence, and each answer shows the query and supporting statements.</p>
+    <p><strong>Uncertainty can be represented.</strong> “Maybe” becomes a choice such as <code>{ p(a) }.</code>; “usually” becomes a default such as <code>p(a) :- not -p(a).</code>; explicit negative facts remain negative.</p>
+    <p><strong>Inference is fast and repeatable.</strong> Once a question has been translated, clingo evaluates the rules without another language-model judgment.</p>
+    <p><strong>Unsupported claims stay unanswered.</strong> The chatbot reports no answer when the micro-theory cannot establish one, instead of filling the gap from general model knowledge.</p>
+  </div>
+</dialog>
+
+<dialog id="statisticsDialog" aria-labelledby="statisticsTitle">
+  <div class="about-head">
+    <h2 id="statisticsTitle">Theory statistics</h2>
+    <button id="statisticsClose" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="about-body">
+    <p id="statisticsBody">Loading theory statistics...</p>
+    <div class="statistics-actions">
+      <button id="statisticsCopy" type="button" aria-live="polite" disabled>Copy to clipboard</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="addTheoryDialog" aria-labelledby="addTheoryTitle">
+  <div class="about-head">
+    <h2 id="addTheoryTitle">Add a theory tab</h2>
+    <button id="addTheoryClose" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="about-body">
+    <div id="addTheoryChoices" class="theory-choices"></div>
+  </div>
+</dialog>
+
+<dialog id="metricInfoDialog" aria-labelledby="metricInfoTitle">
+  <div class="about-head">
+    <h2 id="metricInfoTitle"></h2>
+    <button id="metricInfoClose" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="about-body">
+    <p id="metricInfoBody" class="metric-explanation"></p>
+  </div>
+</dialog>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => {
+  const n = Object.assign(document.createElement(tag), props);
+  for (const k of kids) n.append(k);
+  return n;
+};
+
+let cfg = {};
+let session = null; // {id, refresh}
+const STORE = "aspmed-refresh";
+
+$("aboutOpen").addEventListener("click", () => $("aboutDialog").showModal());
+$("aboutClose").addEventListener("click", () => $("aboutDialog").close());
+$("aboutDialog").addEventListener("click", (event) => {
+  if (event.target === $("aboutDialog")) $("aboutDialog").close();
+});
+$("statisticsOpen").addEventListener("click", () => $("statisticsDialog").showModal());
+$("statisticsClose").addEventListener("click", () => $("statisticsDialog").close());
+$("statisticsDialog").addEventListener("click", (event) => {
+  if (event.target === $("statisticsDialog")) $("statisticsDialog").close();
+});
+$("statisticsCopy").addEventListener("click", async () => {
+  const button = $("statisticsCopy");
+  try {
+    await copyToClipboard($("statisticsBody").textContent);
+    button.textContent = "Copied";
+  } catch {
+    button.textContent = "Copy failed";
+  }
+  window.setTimeout(() => { button.textContent = "Copy to clipboard"; }, 1400);
+});
+$("addTheoryClose").addEventListener("click", () => $("addTheoryDialog").close());
+$("addTheoryDialog").addEventListener("click", (event) => {
+  if (event.target === $("addTheoryDialog")) $("addTheoryDialog").close();
+});
+$("metricInfoClose").addEventListener("click", () => $("metricInfoDialog").close());
+$("metricInfoDialog").addEventListener("click", (event) => {
+  if (event.target === $("metricInfoDialog")) $("metricInfoDialog").close();
+});
+
+// ---------------------------------------------------------------- Cognito managed login (authorization code + PKCE)
+const emailOf = (jwt) => JSON.parse(atob(jwt.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).email || "";
+const PKCE_VERIFIER = "aspmed-pkce-verifier";
+const PKCE_STATE = "aspmed-pkce-state";
+
+function base64url(bytes) {
+  return btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+function randomValue(length = 32) {
+  const bytes = new Uint8Array(length);
+  crypto.getRandomValues(bytes);
+  return base64url(bytes);
+}
+async function codeChallenge(verifier) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier));
+  return base64url(new Uint8Array(digest));
+}
+async function tokenRequest(values) {
+  const response = await fetch(`${cfg.hostedUiDomain}/oauth2/token`, {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams(values),
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.error_description || data.error || "sign-in failed");
+  return data;
+}
+function keep(tokens, refresh) {
+  session = { id: tokens.id_token, refresh: tokens.refresh_token || refresh };
+  if (session.refresh) sessionStorage.setItem(STORE, session.refresh);
+}
+async function refreshSession() {
+  const refresh = session?.refresh || sessionStorage.getItem(STORE);
+  if (!refresh) return false;
+  try {
+    const tokens = await tokenRequest({
+      grant_type: "refresh_token",
+      client_id: cfg.clientId,
+      refresh_token: refresh,
+    });
+    keep(tokens, refresh);
+    return true;
+  } catch {
+    sessionStorage.removeItem(STORE);
+    session = null;
+    return false;
+  }
+}
+async function completeLogin() {
+  const params = new URLSearchParams(location.search);
+  if (params.has("error")) {
+    const message = params.get("error_description") || params.get("error") || "sign-in failed";
+    history.replaceState({}, "", location.pathname);
+    throw new Error(message);
+  }
+  const code = params.get("code");
+  if (!code) return false;
+  const verifier = sessionStorage.getItem(PKCE_VERIFIER);
+  const expectedState = sessionStorage.getItem(PKCE_STATE);
+  if (!verifier || !expectedState || params.get("state") !== expectedState) {
+    sessionStorage.removeItem(PKCE_VERIFIER);
+    sessionStorage.removeItem(PKCE_STATE);
+    history.replaceState({}, "", location.pathname);
+    throw new Error("sign-in state could not be verified; start again");
+  }
+  const tokens = await tokenRequest({
+    grant_type: "authorization_code",
+    client_id: cfg.clientId,
+    code,
+    redirect_uri: cfg.redirectUri,
+    code_verifier: verifier,
+  });
+  sessionStorage.removeItem(PKCE_VERIFIER);
+  sessionStorage.removeItem(PKCE_STATE);
+  history.replaceState({}, "", location.pathname);
+  keep(tokens);
+  return true;
+}
+async function beginLogin() {
+  $("loginErr").textContent = "";
+  const verifier = randomValue(64);
+  const state = randomValue(32);
+  sessionStorage.setItem(PKCE_VERIFIER, verifier);
+  sessionStorage.setItem(PKCE_STATE, state);
+  const params = new URLSearchParams({
+    response_type: "code",
+    client_id: cfg.clientId,
+    redirect_uri: cfg.redirectUri,
+    scope: "openid email profile",
+    state,
+    code_challenge_method: "S256",
+    code_challenge: await codeChallenge(verifier),
+  });
+  location.assign(`${cfg.hostedUiDomain}/oauth2/authorize?${params}`);
+}
+$("loginButton").addEventListener("click", () => beginLogin().catch((err) => {
+  $("loginErr").textContent = err.message;
+}));
+$("signout").addEventListener("click", () => {
+  sessionStorage.removeItem(STORE);
+  sessionStorage.removeItem(PKCE_VERIFIER);
+  sessionStorage.removeItem(PKCE_STATE);
+  session = null;
+  const params = new URLSearchParams({ client_id: cfg.clientId, logout_uri: cfg.redirectUri });
+  location.assign(`${cfg.hostedUiDomain}/logout?${params}`);
+});
+
+async function api(path, opts = {}, retry = true) {
+  const headers = { "Content-Type": "application/json" };
+  if (session) headers.Authorization = "Bearer " + session.id;
+  const r = await fetch(path, { ...opts, headers });
+  if (r.status === 401 && retry && (await refreshSession())) return api(path, opts, false);
+  if (r.status === 401) { location.reload(); throw new Error("signed out"); }
+  if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText);
+  return r.json();
+}
+
+async function streamAgentic(question, onToolStart, onToolResult, retry = true) {
+  const headers = { "Content-Type": "application/json" };
+  if (session) headers.Authorization = "Bearer " + session.id;
+  const response = await fetch("/api/agentic/stream", {
+    method: "POST", headers, body: JSON.stringify({ question })
+  });
+  if (response.status === 401 && retry && (await refreshSession())) {
+    return streamAgentic(question, onToolStart, onToolResult, false);
+  }
+  if (response.status === 401) { location.reload(); throw new Error("signed out"); }
+  if (!response.ok) throw new Error((await response.json().catch(() => ({}))).detail || response.statusText);
+  if (!response.body) throw new Error("streaming response is unavailable");
+
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "", finalPayload = null;
+  const handleLine = (line) => {
+    if (!line.trim()) return;
+    const event = JSON.parse(line);
+    if (event.type === "tool_start") onToolStart(event.result, event.tool_call);
+    else if (event.type === "tool_result") onToolResult(event.result, event.tool_call);
+    else if (event.type === "final") finalPayload = event.payload;
+    else if (event.type === "error") throw new Error(event.detail || "agentic chat failed");
+  };
+  while (true) {
+    const { value, done } = await reader.read();
+    buffer += decoder.decode(value || new Uint8Array(), { stream: !done });
+    const lines = buffer.split("\n");
+    buffer = lines.pop() || "";
+    for (const line of lines) handleLine(line);
+    if (done) break;
+  }
+  handleLine(buffer);
+  if (!finalPayload) throw new Error("agentic chat ended without a final answer");
+  return finalPayload;
+}
+
+// ---------------------------------------------------------------- one state per theory
+// Each theory tab keeps its own conversation, selected view, filters and loaded documents.
+const tabs = new Map(); // id -> {info, view, log, sentences, source, filter, draft, marked}
+let openIds = [];
+let current = null;
+const here = () => tabs.get(current);
+const SIMPLE_ROUTING_HELP = "Ask a medical question and get an answer from a set of topic-specific micro-theories (formal knowledge sources). Simple Chat uses a vector database--a meaning-based search index--to rank the micro-theories, tries them in order and stops when one produces an answer. You do not need to choose one yourself.";
+const AGENTIC_ROUTING_HELP = "Agentic Chat decomposes a question into smaller questions and combines the results. It chooses its own sub-questions, can ask follow-up questions based on earlier searches and uses the same topic-specific medical sources as Simple Chat. The combined answer must use only facts in those search results. It may stop early if a question takes too long.";
+
+function renderTabs() {
+  const nav = $("tabs");
+  nav.replaceChildren();
+  for (const id of openIds) {
+    const info = tabs.get(id).info;
+    if (info.uber || info.agentic) {
+      const tab = el("button", { type: "button", role: "tab", textContent: info.title,
+        className: "uber-tab", onclick: () => selectTab(id) });
+      tab.dataset.id = id;
+      const agentic = Boolean(info.agentic);
+      const helpTitle = agentic ? "About Agentic Chat" : "About Simple Chat";
+      const help = el("button", { type: "button", className: "uber-info", textContent: "ⓘ",
+        ariaLabel: helpTitle, title: helpTitle,
+        onclick: () => showMetricInfo(helpTitle,
+          agentic ? AGENTIC_ROUTING_HELP : SIMPLE_ROUTING_HELP) });
+      help.setAttribute("aria-haspopup", "dialog");
+      help.setAttribute("aria-controls", "metricInfoDialog");
+      nav.append(el("div", { className: "tab-wrap uber-wrap" }, tab, help));
+      continue;
+    }
+    const tab = el("button", { type: "button", role: "tab", textContent: info.title,
+      onclick: () => selectTab(id) });
+    tab.dataset.id = id;
+    const close = el("button", { type: "button", className: "tab-close", textContent: "×",
+      ariaLabel: `Close ${info.title} tab`, title: `Close ${info.title} tab`,
+      onclick: () => closeTab(id) });
+    nav.append(el("div", { className: "tab-wrap" }, tab, close));
+  }
+  const closed = [...tabs.keys()].filter((id) => !openIds.includes(id));
+  const add = el("button", { type: "button", className: "tab-add", textContent: "+",
+    ariaLabel: "Add a theory tab", title: closed.length ? "Add a theory tab" : "All theory tabs are open",
+    disabled: !closed.length, onclick: showAddTheory });
+  nav.append(el("span", { className: "tab-spacer" }), add);
+  for (const tab of nav.querySelectorAll("[role=tab]")) {
+    const active = tab.dataset.id === current;
+    tab.setAttribute("aria-selected", String(active));
+    tab.closest(".tab-wrap")?.classList.toggle("active", active);
+  }
+}
+
+function closeTab(id) {
+  const index = openIds.indexOf(id);
+  if (index < 0 || tabs.get(id).info.uber || tabs.get(id).info.agentic) return;
+  const wasCurrent = current === id;
+  if (wasCurrent) tabs.get(id).draft = $("q").value;
+  openIds.splice(index, 1);
+  if (wasCurrent) {
+    const next = openIds[Math.min(index, openIds.length - 1)] || "uber";
+    current = null;
+    renderTabs();
+    selectTab(next);
+  } else {
+    renderTabs();
+  }
+}
+
+function showAddTheory() {
+  const closed = [...tabs.keys()].filter((id) => !openIds.includes(id));
+  $("addTheoryChoices").replaceChildren(...closed.map((id) => {
+    const info = tabs.get(id).info;
+    return el("button", { type: "button", textContent: info.title, onclick: () => {
+      openIds.push(id);
+      $("addTheoryDialog").close();
+      renderTabs();
+      selectTab(id);
+    }});
+  }));
+  $("addTheoryDialog").showModal();
+}
+
+function selectTab(id) {
+  if (current && tabs.has(current)) here().draft = $("q").value;
+  current = id;
+  for (const b of $("tabs").querySelectorAll("[role=tab]")) {
+    const active = b.dataset.id === id;
+    b.setAttribute("aria-selected", String(active));
+    b.closest(".tab-wrap")?.classList.toggle("active", active);
+  }
+  const t = here();
+  const routedChat = Boolean(t.info.uber || t.info.agentic);
+  $("viewControls").classList.toggle("hidden", routedChat);
+  $("lucky").classList.toggle("hidden", routedChat);
+  $("routedModeHint").classList.toggle("hidden", !t.info.uber);
+  $("routedModeHint").textContent =
+    "Need a more thorough answer? Try Agentic Chat, which can split the question into several searches and take longer.";
+  $("q").value = t.draft || "";
+  $("q").placeholder = t.info.agentic
+    ? "Ask a medical question. The agent may split it into several searches, so answers can take longer."
+    : t.info.uber ? "Ask across all medical micro-theories" : `Ask about ${t.info.title.toLowerCase()}`;
+  $("filter").value = t.filter || "";
+  $("lucky").replaceChildren(
+    el("option", { value: "", textContent: "I'm feeling lucky" }),
+    ...t.info.questions.map((text) => el("option", { value: text, textContent: text })));
+  renderLog();
+  showView(routedChat ? "chat" : t.view);
+}
+
+function showView(view) {
+  const t = here();
+  t.view = view;
+  $("showChat").setAttribute("aria-pressed", String(view === "chat"));
+  $("showProgram").setAttribute("aria-pressed", String(view === "program"));
+  $("showSource").setAttribute("aria-pressed", String(view === "source"));
+  $("view-chat").classList.toggle("hidden", view !== "chat");
+  $("view-program").classList.toggle("hidden", view !== "program");
+  $("view-source").classList.toggle("hidden", view !== "source");
+  if (view === "program") loadProgram();
+  if (view === "source") loadSource();
+}
+$("showChat").addEventListener("click", () => showView("chat"));
+$("showProgram").addEventListener("click", () => showView("program"));
+$("showSource").addEventListener("click", () => showView("source"));
+
+// ---------------------------------------------------------------- chatbot
+function renderLog() {
+  const box = $("log");
+  box.replaceChildren(...here().log);
+  box.scrollTop = box.scrollHeight;
+}
+async function copyToClipboard(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+  const area = el("textarea", { value: text, readOnly: true, className: "clipboard-fallback" });
+  document.body.append(area);
+  area.select();
+  const copied = document.execCommand("copy");
+  area.remove();
+  if (!copied) throw new Error("copy failed");
+}
+
+function copyableText(body) {
+  const blocks = [...body.children].map((node) => node.textContent.trim()).filter(Boolean);
+  return blocks.length ? blocks.join("\n\n") : body.textContent.trim();
+}
+
+// GitHub Octicons copy-16, check-16 and x-16 (MIT): https://github.com/primer/octicons
+const ICON_PATHS = {
+  copy: [
+    "M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z",
+    "M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z",
+  ],
+  check: ["M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"],
+  fail: ["M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"],
+};
+
+function setCopyIcon(button, name) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 16 16");
+  svg.setAttribute("aria-hidden", "true");
+  for (const data of ICON_PATHS[name]) {
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute("d", data);
+    svg.append(path);
+  }
+  button.replaceChildren(svg);
+}
+
+function newBubble(cls, copyLabel = "message", copyValue = null) {
+  const body = el("div", { className: "bubble-body" });
+  const copy = el("button", { type: "button", className: "copy-bubble",
+    ariaLabel: `Copy ${copyLabel}`, ariaLive: "polite", title: `Copy ${copyLabel}` });
+  setCopyIcon(copy, "copy");
+  copy.addEventListener("click", async () => {
+    try {
+      const text = copyValue ? copyValue() : copyableText(body);
+      await copyToClipboard(text);
+      setCopyIcon(copy, "check");
+      copy.title = "Copied";
+      copy.setAttribute("aria-label", "Copied");
+      copy.classList.add("copied");
+      window.setTimeout(() => {
+        setCopyIcon(copy, "copy");
+        copy.title = `Copy ${copyLabel}`;
+        copy.setAttribute("aria-label", `Copy ${copyLabel}`);
+        copy.classList.remove("copied");
+      }, 1400);
+    } catch {
+      setCopyIcon(copy, "fail");
+      copy.title = "Copy failed";
+      copy.setAttribute("aria-label", "Copy failed");
+      window.setTimeout(() => {
+        setCopyIcon(copy, "copy");
+        copy.title = `Copy ${copyLabel}`;
+        copy.setAttribute("aria-label", `Copy ${copyLabel}`);
+      }, 1400);
+    }
+  });
+  return { bubble: el("div", { className: "msg " + cls }, copy, body), body };
+}
+
+function bubble(cls, text, copyLabel = "message") {
+  const made = newBubble(cls, copyLabel);
+  made.body.textContent = text;
+  return made.bubble;
+}
+
+function appendInlineMarkdown(parent, text) {
+  const pattern = /(\*\*[^*\n]+\*\*|`[^`\n]+`|\[[^\]\n]+\]\(https?:\/\/[^)\s]+\)|\*[^*\n]+\*)/g;
+  let start = 0;
+  for (const match of text.matchAll(pattern)) {
+    if (match.index > start) parent.append(document.createTextNode(text.slice(start, match.index)));
+    const token = match[0];
+    if (token.startsWith("**")) {
+      parent.append(el("strong", { textContent: token.slice(2, -2) }));
+    } else if (token.startsWith("`")) {
+      parent.append(el("code", { textContent: token.slice(1, -1) }));
+    } else if (token.startsWith("[")) {
+      const split = token.indexOf("](");
+      const label = token.slice(1, split);
+      const href = token.slice(split + 2, -1);
+      const link = el("a", { textContent: label, href, target: "_blank", rel: "noopener noreferrer" });
+      const host = new URL(href).hostname;
+      link.title = `Opens ${host} in a new tab`;
+      parent.append(link, document.createTextNode(` (${host})`));
+    } else {
+      parent.append(el("em", { textContent: token.slice(1, -1) }));
+    }
+    start = match.index + token.length;
+  }
+  if (start < text.length) parent.append(document.createTextNode(text.slice(start)));
+}
+
+function renderMarkdown(target, markdown) {
+  const lines = String(markdown || "").replace(/\r/g, "").split("\n");
+  const fragment = document.createDocumentFragment();
+  const startsBlock = (line) => /^(#{1,6}\s|```|>\s?|[-*]\s|\d+\.\s)/.test(line);
+  let index = 0;
+  while (index < lines.length) {
+    const line = lines[index];
+    if (!line.trim()) { index += 1; continue; }
+    if (line.startsWith("```")) {
+      const language = line.slice(3).trim();
+      const codeLines = [];
+      index += 1;
+      while (index < lines.length && !lines[index].startsWith("```")) {
+        codeLines.push(lines[index]); index += 1;
+      }
+      if (index < lines.length) index += 1;
+      const code = el("code", { textContent: codeLines.join("\n") });
+      if (language) code.className = `language-${language.replace(/[^a-z0-9_-]/gi, "")}`;
+      fragment.append(el("pre", {}, code));
+      continue;
+    }
+    const heading = line.match(/^(#{1,6})\s+(.+)$/);
+    if (heading) {
+      const node = el(`h${heading[1].length}`);
+      appendInlineMarkdown(node, heading[2]); fragment.append(node); index += 1; continue;
+    }
+    if (/^>\s?/.test(line)) {
+      const quote = [];
+      while (index < lines.length && /^>\s?/.test(lines[index])) {
+        quote.push(lines[index].replace(/^>\s?/, "")); index += 1;
+      }
+      const node = el("blockquote"); appendInlineMarkdown(node, quote.join(" ")); fragment.append(node); continue;
+    }
+    const listMatch = line.match(/^([-*]|\d+\.)\s+(.+)$/);
+    if (listMatch) {
+      const ordered = /\d+\./.test(listMatch[1]);
+      const list = el(ordered ? "ol" : "ul");
+      while (index < lines.length) {
+        const item = lines[index].match(/^([-*]|\d+\.)\s+(.+)$/);
+        if (!item || /\d+\./.test(item[1]) !== ordered) break;
+        const li = el("li"); appendInlineMarkdown(li, item[2]); list.append(li); index += 1;
+      }
+      fragment.append(list); continue;
+    }
+    const paragraph = [line.trim()];
+    index += 1;
+    while (index < lines.length && lines[index].trim() && !startsBlock(lines[index])) {
+      paragraph.push(lines[index].trim()); index += 1;
+    }
+    const node = el("p"); appendInlineMarkdown(node, paragraph.join(" ")); fragment.append(node);
+  }
+  target.replaceChildren(fragment);
+}
+
+function agentToolCallItem(result, index, pending = false) {
+  const renderedToolAnswer = el("div", { className: "answer-markdown" });
+  renderMarkdown(renderedToolAnswer, pending ? "Running..." : result.answer);
+  let answerKids;
+  if (pending) {
+    answerKids = [renderedToolAnswer];
+  } else {
+    const label = el("span", { className: "agent-search-answer-label", textContent: "Answer:" });
+    const firstBlock = renderedToolAnswer.firstElementChild;
+    if (firstBlock?.tagName === "P") {
+      firstBlock.prepend(label, document.createTextNode(" "));
+    } else {
+      renderedToolAnswer.prepend(el("div", {}, label));
+    }
+    answerKids = [renderedToolAnswer];
+  }
+  if (!pending) {
+    answerKids.push(el("div", { className: "agent-search-source", textContent:
+      `Micro-theory: ${result.micro_theory?.title || "none (this tool call found no answer)"}` }));
+  }
+  const answer = el("div", { className: "agent-search-answer" }, ...answerKids);
+  return el("div", { className: pending ? "agent-search pending" : "agent-search" },
+    el("div", { className: "agent-search-question", textContent:
+      `Tool call ${index + 1} · ${result.agent_question || "Tool question unavailable"}` }),
+    answer);
+}
+
+function agentToolCallBubble(result, index, pending = false) {
+  const made = newBubble(
+    `bot trace agent-tool-call-bubble${pending ? " status" : ""}`,
+    `Tool call ${index + 1} details`,
+    pending ? null : () => toolCallDetailsMarkdown(result, index),
+  );
+  made.body.append(agentToolCallItem(result, index, pending));
+  return made.bubble;
+}
+
+function markPendingToolCallsFailed(toolCalls) {
+  for (const [toolCall, bubble] of toolCalls.entries()) {
+    const pending = bubble.querySelector(".agent-search.pending");
+    if (!pending) continue;
+    pending.classList.remove("pending");
+    bubble.classList.remove("status");
+    pending.querySelector(".agent-search-answer-label").textContent =
+      `Tool call ${toolCall} did not finish`;
+    renderMarkdown(pending.querySelector(".answer-markdown"), "This tool call did not finish.");
+  }
+}
+
+function answerCostLines(cost) {
+  if (!cost) return ["Cost not recorded"];
+  const kiroUsd = Number(cost.kiro_usd || 0);
+  const bedrockUsd = Number(cost.bedrock_estimated_usd || 0);
+  const totalUsd = Number(cost.total_estimated_usd ?? (kiroUsd + bedrockUsd));
+  return [
+    `Wall-clock time: ${Number(cost.wall_seconds || 0).toFixed(3)} seconds`,
+    `kiro-cli: ${Number(cost.kiro_credits || 0).toFixed(3)} credits ($${kiroUsd.toFixed(kiroUsd < .01 ? 6 : 4)})`,
+    `Bedrock: $${bedrockUsd.toFixed(bedrockUsd < .01 ? 6 : 4)} (${Number(cost.bedrock_input_tokens || 0).toLocaleString()} input, ${Number(cost.bedrock_output_tokens || 0).toLocaleString()} output tokens)`,
+    `Total model cost: $${totalUsd.toFixed(totalUsd < .01 ? 6 : 4)}`,
+  ];
+}
+
+function toolCallDetailsMarkdown(result, index, heading = "##") {
+  const section = heading + "#";
+  const atoms = (result.answer_atoms || []).map((item) =>
+    item.atom + (item.certain ? "" : "   % possible: holds in some answer sets, not all"));
+  const parts = [
+    `${heading} Tool call ${index + 1} details`,
+    `- Micro-theory: **${result.micro_theory?.title || "none (this tool call found no answer)"}**`,
+    `${section} Time and cost`,
+    ...answerCostLines(result.cost).map((line) => `- ${line}`),
+    `${section} Clingo input`, "```clingo", result.query || "% no query was written", "```",
+    `${section} Clingo output`, "```clingo",
+    atoms.join("\n") || "% no ans(...) atom was derived", "```",
+  ];
+  if (result.tried?.length) {
+    parts.push(`${section} Micro-theories checked`,
+      ...result.tried.map((item) => `- ${item.title}: ${item.similarity.toFixed(3)}${item.answered ? " — answered" : " — no answer"}`));
+  }
+  if (result.support?.length) {
+    parts.push(`${section} Theory statements behind this tool result`);
+    for (const support of result.support) {
+      parts.push(`- \`${support.atom}\`${support.certain ? "" : " *(possible, not certain)*"}`);
+      if (!support.statements.length) parts.push("  - No directly asserting statement was found.");
+      for (const st of support.statements) {
+        parts.push(`  - \`${st.statement}\``);
+        parts.push(`    - s${st.sid}: ${st.rule ? `Rule that derives ${support.atom}. ` : ""}${st.sentence}`);
+      }
+    }
+  }
+  return parts.join("\n");
+}
+
+function agentToolDetails(result, index) {
+  const details = el("details", {}, el("summary", { textContent: `Tool call ${index + 1} details` }));
+  const body = el("div", { className: "agent-tool-details" });
+  body.append(el("div", { className: "note", textContent:
+    `Micro-theory: ${result.micro_theory?.title || "none (this tool call found no answer)"}` }));
+  body.append(el("div", { className: "label", textContent: "Time and cost" }),
+    el("ul", { className: "cost-list" }, ...answerCostLines(result.cost).map((line) =>
+      el("li", { textContent: line }))));
+  if (result.tried?.length > 1) {
+    const routing = el("details", {}, el("summary", { textContent:
+      `Micro-theories checked (${result.tried.length})` }));
+    routing.append(el("ul", {}, ...result.tried.map((item) => el("li", { textContent:
+      `${item.title}: ${item.similarity.toFixed(3)} — ${item.answered ? "answered" : "no answer"}` }))));
+    body.append(routing);
+  }
+  if (result.error) body.append(el("div", { className: "note bad", textContent: "The query was rejected: " + result.error }));
+  else if (result.retried) body.append(el("div", { className: "note warn", textContent: "The first query was rejected and written again." }));
+  const atoms = (result.answer_atoms || []).map((item) =>
+    item.atom + (item.certain ? "" : "   % possible: holds in some answer sets, not all"));
+  body.append(el("div", { className: "label", textContent: "Clingo input" }),
+    el("pre", { textContent: result.query || "% no query was written" }),
+    el("div", { className: "label", textContent: "Clingo output" }),
+    el("pre", { textContent: atoms.join("\n") || "% no ans(...) atom was derived" }));
+  if (result.support?.length) {
+    const supportDetails = el("details", {}, el("summary", { textContent:
+      `Theory statements behind this tool result (${result.support.length})` }));
+    for (const support of result.support) {
+      const box = el("div", { className: "why" });
+      if (!support.statements.length) box.append(el("span", { className: "stmt", textContent: support.atom + "." }));
+      for (const st of support.statements) {
+        box.append(el("span", { className: "stmt", textContent: st.statement }),
+          el("div", { className: "sent" },
+            el("button", { type: "button", textContent: "s" + st.sid,
+              title: "Show this sentence in the theory",
+              onclick: () => jumpTo(st.sid, result.micro_theory?.id) }),
+            (st.rule ? "Rule that derives " + support.atom + ". " : "") + st.sentence));
+      }
+      if (!support.certain) box.append(el("div", { className: "note warn", textContent: "Possible, not certain." }));
+      supportDetails.append(box);
+    }
+    body.append(supportDetails);
+  }
+  details.append(body);
+  return details;
+}
+
+function internalMarkdown(r, atoms) {
+  const parts = ["## Internal workings"];
+  if (r.error) parts.push(`> Query rejected: ${r.error}`);
+  else if (r.retried) parts.push("> The first query was rejected and written again.");
+  if (r.micro_theory && !r.agent_tool_results?.length) {
+    parts.push(`> Micro-theory used: **${r.micro_theory.title}** (similarity ${r.micro_theory.similarity.toFixed(3)})`);
+  }
+  if (r.agent_tool_results?.length) {
+    parts.push("> The final answer combines all tool results. No single clingo trace proves the combined answer.");
+    r.agent_tool_results.forEach((result, index) => {
+      parts.push(toolCallDetailsMarkdown(result, index, "###"));
+    });
+  }
+  if (!r.agent_tool_results?.length && r.tried?.length) {
+    parts.push("### Micro-theories tried",
+      ...r.tried.map((item) => `- ${item.title}: ${item.similarity.toFixed(3)}${item.answered ? " — answered" : " — no answer"}`));
+  }
+  if (!r.agent_tool_results?.length && r.agent_steps?.length) {
+    parts.push("### Order of steps",
+      ...r.agent_steps.map((step) => `- ${step.action || step.observation}`));
+  }
+  parts.push(r.agent_tool_results?.length ? "### Total time and cost" : "### Time and cost",
+    ...answerCostLines(r.cost).map((line) => `- ${line}`));
+  if (!r.agent_tool_results?.length) {
+    parts.push("### Question in clingo", "```clingo", r.query || "% no query was written", "```",
+               "### Answer in clingo", "```clingo",
+               atoms.join("\n") || "% no ans(...) atom was derived", "```");
+    if (r.support.length) {
+      parts.push("### Theory statements behind the answer");
+      for (const support of r.support) {
+        parts.push(`- \`${support.atom}\`${support.certain ? "" : " *(possible, not certain)*"}`);
+        if (!support.statements.length) parts.push("  - No directly asserting statement was found.");
+        for (const st of support.statements) {
+          parts.push(`  - \`${st.statement}\``);
+          parts.push(`    - s${st.sid}: ${st.rule ? `Rule that derives ${support.atom}. ` : ""}${st.sentence}`);
+        }
+      }
+    }
+  }
+  return parts.join("\n");
+}
+
+function botBubbles(r) {
+  const atoms = r.answer_atoms.map((a) => a.atom + (a.certain ? "" : "   % possible: holds in some answer sets, not all"));
+  const trace = newBubble("bot trace", "internal workings as Markdown", () => internalMarkdown(r, atoms));
+  const details = el("details", { className: "trace-details" });
+  const b = el("div", { className: "trace-content" });
+  const toolCallCount = r.agent_tool_results?.length;
+  details.append(el("summary", { textContent: toolCallCount
+    ? `Internal workings: how this answer was found (${toolCallCount} tool ${toolCallCount === 1 ? "call" : "calls"})`
+    : "Internal workings" }), b);
+  trace.body.append(details);
+  if (r.micro_theory && !r.agent_tool_results?.length) {
+    b.append(el("div", { className: "note", textContent:
+      `Micro-theory used: ${r.micro_theory.title} (similarity ${r.micro_theory.similarity.toFixed(3)})` }));
+  }
+  if (r.agent_tool_results?.length) {
+    b.append(el("div", { className: "note", textContent:
+      "The final answer combines all tool results. The details below show each tool call's cost and clingo input/output without repeating its question and answer." }));
+    r.agent_tool_results.forEach((result, index) => b.append(agentToolDetails(result, index)));
+  }
+  if (!r.agent_tool_results?.length && r.tried?.length > 1) {
+    const routing = el("details", {}, el("summary", { textContent:
+      `Micro-theories tried (${r.tried.length})` }));
+    routing.append(el("ul", {}, ...r.tried.map((item) => el("li", { textContent:
+      `${item.title}: ${item.similarity.toFixed(3)} — ${item.answered ? "answered" : "no answer"}` }))));
+    b.append(routing);
+  }
+  b.append(el("div", { className: "label", textContent:
+      r.agent_tool_results?.length ? "Total time and cost" : "Time and cost" }),
+    el("ul", { className: "cost-list" }, ...answerCostLines(r.cost).map((line) =>
+      el("li", { textContent: line }))));
+  if (!r.agent_tool_results?.length) {
+    if (r.error) b.append(el("div", { className: "note bad", textContent: "The query was rejected: " + r.error }));
+    else if (r.retried) b.append(el("div", { className: "note warn", textContent: "The first query was rejected and written again." }));
+
+    b.append(el("div", { className: "label", textContent: "Question in clingo" }),
+             el("pre", { textContent: r.query || "% no query was written" }),
+             el("div", { className: "label", textContent: "Answer in clingo" }),
+             el("pre", { textContent: atoms.join("\n") || "% no ans(...) atom was derived" }));
+
+    if (r.support.length) {
+      const d = el("details", {}, el("summary", { textContent:
+        `Theory statements behind the answer (${r.support.length})` }));
+      for (const s of r.support) {
+        const box = el("div", { className: "why" });
+        if (!s.statements.length) box.append(el("span", { className: "stmt", textContent: s.atom + "." }));
+        for (const st of s.statements) {
+          box.append(el("span", { className: "stmt", textContent: st.statement }),
+            el("div", { className: "sent" },
+              el("button", { type: "button", textContent: "s" + st.sid,
+                title: "Show this sentence in the theory",
+                onclick: () => jumpTo(st.sid, r.micro_theory?.id) }),
+              (st.rule ? "Rule that derives " + s.atom + ". " : "") + st.sentence));
+        }
+        if (!s.certain) box.append(el("div", { className: "note warn", textContent: "Possible, not certain." }));
+        d.append(box);
+      }
+      b.append(d);
+    }
+  }
+  const answer = newBubble("bot answer", "question and answer as Markdown",
+    () => `## Question\n${r.question}\n## Answer\n${r.answer}\n`);
+  const renderedAnswer = el("div", { className: "answer-markdown" });
+  renderMarkdown(renderedAnswer, r.answer);
+  const answerKids = [];
+  if (!r.agent_tool_results?.length) {
+    answerKids.push(el("div", { className: "bubble-heading", textContent: "Answer" }));
+  }
+  answerKids.push(renderedAnswer,
+    el("div", { className: "note warn", textContent: r.medical_disclaimer }));
+  answer.body.append(...answerKids);
+  return [trace.bubble, answer.bubble];
+}
+
+$("lucky").addEventListener("change", () => {
+  if (!$("lucky").value) return;
+  $("q").value = $("lucky").value;
+  $("lucky").value = "";
+  $("askForm").requestSubmit($("send"));
+});
+
+$("askForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const q = $("q").value.trim();
+  if (!q) return;
+  const id = current, t = here();
+  const sendLabel = $("send").textContent;
+  t.log.push(bubble("user", q, "your question"));
+  $("q").value = ""; $("send").disabled = true;
+  $("askForm").setAttribute("aria-busy", "true");
+  if (t.info.agentic) $("send").textContent = "Working…";
+
+  let pending = null;
+  const liveToolCalls = new Map();
+  if (!t.info.agentic) {
+    pending = el("div", { className: "msg bot trace status" },
+      el("div", { className: "bubble-body", textContent: "Writing a query and running clingo…" }));
+    t.log.push(pending);
+  }
+  renderLog();
+
+  let replies;
+  try {
+    let response;
+    if (t.info.agentic) {
+      response = await streamAgentic(
+        q,
+        (result, toolCall) => {
+          const toolBubble = agentToolCallBubble(result, toolCall - 1, true);
+          liveToolCalls.set(toolCall, toolBubble);
+          t.log.push(toolBubble);
+          if (current === id) {
+            $("log").append(toolBubble);
+            $("log").scrollTop = $("log").scrollHeight;
+          }
+        },
+        (result, toolCall) => {
+          const completed = agentToolCallBubble(result, toolCall - 1);
+          const pendingBubble = liveToolCalls.get(toolCall);
+          const pendingAt = pendingBubble ? t.log.indexOf(pendingBubble) : -1;
+          if (pendingAt >= 0) {
+            t.log[pendingAt] = completed;
+            if (current === id) pendingBubble.replaceWith(completed);
+          } else {
+            t.log.push(completed);
+            if (current === id) $("log").append(completed);
+          }
+          liveToolCalls.set(toolCall, completed);
+          if (current === id) $("log").scrollTop = $("log").scrollHeight;
+        },
+      );
+    } else {
+      const endpoint = t.info.uber ? "/api/ask" : `/api/theories/${encodeURIComponent(id)}/ask`;
+      response = await api(endpoint, { method: "POST", body: JSON.stringify({ question: q }) });
+    }
+    replies = botBubbles(response);
+  } catch {
+    markPendingToolCallsFailed(liveToolCalls);
+    replies = [bubble("bot answer", "Something went wrong. Please try again.", "error")];
+  }
+
+  const pendingAt = pending ? t.log.indexOf(pending) : -1;
+  if (pendingAt >= 0) t.log.splice(pendingAt, 1, ...replies);
+  else t.log.push(...replies); // Agentic tool-call bubbles remain above Internal workings.
+  $("send").textContent = sendLabel;
+  $("send").disabled = false;
+  $("askForm").removeAttribute("aria-busy");
+  if (current === id) renderLog(); // the answer stays with its theory if the tab changed meanwhile
+});
+
+// ---------------------------------------------------------------- theory
+async function loadProgram() {
+  const id = current, t = here();
+  if (!t.sentences) {
+    $("program").replaceChildren(el("p", { className: "hint sentence", textContent: "Loading…" }));
+    try {
+      t.theory = await api(`/api/theories/${encodeURIComponent(id)}`);
+      t.sentences = t.theory.sentences;
+    }
+    catch (err) { $("program").replaceChildren(el("p", { className: "err sentence", textContent: err.message })); return; }
+  }
+  if (current === id && t.view === "program") renderProgram();
+}
+
+function money(value) {
+  const amount = Number(value || 0);
+  return "$" + amount.toFixed(amount && amount < 0.01 ? 4 : 2);
+}
+
+const INFO_HELP = {
+  "Sentences": "Source sentences that have at least one ASP statement in this theory.",
+  "Statements": "ASP facts, rules, defaults and choices stored in the theory after duplicate statements and contradictions are handled.",
+  "Predicates": "Distinct predicate signatures (name plus arity) used by the theory.",
+  "Generated questions": "Grounded question-answer pairs generated from the source sentences and retained after the grounding check.",
+  "Answer evaluation": "A sample of generated questions answered by the query writer, clingo and verbalizer, then graded by an LLM. These questions are source-derived, not held out.",
+  "Yes/no evaluation": "Every generated yes/no question answered by the system and graded by an LLM. An unstated claim is no answer, not no.",
+  "Claims captured": "The faithfulness judge's share of source claims fully represented by the ASP statements. Not every theory has a full faithfulness pass.",
+  "Statements supported": "The share of ASP statements the faithfulness judge found directly supported by their source sentence.",
+  "Rejected statements": "Statements that still failed parsing, grounding or naming checks after the allowed rewrite attempts. They are not in the theory.",
+  "Quantity findings to review": "A report-only LLM check flags statements whose quantity word may count a different thing from the sentence, or whose sentence may give no such quantity. It does not change the theory because the check is noisy; a person should review each finding.",
+  "kiro-cli build cost": "Credits used to build this theory, shown with dollars at $0.04 per credit. The total includes the stages recorded in its build metadata.",
+  "Bedrock build cost": "Estimated Bedrock cost incurred while building this theory, calculated from recorded input and output tokens. It is zero when the build used kiro-cli."
+};
+
+function showMetricInfo(label, explanation) {
+  $("metricInfoTitle").textContent = label;
+  $("metricInfoBody").textContent = explanation;
+  $("metricInfoDialog").showModal();
+}
+
+function infoItem(label, value) {
+  const term = el("dt", {}, label);
+  const explanation = INFO_HELP[label];
+  if (explanation) {
+    term.append(el("button", { type: "button", className: "metric-help", textContent: "ⓘ",
+      ariaLabel: `About ${label}`, title: `About ${label}`,
+      onclick: () => showMetricInfo(label, explanation) }));
+  }
+  return el("div", {}, term, el("dd", { textContent: value }));
+}
+
+function percent(value) {
+  return value == null ? "Not measured" : (Number(value) * 100).toFixed(1) + "%";
+}
+
+function evaluationText(result) {
+  return result
+    ? `${result.correct} of ${result.questions} correct (${percent(result.accuracy)}); ${result.incorrect} incorrect; ${result.no_answer} no answer`
+    : "Not measured";
+}
+
+function renderTheoryInfo() {
+  const o = here().theory;
+  const costs = o.build?.costs;
+  const quality = o.quality;
+  const kiro = costs
+    ? `${Number(costs.kiro_credits || 0).toFixed(2)} credits (${money(costs.kiro_usd)})${costs.kiro_estimated ? " estimated" : ""}`
+    : "Not recorded";
+  const bedrockBuild = costs
+    ? `${money(costs.bedrock_estimated_usd)} (${(costs.bedrock_input_tokens || 0).toLocaleString()} input, ${(costs.bedrock_output_tokens || 0).toLocaleString()} output tokens)`
+    : "Not recorded";
+  const items = [
+    infoItem("Sentences", o.sentences.length.toLocaleString()),
+    infoItem("Statements", o.statements.toLocaleString()),
+    infoItem("Predicates", o.predicates.toLocaleString()),
+  ];
+  items.push(
+    infoItem("Generated questions", quality ? quality.questions_generated.toLocaleString() : "Not recorded"),
+    infoItem("Answer evaluation", evaluationText(quality?.answer_evaluation)),
+    infoItem("Yes/no evaluation", evaluationText(quality?.yesno_evaluation)),
+    infoItem("Claims captured", percent(quality?.faithfulness?.claim_coverage)),
+    infoItem("Statements supported", percent(quality?.faithfulness?.statement_soundness)),
+    infoItem("Rejected statements", quality ? quality.statements_rejected.toLocaleString() : "Not recorded"),
+    infoItem("Quantity findings to review", quality ? quality.quantity_findings.toLocaleString() : "Not recorded"),
+    infoItem("kiro-cli build cost", kiro),
+    infoItem("Bedrock build cost", bedrockBuild));
+  const grid = el("dl", { className: "info-grid" }, ...items);
+  const notes = [costs?.note || costs?.bedrock_cost_note ||
+    "Build costs were not recorded for this theory."];
+  if (quality?.note) notes.push(quality.note);
+  $("theoryInfo").replaceChildren(el("h2", { textContent: o.title + " theory" }), grid,
+    ...notes.map((note) => el("p", { className: "info-note", textContent: note })));
+}
+
+function renderProgram() {
+  const t = here();
+  renderTheoryInfo();
+  const words = (t.filter || "").toLowerCase().split(/\s+/).filter(Boolean);
+  const keep = t.sentences.filter((s) => {
+    const hay = (`s${s.sid} ` + s.text + " " + s.statements.join(" ")).toLowerCase();
+    return words.every((w) => (/^s\d+$/.test(w) ? w === "s" + s.sid : hay.includes(w)));
+  });
+  $("shown").textContent = words.length ? `${keep.length} of ${t.sentences.length} sentences` : "";
+  $("program").replaceChildren(...keep.map((s) =>
+    el("div", { className: "sentence" + (s.sid === t.marked ? " marked" : ""), id: "s" + s.sid },
+      el("div", { className: "text", textContent: `% s${s.sid}: ${s.text}` }),
+      ...(s.statements.length
+        ? s.statements.map((st) => el("code", { className: "stmt", textContent: st }))
+        : [el("span", { className: "hint stmt", textContent: "% no ASP statements" })]))));
+  if (!keep.length) $("program").append(el("p", { className: "hint sentence", textContent: "No sentence matches." }));
+  const mark = t.marked != null && $("s" + t.marked);
+  if (mark) mark.scrollIntoView({ block: "center" });
+}
+$("filter").addEventListener("input", () => { const t = here(); t.filter = $("filter").value; t.marked = null; renderProgram(); });
+
+// ---------------------------------------------------------------- source document
+async function loadSource() {
+  const id = current, t = here();
+  if (!t.source) {
+    $("sourceDoc").replaceChildren(el("p", { className: "hint sentence", textContent: "Loading…" }));
+    try { t.source = (await api(`/api/theories/${encodeURIComponent(id)}/source`)).sentences; }
+    catch (err) { $("sourceDoc").replaceChildren(el("p", { className: "err sentence", textContent: err.message })); return; }
+  }
+  if (current === id && t.view === "source") renderSource();
+}
+
+function renderSource() {
+  const t = here();
+  const theoryId = current;
+  const rows = t.source.map((row) => el("tr", {},
+    el("td", { textContent: row.original }),
+    el("td", { className: row.original === row.decontextualized ? "same" : "",
+               textContent: row.decontextualized }),
+    el("td", {}, el("button", { type: "button", className: "view-in-theory",
+      textContent: "View in theory", onclick: () => jumpTo(row.sid, theoryId) }))));
+  const table = el("table", { className: "source-table" },
+    el("caption", { textContent: "The decontextualized sentence adds names or context needed to read it by itself. Grey text is unchanged." }),
+    el("thead", {}, el("tr", {},
+      el("th", { scope: "col", textContent: "Original sentence" }),
+      el("th", { scope: "col", textContent: "Decontextualized sentence" }),
+      el("th", { scope: "col", textContent: "Theory" }))),
+    el("tbody", {}, ...rows));
+  $("sourceDoc").replaceChildren(table);
+}
+
+// From a statement under an answer to its sentence in the theory.
+function jumpTo(sid, theoryId = null) {
+  if (theoryId && tabs.has(theoryId) && !openIds.includes(theoryId)) {
+    openIds.push(theoryId);
+    renderTabs();
+  }
+  if (theoryId && tabs.has(theoryId) && current !== theoryId) selectTab(theoryId);
+  const t = here();
+  t.filter = ""; $("filter").value = ""; t.marked = sid;
+  showView("program");
+}
+
+// ---------------------------------------------------------------- start
+async function start() {
+  $("login").classList.add("hidden");
+  $("app").classList.remove("hidden");
+  $("who").textContent = session ? emailOf(session.id) : "local";
+  const [list, statistics] = await Promise.all([api("/api/theories"), api("/api/statistics")]);
+  $("statisticsBody").textContent = `${statistics.theories} micro-theories, construction cost/micro-theory ${money(statistics.mean_build_usd)} (± ${money(statistics.stddev_build_usd)}), total cost ${money(statistics.total_build_usd)}`;
+  $("statisticsCopy").disabled = false;
+  $("statisticsOpen").disabled = false;
+  const allTabs = [
+    { id: "agentic", title: "Agentic Chat", agentic: true, questions: [] },
+    { id: "uber", title: "Simple Chat", uber: true, questions: [] },
+    ...list,
+  ];
+  for (const info of allTabs) {
+    tabs.set(info.id, { info, view: "chat", log: [], sentences: null, theory: null, source: null,
+                        filter: "", draft: "", marked: null });
+  }
+  openIds = allTabs.map((info) => info.id);
+  renderTabs();
+  selectTab("agentic");
+}
+
+(async () => {
+  cfg = await (await fetch("/config.json")).json();
+  if (!cfg.region || !cfg.clientId || !cfg.hostedUiDomain || !cfg.redirectUri) return start();
+  try {
+    if (await completeLogin()) return start();
+    if (await refreshSession()) return start();
+  } catch (err) {
+    $("loginErr").textContent = err.message;
+  }
+  $("login").classList.remove("hidden");
+})();
+</script>
+</body>
+</html>

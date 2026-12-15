@@ -1,0 +1,205 @@
+{"sid": 64, "stmt": "evidence_suggests(diarrhea,impact_on_mental_development)."}
+{"sid": 64, "stmt": "evidence_suggests(diarrhea,impact_on_health)."}
+{"sid": 64, "stmt": "impact(diarrhea,mental_development,significant)."}
+{"sid": 64, "stmt": "impact(diarrhea,health,significant)."}
+{"sid": 64, "stmt": "shown(children_with_severe_diarrhea,lower_intelligence_test_scores)."}
+{"sid": 64, "stmt": "test_score(children_with_severe_diarrhea,intelligence,significantly_lower)."}
+{"sid": 64, "stmt": "controlled_for(test_score_finding,helminth_infection)."}
+{"sid": 64, "stmt": "controlled_for(test_score_finding,early_breastfeeding)."}
+{"sid": 65, "stmt": "{ causes(diarrhea,electrolyte_imbalance) }."}
+{"sid": 65, "stmt": "{ causes(diarrhea,kidney_impairment) }."}
+{"sid": 65, "stmt": "{ causes(diarrhea,dehydration) }."}
+{"sid": 65, "stmt": "{ causes(diarrhea,defective_immune_response) }."}
+{"sid": 66, "stmt": "purpose(oral_drug,therapeutic_effect)."}
+{"sid": 67, "stmt": "treats_by(clinician,diarrhea,dosage_reduction)."}
+{"sid": 67, "stmt": "treats_by(clinician,diarrhea,dosing_schedule_change)."}
+{"sid": 67, "stmt": "treats_by(clinician,diarrhea,drug_discontinuation)."}
+{"sid": 67, "stmt": "treats_by(clinician,diarrhea,rehydration)."}
+{"sid": 68, "stmt": "-often(effective(diarrhea_control_intervention))."}
+{"sid": 69, "stmt": "{ effect_on(diarrhea,quality_of_life,profound) }."}
+{"sid": 69, "stmt": "because(effect_on(diarrhea,quality_of_life,profound),fecal_incontinence_placement_factor)."}
+{"sid": 69, "stmt": "is_a(nursing_home,long_term_care_facility)."}
+{"sid": 70, "stmt": "occurs_in(ingested_material_inundation,latter_stages_of_digestion)."}
+{"sid": 70, "stmt": "inundated_with(ingested_material,water)."}
+{"sid": 70, "stmt": "inundated_with(ingested_material,digestive_fluid)."}
+{"sid": 70, "stmt": "example_of(gastric_acid,digestive_fluid)."}
+{"sid": 70, "stmt": "example_of(bile,digestive_fluid)."}
+{"sid": 70, "stmt": "example_of(digestive_enzyme,digestive_fluid)."}
+{"sid": 70, "stmt": "used_to(digestive_fluid,break_down_ingested_material)."}
+{"sid": 70, "stmt": "breaks_down_into(ingested_material,nutrient_component)."}
+{"sid": 70, "stmt": "absorbed_into(nutrient_component,bloodstream)."}
+{"sid": 70, "stmt": "absorbed_via(nutrient_component,intestinal_tract,small_intestine)."}
+{"sid": 71, "stmt": "reabsorbs(large_intestine,water,waste_product)."}
+{"sid": 71, "stmt": "reabsorbs(large_intestine,digestive_solvent,waste_product)."}
+{"sid": 71, "stmt": "occurs_before(reabsorption,defecation)."}
+{"sid": 71, "stmt": "used_to(reabsorption,maintain_hydration)."}
+{"sid": 71, "stmt": "used_to(reabsorption,maintain_equilibrium)."}
+{"sid": 72, "stmt": "absorbs_insufficiently(large_intestine,water)."}
+{"sid": 72, "stmt": "absorbs_insufficiently(large_intestine,digestive_fluid)."}
+{"sid": 72, "stmt": "prevented_for(large_intestine,any_reason)."}
+{"sid": 72, "stmt": "results_in(diarrhea,liquid_bowel_movement)."}
+{"sid": 72, "stmt": "alias(liquid_bowel_movement,loose_bowel_movement)."}
+{"sid": 73, "stmt": "cause(viral_gastroenteritis,acute_diarrhea) :- not -cause(viral_gastroenteritis,acute_diarrhea)."}
+{"sid": 73, "stmt": "involves(viral_gastroenteritis,rotavirus)."}
+{"sid": 73, "stmt": "accounts_for(rotavirus,acute_diarrhea,40,percent,children,age(below,5,years))."}
+{"sid": 74, "stmt": "predominates(bacterial_infection,diarrhea,travelers)."}
+{"sid": 75, "stmt": "{ causes(toxin,acute_diarrhea) }."}
+{"sid": 75, "stmt": "example_of(mushroom_poisoning,toxin)."}
+{"sid": 75, "stmt": "{ causes(drug,acute_diarrhea) }."}
+{"sid": 76, "stmt": "{ part_of_presentation(chronic_diarrhea,chronic_intestinal_condition) }."}
+{"sid": 77, "stmt": "common(causes(ulcerative_colitis,chronic_diarrhea))."}
+{"sid": 77, "stmt": "common(causes(crohn_disease,chronic_diarrhea))."}
+{"sid": 77, "stmt": "common(causes(microscopic_colitis,chronic_diarrhea))."}
+{"sid": 77, "stmt": "common(causes(celiac_disease,chronic_diarrhea))."}
+{"sid": 77, "stmt": "common(causes(irritable_bowel_syndrome,chronic_diarrhea))."}
+{"sid": 77, "stmt": "common(causes(bile_acid_malabsorption,chronic_diarrhea))."}
+{"sid": 78, "stmt": "has_many(infectious_diarrhea,cause,many)."}
+{"sid": 78, "stmt": "causes(virus,infectious_diarrhea)."}
+{"sid": 78, "stmt": "causes(bacteria,infectious_diarrhea)."}
+{"sid": 78, "stmt": "causes(parasite,infectious_diarrhea)."}
+{"sid": 79, "stmt": "frequently_called(infectious_diarrhea,gastroenteritis)."}
+{"sid": 80, "stmt": "most_common_cause(norovirus,viral_diarrhea,adults)."}
+{"sid": 80, "stmt": "most_common_cause(rotavirus,viral_diarrhea,children,age(below,5,years))."}
+{"sid": 81, "stmt": "causes(adenovirus_type_40,viral_diarrhea)."}
+{"sid": 81, "stmt": "causes(adenovirus_type_41,viral_diarrhea)."}
+{"sid": 81, "stmt": "causes(astrovirus,viral_diarrhea)."}
+{"sid": 82, "stmt": "most_common_cause(shiga_toxin_e_coli,infectious_bloody_diarrhea,united_states)."}
+{"sid": 82, "stmt": "example_of(e_coli_o157_h7,shiga_toxin_e_coli)."}
+{"sid": 83, "stmt": "common(causes(campylobacter,bacterial_diarrhea))."}
+{"sid": 83, "stmt": "frequent(causes(salmonella,bacterial_diarrhea))."}
+{"sid": 83, "stmt": "frequent(causes(shigella,bacterial_diarrhea))."}
+{"sid": 83, "stmt": "frequent(causes(escherichia_coli_strain,bacterial_diarrhea))."}
+{"sid": 84, "stmt": "often(causes(clostridioides_difficile_toxin,severe_diarrhea))."}
+{"sid": 84, "stmt": "applies_to(clostridioides_difficile_toxin,elderly)."}
+{"sid": 84, "stmt": "particularly(applies_to(clostridioides_difficile_toxin,antibiotic_treated_elderly))."}
+{"sid": 84, "stmt": "treated_for(antibiotic_treated_elderly,unrelated_infection)."}
+{"sid": 85, "stmt": "frequently(causes(parasite,chronic_infection_diarrhea))."}
+{"sid": 85, "stmt": "example_of(protozoa,parasite)."}
+{"sid": 85, "stmt": "example_of(cryptosporidium,protozoa)."}
+{"sid": 85, "stmt": "example_of(giardia,protozoa)."}
+{"sid": 85, "stmt": "example_of(entamoeba_histolytica,protozoa)."}
+{"sid": 85, "stmt": "example_of(blastocystis,protozoa)."}
+{"sid": 85, "stmt": "example_of(cyclospora_cayetanensis,protozoa)."}
+{"sid": 86, "stmt": "is_a(nitazoxanide,broad_spectrum_antiparasitic)."}
+{"sid": 86, "stmt": "efficacy(nitazoxanide,diarrhea_causing_parasite,many)."}
+{"sid": 87, "stmt": "{ exacerbates(parasite,diarrhea_symptom) }."}
+{"sid": 87, "stmt": "{ exacerbates(bacterial_toxin,diarrhea_symptom) }."}
+{"sid": 88, "stmt": "recovers_in(healthy_person,viral_diarrhea,few,days) :- not -recovers_in(healthy_person,viral_diarrhea,few,days)."}
+{"sid": 88, "stmt": "condition(sanitary_living,ample_food)."}
+{"sid": 88, "stmt": "condition(sanitary_living,clean_water_supply)."}
+{"sid": 89, "stmt": "{ leads_to(diarrhea,severe_dehydration,ill_individual) }."}
+{"sid": 89, "stmt": "{ leads_to(diarrhea,severe_dehydration,malnourished_individual) }."}
+{"sid": 89, "stmt": "{ life_threatening(diarrhea,ill_individual) }."}
+{"sid": 89, "stmt": "{ life_threatening(diarrhea,malnourished_individual) }."}
+{"sid": 90, "stmt": "leading_cause(open_defecation,infectious_diarrhea_death)."}
+{"sid": 91, "stmt": "indicator(poverty,infectious_diarrhea_rate,good)."}
+{"sid": 92, "stmt": "-stems_from(poverty_diarrhea_association,poverty_itself)."}
+{"sid": 92, "stmt": "stems_from(poverty_diarrhea_association,living_conditions_of_poor)."}
+{"sid": 93, "stmt": "compromises(resource_absence,defense_against_infectious_diarrhea,poor)."}
+{"sid": 94, "stmt": "associated_with(poverty,poor_housing)."}
+{"sid": 94, "stmt": "associated_with(poverty,crowding)."}
+{"sid": 94, "stmt": "associated_with(poverty,dirt_floor)."}
+{"sid": 94, "stmt": "associated_with(poverty,lack_of_clean_water)."}
+{"sid": 94, "stmt": "associated_with(poverty,lack_of_sanitation)."}
+{"sid": 94, "stmt": "associated_with(poverty,cohabitation_with_domestic_animals)."}
+{"sid": 94, "stmt": "{ carries(domestic_animal,human_pathogen) }."}
+{"sid": 94, "stmt": "increases_frequency(poor_housing,diarrhea)."}
+{"sid": 94, "stmt": "increases_frequency(crowding,diarrhea)."}
+{"sid": 94, "stmt": "increases_frequency(dirt_floor,diarrhea)."}
+{"sid": 94, "stmt": "increases_frequency(lack_of_clean_water,diarrhea)."}
+{"sid": 94, "stmt": "increases_frequency(lack_of_sanitation,diarrhea)."}
+{"sid": 94, "stmt": "increases_frequency(cohabitation_with_domestic_animals,diarrhea)."}
+{"sid": 95, "stmt": "restricts(poverty,age_appropriate_balanced_diet)."}
+{"sid": 95, "stmt": "restricts(poverty,diet_modification_during_diarrhea)."}
+{"sid": 95, "stmt": "used_to(diet_modification,mitigate_nutrient_loss)."}
+{"sid": 95, "stmt": "used_to(diet_modification,repair_nutrient_loss)."}
+{"sid": 96, "stmt": "exacerbates(lack_of_medical_care,poverty_defense_impairment)."}
+{"sid": 96, "stmt": "attribute(medical_care,inadequate)."}
+{"sid": 96, "stmt": "attribute(medical_care,unavailable)."}
+{"sid": 96, "stmt": "attribute(medical_care,unaffordable)."}
+{"sid": 97, "stmt": "common_cause(lack_of_clean_water,infectious_diarrhea)."}
+{"sid": 98, "stmt": "often(leads_to(improper_fecal_disposal,groundwater_contamination))."}
+{"sid": 99, "stmt": "{ leads_to(groundwater_contamination,infection,population) }."}
+{"sid": 99, "stmt": "widespread(infection)."}
+{"sid": 99, "stmt": "especially_when(groundwater_contamination_infection,no_water_filtration)."}
+{"sid": 99, "stmt": "especially_when(groundwater_contamination_infection,no_water_purification)."}
+{"sid": 100, "stmt": "contains(human_feces,human_pathogen)."}
+{"sid": 100, "stmt": "potentially_harmful(human_pathogen)."}
+{"sid": 100, "stmt": "has_many(human_feces,human_pathogen,many)."}
+{"sid": 101, "stmt": "important_for(proper_nutrition,health)."}
+{"sid": 101, "stmt": "important_for(proper_nutrition,functioning)."}
+{"sid": 101, "stmt": "important_for(proper_nutrition,prevention_of_infectious_diarrhea)."}
+{"sid": 102, "stmt": "especially_important_for(proper_nutrition,young_children)."}
+{"sid": 102, "stmt": "-developed(immune_system,fully,young_children)."}
+{"sid": 103, "stmt": "often_found_in(zinc_deficiency,children,developing_countries)."}
+{"sid": 103, "stmt": "{ impact(zinc_deficiency,immune_system_development,significant) }."}
+{"sid": 103, "stmt": "{ impact(zinc_deficiency,immune_system_function,significant) }."}
+{"sid": 103, "stmt": "{ impact(zinc_deficiency,immune_system,mild_cases) }."}
+{"sid": 104, "stmt": "corresponds_with(zinc_deficiency_reduced_immunity,infectious_diarrhea_severity,increased)."}
+{"sid": 105, "stmt": "frequency(diarrhea,children_low_zinc,greater)."}
+{"sid": 105, "stmt": "frequency(severe_diarrhea,children_low_zinc,greater)."}
+{"sid": 105, "stmt": "frequency(diarrhea_with_fever,children_low_zinc,greater)."}
+{"sid": 106, "stmt": "{ causes(vitamin_a_deficiency,diarrhea_severity_increase) }."}
+{"sid": 107, "stmt": "discrepancy(vitamin_a_deficiency,diarrheal_disease_rate)."}
+{"sid": 108, "stmt": "-related(diarrheal_disease_rate,vitamin_a_status)."}
+{"sid": 110, "stmt": "is_a(malabsorption,inability_to_absorb_food)."}
+{"sid": 110, "stmt": "cause(small_bowel_disorder,malabsorption) :- not -cause(small_bowel_disorder,malabsorption)."}
+{"sid": 110, "stmt": "{ cause(pancreatic_disease_maldigestion,malabsorption) }."}
+{"sid": 112, "stmt": "overlapping(malabsorption_types,two)."}
+{"sid": 112, "stmt": "origin(malabsorption_types,unknown)."}
+{"sid": 113, "stmt": "{ causes(irritable_bowel_syndrome,diarrhea) }."}
+{"sid": 113, "stmt": "presents_with(irritable_bowel_syndrome,unusual_stool) :- not -presents_with(irritable_bowel_syndrome,unusual_stool)."}
+{"sid": 113, "stmt": "example_of(diarrhea,unusual_stool)."}
+{"sid": 113, "stmt": "example_of(constipation,unusual_stool)."}
+{"sid": 113, "stmt": "duration(unusual_stool,at_least,3,days_per_week)."}
+{"sid": 113, "stmt": "duration(unusual_stool,previous,3,months)."}
+{"sid": 114, "stmt": "{ managed_by(diarrhea_predominant_ibs_symptoms,dietary_change) }."}
+{"sid": 114, "stmt": "{ managed_by(diarrhea_predominant_ibs_symptoms,soluble_fiber_supplement) }."}
+{"sid": 114, "stmt": "{ managed_by(diarrhea_predominant_ibs_symptoms,loperamide) }."}
+{"sid": 114, "stmt": "{ managed_by(diarrhea_predominant_ibs_symptoms,codeine) }."}
+{"sid": 115, "stmt": "ratio_percent(diarrhea_predominant_ibs_patient,bile_acid_malabsorption,30,about)."}
+{"sid": 115, "stmt": "diagnosed_by(bile_acid_malabsorption,abnormal_sehcat_test)."}
+{"sid": 117, "stmt": "known_to_cause(medication,diarrhea,above,700)."}
+{"sid": 117, "stmt": "example_of(penicillin,medication)."}
+{"sid": 118, "stmt": "known_to_cause(laxative,diarrhea)."}
+{"sid": 118, "stmt": "known_to_cause(antacid,diarrhea)."}
+{"sid": 118, "stmt": "known_to_cause(heartburn_medication,diarrhea)."}
+{"sid": 118, "stmt": "known_to_cause(antibiotic,diarrhea)."}
+{"sid": 118, "stmt": "known_to_cause(anti_neoplastic_drug,diarrhea)."}
+{"sid": 118, "stmt": "known_to_cause(anti_inflammatory,diarrhea)."}
+{"sid": 118, "stmt": "known_to_cause(dietary_supplement,diarrhea)."}
+{"sid": 118, "stmt": "has_many(dietary_supplement,diarrhea_causing_product,many)."}
+{"sid": 119, "stmt": "stated_by(diarrhea_expulsion_defense,nesse)."}
+{"sid": 119, "stmt": "stated_by(diarrhea_expulsion_defense,williams)."}
+{"sid": 119, "stmt": "{ function_as(diarrhea,evolved_expulsion_defense_mechanism) }."}
+{"sid": 120, "stmt": "{ delays(stopped_diarrhea,recovery) }."}
+{"sid": 121, "stmt": "cites(nesse_williams,research_1973)."}
+{"sid": 121, "stmt": "identified_in_year(research_1973,1973)."}
+{"sid": 121, "stmt": "finding(research_1973,shigella_treated_with_lomotil,feverish_twice_as_long)."}
+{"sid": 121, "stmt": "is_a(lomotil,anti_diarrhea_drug)."}
+{"sid": 121, "stmt": "alias(lomotil,co_phenotrope)."}
+{"sid": 122, "stmt": "observed(nesse_williams,lomotil_contraindication_in_shigellosis)."}
+{"sid": 122, "stmt": "observed(nesse_williams,diarrhea_defense_mechanism)."}
+{"sid": 123, "stmt": "{ contraindicated(lomotil,shigellosis) }."}
+{"sid": 124, "stmt": "{ represents(diarrhea,defense_mechanism) }."}
+{"sid": 125, "stmt": "{ indicates(diarrhea_type,further_investigation) }."}
+{"sid": 126, "stmt": "used_to(severity_score,aid_diagnosis,diarrhea,children)."}
+{"sid": 127, "stmt": "{ recommended(further_tests,diarrhea_duration(above,4,weeks)) }."}
+{"sid": 66, "stmt": "{ due_to(therapeutic_effect_lack,rapid_transit,digestive_system) }."}
+{"sid": 66, "stmt": "limits(rapid_transit,absorption_time,medication)."}
+{"sid": 66, "stmt": "transit_through(medication,digestive_system,rapid)."}
+{"sid": 69, "stmt": "leading_factor(fecal_incontinence,long_term_care,older_adults)."}
+{"sid": 72, "stmt": "prevented_from_absorbing(large_intestine,fecal_matter)."}
+{"sid": 72, "stmt": "occurs_when(diarrhea,prevented_from_absorbing)."}
+{"sid": 81, "stmt": "proportion(viral_diarrhea_infection,adenovirus,significant)."}
+{"sid": 81, "stmt": "proportion(viral_diarrhea_infection,astrovirus,significant)."}
+{"sid": 94, "stmt": "associated_with(poverty,lack_of_refrigeration)."}
+{"sid": 94, "stmt": "increases_frequency(lack_of_refrigeration,diarrhea)."}
+{"sid": 108, "stmt": "proportion(researchers,no_relationship,some)."}
+{"sid": 108, "stmt": "proportion(researchers,increased_rate,some)."}
+{"sid": 108, "stmt": "suggests(researchers,increased_rate,vitamin_a_deficiency)."}
+{"sid": 109, "stmt": "estimate(preschool_children,127,million,worldwide)."}
+{"sid": 109, "stmt": "deficient(preschool_children,vitamin_a)."}
+{"sid": 109, "stmt": "{ increased_risk(preschool_children,diarrheal_disease) } :- deficient(preschool_children,vitamin_a)."}
+{"sid": 113, "stmt": "presents_with(irritable_bowel_syndrome,abdominal_discomfort) :- not -presents_with(irritable_bowel_syndrome,abdominal_discomfort)."}
+{"sid": 113, "stmt": "relieved_by(abdominal_discomfort,defecation)."}

@@ -1,0 +1,72 @@
+{
+ "id": "stroke",
+ "title": "Stroke",
+ "topic": "Stroke",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Stroke",
+ "wikiproject": "Template:WikiProject Medicine",
+ "stages": [
+  {
+   "stage": "decontext",
+   "completed_at": "2026-12-09T01:43:36.588467+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 4.695521,
+   "kiro_usd": 0.187821,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "qa",
+   "completed_at": "2026-12-09T01:51:48.909633+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 7.394228,
+   "kiro_usd": 0.295769,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "formalize",
+   "completed_at": "2026-12-09T02:03:15.197280+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 10.441659,
+   "kiro_usd": 0.417666,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "roles",
+   "completed_at": "2026-12-09T02:06:30.894949+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 3.762525,
+   "kiro_usd": 0.150501,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:45:18.941962+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ],
+ "costs": {
+  "kiro_credits": 26.293933,
+  "kiro_usd": 1.051757,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ }
+}

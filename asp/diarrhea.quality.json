@@ -1,0 +1,17 @@
+{
+ "id": "diarrhea",
+ "questions_generated": 269,
+ "statements_rejected": 0,
+ "quantity_findings": 3,
+ "answer_evaluation": {
+  "questions": 20,
+  "correct": 17,
+  "incorrect": 3,
+  "no_answer": 0,
+  "accuracy": 0.85,
+  "file": "data/eval/diarrhea-20.top10.jsonl"
+ },
+ "yesno_evaluation": null,
+ "faithfulness": null,
+ "note": "Evaluation questions were generated from the same source sentences as the theory; they are not a held-out set."
+}

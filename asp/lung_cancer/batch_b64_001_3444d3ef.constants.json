@@ -1,0 +1,9 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "stage_grouping": "stage_group"
+ },
+ "refused": [
+  "low_dose_ct -> low_dose_ct_screening: the check did not confirm they are the same thing (low_dose_ct is the scan technology; low_dose_ct_screening is the screening practice, which has its own benefits, risks and recommendations)"
+ ]
+}

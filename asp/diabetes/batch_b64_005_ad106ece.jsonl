@@ -1,0 +1,31 @@
+{"sid": 320, "stmt": "affected_by(middle_aged_animals,diabetes_mellitus) :- not -affected_by(middle_aged_animals,diabetes_mellitus)."}
+{"sid": 321, "stmt": "ratio_likelihood(female_dogs,male_dogs,2,1,diabetes_mellitus)."}
+{"sid": 321, "stmt": "according_to(some_sources,more_prone(male_cats,female_cats,diabetes_mellitus))."}
+{"sid": 322, "stmt": "{ affected_by(all_breeds,diabetes_mellitus) }."}
+{"sid": 322, "stmt": "species(dogs)."}
+{"sid": 322, "stmt": "species(cats)."}
+{"sid": 322, "stmt": "particularly_likely(miniature_poodles,diabetes_mellitus)."}
+{"sid": 323, "stmt": "similarity(feline_diabetes,type_2_diabetes,strikingly_similar)."}
+{"sid": 324, "stmt": "higher_risk(burmese,diabetes_mellitus,other_cat_breeds)."}
+{"sid": 324, "stmt": "higher_risk(russian_blue,diabetes_mellitus,other_cat_breeds)."}
+{"sid": 324, "stmt": "higher_risk(abyssinian,diabetes_mellitus,other_cat_breeds)."}
+{"sid": 324, "stmt": "higher_risk(norwegian_forest_cat,diabetes_mellitus,other_cat_breeds)."}
+{"sid": 325, "stmt": "higher_risk(overweight_cats,diabetes_mellitus,other_cats)."}
+{"sid": 326, "stmt": "{ symptom_related_to(diabetes_mellitus,fluid_loss) }."}
+{"sid": 326, "stmt": "{ symptom_related_to(diabetes_mellitus,polyuria) }."}
+{"sid": 326, "stmt": "{ course(diabetes_mellitus,insidious) }."}
+{"sid": 327, "stmt": "more_prone(diabetic_animals,infections)."}
+{"sid": 328, "stmt": "complication_of(long_term_complications,diabetes_mellitus)."}
+{"sid": 328, "stmt": "recognized_in(long_term_complications,humans)."}
+{"sid": 328, "stmt": "frequency(long_term_complications,animals,much_rarer)."}
+{"sid": 329, "stmt": "similar_to(treatment_principles(animals),treatment_principles(humans))."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_mellitus,weight_loss)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_mellitus,oral_antidiabetics)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_mellitus,subcutaneous_insulin)."}
+{"sid": 329, "stmt": "similar_to(emergency_management(animals),emergency_management(humans))."}
+{"sid": 329, "stmt": "emergency_of(ketoacidosis,diabetes_mellitus)."}
+{"sid": 322, "stmt": "proportion(small_dog_breeds,likelihood_of_diabetes,some)."}
+{"sid": 322, "stmt": "likelihood(small_dog_breeds,diabetes_mellitus,particularly_high)."}
+{"sid": 328, "stmt": "rarer_than(long_term_complication(animals),long_term_complication(humans))."}
+{"sid": 328, "stmt": "rarer_in(long_term_complications,animals,humans)."}
+{"sid": 328, "stmt": "degree(rarer_in,long_term_complications,much)."}

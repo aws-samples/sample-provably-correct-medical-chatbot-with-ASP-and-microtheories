@@ -1,0 +1,249 @@
+{"sid": 0, "stmt": "is_a(lung_cancer,malignant_tumor)."}
+{"sid": 0, "stmt": "originates_in(lung_cancer,lung_tissue)."}
+{"sid": 1, "stmt": "caused_by(lung_cancer,dna_damage)."}
+{"sid": 1, "stmt": "damaged(dna,airway_cells)."}
+{"sid": 1, "stmt": "caused_by(dna_damage,cigarette_smoking) :- not -caused_by(dna_damage,cigarette_smoking)."}
+{"sid": 1, "stmt": "caused_by(dna_damage,inhaling_damaging_chemicals) :- not -caused_by(dna_damage,inhaling_damaging_chemicals)."}
+{"sid": 2, "stmt": "gain_ability(damaged_airway_cells,unchecked_multiplication)."}
+{"sid": 2, "stmt": "causes(unchecked_multiplication,tumor_growth)."}
+{"sid": 3, "stmt": "spreads_throughout(lung_tumor,lung) :- untreated(lung_tumor)."}
+{"sid": 3, "stmt": "damages(lung_tumor,lung_function) :- untreated(lung_tumor)."}
+{"sid": 4, "stmt": "eventually(metastasizes(lung_tumor))."}
+{"sid": 4, "stmt": "spreads_to(lung_tumor,other_body_parts)."}
+{"sid": 5, "stmt": "has_no_symptoms(early_lung_cancer) :- not -has_no_symptoms(early_lung_cancer)."}
+{"sid": 5, "stmt": "{ detected_by(early_lung_cancer,medical_imaging) }."}
+{"sid": 5, "stmt": "only_detected_by(early_lung_cancer,medical_imaging)."}
+{"sid": 6, "stmt": "proportion(lung_cancer_patient,nonspecific_respiratory_problems,most)."}
+{"sid": 6, "stmt": "occurs_when(nonspecific_respiratory_problems,lung_cancer_progression)."}
+{"sid": 6, "stmt": "symptom(cough,lung_cancer)."}
+{"sid": 6, "stmt": "symptom(shortness_of_breath,lung_cancer)."}
+{"sid": 6, "stmt": "symptom(chest_pain,lung_cancer)."}
+{"sid": 7, "stmt": "depends_on(other_lung_cancer_symptoms,tumor_location)."}
+{"sid": 7, "stmt": "depends_on(other_lung_cancer_symptoms,tumor_size)."}
+{"sid": 8, "stmt": "undergo(suspected_lung_cancer_patient,imaging_tests) :- not -undergo(suspected_lung_cancer_patient,imaging_tests)."}
+{"sid": 8, "stmt": "used_to(imaging_tests,determine_tumor_location)."}
+{"sid": 8, "stmt": "used_to(imaging_tests,determine_tumor_extent)."}
+{"sid": 9, "stmt": "requires(definitive_diagnosis,biopsy)."}
+{"sid": 9, "stmt": "examined_by(biopsy,pathologist)."}
+{"sid": 9, "stmt": "examined_under(biopsy,microscope)."}
+{"sid": 10, "stmt": "{ recognizes(pathologist,cancerous_cells) }."}
+{"sid": 10, "stmt": "{ classifies(pathologist,lung_tumor,cell_of_origin) }."}
+{"sid": 11, "stmt": "proportion_of_cases(small_cell_lung_cancer,lung_cancer,15,percent)."}
+{"sid": 11, "stmt": "is_a(small_cell_lung_cancer,lung_cancer)."}
+{"sid": 12, "stmt": "done_after(further_imaging,lung_cancer_diagnosis)."}
+{"sid": 12, "stmt": "done_after(further_biopsy,lung_cancer_diagnosis)."}
+{"sid": 12, "stmt": "used_to(further_imaging,determine_stage)."}
+{"sid": 12, "stmt": "used_to(further_biopsy,determine_stage)."}
+{"sid": 12, "stmt": "based_on(stage,cancer_spread)."}
+{"sid": 13, "stmt": "treats(surgery,early_stage_lung_cancer)."}
+{"sid": 13, "stmt": "used_to(surgery,remove_tumor)."}
+{"sid": 13, "stmt": "{ followed_by(surgery,radiation_therapy) }."}
+{"sid": 13, "stmt": "{ followed_by(surgery,chemotherapy) }."}
+{"sid": 13, "stmt": "used_to(radiation_therapy,kill_remaining_cancer_cells)."}
+{"sid": 13, "stmt": "used_to(chemotherapy,kill_remaining_cancer_cells)."}
+{"sid": 14, "stmt": "treats(radiation_therapy,later_stage_lung_cancer)."}
+{"sid": 14, "stmt": "treats(chemotherapy,later_stage_lung_cancer)."}
+{"sid": 14, "stmt": "treats(targeted_drug_treatment,later_stage_lung_cancer)."}
+{"sid": 14, "stmt": "targets(targeted_drug_treatment,cancer_subtype)."}
+{"sid": 15, "stmt": "survival(lung_cancer_patient,5,years,20,percent)."}
+{"sid": 15, "stmt": "holds_despite(survival_low,treatment)."}
+{"sid": 16, "stmt": "higher_survival(early_stage_diagnosis,lung_cancer)."}
+{"sid": 16, "stmt": "higher_survival(younger_age_diagnosis,lung_cancer)."}
+{"sid": 16, "stmt": "higher_survival(women,lung_cancer,men)."}
+{"sid": 17, "stmt": "proportion(lung_cancer_cases,caused_by_tobacco_smoking,most)."}
+{"sid": 18, "stmt": "caused_by(lung_cancer_remainder,hazardous_substance_exposure)."}
+{"sid": 18, "stmt": "example_of(asbestos,hazardous_substance)."}
+{"sid": 18, "stmt": "example_of(radon_gas,hazardous_substance)."}
+{"sid": 18, "stmt": "caused_by(lung_cancer_remainder,chance_genetic_mutation)."}
+{"sid": 19, "stmt": "encourages(lung_cancer_prevention,avoid_hazardous_chemicals)."}
+{"sid": 19, "stmt": "encourages(lung_cancer_prevention,quit_smoking)."}
+{"sid": 19, "stmt": "because_of(lung_cancer_prevention_advice,lung_cancer_causes)."}
+{"sid": 20, "stmt": "reduces(quitting_smoking,lung_cancer_risk)."}
+{"sid": 21, "stmt": "most_diagnosed(lung_cancer,cancer)."}
+{"sid": 21, "stmt": "deadliest(lung_cancer,cancer)."}
+{"sid": 21, "stmt": "cases(lung_cancer,2020,22,tenth_million)."}
+{"sid": 21, "stmt": "deaths(lung_cancer,2020,18,tenth_million)."}
+{"sid": 21, "stmt": "results_in(lung_cancer_cases,lung_cancer_deaths)."}
+{"sid": 22, "stmt": "rare(lung_cancer,age(below,40,years))."}
+{"sid": 22, "stmt": "average_age_at_diagnosis(lung_cancer,70,years)."}
+{"sid": 22, "stmt": "average_age_at_death(lung_cancer,72,years)."}
+{"sid": 23, "stmt": "varies_widely(lung_cancer_incidence,world)."}
+{"sid": 23, "stmt": "varies_widely(lung_cancer_outcomes,world)."}
+{"sid": 23, "stmt": "depends_on(lung_cancer_incidence,tobacco_use_patterns)."}
+{"sid": 23, "stmt": "depends_on(lung_cancer_outcomes,tobacco_use_patterns)."}
+{"sid": 24, "stmt": "rare(lung_cancer,before_cigarette_smoking)."}
+{"sid": 24, "stmt": "advent_of(cigarette_smoking,twentieth_century)."}
+{"sid": 25, "stmt": "linked_by_evidence(lung_cancer,tobacco_use,increasing)."}
+{"sid": 25, "stmt": "period(evidence_link,1950,1969)."}
+{"sid": 25, "stmt": "discouraged_by(tobacco_use,national_health_bodies,most)."}
+{"sid": 26, "stmt": "has_no_symptoms(early_lung_cancer) :- not -has_no_symptoms(early_lung_cancer)."}
+{"sid": 27, "stmt": "nonspecific_respiratory_problems(lung_cancer_symptoms) :- not -nonspecific_respiratory_problems(lung_cancer_symptoms)."}
+{"sid": 27, "stmt": "symptom(cough,lung_cancer)."}
+{"sid": 27, "stmt": "symptom(shortness_of_breath,lung_cancer)."}
+{"sid": 27, "stmt": "symptom(chest_pain,lung_cancer)."}
+{"sid": 27, "stmt": "{ differs_between_persons(lung_cancer_symptoms) }."}
+{"sid": 28, "stmt": "reports(lung_cancer_cough_patient,new_cough) :- not -reports(lung_cancer_cough_patient,new_cough)."}
+{"sid": 28, "stmt": "reports(lung_cancer_cough_patient,increased_cough_frequency) :- not -reports(lung_cancer_cough_patient,increased_cough_frequency)."}
+{"sid": 28, "stmt": "reports(lung_cancer_cough_patient,increased_cough_strength) :- not -reports(lung_cancer_cough_patient,increased_cough_strength)."}
+{"sid": 29, "stmt": "ratio(lung_cancer_cough_patient,cough_up_blood,1,4)."}
+{"sid": 29, "stmt": "range(blood_in_cough,small_streaks,large_amounts)."}
+{"sid": 30, "stmt": "ratio(lung_cancer_patient,shortness_of_breath,1,2)."}
+{"sid": 30, "stmt": "proportion_range(lung_cancer_patient,chest_pain,between,25,50,percent)."}
+{"sid": 30, "stmt": "characteristic(chest_pain,dull_persistent_same_location)."}
+{"sid": 31, "stmt": "proportion(lung_cancer_patient,systemic_symptoms,some)."}
+{"sid": 31, "stmt": "symptom(loss_of_appetite,lung_cancer)."}
+{"sid": 31, "stmt": "symptom(weight_loss,lung_cancer)."}
+{"sid": 31, "stmt": "symptom(general_weakness,lung_cancer)."}
+{"sid": 31, "stmt": "symptom(fever,lung_cancer)."}
+{"sid": 31, "stmt": "symptom(night_sweats,lung_cancer)."}
+{"sid": 32, "stmt": "less_common(location_specific_symptoms,lung_cancer)."}
+{"sid": 32, "stmt": "suggests(location_specific_symptoms,tumor_location)."}
+{"sid": 33, "stmt": "{ causes(thorax_tumor,breathing_problems) }."}
+{"sid": 33, "stmt": "caused_by(breathing_problems,trachea_obstruction)."}
+{"sid": 33, "stmt": "caused_by(breathing_problems,diaphragm_nerve_disruption)."}
+{"sid": 33, "stmt": "{ causes(thorax_tumor,difficulty_swallowing) }."}
+{"sid": 33, "stmt": "caused_by(difficulty_swallowing,esophagus_compression)."}
+{"sid": 33, "stmt": "{ causes(thorax_tumor,hoarseness) }."}
+{"sid": 33, "stmt": "caused_by(hoarseness,larynx_nerve_disruption)."}
+{"sid": 33, "stmt": "{ causes(thorax_tumor,horners_syndrome) }."}
+{"sid": 33, "stmt": "caused_by(horners_syndrome,sympathetic_nervous_system_disruption)."}
+{"sid": 34, "stmt": "common_in(horners_syndrome,pancoast_tumor)."}
+{"sid": 34, "stmt": "located_at(pancoast_tumor,lung_top)."}
+{"sid": 34, "stmt": "causes(pancoast_tumor,shoulder_pain)."}
+{"sid": 34, "stmt": "causes(pancoast_tumor,topmost_rib_destruction)."}
+{"sid": 36, "stmt": "{ causes(blood_flow_obstructing_tumor,superior_vena_cava_syndrome) }."}
+{"sid": 36, "stmt": "manifests_as(superior_vena_cava_syndrome,upper_body_swelling)."}
+{"sid": 36, "stmt": "manifests_as(superior_vena_cava_syndrome,shortness_of_breath)."}
+{"sid": 36, "stmt": "{ causes(heart_infiltrating_tumor,pericardial_fluid_buildup) }."}
+{"sid": 36, "stmt": "{ causes(heart_infiltrating_tumor,arrhythmia) }."}
+{"sid": 36, "stmt": "{ causes(heart_infiltrating_tumor,heart_failure) }."}
+{"sid": 36, "stmt": "is_a(arrhythmia,irregular_heartbeat)."}
+{"sid": 37, "stmt": "ratio(lung_cancer_patient,metastasis_symptoms,1,3)."}
+{"sid": 37, "stmt": "located_outside(metastasis_symptoms,lung)."}
+{"sid": 38, "stmt": "{ metastasizes_to(lung_cancer,any_body_site) }."}
+{"sid": 38, "stmt": "depends_on(metastasis_symptoms,location)."}
+{"sid": 39, "stmt": "{ causes(brain_metastasis,headache) }."}
+{"sid": 39, "stmt": "{ causes(brain_metastasis,nausea) }."}
+{"sid": 39, "stmt": "{ causes(brain_metastasis,vomiting) }."}
+{"sid": 39, "stmt": "{ causes(brain_metastasis,seizure) }."}
+{"sid": 39, "stmt": "{ causes(brain_metastasis,neurological_deficit) }."}
+{"sid": 40, "stmt": "{ causes(bone_metastasis,pain) }."}
+{"sid": 40, "stmt": "{ causes(bone_metastasis,bone_fracture) }."}
+{"sid": 40, "stmt": "{ causes(bone_metastasis,spinal_cord_compression) }."}
+{"sid": 41, "stmt": "{ causes(bone_marrow_metastasis,blood_cell_depletion) }."}
+{"sid": 41, "stmt": "{ causes(bone_marrow_metastasis,leukoerythroblastosis) }."}
+{"sid": 41, "stmt": "is_a(leukoerythroblastosis,immature_cells_in_blood)."}
+{"sid": 42, "stmt": "{ causes(liver_metastasis,liver_enlargement) }."}
+{"sid": 42, "stmt": "{ causes(liver_metastasis,right_upper_quadrant_pain) }."}
+{"sid": 42, "stmt": "{ causes(liver_metastasis,fever) }."}
+{"sid": 42, "stmt": "{ causes(liver_metastasis,weight_loss) }."}
+{"sid": 43, "stmt": "causes(lung_tumor,hormone_release) :- not -causes(lung_tumor,hormone_release)."}
+{"sid": 43, "stmt": "causes(hormone_release,paraneoplastic_syndrome)."}
+{"sid": 43, "stmt": "alters(hormone_release,body)."}
+{"sid": 43, "stmt": "unusual(paraneoplastic_syndrome,symptoms)."}
+{"sid": 44, "stmt": "{ causes(inappropriate_hormone_release,blood_mineral_concentration_shift) }."}
+{"sid": 44, "stmt": "degree(blood_mineral_concentration_shift,dramatic)."}
+{"sid": 45, "stmt": "most_common(hypercalcemia,paraneoplastic_syndrome)."}
+{"sid": 45, "stmt": "is_a(hypercalcemia,high_blood_calcium)."}
+{"sid": 45, "stmt": "caused_by(hypercalcemia,pthrp_overproduction)."}
+{"sid": 45, "stmt": "caused_by(hypercalcemia,parathyroid_hormone_overproduction)."}
+{"sid": 46, "stmt": "{ manifests_as(hypercalcemia,nausea) }."}
+{"sid": 46, "stmt": "{ manifests_as(hypercalcemia,vomiting) }."}
+{"sid": 46, "stmt": "{ manifests_as(hypercalcemia,abdominal_pain) }."}
+{"sid": 46, "stmt": "{ manifests_as(hypercalcemia,constipation) }."}
+{"sid": 46, "stmt": "{ manifests_as(hypercalcemia,increased_thirst) }."}
+{"sid": 46, "stmt": "{ manifests_as(hypercalcemia,frequent_urination) }."}
+{"sid": 46, "stmt": "{ manifests_as(hypercalcemia,altered_mental_status) }."}
+{"sid": 47, "stmt": "common(hypokalemia,lung_cancer)."}
+{"sid": 47, "stmt": "is_a(hypokalemia,low_potassium)."}
+{"sid": 47, "stmt": "caused_by(hypokalemia,inappropriate_acth_secretion)."}
+{"sid": 47, "stmt": "common(hyponatremia,lung_cancer)."}
+{"sid": 47, "stmt": "is_a(hyponatremia,low_sodium)."}
+{"sid": 47, "stmt": "caused_by(hyponatremia,antidiuretic_hormone_overproduction)."}
+{"sid": 47, "stmt": "caused_by(hyponatremia,atrial_natriuretic_peptide_overproduction)."}
+{"sid": 48, "stmt": "ratio(lung_cancer_patient,nail_clubbing,1,3)."}
+{"sid": 48, "stmt": "ratio_at_most(lung_cancer_patient,hypertrophic_pulmonary_osteoarthropathy,1,10)."}
+{"sid": 48, "stmt": "manifests_as(hypertrophic_pulmonary_osteoarthropathy,nail_clubbing)."}
+{"sid": 48, "stmt": "manifests_as(hypertrophic_pulmonary_osteoarthropathy,joint_soreness)."}
+{"sid": 48, "stmt": "manifests_as(hypertrophic_pulmonary_osteoarthropathy,skin_thickening)."}
+{"sid": 49, "stmt": "{ arises_as(autoimmune_disorder,paraneoplastic_syndrome) }."}
+{"sid": 49, "stmt": "includes(autoimmune_paraneoplastic_syndrome,lambert_eaton_myasthenic_syndrome)."}
+{"sid": 49, "stmt": "causes(lambert_eaton_myasthenic_syndrome,muscle_weakness)."}
+{"sid": 49, "stmt": "includes(autoimmune_paraneoplastic_syndrome,sensory_neuropathy)."}
+{"sid": 49, "stmt": "includes(autoimmune_paraneoplastic_syndrome,muscle_inflammation)."}
+{"sid": 49, "stmt": "includes(autoimmune_paraneoplastic_syndrome,brain_swelling)."}
+{"sid": 49, "stmt": "includes(autoimmune_paraneoplastic_syndrome,cerebellum_autoimmune_deterioration)."}
+{"sid": 49, "stmt": "includes(autoimmune_paraneoplastic_syndrome,limbic_system_autoimmune_deterioration)."}
+{"sid": 49, "stmt": "includes(autoimmune_paraneoplastic_syndrome,brainstem_autoimmune_deterioration)."}
+{"sid": 50, "stmt": "ratio_at_most(lung_cancer_patient,paraneoplastic_blood_clotting,1,12)."}
+{"sid": 50, "stmt": "includes(paraneoplastic_blood_clotting,migratory_venous_thrombophlebitis)."}
+{"sid": 50, "stmt": "includes(paraneoplastic_blood_clotting,heart_clot)."}
+{"sid": 50, "stmt": "includes(paraneoplastic_blood_clotting,disseminated_intravascular_coagulation)."}
+{"sid": 50, "stmt": "is_a(disseminated_intravascular_coagulation,clots_throughout_body)."}
+{"sid": 51, "stmt": "involves(paraneoplastic_syndrome,skin)."}
+{"sid": 51, "stmt": "involves(paraneoplastic_syndrome,kidney)."}
+{"sid": 51, "stmt": "rare(paraneoplastic_syndrome_of_skin,lung_cancer)."}
+{"sid": 51, "stmt": "rare(paraneoplastic_syndrome_of_kidney,lung_cancer)."}
+{"sid": 51, "stmt": "proportion_at_most(lung_cancer_patient,skin_paraneoplastic_syndrome,1,percent)."}
+{"sid": 51, "stmt": "proportion_at_most(lung_cancer_patient,kidney_paraneoplastic_syndrome,1,percent)."}
+{"sid": 52, "stmt": "undergo(suspected_lung_cancer_patient,imaging_tests)."}
+{"sid": 52, "stmt": "used_to(imaging_tests,evaluate_tumor_presence)."}
+{"sid": 52, "stmt": "used_to(imaging_tests,evaluate_tumor_extent)."}
+{"sid": 52, "stmt": "used_to(imaging_tests,evaluate_tumor_location)."}
+{"sid": 53, "stmt": "first_step(chest_x_ray,suspected_lung_cancer_evaluation)."}
+{"sid": 53, "stmt": "has_many(primary_care_provider,chest_x_ray_performance,many)."}
+{"sid": 53, "stmt": "performed_by(chest_x_ray,primary_care_provider)."}
+{"sid": 53, "stmt": "used_to(chest_x_ray,look_for_lung_mass)."}
+{"sid": 54, "stmt": "{ reveals(chest_x_ray,obvious_mass) }."}
+{"sid": 54, "stmt": "{ reveals(chest_x_ray,mediastinum_widening) }."}
+{"sid": 54, "stmt": "suggests(mediastinum_widening,lymph_node_spread)."}
+{"sid": 54, "stmt": "{ reveals(chest_x_ray,atelectasis) }."}
+{"sid": 54, "stmt": "is_a(atelectasis,lung_collapse)."}
+{"sid": 54, "stmt": "{ reveals(chest_x_ray,consolidation) }."}
+{"sid": 54, "stmt": "is_a(consolidation,pneumonia)."}
+{"sid": 54, "stmt": "{ reveals(chest_x_ray,pleural_effusion) }."}
+{"sid": 55, "stmt": "next_step(ct_scan,suspected_lung_cancer_evaluation)."}
+{"sid": 55, "stmt": "proportion(suspected_lung_cancer_patient,undergo_ct_scan,many)."}
+{"sid": 55, "stmt": "{ reveals(ct_scan,tumor_size) }."}
+{"sid": 55, "stmt": "{ reveals(ct_scan,tumor_location) }."}
+{"sid": 56, "stmt": "requires(definitive_diagnosis,biopsy)."}
+{"sid": 56, "stmt": "examined_histologically_for(biopsy,cancer_cells)."}
+{"sid": 57, "stmt": "obtained_by(biopsy,minimally_invasive_technique) :- not -obtained_by(biopsy,minimally_invasive_technique)."}
+{"sid": 57, "stmt": "because_of(minimally_invasive_biopsy,tumor_location)."}
+{"sid": 57, "stmt": "technique(minimally_invasive_biopsy,fiberoptic_bronchoscope)."}
+{"sid": 57, "stmt": "{ guided_by(fiberoptic_bronchoscope,endobronchial_ultrasound) }."}
+{"sid": 57, "stmt": "used_to(fiberoptic_bronchoscope,retrieve_tissue)."}
+{"sid": 57, "stmt": "technique(minimally_invasive_biopsy,fine_needle_aspiration)."}
+{"sid": 57, "stmt": "technique(minimally_invasive_biopsy,imaging_guided_percutaneous_biopsy)."}
+{"sid": 58, "stmt": "{ undergo(patient_unable_typical_biopsy,liquid_biopsy) }."}
+{"sid": 58, "stmt": "is_a(liquid_biopsy,body_fluid_sample)."}
+{"sid": 58, "stmt": "{ contains(liquid_biopsy,circulating_tumor_dna) }."}
+{"sid": 58, "stmt": "{ detectable(circulating_tumor_dna) }."}
+{"sid": 59, "stmt": "used_to(imaging,assess_cancer_spread)."}
+{"sid": 60, "stmt": "used_to(pet_scan,locate_metastasis) :- not -used_to(pet_scan,locate_metastasis)."}
+{"sid": 60, "stmt": "used_to(pet_ct_scan,locate_metastasis) :- not -used_to(pet_ct_scan,locate_metastasis)."}
+{"sid": 61, "stmt": "less_sensitive(pet_scan,brain)."}
+{"sid": 61, "stmt": "recommends(nccn,mri,brain_metastasis_scan)."}
+{"sid": 61, "stmt": "recommends_if_unavailable(nccn,ct,mri,brain_metastasis_scan)."}
+{"sid": 61, "stmt": "applies_to(nccn_recommendation,nsclc_with_large_tumor)."}
+{"sid": 62, "stmt": "biopsied(suspected_metastasis) :- suggests(imaging,tumor_spread), not -biopsied(suspected_metastasis)."}
+{"sid": 62, "stmt": "used_to(metastasis_biopsy,confirm_cancerous)."}
+{"sid": 63, "stmt": "metastasizes_to(lung_cancer,brain) :- not -metastasizes_to(lung_cancer,brain)."}
+{"sid": 63, "stmt": "metastasizes_to(lung_cancer,bone) :- not -metastasizes_to(lung_cancer,bone)."}
+{"sid": 63, "stmt": "metastasizes_to(lung_cancer,liver) :- not -metastasizes_to(lung_cancer,liver)."}
+{"sid": 63, "stmt": "metastasizes_to(lung_cancer,adrenal_gland) :- not -metastasizes_to(lung_cancer,adrenal_gland)."}
+{"sid": 11, "stmt": "proportion_of_cases(nsclc,lung_cancer,85,percent)."}
+{"sid": 11, "stmt": "is_a(nsclc,lung_cancer)."}
+{"sid": 11, "stmt": "is_a(adenocarcinoma,nsclc)."}
+{"sid": 11, "stmt": "is_a(squamous_cell_carcinoma,nsclc)."}
+{"sid": 11, "stmt": "is_a(large_cell_carcinoma,nsclc)."}
+{"sid": 20, "stmt": "improves(quitting_smoking,treatment_outcome)."}
+{"sid": 20, "stmt": "applies_in(quitting_smoking,lung_cancer)."}
+{"sid": 34, "stmt": "radiates_to(shoulder_pain,little_finger_side)."}
+{"sid": 34, "stmt": "part_of(little_finger_side,arm)."}
+{"sid": 35, "stmt": "{ indicates(swollen_lymph_nodes,lung_tumor_spread) }."}
+{"sid": 35, "stmt": "located_at(swollen_lymph_nodes,above_collarbone)."}
+{"sid": 35, "stmt": "spread_within(lung_tumor_spread,chest)."}
+{"sid": 54, "stmt": "proportion(lung_tumor,invisible_on_x_ray,some)."}
+{"sid": 61, "stmt": "applies_to(nccn_recommendation,nsclc_with_nodal_spread)."}
+{"sid": 61, "stmt": "recommended_because(brain_scan_mri,pet_less_sensitive)."}

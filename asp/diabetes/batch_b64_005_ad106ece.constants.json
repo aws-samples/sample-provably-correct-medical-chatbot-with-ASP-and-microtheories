@@ -1,0 +1,7 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "much_rarer -> much: the check did not confirm they are the same thing (much_rarer is a frequency value; much is only a degree modifier, so merging would change the statements' meaning)"
+ ]
+}

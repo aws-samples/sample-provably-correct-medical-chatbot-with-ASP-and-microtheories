@@ -1,0 +1,81 @@
+{
+ "within_batch": {
+  "0": {
+   "cancerous_cells": "cancer_cells",
+   "paraneoplastic_syndrome_of_skin": "skin_paraneoplastic_syndrome",
+   "paraneoplastic_syndrome_of_kidney": "kidney_paraneoplastic_syndrome",
+   "quit_smoking": "quitting_smoking",
+   "blood_in_cough": "cough_up_blood",
+   "high_blood_calcium": "hypercalcemia"
+  },
+  "1": {
+   "stage_grouping": "stage_group"
+  },
+  "2": {},
+  "3": {
+   "smoker_with_asbestos_exposure": "smoker_with_asbestos",
+   "ceramics_makers": "ceramics_workers"
+  },
+  "4": {
+   "surgeon_general_advisory_committee": "advisory_committee"
+  }
+ },
+ "across_batches": {
+  "lung_cancer_patients": "lung_cancer_patient",
+  "lung_cancer_case": "lung_cancer_cases",
+  "lung_cancer_death": "lung_cancer_deaths",
+  "cancer_cell": "cancer_cells",
+  "lung_cells": "lung_cell",
+  "radon_gas": "radon",
+  "passive_smoking": "secondhand_smoke",
+  "sclc": "small_cell_lung_cancer",
+  "radiotherapy": "radiation_therapy",
+  "quitting_smoking": "smoking_cessation",
+  "spreading_lung_tumor": "lung_tumor_spread",
+  "cough": "coughing"
+ },
+ "refused": [
+  "batch 0: inappropriate_hormone_release -> hormone_release: the check did not confirm they are the same thing (inappropriate release is a specific subset of hormone release)",
+  "batch 0: ct -> ct_scan: the check did not confirm they are the same thing (ct is the modality, ct_scan is a specific procedure and its findings; merging would blur them)",
+  "batch 0: brain_scan_mri -> mri: the check did not confirm they are the same thing (brain scan with MRI is an application of MRI, not MRI itself)",
+  "batch 0: lung_collapse -> atelectasis: the check did not confirm they are the same thing (merging makes is_a(atelectasis,atelectasis); the statement's content is lost)",
+  "batch 0: pneumonia -> consolidation: the check did not confirm they are the same thing (consolidation is a finding and pneumonia is a disease; merging would create a self-referential is_a)",
+  "batch 1: low_dose_ct -> low_dose_ct_screening: the check did not confirm they are the same thing (low_dose_ct is the scan technology; low_dose_ct_screening is the screening practice, which has its own benefits, risks and recommendations)",
+  "batch 3: underground_miners -> miners: the check did not confirm they are the same thing (underground miners are a subgroup of miners)",
+  "batch 3: cigarettes -> cigarette_smoke: the check did not confirm they are the same thing (cigarettes vs the smoke they produce)",
+  "batch 3: asbestos_exposure -> asbestos: the check did not confirm they are the same thing (asbestos is the substance, asbestos_exposure is the exposure)",
+  "batch 3: welders -> welding: the check did not confirm they are the same thing (welders are people, welding is the activity)",
+  "batch 3: occupational_carcinogen_exposure -> occupational_exposure: the check did not confirm they are the same thing (occupational carcinogen exposure is narrower than occupational exposure)",
+  "batch 3: smoking_habit -> smoker: the check did not confirm they are the same thing (smoking habit is the behavior, smoker is the person)",
+  "batch 3: occupational_chemical -> toxic_chemical: the check did not confirm they are the same thing (chemicals in general vs those associated with lung cancer)",
+  "batch 3: toxic_chemical_exposure -> toxic_chemical: the check did not confirm they are the same thing (exposure to a chemical vs the chemical itself)",
+  "across batches: tobacco_smoking -> cigarette_smoking: the check did not confirm they are the same thing (tobacco smoking vs cigarette smoking; cigarettes are a subset of tobacco smoking)",
+  "across batches: tobacco_smoke -> tobacco_smoke_chemical: the check did not confirm they are the same thing (smoke vs its chemicals)",
+  "across batches: lung_cancer_deaths_rise -> lung_cancer_deaths: the check did not confirm they are the same thing (a rise (trend) vs the deaths themselves)",
+  "across batches: nsclc_patient_met -> met: the check did not confirm they are the same thing (MET gene vs the group of NSCLC patients with overactive MET)",
+  "across batches: secondhand_smoke -> environmental_tobacco_smoke: the check did not confirm they are the same thing (the KEEP statements describe high levels of environmental tobacco smoke, so a merge would add that qualifier to secondhand smoke)",
+  "across batches: extensive_stage_sclc -> extensive_stage: the check did not confirm they are the same thing (extensive_stage_sclc is the cancer at that stage, and extensive_stage is the stage itself)",
+  "across batches: limited_stage -> limited_stage_sclc: the check did not confirm they are the same thing (limited_stage is the stage, and limited_stage_sclc is the cancer at that stage)",
+  "across batches: pet_ct_scan -> pet_scan: the check did not confirm they are the same thing (a combined PET-CT scan is not the same test as a PET scan)",
+  "across batches: imaging -> imaging_tests: the check did not confirm they are the same thing (imaging is the general method, and imaging_tests are a set of specific tests)",
+  "across batches: lung_tumor -> tumor: the check did not confirm they are the same thing (lung_tumor is a specific kind of tumor, and tumor is the general term)",
+  "across batches: metastasized_lung_cancer -> stage_iv: the check did not confirm they are the same thing (metastasized lung cancer is a disease, and stage IV is a stage)",
+  "across batches: stage_iv -> stage_iv_disease: the check did not confirm they are the same thing (stage_iv is a stage label; stage_iv_disease is the disease group treated)",
+  "across batches: early_lung_cancer -> early_stage_lung_cancer: the check did not confirm they are the same thing (early vs early stage: related but statements differ in scope; doubtful, keep distinct)",
+  "across batches: advanced_lung_cancer -> later_stage_lung_cancer: the check did not confirm they are the same thing (advanced vs later stage not clearly identical)",
+  "across batches: genetic_change -> genetic_damage: the check did not confirm they are the same thing (genetic change (random or induced) is broader than genetic damage)",
+  "across batches: cancer_causing_genetic_change -> genetic_damage: the check did not confirm they are the same thing (cancer-causing change is a subset of genetic damage)",
+  "across batches: lung_cancer_incidence_increasing -> lung_cancer_increase: the check did not confirm they are the same thing (a conclusion about incidence vs the increase itself)",
+  "across batches: tobacco_use -> tobacco_smoking: the check did not confirm they are the same thing (tobacco use is broader than smoking)",
+  "across batches: adler_book -> isaac_adler: the check did not confirm they are the same thing (a book vs its author)",
+  "across batches: immunotherapy -> immune_checkpoint_inhibitor: the check did not confirm they are the same thing (immunotherapy is broader than checkpoint inhibitors)",
+  "across batches: lung_cancer_risk_gene -> lung_cancer_risk: the check did not confirm they are the same thing (risk genes vs risk itself)",
+  "across batches: nccn_recommendation -> nccn: the check did not confirm they are the same thing (a recommendation is not the organization NCCN)",
+  "across batches: dietary_supplement -> vitamin_supplementation: the check did not confirm they are the same thing (supplements in general vs vitamin supplementation)",
+  "across batches: brain_scan_mri -> mri: the check did not confirm they are the same thing (a brain scan with MRI vs the MRI modality itself)",
+  "across batches: dna_damage -> genetic_damage: the check did not confirm they are the same thing (DNA damage in airway cells vs genetic damage in lung cells, a different scope)",
+  "across batches: tumor_growth_and_spread -> tumor_growth: the check did not confirm they are the same thing (growth and spread vs growth alone)",
+  "across batches: difficulty_breathing -> shortness_of_breath: the check did not confirm they are the same thing (difficulty breathing vs shortness of breath are not clearly identical)",
+  "across batches: breathing_problems -> shortness_of_breath: the check did not confirm they are the same thing (breathing problems is broader than shortness of breath)"
+ ]
+}

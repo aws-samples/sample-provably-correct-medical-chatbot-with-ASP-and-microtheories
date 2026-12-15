@@ -1,0 +1,9 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "decline_in_sexual_function": "sexual_dysfunction"
+ },
+ "refused": [
+  "independent_walking_in_community -> independent_walking: the check did not confirm they are the same thing (walking in the community is narrower than independent walking in general, and the merge would change the statements' scope)"
+ ]
+}

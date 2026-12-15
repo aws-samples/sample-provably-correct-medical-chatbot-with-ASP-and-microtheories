@@ -1,0 +1,8 @@
+{
+ "associated/3": "associated_with",
+ "asymptomatic_for_years/1": "asymptomatic",
+ "cause/2": "causes",
+ "caused_by/2": "causes",
+ "example/2": "example_of",
+ "result_of/2": "results_from"
+}

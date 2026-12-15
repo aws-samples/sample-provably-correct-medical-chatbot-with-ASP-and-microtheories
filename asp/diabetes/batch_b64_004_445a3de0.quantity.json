@@ -1,0 +1,12 @@
+{
+ "key": "cfdfea025658",
+ "findings": [
+  {
+   "sid": 318,
+   "stmt": "proportion(indication,amphibians_diabetes_ability,some).",
+   "verdict": "different",
+   "sentence_counts": "indication (evidence) that amphibians can develop diabetes",
+   "statement_counts": "indications, as the group counted by proportion (first argument)"
+  }
+ ]
+}

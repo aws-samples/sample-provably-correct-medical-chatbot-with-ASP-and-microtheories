@@ -1,0 +1,8 @@
+{
+ "accompanied_by/2": "accompanies",
+ "cause_of/2": "causes",
+ "defined_as/2": "is_a",
+ "high_threshold/5": "threshold_at_or_above",
+ "increases_risk/2": "increased_risk",
+ "present/2": "present_in"
+}

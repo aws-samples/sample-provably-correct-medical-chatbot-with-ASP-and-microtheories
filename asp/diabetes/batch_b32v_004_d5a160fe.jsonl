@@ -1,0 +1,108 @@
+{"sid": 128, "stmt": "causes(lower_blood_glucose,decreased_insulin_release_from_beta_cell)."}
+{"sid": 128, "stmt": "causes(lower_blood_glucose,breakdown_of_glycogen_to_glucose)."}
+{"sid": 129, "stmt": "controlled_by(glycogen_breakdown_process,glucagon) :- not -controlled_by(glycogen_breakdown_process,glucagon)."}
+{"sid": 129, "stmt": "is_a(glucagon,hormone)."}
+{"sid": 129, "stmt": "acts_opposite_to(glucagon,insulin)."}
+{"sid": 130, "stmt": "causes(insufficient_insulin,glucose_not_absorbed_properly_by_body_cells)."}
+{"sid": 130, "stmt": "causes(insufficient_insulin,glucose_not_stored_appropriately_in_liver_and_muscle)."}
+{"sid": 130, "stmt": "causes(poor_cell_response_to_insulin,glucose_not_absorbed_properly_by_body_cells)."}
+{"sid": 130, "stmt": "causes(poor_cell_response_to_insulin,glucose_not_stored_appropriately_in_liver_and_muscle)."}
+{"sid": 130, "stmt": "causes(defective_insulin,glucose_not_absorbed_properly_by_body_cells)."}
+{"sid": 130, "stmt": "causes(defective_insulin,glucose_not_stored_appropriately_in_liver_and_muscle)."}
+{"sid": 130, "stmt": "means(poor_cell_response_to_insulin,insulin_resistance)."}
+{"sid": 131, "stmt": "causes(impaired_glucose_uptake_and_storage,persistently_high_blood_glucose)."}
+{"sid": 131, "stmt": "causes(impaired_glucose_uptake_and_storage,poor_protein_synthesis)."}
+{"sid": 131, "stmt": "causes(impaired_glucose_uptake_and_storage,other_metabolic_derangement)."}
+{"sid": 131, "stmt": "example_of(metabolic_acidosis,other_metabolic_derangement)."}
+{"sid": 131, "stmt": "occurs_in(metabolic_acidosis,complete_insulin_deficiency)."}
+{"sid": 132, "stmt": "causes(prolonged_excess_blood_glucose,kidneys_cannot_absorb_all_glucose)."}
+{"sid": 132, "stmt": "means(kidneys_cannot_absorb_all_glucose,reaching_threshold_of_reabsorption)."}
+{"sid": 132, "stmt": "causes(prolonged_excess_blood_glucose,extra_glucose_passed_out_in_urine)."}
+{"sid": 132, "stmt": "means(extra_glucose_passed_out_in_urine,glycosuria)."}
+{"sid": 133, "stmt": "increases(extra_glucose_in_urine,osmotic_pressure_of_urine)."}
+{"sid": 133, "stmt": "inhibits(extra_glucose_in_urine,reabsorption_of_water_by_kidney)."}
+{"sid": 133, "stmt": "causes(extra_glucose_in_urine,increased_urine_production)."}
+{"sid": 133, "stmt": "means(increased_urine_production,polyuria)."}
+{"sid": 133, "stmt": "causes(extra_glucose_in_urine,increased_fluid_loss)."}
+{"sid": 134, "stmt": "replaced_by(lost_blood_volume,water_from_body_cells_and_other_body_compartments)."}
+{"sid": 134, "stmt": "causes(osmotic_replacement_of_blood_volume,dehydration)."}
+{"sid": 134, "stmt": "causes(osmotic_replacement_of_blood_volume,increased_thirst)."}
+{"sid": 134, "stmt": "means(polydipsia,increased_thirst)."}
+{"sid": 135, "stmt": "stimulates(intracellular_glucose_deficiency,appetite)."}
+{"sid": 135, "stmt": "causes(intracellular_glucose_deficiency,excessive_food_intake)."}
+{"sid": 135, "stmt": "means(polyphagia,excessive_food_intake)."}
+{"sid": 136, "stmt": "diagnosed_by(diabetes_mellitus,blood_glucose_test)."}
+{"sid": 136, "stmt": "diagnosed_by(diabetes_mellitus,demonstrating_any_one_of_diagnostic_criteria)."}
+{"sid": 137, "stmt": "should_be_confirmed_by(positive_result_for_diabetes_mellitus,repeat_of_any_diagnostic_method_on_different_day)."}
+{"sid": 137, "stmt": "condition_for_confirmation(positive_result_for_diabetes_mellitus,absence_of_unequivocal_high_blood_sugar)."}
+{"sid": 138, "stmt": "preferred_for_diagnosing(fasting_glucose_measurement,diabetes_mellitus)."}
+{"sid": 138, "stmt": "preferred_because(fasting_glucose_measurement,ease_of_measurement)."}
+{"sid": 138, "stmt": "preferred_because(fasting_glucose_measurement,considerable_time_commitment_of_formal_glucose_tolerance_testing)."}
+{"sid": 138, "stmt": "duration(formal_glucose_tolerance_testing,\"two hours\")."}
+{"sid": 138, "stmt": "-offers_prognostic_advantage_over(formal_glucose_tolerance_testing,fasting_glucose_test)."}
+{"sid": 139, "stmt": "diagnostic_for(two_fasting_glucose_measurements,diabetes_mellitus,\"at or above 7.0 mmol/L (126 mg/dL)\")."}
+{"sid": 139, "stmt": "based_on(diagnostic_criterion_for_diabetes_mellitus,current_definition)."}
+{"sid": 140, "stmt": "has_component(prediabetes,impaired_fasting_glucose)."}
+{"sid": 140, "stmt": "defined_by(impaired_fasting_glucose,\"fasting glucose from 6.1 to 6.9 mmol/L (110 to 125 mg/dL) per WHO\")."}
+{"sid": 141, "stmt": "defined_by(impaired_glucose_tolerance,\"plasma glucose at or above 7.8 mmol/L (140 mg/dL) but not over 11.1 mmol/L (200 mg/dL) two hours after 75 gram oral glucose load\")."}
+{"sid": 142, "stmt": "has_component(prediabetes,impaired_glucose_tolerance)."}
+{"sid": 142, "stmt": "risk_factor_for(impaired_glucose_tolerance,progression_to_diabetes_mellitus)."}
+{"sid": 142, "stmt": "risk_factor_for(impaired_glucose_tolerance,cardiovascular_disease)."}
+{"sid": 142, "stmt": "proportion(prediabetic_states,impaired_glucose_tolerance_is_major_risk_factor,\"in particular\")."}
+{"sid": 143, "stmt": "defined_by(impaired_fasting_glucose_per_ada,\"5.6 to 6.9 mmol/L (100 to 125 mg/dL)\")."}
+{"sid": 143, "stmt": "used_since(ada_impaired_fasting_glucose_range,\"2003\")."}
+{"sid": 144, "stmt": "better_than_for_determining_risk_of(glycated_hemoglobin,fasting_glucose,cardiovascular_disease)."}
+{"sid": 144, "stmt": "better_than_for_determining_risk_of(glycated_hemoglobin,fasting_glucose,death_from_any_cause)."}
+{"sid": 145, "stmt": "-known(specific_preventive_measure_for_type_1_diabetes)."}
+{"sid": 146, "stmt": "{ predictor_of(islet_autoimmunity,onset_of_type_1_diabetes) }."}
+{"sid": 146, "stmt": "{ predictor_of(multiple_antibodies,onset_of_type_1_diabetes) }."}
+{"sid": 146, "stmt": "strength(predictor_of_onset_of_type_1_diabetes,\"strong\")."}
+{"sid": 147, "stmt": "proportion_of_cases(type_2_diabetes,\"85-90% of all cases of diabetes worldwide\")."}
+{"sid": 147, "stmt": "preventable_or_delayable_by(type_2_diabetes,maintaining_normal_body_weight) :- not -preventable_or_delayable_by(type_2_diabetes,maintaining_normal_body_weight)."}
+{"sid": 147, "stmt": "preventable_or_delayable_by(type_2_diabetes,physical_activity) :- not -preventable_or_delayable_by(type_2_diabetes,physical_activity)."}
+{"sid": 147, "stmt": "preventable_or_delayable_by(type_2_diabetes,healthy_diet) :- not -preventable_or_delayable_by(type_2_diabetes,healthy_diet)."}
+{"sid": 148, "stmt": "decreases_risk_of(higher_physical_activity,diabetes_mellitus)."}
+{"sid": 148, "stmt": "defined_by(higher_physical_activity,\"more than 90 minutes per day\")."}
+{"sid": 148, "stmt": "risk_reduction(higher_physical_activity,diabetes_mellitus,\"28%\")."}
+{"sid": 149, "stmt": "effective_for_preventing(diet_rich_in_whole_grains_and_fiber,diabetes_mellitus)."}
+{"sid": 149, "stmt": "effective_for_preventing(choosing_good_fats,diabetes_mellitus)."}
+{"sid": 149, "stmt": "example_of(polyunsaturated_fat,good_fat)."}
+{"sid": 149, "stmt": "found_in(polyunsaturated_fat,nuts)."}
+{"sid": 149, "stmt": "found_in(polyunsaturated_fat,vegetable_oil)."}
+{"sid": 149, "stmt": "found_in(polyunsaturated_fat,fish)."}
+{"sid": 150, "stmt": "{ helps_prevent(limiting_sugary_beverages,diabetes_mellitus) }."}
+{"sid": 150, "stmt": "{ helps_prevent(eating_less_red_meat,diabetes_mellitus) }."}
+{"sid": 150, "stmt": "{ helps_prevent(eating_less_saturated_fat,diabetes_mellitus) }."}
+{"sid": 151, "stmt": "increases_risk_of(tobacco_smoking,diabetes_mellitus)."}
+{"sid": 151, "stmt": "increases_risk_of(tobacco_smoking,diabetes_complication)."}
+{"sid": 151, "stmt": "{ preventive_measure(smoking_cessation,diabetes_mellitus) }."}
+{"sid": 151, "stmt": "important_because(smoking_cessation,tobacco_smoking_increases_risk)."}
+{"sid": 152, "stmt": "risk_factor_for(excess_weight,type_2_diabetes)."}
+{"sid": 152, "stmt": "risk_factor_for(unhealthy_diet,type_2_diabetes)."}
+{"sid": 152, "stmt": "risk_factor_for(physical_inactivity,type_2_diabetes)."}
+{"sid": 152, "stmt": "risk_factor_for(tobacco_use,type_2_diabetes)."}
+{"sid": 152, "stmt": "similar_in(relationship_between_type_2_diabetes_and_modifiable_risk_factors,\"all regions of the world\")."}
+{"sid": 153, "stmt": "evidence_for(underlying_determinants_of_diabetes,reflection_of_forces_driving_social_economic_cultural_change)."}
+{"sid": 153, "stmt": "proportion(evidence,growing,\"growing\")."}
+{"sid": 153, "stmt": "example_of(globalization,force_driving_social_economic_cultural_change)."}
+{"sid": 153, "stmt": "example_of(urbanization,force_driving_social_economic_cultural_change)."}
+{"sid": 153, "stmt": "example_of(population_aging,force_driving_social_economic_cultural_change)."}
+{"sid": 153, "stmt": "example_of(general_health_policy_environment,force_driving_social_economic_cultural_change)."}
+{"sid": 154, "stmt": "impacts(comorbidities_of_diabetes_patients,medical_expenses_and_related_costs)."}
+{"sid": 154, "stmt": "impact_size(comorbidities_of_diabetes_patients,\"significant\")."}
+{"sid": 155, "stmt": "more_likely_in(respiratory_infection,patients_with_diabetes)."}
+{"sid": 155, "stmt": "more_likely_in(urinary_tract_infection,patients_with_diabetes)."}
+{"sid": 155, "stmt": "more_likely_in(skin_infection,patients_with_diabetes)."}
+{"sid": 155, "stmt": "more_likely_in(atherosclerosis,patients_with_diabetes)."}
+{"sid": 155, "stmt": "more_likely_in(hypertension,patients_with_diabetes)."}
+{"sid": 155, "stmt": "more_likely_in(chronic_kidney_disease,patients_with_diabetes)."}
+{"sid": 155, "stmt": "increases_risk(diabetes_mellitus,infection_and_complications_requiring_medical_attention,\"increased\")."}
+{"sid": 155, "stmt": "demonstrated(more_likely_in_patients_with_diabetes)."}
+{"sid": 156, "stmt": "more_likely_in(certain_infection,patients_with_diabetes_mellitus)."}
+{"sid": 156, "stmt": "example_of(covid_19,certain_infection)."}
+{"sid": 156, "stmt": "prevalence(covid_19,\"5.3 to 35.5%\",\"patients with diabetes mellitus\")."}
+{"sid": 157, "stmt": "primary_goal_of(maintaining_adequate_glycemic_control,diabetes_management)."}
+{"sid": 157, "stmt": "critical_to(maintaining_adequate_glycemic_control,managing_diabetes)."}
+{"sid": 157, "stmt": "used_to(maintaining_adequate_glycemic_control,prevent_or_postpone_diabetes_complication)."}
+{"sid": 158, "stmt": "greater_rate(autoimmune_disorder,type_1_diabetes,\"higher than general population\")."}
+{"sid": 159, "stmt": "found_in_registry_analysis(type_1_diabetes,\"27% of 25,000 participants had other autoimmune disorders\")."}

@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "air_passages": "airways",
+  "lung_overexpansion": "hyperinflation",
+  "increased_susceptibility_to_copd": "higher_susceptibility_to_copd"
+ },
+ "refused": [
+  "workplace_exposure -> occupational_exposure: the check did not confirm they are the same thing (workplace exposure in general versus the occupational exposure whose substances are listed; the sources differ in scope, so a merge could change what the statements say)",
+  "breathing_out_inability -> breathing_out_fully: the check did not confirm they are the same thing (inability to breathe out versus difficulty breathing out fully; these differ in degree)"
+ ]
+}

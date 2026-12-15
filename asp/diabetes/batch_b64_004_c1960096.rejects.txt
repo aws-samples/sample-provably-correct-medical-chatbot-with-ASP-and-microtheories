@@ -1,0 +1,1 @@
+s263	syntax error: syntax error	-developed(effective_treatment,diabetes_mellitus,before,20th_century,early_part).

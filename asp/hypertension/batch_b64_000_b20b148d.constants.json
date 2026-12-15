@@ -1,0 +1,15 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "decreased_salt_intake": "reduced_dietary_salt_intake",
+  "physical_exercise": "exercise_training",
+  "global": "worldwide"
+ },
+ "refused": [
+  "normal_blood_pressure -> normal: the check did not confirm they are the same thing (defined BP category vs a generic 'normal' value label)",
+  "people_with_hypertension -> people: the check did not confirm they are the same thing (people with hypertension is a subgroup of people)",
+  "unexplained_irritability -> irritability: the check did not confirm they are the same thing (unexplained irritability is narrower than irritability)",
+  "finding_unclear_benefit -> unclear_benefit: the check did not confirm they are the same thing (the finding_ name is a different, wrapped concept from the plain outcome)",
+  "finding_no_benefit -> no_benefit: the check did not confirm they are the same thing (the finding_ name is a different, wrapped concept from the plain outcome)"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "physical_inactivity": "sedentary_lifestyle",
+  "high_blood_pressure": "hypertension"
+ },
+ "refused": [
+  "hba1c -> glycated_hemoglobin: the names differ in a number"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "acetylcholinesterase_inhibitor": "cholinesterase_inhibitor",
+  "cognitive_functioning": "cognitive_function",
+  "b_vitamin": "vitamin_b"
+ },
+ "refused": [
+  "non_pharmacological_approach -> non_pharmacological_option: the check did not confirm they are the same thing (approach and option differ in meaning, and they are used in different contexts (sleep problems vs dementia treatment))"
+ ]
+}

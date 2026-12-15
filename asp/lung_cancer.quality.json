@@ -1,0 +1,17 @@
+{
+ "id": "lung_cancer",
+ "questions_generated": 426,
+ "statements_rejected": 0,
+ "quantity_findings": 3,
+ "answer_evaluation": {
+  "questions": 20,
+  "correct": 18,
+  "incorrect": 2,
+  "no_answer": 0,
+  "accuracy": 0.9,
+  "file": "data/eval/lung_cancer-20.top10.jsonl"
+ },
+ "yesno_evaluation": null,
+ "faithfulness": null,
+ "note": "Evaluation questions were generated from the same source sentences as the theory; they are not a held-out set."
+}

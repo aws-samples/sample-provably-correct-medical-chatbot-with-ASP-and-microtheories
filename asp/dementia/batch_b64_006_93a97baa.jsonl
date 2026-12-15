@@ -1,0 +1,196 @@
+{"sid": 384, "stmt": "provides(adult_daycare_center,specialized_care) :- not -provides(adult_daycare_center,specialized_care)."}
+{"sid": 384, "stmt": "provides(special_care_unit,specialized_care) :- not -provides(special_care_unit,specialized_care)."}
+{"sid": 384, "stmt": "located_in(special_care_unit,nursing_home)."}
+{"sid": 385, "stmt": "offers(adult_daycare_center,supervision,participant)."}
+{"sid": 385, "stmt": "offers(adult_daycare_center,recreation,participant)."}
+{"sid": 385, "stmt": "offers(adult_daycare_center,meals,participant)."}
+{"sid": 385, "stmt": "offers(adult_daycare_center,health_care,participant)."}
+{"sid": 385, "stmt": "extent(health_care,adult_daycare_center,limited)."}
+{"sid": 385, "stmt": "provides(adult_daycare_center,respite,caregiver)."}
+{"sid": 386, "stmt": "can_provide(home_care,one_to_one_support,dementia)."}
+{"sid": 386, "stmt": "{ provides(home_care,one_to_one_care,dementia) }."}
+{"sid": 386, "stmt": "allows(home_care,individualized_attention,more)."}
+{"sid": 386, "stmt": "needed_as(individualized_attention,dementia_progresses)."}
+{"sid": 387, "stmt": "{ improves(exercise_program,daily_activity_ability,dementia) }."}
+{"sid": 387, "stmt": "unclear(best_exercise_type,dementia)."}
+{"sid": 388, "stmt": "{ improves(assistive_technology,quality_of_life,dementia) }."}
+{"sid": 388, "stmt": "{ supports(assistive_technology,independence,dementia) }."}
+{"sid": 388, "stmt": "{ assists(assistive_technology,caregiver,dementia) }."}
+{"sid": 389, "stmt": "includes(assistive_technology,home_automation_system)."}
+{"sid": 389, "stmt": "includes(assistive_technology,digital_assistive_tool)."}
+{"sid": 389, "stmt": "includes(assistive_technology,wearable_sensor)."}
+{"sid": 390, "stmt": "explored_for(virtual_reality,elicit_memories,dementia)."}
+{"sid": 390, "stmt": "explored_for(virtual_reality,improve_wellbeing,dementia)."}
+{"sid": 390, "stmt": "powerful(virtual_reality)."}
+{"sid": 391, "stmt": "potential_intervention(technology,alleviate_loneliness)."}
+{"sid": 391, "stmt": "potential_intervention(technology,promote_social_connection)."}
+{"sid": 391, "stmt": "valuable(technology)."}
+{"sid": 392, "stmt": "{ facilitates(technology,daily_living_activity) }."}
+{"sid": 392, "stmt": "{ connects(technology,geographically_distant_people) }."}
+{"sid": 393, "stmt": "aids_services(telehealth,dementia)."}
+{"sid": 393, "stmt": "aids_services(telemedicine,dementia)."}
+{"sid": 393, "stmt": "uses(telemedicine,digital_communication)."}
+{"sid": 393, "stmt": "delivers(telemedicine,health_related_service)."}
+{"sid": 393, "stmt": "delivers(telemedicine,information)."}
+{"sid": 393, "stmt": "delivered_via(telemedicine,phone_call)."}
+{"sid": 393, "stmt": "delivered_via(telemedicine,mobile_app)."}
+{"sid": 393, "stmt": "delivered_via(telemedicine,video_conferencing)."}
+{"sid": 394, "stmt": "similar_results(telemedicine,in_person_visit,cognitive_assessment)."}
+{"sid": 394, "stmt": "similar_results(telemedicine,in_person_visit,diagnosis)."}
+{"sid": 394, "stmt": "improves(telemedicine,outcome,rehabilitation)."}
+{"sid": 395, "stmt": "well_received(telemedicine,dementia) :- not -well_received(telemedicine,dementia)."}
+{"sid": 395, "stmt": "can_rely_on(dementia,staff_support,navigate_technology)."}
+{"sid": 395, "stmt": "can_rely_on(dementia,family_support,navigate_technology)."}
+{"sid": 396, "stmt": "potential(telemedicine,widen_access)."}
+{"sid": 396, "stmt": "{ excluded_from(sensory_impairment,telemedicine) }."}
+{"sid": 397, "stmt": "{ supports(digital_health_intervention,family_caregiver,dementia) }."}
+{"sid": 397, "stmt": "offers(digital_health_intervention,connective_platform_support,family_caregiver)."}
+{"sid": 397, "stmt": "offers(digital_health_intervention,remote_monitoring,family_caregiver)."}
+{"sid": 398, "stmt": "recognised_issue(digital_health_intervention,digital_divide)."}
+{"sid": 398, "stmt": "recognised_issue(digital_health_intervention,privacy_concern)."}
+{"sid": 398, "stmt": "recognised_issue(digital_health_intervention,need_for_personalisation)."}
+{"sid": 399, "stmt": "{ reduces(remote_intervention,burden,informal_caregiver) }."}
+{"sid": 399, "stmt": "{ improves(remote_intervention,depressive_symptoms,informal_caregiver) }."}
+{"sid": 399, "stmt": "includes(remote_intervention,support)."}
+{"sid": 399, "stmt": "includes(remote_intervention,training)."}
+{"sid": 399, "stmt": "includes(remote_intervention,information)."}
+{"sid": 400, "stmt": "{ available_to(digital_surveillance,family_member) } :- prone_to(dementia,wandering)."}
+{"sid": 400, "stmt": "{ available_to(digital_surveillance,family_member) } :- prone_to(dementia,going_missing)."}
+{"sid": 400, "stmt": "located_in(digital_surveillance,japan)."}
+{"sid": 400, "stmt": "has_many(japan,locality,several)."}
+{"sid": 401, "stmt": "{ coexists_with(dementia,mental_health_problem) }."}
+{"sid": 401, "stmt": "underdiagnosed(mental_health_problem,dementia) :- not -underdiagnosed(mental_health_problem,dementia)."}
+{"sid": 402, "stmt": "includes(bpsd,agitation)."}
+{"sid": 402, "stmt": "includes(bpsd,aggression)."}
+{"sid": 402, "stmt": "includes(bpsd,irritability)."}
+{"sid": 402, "stmt": "includes(bpsd,apathy)."}
+{"sid": 402, "stmt": "common(bpsd)."}
+{"sid": 402, "stmt": "very_common(bpsd,dementia)."}
+{"sid": 403, "stmt": "{ escalates_rapidly(bpsd) }."}
+{"sid": 403, "stmt": "{ leads_to(bpsd,crisis_situation) }."}
+{"sid": 403, "stmt": "{ leads_to(bpsd,care_breakdown) }."}
+{"sid": 403, "stmt": "prompts(bpsd,specialist_assessment)."}
+{"sid": 403, "stmt": "prompts(bpsd,specialist_support)."}
+{"sid": 404, "stmt": "important(seek_support_early,dementia)."}
+{"sid": 404, "stmt": "{ worsens(mental_health_problem,without_timely_assessment) }."}
+{"sid": 404, "stmt": "important_because(seek_support_early,mental_health_problem_worsens)."}
+{"sid": 405, "stmt": "{ helpful(palliative_care,dementia) }."}
+{"sid": 405, "stmt": "{ helpful(palliative_care,caregiver) }."}
+{"sid": 405, "stmt": "is_a(palliative_care,total_care)."}
+{"sid": 405, "stmt": "given_by(palliative_care,health_care_team)."}
+{"sid": 406, "stmt": "aims_to(palliative_care,improve_quality_of_life)."}
+{"sid": 406, "stmt": "applies_at(palliative_care,all_stages)."}
+{"sid": 407, "stmt": "{ helps(palliative_care,understand_what_to_expect) }."}
+{"sid": 407, "stmt": "{ helps(palliative_care,support_wishes_and_goals) }."}
+{"sid": 407, "stmt": "includes(support_wishes_and_goals,surrogate_decision_making)."}
+{"sid": 407, "stmt": "{ helps(palliative_care,discuss_cpr_wishes) }."}
+{"sid": 407, "stmt": "{ helps(palliative_care,discuss_life_support_wishes) }."}
+{"sid": 408, "stmt": "{ improves(palliative_care,quality_of_life) }."}
+{"sid": 408, "stmt": "{ improves(palliative_care,symptom_management) }."}
+{"sid": 408, "stmt": "{ improves(palliative_care,comfort_in_dying) }."}
+{"sid": 409, "stmt": "recommended(palliative_care,before_late_stages)."}
+{"sid": 409, "stmt": "recommended_because(palliative_care,uncertain_decline)."}
+{"sid": 409, "stmt": "recommended_because(palliative_care,preference_for_own_decisions)."}
+{"sid": 410, "stmt": "involves(palliative_care,advocacy_for_future_goals,early_stage)."}
+{"sid": 410, "stmt": "involves(palliative_care,reassurance_of_support,early_stage)."}
+{"sid": 410, "stmt": "involves(palliative_care,planning_future_care,early_stage)."}
+{"sid": 410, "stmt": "involves(palliative_care,long_term_relationships,early_stage)."}
+{"sid": 411, "stmt": "{ benefits(palliative_care,goals_of_care,later_stage) }."}
+{"sid": 411, "stmt": "{ benefits(palliative_care,end_of_life_conversations,later_stage) }."}
+{"sid": 411, "stmt": "{ benefits(palliative_care,symptom_management,later_stage) }."}
+{"sid": 411, "stmt": "{ benefits(palliative_care,prescribing_practices,later_stage) }."}
+{"sid": 411, "stmt": "{ benefits(palliative_care,emergency_department_visits,later_stage) }."}
+{"sid": 412, "stmt": "presents_to(dementia,emergency_department) :- end_of_life, -receives(dementia,palliative_care), not -presents_to(dementia,emergency_department)."}
+{"sid": 413, "stmt": "associated_with(community_palliative_care,-emergency_department_presentation)."}
+{"sid": 414, "stmt": "{ improves(community_palliative_care,neuropsychiatric_symptoms) }."}
+{"sid": 414, "stmt": "setting(end_of_life_outcomes,home)."}
+{"sid": 415, "stmt": "{ -receives(advanced_dementia,specialist_palliative_care) }."}
+{"sid": 416, "stmt": "{ reason(lack_of_referral_agreement,no_specialist_palliative_care) }."}
+{"sid": 416, "stmt": "{ reason(lack_of_care_coordination,no_specialist_palliative_care) }."}
+{"sid": 416, "stmt": "{ reason(communication_challenge,no_specialist_palliative_care) }."}
+{"sid": 416, "stmt": "{ reason(limited_staff_training,no_specialist_palliative_care) }."}
+{"sid": 416, "stmt": "{ reason(dementia_considered_life_limiting,no_specialist_palliative_care) }."}
+{"sid": 417, "stmt": "thought_to_be(dementia,normal_ageing) :- not -thought_to_be(dementia,normal_ageing)."}
+{"sid": 417, "stmt": "-recognized_as(dementia,terminal_condition) :- not recognized_as(dementia,terminal_condition)."}
+{"sid": 418, "stmt": "research_needed(palliative_care_intervention,dementia)."}
+{"sid": 418, "stmt": "research_needed(intervention_implementation,dementia)."}
+{"sid": 419, "stmt": "number_of_cases(dementia,worldwide,2021,57,million)."}
+{"sid": 419, "stmt": "new_cases_per_year(dementia,close_to,10,million)."}
+{"sid": 420, "stmt": "doubles_every(dementia_cases,20,years)."}
+{"sid": 421, "stmt": "estimate(dementia_cases,2050,above,150,million)."}
+{"sid": 422, "stmt": "more_impacted(women,dementia)."}
+{"sid": 423, "stmt": "fastest_increase(serious_health_suffering,dementia,2060)."}
+{"sid": 424, "stmt": "deaths(dementia,2021,18,tenth_million)."}
+{"sid": 424, "stmt": "leading_cause_of_death(dementia,7)."}
+{"sid": 425, "stmt": "expected_deaths(dementia,2050,491,hundredth_million)."}
+{"sid": 426, "stmt": "highest_mortality_rate(finland,dementia,world)."}
+{"sid": 426, "stmt": "located_in(finland,europe)."}
+{"sid": 427, "stmt": "prevalence(dementia,people,age(above,65,years),7,percent,around)."}
+{"sid": 427, "stmt": "prevalence(dementia,high_life_expectancy_places,up_to,10,percent)."}
+{"sid": 428, "stmt": "cases(dementia,europe,2015,104,tenth_million)."}
+{"sid": 428, "stmt": "cases(dementia,americas,2015,94,tenth_million)."}
+{"sid": 428, "stmt": "cases(dementia,africa,2015,4,million)."}
+{"sid": 428, "stmt": "cases(dementia,asia,2015,229,tenth_million)."}
+{"sid": 428, "stmt": "differs_by(prevalence,dementia,world_region)."}
+{"sid": 429, "stmt": "almost_half_of_new_cases(dementia,asia)."}
+{"sid": 429, "stmt": "share_new_cases(dementia,europe,25,percent)."}
+{"sid": 429, "stmt": "share_new_cases(dementia,americas,18,percent)."}
+{"sid": 429, "stmt": "share_new_cases(dementia,africa,8,percent)."}
+{"sid": 430, "stmt": "increases_exponentially_with(incidence,dementia,age)."}
+{"sid": 430, "stmt": "doubles_with(incidence,dementia,age_increase,63,tenth_years)."}
+{"sid": 431, "stmt": "varied(dementia_trajectory)."}
+{"sid": 431, "stmt": "depends_strongly_on(median_survival,age_at_diagnosis)."}
+{"sid": 431, "stmt": "median_time_to_death(dementia,age(between,60,69,years),67,tenth_years)."}
+{"sid": 431, "stmt": "median_time_to_death(dementia,age(at_least,90,years),19,tenth_years)."}
+{"sid": 432, "stmt": "inequality(dementia,risk)."}
+{"sid": 432, "stmt": "inequality(dementia,timely_diagnosis)."}
+{"sid": 432, "stmt": "inequality(dementia,care_access)."}
+{"sid": 432, "stmt": "inequality(dementia,support)."}
+{"sid": 433, "stmt": "less(funding,dementia_research)."}
+{"sid": 433, "stmt": "less(support,dementia_carer)."}
+{"sid": 435, "stmt": "greater_risk_burden(low_socioeconomic_status,dementia)."}
+{"sid": 435, "stmt": "associated_with(low_socioeconomic_status,earlier_cognitive_decline)."}
+{"sid": 436, "stmt": "more_noted(hospitalisation,dementia,most_deprived_areas)."}
+{"sid": 436, "stmt": "more_noted(emergency_department_visit,dementia,most_deprived_areas)."}
+{"sid": 437, "stmt": "{ prescribed(inappropriate_medication,dementia,most_deprived_areas) }."}
+{"sid": 437, "stmt": "higher(one_year_mortality_rate,dementia,most_deprived_areas)."}
+{"sid": 438, "stmt": "{ unequal_access(dementia,care,location) }."}
+{"sid": 439, "stmt": "{ manifests_at(unequal_access,regional_level) }."}
+{"sid": 439, "stmt": "more_difficulties(rural_areas,urban_areas,dementia_care)."}
+{"sid": 440, "stmt": "{ affects(inequality,small_local_units) }."}
+{"sid": 440, "stmt": "{ different_care(same_city_residents,postcode) }."}
+{"sid": 440, "stmt": "{ less_frequent_care(same_city_residents,street) }."}
+{"sid": 441, "stmt": "difficult(diagnosis,dementia,individual)."}
+{"sid": 441, "stmt": "difficult(diagnosis,dementia,carer)."}
+{"sid": 441, "stmt": "variable(post_diagnostic_support) :- not -variable(post_diagnostic_support)."}
+{"sid": 441, "stmt": "difficult_to_navigate(care_options)."}
+{"sid": 442, "stmt": "perceived_disparity(dementia,other_life_limiting_conditions) :- not -perceived_disparity(dementia,other_life_limiting_conditions)."}
+{"sid": 443, "stmt": "perceived(social_stigma,dementia) :- not -perceived(social_stigma,dementia)."}
+{"sid": 443, "stmt": "perceived(social_stigma,caregiver) :- not -perceived(social_stigma,caregiver)."}
+{"sid": 444, "stmt": "differences(dementia_incidence,racial_and_ethnic_minorities)."}
+{"sid": 444, "stmt": "differences(dementia_risk,racial_and_ethnic_minorities)."}
+{"sid": 444, "stmt": "differences(dementia_care,racial_and_ethnic_minorities)."}
+{"sid": 445, "stmt": "more_affected_by(racial_and_ethnic_minorities,dementia_risk_factors) :- not -more_affected_by(racial_and_ethnic_minorities,dementia_risk_factors)."}
+{"sid": 445, "stmt": "example(dementia_risk_factors,blood_pressure,high)."}
+{"sid": 446, "stmt": "quality(dementia_care,minority_background,lower) :- not -quality(dementia_care,minority_background,lower)."}
+{"sid": 446, "stmt": "less_likely(anti_dementia_medication,minority_background,white_people)."}
+{"sid": 447, "stmt": "less_likely(adherence,minority_background,prescribed_medication)."}
+{"sid": 447, "stmt": "reason(adherence_barrier,interaction_quality_with_providers)."}
+{"sid": 447, "stmt": "reason(adherence_barrier,distrust_in_doctors)."}
+{"sid": 447, "stmt": "reason(adherence_barrier,worry_about_autonomy)."}
+{"sid": 447, "stmt": "reason(adherence_barrier,stigma)."}
+{"sid": 447, "stmt": "reason(adherence_barrier,different_beliefs)."}
+{"sid": 397, "stmt": "accessibility(digital_health_intervention,24,hours,daily)."}
+{"sid": 397, "stmt": "accessibility(digital_health_intervention,7,days,weekly)."}
+{"sid": 407, "stmt": "{ helps(palliative_care,deal_with_loss) }."}
+{"sid": 407, "stmt": "loss_type(deal_with_loss,physical_ability)."}
+{"sid": 407, "stmt": "loss_type(deal_with_loss,mental_ability)."}
+{"sid": 408, "stmt": "unknown(best_use,palliative_care)."}
+{"sid": 408, "stmt": "supports(best_use,advanced_dementia_patient)."}
+{"sid": 408, "stmt": "supports(best_use,advanced_dementia_family)."}
+{"sid": 409, "stmt": "proportion(people,prefer_own_decisions,most)."}
+{"sid": 409, "stmt": "decision_maker(prefer_own_decisions,person_with_dementia)."}
+{"sid": 422, "stmt": "proportion_living_in(dementia,lmic,above,60,percent)."}
+{"sid": 422, "stmt": "is_a(lmic,low_middle_income_country)."}
+{"sid": 434, "stmt": "fewer(facilities_and_services,lmic,dementia)."}
+{"sid": 434, "stmt": "greater_difficulty(access,lmic,high_income_country)."}

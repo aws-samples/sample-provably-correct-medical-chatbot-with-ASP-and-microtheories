@@ -1,0 +1,198 @@
+{"sid": 256, "stmt": "{ seen_as(depression,prodromal_symptom,dementia) }."}
+{"sid": 256, "stmt": "{ modifiable_risk_factor(depression,dementia) }."}
+{"sid": 257, "stmt": "modifiable_risk_factor(physical_inactivity,dementia)."}
+{"sid": 257, "stmt": "modifiable_risk_factor(lack_of_cognitive_stimulation,dementia)."}
+{"sid": 257, "stmt": "most_modifiable(physical_inactivity,risk_factor,dementia)."}
+{"sid": 257, "stmt": "most_modifiable(lack_of_cognitive_stimulation,risk_factor,dementia)."}
+{"sid": 258, "stmt": "associated_with(physical_activity,reduction,neurotoxic_factor)."}
+{"sid": 258, "stmt": "particularly_associated(aerobic_exercise,reduction,neurotoxic_factor)."}
+{"sid": 259, "stmt": "strengthens(cognitive_activity,neural_plasticity)."}
+{"sid": 259, "stmt": "supports(cognitive_activity,cognitive_reserve)."}
+{"sid": 259, "stmt": "supports(physical_activity,cognitive_reserve)."}
+{"sid": 259, "stmt": "helps_together(cognitive_activity,physical_activity,support_cognitive_reserve)."}
+{"sid": 260, "stmt": "includes(multicomponent_therapy,aerobics)."}
+{"sid": 260, "stmt": "includes(multicomponent_therapy,balance_training)."}
+{"sid": 260, "stmt": "includes(multicomponent_therapy,strength_training)."}
+{"sid": 260, "stmt": "shown_to_improve(multicomponent_therapy,independence_in_daily_living)."}
+{"sid": 260, "stmt": "shown_to_improve(multicomponent_therapy,quality_of_life)."}
+{"sid": 261, "stmt": "helps_minimize_risk(multicomponent_therapy,falls)."}
+{"sid": 262, "stmt": "modifiable_risk_factor(impaired_vision,dementia)."}
+{"sid": 262, "stmt": "modifiable_risk_factor(impaired_hearing,dementia)."}
+{"sid": 262, "stmt": "occurs_in(impaired_vision,later_life)."}
+{"sid": 262, "stmt": "occurs_in(impaired_hearing,later_life)."}
+{"sid": 263, "stmt": "{ precedes(impaired_vision,cognitive_symptom) }."}
+{"sid": 263, "stmt": "{ precedes(impaired_hearing,cognitive_symptom) }."}
+{"sid": 263, "stmt": "precedes_by(impaired_vision,cognitive_symptom,many,years)."}
+{"sid": 263, "stmt": "precedes_by(impaired_hearing,cognitive_symptom,many,years)."}
+{"sid": 264, "stmt": "{ leads_to(hearing_loss,social_isolation) }."}
+{"sid": 264, "stmt": "risk_factor(social_isolation,dementia)."}
+{"sid": 264, "stmt": "negatively_affects(social_isolation,cognition)."}
+{"sid": 265, "stmt": "characterised_by(age_related_hearing_loss,slowed_central_processing,auditory_information)."}
+{"sid": 266, "stmt": "{ accounts_for(mid_life_hearing_loss,dementia_cases,9,percent) }."}
+{"sid": 266, "stmt": "scope(accounts_for,worldwide)."}
+{"sid": 267, "stmt": "-risk_factor(hearing_loss,vascular_dementia)."}
+{"sid": 268, "stmt": "{ increases_risk(sarcopenia,cognitive_decline) }."}
+{"sid": 268, "stmt": "{ increases_risk(sarcopenia,dementia) }."}
+{"sid": 268, "stmt": "{ increases_risk(frailty,cognitive_decline) }."}
+{"sid": 268, "stmt": "{ increases_risk(frailty,dementia) }."}
+{"sid": 268, "stmt": "causes(sarcopenia,frailty)."}
+{"sid": 268, "stmt": "is_a(sarcopenia,age_related_muscle_loss)."}
+{"sid": 268, "stmt": "{ increases_risk(cognitive_impairment,frailty) }."}
+{"sid": 269, "stmt": "{ prevents(frailty_prevention,cognitive_decline) }."}
+{"sid": 270, "stmt": "-available(medication,prevent_cognitive_decline)."}
+{"sid": 270, "stmt": "-available(medication,prevent_dementia)."}
+{"sid": 271, "stmt": "proposed_by(economic_model,population_level_intervention)."}
+{"sid": 271, "stmt": "published_in_year(economic_model,2024)."}
+{"sid": 271, "stmt": "targets(population_level_intervention,high_blood_pressure)."}
+{"sid": 271, "stmt": "targets(population_level_intervention,smoking)."}
+{"sid": 271, "stmt": "targets(population_level_intervention,obesity)."}
+{"sid": 271, "stmt": "risk_factor(high_blood_pressure,dementia)."}
+{"sid": 271, "stmt": "risk_factor(smoking,dementia)."}
+{"sid": 271, "stmt": "risk_factor(obesity,dementia)."}
+{"sid": 271, "stmt": "applies_in(population_level_intervention,england)."}
+{"sid": 271, "stmt": "{ saves_money(population_level_intervention) }."}
+{"sid": 271, "stmt": "{ gives_extra_years(population_level_intervention,good_health) }."}
+{"sid": 272, "stmt": "example_of(reduced_salt_in_food,population_level_intervention)."}
+{"sid": 272, "stmt": "used_to(reduced_salt_in_food,address_hypertension)."}
+{"sid": 272, "stmt": "{ gives(reduced_salt_in_food,qaly,39433) }."}
+{"sid": 272, "stmt": "{ saves(reduced_salt_in_food,24,tenth_billion_pounds) }."}
+{"sid": 273, "stmt": "modifiable_risk_factor(diet,dementia)."}
+{"sid": 274, "stmt": "associated_with(mediterranean_diet,less_cognitive_decline)."}
+{"sid": 274, "stmt": "associated_with(dash_diet,less_cognitive_decline)."}
+{"sid": 275, "stmt": "incorporates(mind_diet,mediterranean_diet)."}
+{"sid": 275, "stmt": "incorporates(mind_diet,dash_diet)."}
+{"sid": 276, "stmt": "low_in(mediterranean_diet,saturated_fat) :- not -low_in(mediterranean_diet,saturated_fat)."}
+{"sid": 276, "stmt": "low_in(dash_diet,saturated_fat) :- not -low_in(dash_diet,saturated_fat)."}
+{"sid": 276, "stmt": "low_in(mind_diet,saturated_fat) :- not -low_in(mind_diet,saturated_fat)."}
+{"sid": 276, "stmt": "source_of(mediterranean_diet,carbohydrate,good)."}
+{"sid": 276, "stmt": "source_of(dash_diet,carbohydrate,good)."}
+{"sid": 276, "stmt": "source_of(mind_diet,carbohydrate,good)."}
+{"sid": 276, "stmt": "mainly(carbohydrate_type,low_glycemic_index)."}
+{"sid": 276, "stmt": "helps_stabilize(low_glycemic_index_carbohydrate,blood_sugar)."}
+{"sid": 276, "stmt": "helps_stabilize(low_glycemic_index_carbohydrate,insulin_level)."}
+{"sid": 277, "stmt": "{ more_protective(mind_diet) }."}
+{"sid": 277, "stmt": "needed(further_studies,mind_diet)."}
+{"sid": 278, "stmt": "more_protective_than(mediterranean_diet,dash_diet,alzheimer_disease) :- not -more_protective_than(mediterranean_diet,dash_diet,alzheimer_disease)."}
+{"sid": 278, "stmt": "-consistent_findings(mediterranean_diet,dementia)."}
+{"sid": 279, "stmt": "found_by_research(olive_oil,improves,cognitive_functioning,older_population)."}
+{"sid": 279, "stmt": "component_of(olive_oil,dash_diet)."}
+{"sid": 279, "stmt": "component_of(olive_oil,mediterranean_diet)."}
+{"sid": 280, "stmt": "{ improves(regular_olive_oil_consumption,cognitive_function) }."}
+{"sid": 280, "stmt": "{ lowers_risk(regular_olive_oil_consumption,cognitive_disorder) }."}
+{"sid": 280, "stmt": "{ delays_onset(regular_olive_oil_consumption,cognitive_disorder) }."}
+{"sid": 280, "stmt": "{ prevents_onset(regular_olive_oil_consumption,cognitive_disorder) }."}
+{"sid": 281, "stmt": "needed(more_studies,olive_oil_cognition)."}
+{"sid": 282, "stmt": "associated_with(unsaturated_fatty_acid,dementia_risk_reducing_diet)."}
+{"sid": 282, "stmt": "associated_with(vitamin_e,dementia_risk_reducing_diet)."}
+{"sid": 282, "stmt": "associated_with(vitamin_c,dementia_risk_reducing_diet)."}
+{"sid": 282, "stmt": "associated_with(flavonoid,dementia_risk_reducing_diet)."}
+{"sid": 282, "stmt": "associated_with(vitamin_b,dementia_risk_reducing_diet)."}
+{"sid": 282, "stmt": "associated_with(vitamin_d,dementia_risk_reducing_diet)."}
+{"sid": 283, "stmt": "{ helps_treat(omega_3_fatty_acid,depression) }."}
+{"sid": 283, "stmt": "symptom(depression,dementia) :- not -symptom(depression,dementia)."}
+{"sid": 283, "stmt": "{ risk_factor(depression,dementia) }."}
+{"sid": 284, "stmt": "-known_risk_factor(poor_oral_health,dementia)."}
+{"sid": 284, "stmt": "evidence_of_association(poor_oral_health,cognitive_decline)."}
+{"sid": 285, "stmt": "proposed_factor(inflammatory_gum_disease,oral_health)."}
+{"sid": 285, "stmt": "proposed_factor(tooth_loss,oral_health)."}
+{"sid": 285, "stmt": "impairs(tooth_loss,chewing_of_food)."}
+{"sid": 285, "stmt": "impacts(tooth_loss,diet)."}
+{"sid": 285, "stmt": "impacts(tooth_loss,quality_of_life)."}
+{"sid": 286, "stmt": "declines_with(oral_health,cognitive_impairment)."}
+{"sid": 286, "stmt": "caused_by(oral_health_decline,barrier_to_dental_care)."}
+{"sid": 287, "stmt": "{ causative_factor(poor_oral_health,dementia) }."}
+{"sid": 288, "stmt": "options(pharmacological,dementia_treatment,limited)."}
+{"sid": 288, "stmt": "has_many(dementia_treatment,non_pharmacological_option,several)."}
+{"sid": 288, "stmt": "-available(option,delay_onset_of_dementia)."}
+{"sid": 288, "stmt": "-available(option,stop_progression_of_dementia)."}
+{"sid": 289, "stmt": "proportion(medication_type,used_for_dementia_symptoms,some)."}
+{"sid": 289, "stmt": "benefit(medication,dementia,small)."}
+{"sid": 290, "stmt": "is_a(donepezil,cholinesterase_inhibitor)."}
+{"sid": 290, "stmt": "increases(donepezil,acetylcholine)."}
+{"sid": 290, "stmt": "is_a(acetylcholine,neurotransmitter)."}
+{"sid": 291, "stmt": "evidence_quality(donepezil,alzheimer_disease,moderate)."}
+{"sid": 291, "stmt": "improves(donepezil,cognition,small)."}
+{"sid": 291, "stmt": "improves(donepezil,daily_functioning,small)."}
+{"sid": 291, "stmt": "improves(donepezil,global_clinical_state,small)."}
+{"sid": 291, "stmt": "higher_dose_effect(donepezil,benefit,slightly_increased)."}
+{"sid": 291, "stmt": "higher_dose_effect(donepezil,adverse_event,increased)."}
+{"sid": 292, "stmt": "is_a(rivastigmine,cholinesterase_inhibitor)."}
+{"sid": 292, "stmt": "recommended_for(rivastigmine,parkinson_disease_dementia)."}
+{"sid": 293, "stmt": "{ used_with(memantine,cholinesterase_inhibitor) }."}
+{"sid": 293, "stmt": "-clear_benefit(memantine,mild_alzheimer_disease)."}
+{"sid": 293, "stmt": "{ increases(memantine,adverse_event) }."}
+{"sid": 293, "stmt": "evidence(memantine,other_dementia,limited)."}
+{"sid": 294, "stmt": "increases(anticholinergic_medication,all_cause_mortality,dementia)."}
+{"sid": 294, "stmt": "effect_on_cognition(anticholinergic_medication,uncertain)."}
+{"sid": 294, "stmt": "source(systematic_review,2021)."}
+{"sid": 295, "stmt": "needed_before(assessment_of_underlying_cause,prescribing_antipsychotic,elderly)."}
+{"sid": 296, "stmt": "occurs_in(severe_reaction_to_antipsychotic,lewy_body_dementia,almost_half)."}
+{"sid": 296, "stmt": "{ fatal(antipsychotic,single_dose) }."}
+{"sid": 296, "stmt": "{ risk_of(antipsychotic,neuroleptic_malignant_syndrome) }."}
+{"sid": 296, "stmt": "rare(neuroleptic_malignant_syndrome)."}
+{"sid": 296, "stmt": "life_threatening(neuroleptic_malignant_syndrome)."}
+{"sid": 297, "stmt": "used_only_if(antipsychotic,dementia,non_drug_therapy_failed)."}
+{"sid": 298, "stmt": "{ result_of(aggressive_behavior_change,solvable_problem) }."}
+{"sid": 298, "stmt": "{ makes_unnecessary(solvable_problem,antipsychotic) }."}
+{"sid": 299, "stmt": "{ aggressive(dementia_patient) }."}
+{"sid": 299, "stmt": "{ resistant_to_treatment(dementia_patient) }."}
+{"sid": 299, "stmt": "{ disruptive(dementia_patient) }."}
+{"sid": 299, "stmt": "{ considered_because(antipsychotic,dementia_patient_behavior) }."}
+{"sid": 300, "stmt": "adverse_effect(antipsychotic,risky)."}
+{"sid": 300, "stmt": "increases_chance(antipsychotic,stroke)."}
+{"sid": 300, "stmt": "increases_chance(antipsychotic,death)."}
+{"sid": 301, "stmt": "avoided_because(antipsychotic,adverse_event)."}
+{"sid": 301, "stmt": "avoided_because(antipsychotic,small_benefit)."}
+{"sid": 301, "stmt": "avoided(antipsychotic) :- not -avoided(antipsychotic)."}
+{"sid": 302, "stmt": "-causes_problems(stopping_antipsychotic,dementia) :- not causes_problems(stopping_antipsychotic,dementia)."}
+{"sid": 302, "stmt": "-causes_problems(stopping_antipsychotic,long_term_users)."}
+{"sid": 303, "stmt": "is_a(egb_761,ginkgo_biloba_extract)."}
+{"sid": 303, "stmt": "widely_used_for(egb_761,mild_to_moderate_dementia)."}
+{"sid": 303, "stmt": "widely_used_for(egb_761,neuropsychiatric_disorder)."}
+{"sid": 304, "stmt": "approved_in(egb_761,europe)."}
+{"sid": 305, "stmt": "lists(wfbp_guidelines,egb_761,level_b)."}
+{"sid": 305, "stmt": "lists(wfbp_guidelines,acetylcholinesterase_inhibitor,level_b)."}
+{"sid": 305, "stmt": "lists(wfbp_guidelines,memantine,level_b)."}
+{"sid": 306, "stmt": "only_improves(egb_761,symptom,alzheimer_disease)."}
+{"sid": 306, "stmt": "only_improves(egb_761,symptom,vascular_dementia)."}
+{"sid": 307, "stmt": "{ important_role(egb_761,standalone) }."}
+{"sid": 307, "stmt": "{ important_role(egb_761,add_on) }."}
+{"sid": 307, "stmt": "particularly_when(egb_761,other_therapy_ineffective)."}
+{"sid": 308, "stmt": "neuroprotective(egb_761)."}
+{"sid": 308, "stmt": "is_a(egb_761,free_radical_scavenger)."}
+{"sid": 308, "stmt": "improves(egb_761,mitochondrial_function)."}
+{"sid": 308, "stmt": "modulates(egb_761,serotonin)."}
+{"sid": 308, "stmt": "modulates(egb_761,dopamine)."}
+{"sid": 309, "stmt": "proportion(study,shows_egb_761_improves_outcomes,many)."}
+{"sid": 309, "stmt": "improves(egb_761,cognitive_function,mild_to_moderate_dementia)."}
+{"sid": 309, "stmt": "improves(egb_761,daily_living_activity,mild_to_moderate_dementia)."}
+{"sid": 309, "stmt": "improves(egb_761,neuropsychiatric_symptom,mild_to_moderate_dementia)."}
+{"sid": 309, "stmt": "improves(egb_761,quality_of_life,mild_to_moderate_dementia)."}
+{"sid": 310, "stmt": "interplay(antidepressant,dementia_severity,complex)."}
+{"sid": 310, "stmt": "interplay(antidepressant,cognitive_decline,complex)."}
+{"sid": 310, "stmt": "interplay(ssri,dementia_severity,complex)."}
+{"sid": 310, "stmt": "needed(further_research,ssri)."}
+{"sid": 311, "stmt": "associated_with(antidepressant,faster_cognitive_decline)."}
+{"sid": 312, "stmt": "in_line_with(cognitive_decline,dementia_severity,greater)."}
+{"sid": 313, "stmt": "associated_with(antidepressant_high_dose,greater_cognitive_decline)."}
+{"sid": 313, "stmt": "associated_with(antidepressant_high_dose,severe_dementia_risk)."}
+{"sid": 313, "stmt": "associated_with(antidepressant_high_dose,fracture)."}
+{"sid": 314, "stmt": "-evidence_supports(vitamin_supplement,improve_cognitive_impairment)."}
+{"sid": 314, "stmt": "-evidence_supports(mineral_supplement,improve_cognitive_impairment)."}
+{"sid": 314, "stmt": "-evidence_supports(b_vitamin,improve_cognitive_impairment)."}
+{"sid": 315, "stmt": "-evidence_supports(statin,prevent_dementia)."}
+{"sid": 316, "stmt": "evidence(antihypertensive,prevent_cognitive_decline,insufficient)."}
+{"sid": 316, "stmt": "evidence(antihypertensive,prevent_dementia,insufficient)."}
+{"sid": 317, "stmt": "{ managed_differently(medication_for_other_condition,dementia) }."}
+{"sid": 318, "stmt": "prevalence(sleep_problem,dementia,above,40,percent)."}
+{"sid": 319, "stmt": "treatment_approach(sleep_problem_in_dementia,medication)."}
+{"sid": 319, "stmt": "treatment_approach(sleep_problem_in_dementia,non_pharmacological_approach)."}
+{"sid": 258, "stmt": "associated_with(physical_activity,reduction,brain_tissue_loss,age_related)."}
+{"sid": 258, "stmt": "particularly_associated(aerobic_exercise,reduction,brain_tissue_loss,age_related)."}
+{"sid": 286, "stmt": "caused_by(oral_health_decline,inability,maintain_self_care)."}
+{"sid": 287, "stmt": "evidence(poor_oral_health,causative_factor_possible,increasing)."}
+{"sid": 293, "stmt": "benefit(memantine,alzheimer_disease,small)."}
+{"sid": 293, "stmt": "severity_treated(memantine,alzheimer_disease,moderate_to_severe)."}
+{"sid": 293, "stmt": "consistent_benefit(memantine,alzheimer_disease)."}
+{"sid": 297, "stmt": "used_only_if(antipsychotic,dementia,person_actions,threaten_self_or_others)."}
+{"sid": 317, "stmt": "{ used_for(match_d_tool,medication_management,other_condition) }."}

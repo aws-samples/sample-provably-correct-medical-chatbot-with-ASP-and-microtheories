@@ -1,0 +1,7 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "receive_cardiovascular_risk_reduction -> cardiovascular_risk_reduction: the check did not confirm they are the same thing (DROP is the action of receiving risk reduction. KEEP is the risk reduction itself. The statements also involve different groups.)"
+ ]
+}

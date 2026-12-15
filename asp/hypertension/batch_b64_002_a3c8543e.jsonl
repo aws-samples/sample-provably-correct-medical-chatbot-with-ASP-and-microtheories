@@ -1,0 +1,176 @@
+{"sid": 128, "stmt": "{ influences(circumstances_of_measurement,blood_pressure_measurement) }."}
+{"sid": 129, "stmt": "uses_thresholds(hypertension_guidelines,office_blood_pressure)."}
+{"sid": 129, "stmt": "uses_thresholds(hypertension_guidelines,home_blood_pressure)."}
+{"sid": 129, "stmt": "uses_thresholds(hypertension_guidelines,ambulatory_blood_pressure)."}
+{"sid": 129, "stmt": "different_thresholds(hypertension_guidelines,office_blood_pressure,home_blood_pressure,ambulatory_blood_pressure)."}
+{"sid": 129, "stmt": "alias(office_blood_pressure,clinic_blood_pressure)."}
+{"sid": 129, "stmt": "measured_by(home_blood_pressure,patient)."}
+{"sid": 129, "stmt": "measured_at(home_blood_pressure,home)."}
+{"sid": 129, "stmt": "measured_with(ambulatory_blood_pressure,automated_device)."}
+{"sid": 129, "stmt": "duration(ambulatory_blood_pressure,24,hours)."}
+{"sid": 130, "stmt": "prevalence_range(hypertension,newborns,\"0.2\",3,percent)."}
+{"sid": 130, "stmt": "-measured_routinely(blood_pressure,healthy_newborns)."}
+{"sid": 131, "stmt": "more_common(hypertension,high_risk_newborns)."}
+{"sid": 132, "stmt": "must_consider(gestational_age,normal_blood_pressure_assessment,newborns)."}
+{"sid": 132, "stmt": "must_consider(postconceptional_age,normal_blood_pressure_assessment,newborns)."}
+{"sid": 132, "stmt": "must_consider(birth_weight,normal_blood_pressure_assessment,newborns)."}
+{"sid": 133, "stmt": "prevalence_range(hypertension,children_and_adolescents,1,5,percent)."}
+{"sid": 134, "stmt": "increases_with(blood_pressure,age,childhood)."}
+{"sid": 134, "stmt": "percentile_adjusted_for(sex)."}
+{"sid": 134, "stmt": "percentile_adjusted_for(age)."}
+{"sid": 134, "stmt": "percentile_adjusted_for(height)."}
+{"sid": 134, "stmt": "occasions_required(hypertension_in_children,3,at_least)."}
+{"sid": 135, "stmt": "must_confirm_on_repeated_visits(high_blood_pressure,child_hypertension_diagnosis)."}
+{"sid": 136, "stmt": "{ same_criteria(adolescents,adults,hypertension_diagnosis) }."}
+{"sid": 136, "stmt": "proposed(same_criteria(adolescents,adults,hypertension_diagnosis))."}
+{"sid": 139, "stmt": "recommended_to(lifestyle_changes,lower_blood_pressure)."}
+{"sid": 140, "stmt": "recommended_for(lifestyle_changes,hypertension_prevention)."}
+{"sid": 141, "stmt": "{ equal_effect(effective_lifestyle_modification,individual_antihypertensive_medication,blood_pressure) }."}
+{"sid": 142, "stmt": "{ better_results(combined_lifestyle_modifications,single_lifestyle_modification) }."}
+{"sid": 143, "stmt": "evidence(reducing_dietary_salt,lowers_blood_pressure,considerable)."}
+{"sid": 143, "stmt": "uncertain(reducing_dietary_salt,reduces_mortality)."}
+{"sid": 143, "stmt": "uncertain(reducing_dietary_salt,reduces_cardiovascular_disease)."}
+{"sid": 144, "stmt": "associated_with(sodium_intake(at_least,6,g,daily),high_risk,death_or_cardiovascular_disease)."}
+{"sid": 144, "stmt": "associated_with(sodium_intake(above,3,g,daily),high_risk,death_or_cardiovascular_disease)."}
+{"sid": 144, "stmt": "observed_only_in(association_sodium_adverse_outcomes,people_with_hypertension)."}
+{"sid": 145, "stmt": "questioned(reducing_sodium_intake(below,3,g,daily))."}
+{"sid": 148, "stmt": "frequency(bp_measurement,at_least_once,every_health_care_visit)."}
+{"sid": 150, "stmt": "recommends_screening(uspstf,adults(at_least,18,years),hypertension)."}
+{"sid": 150, "stmt": "screening_method(hypertension,office_blood_pressure_measurement)."}
+{"sid": 151, "stmt": "source_year(review,2003)."}
+{"sid": 151, "stmt": "reduces_risk(diastolic_bp_reduction(at_least,5,mmhg),stroke,34,percent)."}
+{"sid": 151, "stmt": "reduces_risk(diastolic_bp_reduction(at_least,5,mmhg),ischemic_heart_disease,21,percent)."}
+{"sid": 151, "stmt": "reduces_likelihood(diastolic_bp_reduction(at_least,5,mmhg),dementia)."}
+{"sid": 151, "stmt": "reduces_likelihood(diastolic_bp_reduction(at_least,5,mmhg),heart_failure)."}
+{"sid": 151, "stmt": "reduces_likelihood(diastolic_bp_reduction(at_least,5,mmhg),cardiovascular_mortality)."}
+{"sid": 152, "stmt": "produced_guidelines(expert_groups,blood_pressure_target)."}
+{"sid": 153, "stmt": "recommend_target(expert_groups,general_population,below,140,160,90,100,mmhg)."}
+{"sid": 154, "stmt": "similar_targets(cochrane_reviews,people_with_diabetes)."}
+{"sid": 155, "stmt": "lower_target(at_most,140,90,mmhg)."}
+{"sid": 156, "stmt": "{ -applicable(cochrane_finding_older_individuals,other_populations) }."}
+{"sid": 157, "stmt": "proportion(expert_groups,recommend_target_150_90,many)."}
+{"sid": 157, "stmt": "recommend_target_for_age(expert_groups,150,90,mmhg,between,60,80,years)."}
+{"sid": 158, "stmt": "recommend_target_for_age(jnc_8,150,90,mmhg,above,60,years)."}
+{"sid": 158, "stmt": "recommend_target_for_age(american_college_of_physicians,150,90,mmhg,above,60,years)."}
+{"sid": 158, "stmt": "proportion(experts_in_these_groups,disagree,some)."}
+{"sid": 160, "stmt": "unresolved(best_blood_pressure_target)."}
+{"sid": 160, "stmt": "proportion(experts,propose_more_intensive_lowering,some)."}
+{"sid": 161, "stmt": "recommends_medication(aha_2025,adults,average_bp,at_least,140,90,mmhg)."}
+{"sid": 163, "stmt": "first_line_treatment(hypertension,lifestyle_changes)."}
+{"sid": 163, "stmt": "includes(lifestyle_changes,dietary_changes)."}
+{"sid": 163, "stmt": "includes(lifestyle_changes,physical_activity)."}
+{"sid": 163, "stmt": "includes(lifestyle_changes,weight_loss)."}
+{"sid": 164, "stmt": "recommended_in(lifestyle_changes,scientific_advisories)."}
+{"sid": 164, "stmt": "because(no_evidence,lack_of_data)."}
+{"sid": 164, "stmt": "found_by(no_evidence,cochrane_systematic_review)."}
+{"sid": 165, "stmt": "found(cochrane_systematic_review,decrease_in_body_weight)."}
+{"sid": 165, "stmt": "found(cochrane_systematic_review,decrease_in_blood_pressure)."}
+{"sid": 166, "stmt": "similar_effectiveness(lifestyle_changes,single_medication)."}
+{"sid": 166, "stmt": "{ exceeds_effectiveness(lifestyle_changes,single_medication) }."}
+{"sid": 167, "stmt": "recommended_with(lifestyle_changes,medication,hypertension_requiring_immediate_medication)."}
+{"sid": 168, "stmt": "reduces(low_sodium_diet,blood_pressure)."}
+{"sid": 168, "stmt": "reduces(dash_diet,blood_pressure)."}
+{"sid": 168, "stmt": "reduces(plant_based_diet,blood_pressure)."}
+{"sid": 168, "stmt": "best_among(dash_diet,other_diets,11,umbrella_review)."}
+{"sid": 169, "stmt": "recommended_fiber_intake(guideline_2024,women_with_hypertension,at_least,28,g,daily)."}
+{"sid": 169, "stmt": "recommended_fiber_intake(guideline_2024,men_with_hypertension,at_least,38,g,daily)."}
+{"sid": 170, "stmt": "{ benefit(increasing_dietary_potassium,lowers_hypertension_risk) }."}
+{"sid": 171, "stmt": "stated_by(dgac_2015,potassium_shortfall_nutrient)."}
+{"sid": 171, "stmt": "under_consumed_in(potassium,united_states)."}
+{"sid": 172, "stmt": "because(potassium_avoidance,risk_of_high_potassium)."}
+{"sid": 173, "stmt": "reduces(isometric_resistance_exercise,blood_pressure)."}
+{"sid": 173, "stmt": "reduces(aerobic_exercise,blood_pressure)."}
+{"sid": 173, "stmt": "reduces(resistance_exercise,blood_pressure)."}
+{"sid": 173, "stmt": "reduces(device_guided_breathing,blood_pressure)."}
+{"sid": 174, "stmt": "examined(cochrane_review_2020,walking,blood_pressure,adults)."}
+{"sid": 174, "stmt": "examined(cochrane_review_2020,walking,heart_rate,adults)."}
+{"sid": 175, "stmt": "reduces(walking,systolic_blood_pressure) :- not -reduces(walking,systolic_blood_pressure)."}
+{"sid": 175, "stmt": "consistent_effect(walking,across_age_groups)."}
+{"sid": 175, "stmt": "consistent_effect(walking,both_sexes)."}
+{"sid": 176, "stmt": "{ lowers(walking,diastolic_blood_pressure) }."}
+{"sid": 176, "stmt": "{ lowers(walking,heart_rate) }."}
+{"sid": 177, "stmt": "certainty_of_evidence(cochrane_review_2020,walking,moderate_to_low)."}
+{"sid": 177, "stmt": "depends_on(certainty_of_evidence,outcome_and_subgroup)."}
+{"sid": 178, "stmt": "safe(walking) :- not -safe(walking)."}
+{"sid": 178, "stmt": "accessible(walking) :- not -accessible(walking)."}
+{"sid": 178, "stmt": "{ effective(walking,cardiovascular_health) }."}
+{"sid": 179, "stmt": "{ add_on_to_treatment(stress_reduction_techniques,hypertension) }."}
+{"sid": 179, "stmt": "example_of(biofeedback,stress_reduction_techniques)."}
+{"sid": 179, "stmt": "example_of(transcendental_meditation,stress_reduction_techniques)."}
+{"sid": 179, "stmt": "-evidence(stress_reduction_techniques,prevents_cardiovascular_disease_alone)."}
+{"sid": 180, "stmt": "{ supports(self_monitoring,blood_pressure_control) }."}
+{"sid": 180, "stmt": "{ supports(appointment_reminders,blood_pressure_control) }."}
+{"sid": 180, "stmt": "needs_further_evaluation(self_monitoring)."}
+{"sid": 180, "stmt": "needs_further_evaluation(appointment_reminders)."}
+{"sid": 181, "stmt": "proportion(medication_classes,available_for_hypertension,several)."}
+{"sid": 181, "stmt": "collective_name(antihypertensive_medications,medication_classes)."}
+{"sid": 182, "stmt": "first_line(thiazide_diuretics,hypertension)."}
+{"sid": 182, "stmt": "first_line(calcium_channel_blockers,hypertension)."}
+{"sid": 182, "stmt": "first_line(ace_inhibitors,hypertension)."}
+{"sid": 182, "stmt": "first_line(arbs,hypertension)."}
+{"sid": 183, "stmt": "{ used_alone(first_line_antihypertensives) }."}
+{"sid": 183, "stmt": "{ used_in_combination(first_line_antihypertensives) }."}
+{"sid": 183, "stmt": "-recommended_together(ace_inhibitors,arbs)."}
+{"sid": 183, "stmt": "{ minimizes(combination_therapy,counter_regulatory_mechanisms) }."}
+{"sid": 183, "stmt": "-strong_evidence(first_line_combination_therapy)."}
+{"sid": 184, "stmt": "proportion(people_with_hypertension,require_multiple_medications,most)."}
+{"sid": 185, "stmt": "recommended_approach(stepped_care,medication,target_not_reached)."}
+{"sid": 186, "stmt": "{ considered(withdrawal_of_medication,elderly) }."}
+{"sid": 187, "stmt": "previously_thought(beta_blockers,similar_benefit_first_line)."}
+{"sid": 187, "stmt": "example_of(atenolol,beta_blockers)."}
+{"sid": 188, "stmt": "inferior(beta_blockers,other_antihypertensives,preventing_cardiovascular_disease)."}
+{"sid": 188, "stmt": "found_by(beta_blocker_inferiority,cochrane_review)."}
+{"sid": 188, "stmt": "trials_included(cochrane_review,13)."}
+{"sid": 189, "stmt": "limited_evidence(antihypertensive_medication,children_with_hypertension)."}
+{"sid": 190, "stmt": "limited_evidence(comparison_with_placebo,children_with_hypertension)."}
+{"sid": 190, "stmt": "effect_on_blood_pressure(antihypertensive_medication,children_with_hypertension,modest,short_term)."}
+{"sid": 191, "stmt": "-reduces_further(higher_dose_antihypertensive,blood_pressure,children_with_hypertension)."}
+{"sid": 133, "stmt": "defined_as(hypertension,elevated_blood_pressure)."}
+{"sid": 133, "stmt": "measured_over(hypertension,visits,several)."}
+{"sid": 133, "stmt": "associated_with(hypertension,long_term_risk)."}
+{"sid": 133, "stmt": "risk_type(long_term_risk,ill_health)."}
+{"sid": 134, "stmt": "defined_as(hypertension,children_hypertension)."}
+{"sid": 134, "stmt": "blood_pressure_type(children_hypertension,average_systolic_or_diastolic)."}
+{"sid": 134, "stmt": "occasions(children_hypertension,3,at_least)."}
+{"sid": 134, "stmt": "percentile_threshold(children_hypertension,95,at_least)."}
+{"sid": 134, "stmt": "adjusted_for(children_hypertension,sex)."}
+{"sid": 134, "stmt": "adjusted_for(children_hypertension,age)."}
+{"sid": 134, "stmt": "adjusted_for(children_hypertension,height)."}
+{"sid": 137, "stmt": "proportion(high_blood_pressure_burden,non_hypertensive_people,most)."}
+{"sid": 137, "stmt": "experienced_by(high_blood_pressure_burden,non_hypertensive_people)."}
+{"sid": 138, "stmt": "required(population_strategies,reduce_bp_consequences)."}
+{"sid": 138, "stmt": "required(population_strategies,reduce_medication_need)."}
+{"sid": 138, "stmt": "medication_class(reduce_medication_need,antihypertensive)."}
+{"sid": 138, "stmt": "consequence_of(population_strategies_required,burden_in_non_hypertensive)."}
+{"sid": 145, "stmt": "because(questioned_sodium_reduction,missing_rct_results)."}
+{"sid": 146, "stmt": "mentions(esc_guidelines,periodontitis_association)."}
+{"sid": 146, "stmt": "associated_with(periodontitis,cardiovascular_health_status)."}
+{"sid": 146, "stmt": "status_level(cardiovascular_health_status,poor)."}
+{"sid": 147, "stmt": "debated(routine_screening,hypertension)."}
+{"sid": 148, "stmt": "recommended_by(nhbpep,bp_measurement_each_visit,children(at_least,3,years))."}
+{"sid": 148, "stmt": "year_of_recommendation(nhbpep,2004)."}
+{"sid": 148, "stmt": "similar_recommendation(nhlbi,nhbpep)."}
+{"sid": 148, "stmt": "similar_recommendation(aap,nhbpep)."}
+{"sid": 149, "stmt": "supports_view(aafp,uspstf)."}
+{"sid": 149, "stmt": "insufficient(evidence,screening_benefit_harm_balance,asymptomatic_children)."}
+{"sid": 149, "stmt": "insufficient(evidence,screening_benefit_harm_balance,asymptomatic_adolescents)."}
+{"sid": 154, "stmt": "similar_targets(cochrane_reviews,prior_cardiovascular_disease)."}
+{"sid": 155, "stmt": "outweighed_by(lower_target_benefits,intervention_risk,older_moderate_high_risk)."}
+{"sid": 159, "stmt": "proportion(expert_groups,lower_target_diabetes,some)."}
+{"sid": 159, "stmt": "proportion(expert_groups,lower_target_kidney_disease,some)."}
+{"sid": 159, "stmt": "proportion(expert_groups,same_target_as_general,some)."}
+{"sid": 160, "stmt": "unresolved(differing_high_risk_targets)."}
+{"sid": 162, "stmt": "recommends_medication(aha_2025,adults,bp,at_least,130,80,mmhg,risk(cardiovascular_disease,10,years,at_least,\"7.5\",percent))."}
+{"sid": 162, "stmt": "recommends_medication(aha_2025,adults,bp,at_least,130,80,mmhg,risk(cardiovascular_disease,10,years,below,\"7.5\",percent))."}
+{"sid": 162, "stmt": "condition_after_lifestyle(aha_2025,bp,above,130,80,mmhg,3,6,months)."}
+{"sid": 164, "stmt": "-evidence(weight_loss_diets,effect_on_death,hypertension)."}
+{"sid": 164, "stmt": "-evidence(weight_loss_diets,effect_on_complications,hypertension)."}
+{"sid": 164, "stmt": "-evidence(weight_loss_diets,effect_on_adverse_events,hypertension)."}
+{"sid": 168, "stmt": "alias(dash_diet,dietary_approaches_hypertension)."}
+{"sid": 172, "stmt": "-recommended(potassium_supplements,ace_inhibitor_users)."}
+{"sid": 172, "stmt": "-recommended(potassium_supplements,arb_users)."}
+{"sid": 172, "stmt": "-recommended(potassium_enriched_salts,ace_inhibitor_users)."}
+{"sid": 172, "stmt": "-recommended(potassium_enriched_salts,arb_users)."}
+{"sid": 186, "stmt": "because(withdrawal_considered,no_strong_mortality_evidence)."}
+{"sid": 186, "stmt": "because(withdrawal_considered,no_strong_mi_evidence)."}
+{"sid": 186, "stmt": "because(withdrawal_considered,no_strong_stroke_evidence)."}

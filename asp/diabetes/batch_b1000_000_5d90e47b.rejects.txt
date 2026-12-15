@@ -1,0 +1,1 @@
+s126	usually takes exactly one atom	usually(rising_blood_glucose_occurs_after,eating).

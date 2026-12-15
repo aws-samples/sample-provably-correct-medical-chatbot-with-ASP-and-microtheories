@@ -1,0 +1,8 @@
+{
+ "complication/2": "complication_of",
+ "disappears_after_delivery/1": "improves_after_delivery",
+ "example/2": "example_of",
+ "increases_risk/2": "increased_risk",
+ "result_in/2": "results_in",
+ "results_from/2": "results_in"
+}

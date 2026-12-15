@@ -1,0 +1,25 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "brainstem_or_cerebellum_stroke": "posterior_circulation_infarct",
+  "nihss": "nih_stroke_scale",
+  "transmembrane_ion_gradient": "ion_concentration_gradient",
+  "ischemic_area": "ischemic_penumbra"
+ },
+ "refused": [
+  "hemorrhagic_stroke -> hemorrhage: not both constants of these statements, or one is also a predicate name",
+  "ruptured_aneurysm -> aneurysm: the check did not confirm they are the same thing (ruptured aneurysm is a specific state of aneurysm)",
+  "pet_fdg -> pet_scan: the check did not confirm they are the same thing (PET with FDG is a specific kind of PET scan)",
+  "oxygen_supply -> oxygen: the check did not confirm they are the same thing (supply of oxygen vs oxygen itself)",
+  "glucose_supply -> glucose: the check did not confirm they are the same thing (supply of glucose vs glucose itself)",
+  "programmed_cell_death -> cell_death: the check did not confirm they are the same thing (programmed cell death is a type of cell death)",
+  "failure_atp_production -> production_failure: the check did not confirm they are the same thing (ATP production failure vs generic production failure of high energy phosphates; context differs)",
+  "cerebral_circulation -> circulatory_system: the check did not confirm they are the same thing (cerebral circulation is part of the circulatory system)",
+  "severe_ischemia_area -> severe_ischemia: the check did not confirm they are the same thing (area of severe ischemia vs the condition; the penumbra surrounds the area)",
+  "tissue_cell_survival -> cell: the check did not confirm they are the same thing (tissue cell survival vs cell)",
+  "neuronal_injury -> cellular_injury: the check did not confirm they are the same thing (neuronal injury is a subtype of cellular injury)",
+  "oxygen_or_glucose -> oxygen_and_glucose: the check did not confirm they are the same thing ('or' vs 'and' differ in meaning)",
+  "brainstem_or_cerebellum -> posterior_circulation_infarct: the check did not confirm they are the same thing (location vs the infarct (stroke) there)",
+  "stroke_diagnosed_as_other -> stroke_chameleon: the check did not confirm they are the same thing (the term vs its definition; merging makes the definition circular)"
+ ]
+}

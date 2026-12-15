@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "vascular_dementias": "vascular_dementia",
+  "recordings_use": "use_of_recordings",
+  "empathy_younger_public": "empathy_among_younger_public",
+  "senile_type_dementia": "senile_dementia"
+ },
+ "refused": [
+  "atlantic_philanthropies_gift -> atlantic_philanthropies: the check did not confirm they are the same thing (the gift is not the organization that gave it)",
+  "persons_with_alzheimers_pathology -> alzheimers_disease: the check did not confirm they are the same thing (persons with the pathology are not the disease)"
+ ]
+}

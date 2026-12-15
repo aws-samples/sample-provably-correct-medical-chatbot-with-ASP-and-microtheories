@@ -1,0 +1,6 @@
+s264	constant has 5 words, at most 4 allowed; split it into arguments or statements: before_20th_century_early_part	-developed(effective_treatment,diabetes_mellitus,before_20th_century_early_part).
+s284	constant has 6 words, at most 4 allowed; split it into arguments or statements: treatment_not_keeping_pace_with_prevalence	estimated(pooled_analysis,treatment_not_keeping_pace_with_prevalence).
+s284	constant has 5 words, at most 4 allowed; split it into arguments or statements: facilities_low_lower_middle_income	availability(essential_diabetes_medicines,facilities_low_lower_middle_income,50,percent).
+s284	constant has 5 words, at most 4 allowed; split it into arguments or statements: availability_low_lower_middle_income	lower_than(availability_low_lower_middle_income,availability_global).
+s290	constant has 6 words, at most 4 allowed; split it into arguments or statements: report_diabetes_or_high_blood_sugar	likelihood_ratio(first_nations_adults,non_indigenous_adults,"2.8",report_diabetes_or_high_blood_sugar).
+s296	constant has 5 words, at most 4 allowed; split it into arguments or statements: receive_guideline_cardiovascular_risk_reduction	less_likely(women,receive_guideline_cardiovascular_risk_reduction).

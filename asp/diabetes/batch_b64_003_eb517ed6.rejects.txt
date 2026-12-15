@@ -1,0 +1,4 @@
+s217	constant has 5 words, at most 4 allowed; split it into arguments or statements: normal_blood_sugar_after_surgery	proportion(obesity_type_2_diabetes_patient,normal_blood_sugar_after_surgery,many).
+s231	constant has 5 words, at most 4 allowed; split it into arguments or statements: effect_on_quality_of_life	-evidence(self_management_software,effect_on_quality_of_life,adequate).
+s254	constant has 5 words, at most 4 allowed; split it into arguments or statements: blood_dissolution_causes_urine_flow	hypothesis(author,blood_dissolution_causes_urine_flow).
+s254	constant has 5 words, at most 4 allowed; split it into arguments or statements: blood_dissolution_causes_urine_flow	mediated_by(blood_dissolution_causes_urine_flow,salt_combination).

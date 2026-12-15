@@ -1,0 +1,12 @@
+{
+ "key": "56b74e282131",
+ "findings": [
+  {
+   "sid": 172,
+   "stmt": "{ salt_added(home_solution,between,half,1,teaspoon,per_liter) }.",
+   "verdict": "none",
+   "sentence_counts": "no quantity word counting things; 'half a teaspoon' is a measure amount, not a count of items",
+   "statement_counts": "the word 'half' as a measure of salt amount"
+  }
+ ]
+}

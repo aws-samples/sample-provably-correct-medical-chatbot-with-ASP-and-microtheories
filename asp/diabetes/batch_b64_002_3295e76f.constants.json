@@ -1,0 +1,29 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "excessive_food_intake": "food_intake_excessive",
+  "increased_urine_production": "polyuria",
+  "increased_thirst": "polydipsia",
+  "glucose_in_urine": "glycosuria",
+  "insulin_response_poor": "insulin_resistance",
+  "physical_inactivity": "sedentary_lifestyle",
+  "tobacco_use": "tobacco_smoking",
+  "smoking": "tobacco_smoking",
+  "lack_of_exercise": "sedentary_lifestyle",
+  "high_blood_pressure": "hypertension",
+  "all_cause_death_risk": "all_cause_mortality"
+ },
+ "refused": [
+  "hba1c_unused -> hba1c: not both constants of these statements, or one is also a predicate name",
+  "decreased_insulin_release -> insulin_release: the check did not confirm they are the same thing (decreased release vs release itself; direction differs)",
+  "cardiovascular_disease_risk -> cardiovascular_disease: the check did not confirm they are the same thing (disease vs risk of the disease)",
+  "excess_weight -> obesity: the check did not confirm they are the same thing (excess weight is broader than obesity)",
+  "reducing_carbohydrate_intake -> low_carbohydrate_diet: the check did not confirm they are the same thing (reducing intake is an action; diet is a pattern)",
+  "whole_grain_diet -> diet_rich_in_fiber: the check did not confirm they are the same thing (whole grain diet vs fiber-rich diet differ)",
+  "healthy_diet -> healthy_lifestyle: the check did not confirm they are the same thing (diet is part of lifestyle)",
+  "normal_body_weight -> weight_loss_diet: the check did not confirm they are the same thing (body weight state vs weight loss diet)",
+  "other_autoimmune_disorders -> autoimmune_disorders: the check did not confirm they are the same thing (subset vs all autoimmune disorders)",
+  "who_range -> ada_range: the check did not confirm they are the same thing (WHO range and ADA range are distinct ranges)",
+  "smoking -> tobacco_use: the check did not confirm they are the same thing (smoking is a specific form of tobacco use; tobacco use also covers chewing and other forms, so the names are not interchangeable)"
+ ]
+}

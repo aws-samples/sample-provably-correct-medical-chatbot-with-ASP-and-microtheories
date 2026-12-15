@@ -1,0 +1,12 @@
+{
+ "key": "12e6e7429e2d",
+ "findings": [
+  {
+   "sid": 89,
+   "stmt": "has_many(proposed_mechanism,rise_in_peripheral_resistance,many).",
+   "verdict": "different",
+   "sentence_counts": "mechanisms proposed to account for the rise in peripheral resistance",
+   "statement_counts": "proposed mechanisms (first argument is the owner, the second argument, the rise in peripheral resistance, is what is counted)"
+  }
+ ]
+}

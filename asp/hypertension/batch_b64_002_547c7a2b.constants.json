@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "dash": "dietary_approaches_hypertension_stop",
+  "reducing_sodium_intake": "reducing_dietary_salt_intake",
+  "individual_antihypertensive_medication": "single_medication",
+  "clinic_blood_pressure": "office_blood_pressure"
+ },
+ "refused": [
+  "blood_pressure_medication -> antihypertensive_medication: the check did not confirm they are the same thing (BP medication is broader or differs from the antihypertensive class)"
+ ]
+}

@@ -1,0 +1,1 @@
+s260	constant has 5 words, at most 4 allowed; split it into arguments or statements: faced_by_health_care_providers	proportion(obstacles,faced_by_health_care_providers,many).

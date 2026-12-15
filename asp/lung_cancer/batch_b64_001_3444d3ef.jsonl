@@ -1,0 +1,232 @@
+{"sid": 64, "stmt": "{ appears_as(lung_cancer,solitary_pulmonary_nodule) }."}
+{"sid": 64, "stmt": "appears_as(lung_cancer,solitary_pulmonary_nodule) :- not -appears_as(lung_cancer,solitary_pulmonary_nodule)."}
+{"sid": 64, "stmt": "seen_on(solitary_pulmonary_nodule,chest_radiograph)."}
+{"sid": 64, "stmt": "seen_on(solitary_pulmonary_nodule,ct_scan)."}
+{"sid": 65, "stmt": "screening_study(lung_cancer_screening)."}
+{"sid": 65, "stmt": "proportion_of_screened(lung_cancer_screening,lung_nodule,at_most,30,percent)."}
+{"sid": 65, "stmt": "proportion(lung_nodule,benign,majority)."}
+{"sid": 66, "stmt": "{ appears_as(hamartoma,solitary_pulmonary_nodule) }."}
+{"sid": 66, "stmt": "{ appears_as(infectious_granuloma,solitary_pulmonary_nodule) }."}
+{"sid": 66, "stmt": "{ appears_as(other_disease,solitary_pulmonary_nodule) }."}
+{"sid": 66, "stmt": "caused_by(infectious_granuloma,tuberculosis)."}
+{"sid": 66, "stmt": "caused_by(infectious_granuloma,histoplasmosis)."}
+{"sid": 66, "stmt": "caused_by(infectious_granuloma,coccidioidomycosis)."}
+{"sid": 67, "stmt": "classified_at(lung_cancer,diagnosis)."}
+{"sid": 67, "stmt": "classified_based_on(lung_cancer,cell_type_of_origin)."}
+{"sid": 68, "stmt": "main_type(lung_cancer,small_cell_lung_cancer)."}
+{"sid": 68, "stmt": "number_of_main_types(lung_cancer,2)."}
+{"sid": 68, "stmt": "categorized_by(main_type,cell_size)."}
+{"sid": 68, "stmt": "categorized_by(main_type,cell_appearance)."}
+{"sid": 68, "stmt": "observed_by(malignant_cell,histopathologist)."}
+{"sid": 68, "stmt": "observed_under(malignant_cell,microscope)."}
+{"sid": 68, "stmt": "share_of_cases(small_cell_lung_cancer,lung_cancer,15,percent)."}
+{"sid": 69, "stmt": "located_in(small_cell_lung_cancer,lung_center) :- not -located_in(small_cell_lung_cancer,lung_center)."}
+{"sid": 69, "stmt": "located_in(small_cell_lung_cancer,major_airway) :- not -located_in(small_cell_lung_cancer,major_airway)."}
+{"sid": 70, "stmt": "cell_appearance(small_cell_lung_cancer,small_size)."}
+{"sid": 70, "stmt": "cell_appearance(small_cell_lung_cancer,ill_defined_boundary)."}
+{"sid": 70, "stmt": "cell_appearance(small_cell_lung_cancer,cytoplasm,little)."}
+{"sid": 72, "stmt": "share_of_cases(rarer_lung_cancer_type,lung_cancer,10,percent)."}
+{"sid": 73, "stmt": "includes(rarer_lung_cancer_type,adenosquamous_carcinoma)."}
+{"sid": 73, "stmt": "mixed_subtype(adenosquamous_carcinoma)."}
+{"sid": 73, "stmt": "includes(rarer_lung_cancer_type,carcinoid_tumor)."}
+{"sid": 73, "stmt": "includes(rarer_lung_cancer_type,sarcomatoid_carcinoma)."}
+{"sid": 74, "stmt": "proportion(lung_cancer_type,subclassified_by_growth,several)."}
+{"sid": 75, "stmt": "subtype(adenocarcinoma,lepidic_adenocarcinoma)."}
+{"sid": 75, "stmt": "subtype(adenocarcinoma,acinar_adenocarcinoma)."}
+{"sid": 75, "stmt": "subtype(adenocarcinoma,papillary_adenocarcinoma)."}
+{"sid": 75, "stmt": "subtype(adenocarcinoma,micropapillary_adenocarcinoma)."}
+{"sid": 75, "stmt": "subtype(adenocarcinoma,solid_pattern_adenocarcinoma)."}
+{"sid": 75, "stmt": "growth_pattern(lepidic_adenocarcinoma,along_alveolar_wall_surface)."}
+{"sid": 76, "stmt": "aggressiveness(lepidic_adenocarcinoma,least) :- not -aggressiveness(lepidic_adenocarcinoma,least)."}
+{"sid": 76, "stmt": "aggressiveness(micropapillary_adenocarcinoma,most)."}
+{"sid": 76, "stmt": "aggressiveness(solid_pattern_adenocarcinoma,most)."}
+{"sid": 77, "stmt": "stained_by(biopsy,immunohistochemistry) :- not -stained_by(biopsy,immunohistochemistry)."}
+{"sid": 77, "stmt": "used_to(immunohistochemistry,confirm_lung_cancer_classification)."}
+{"sid": 77, "stmt": "examined_for(biopsy,cell_morphology)."}
+{"sid": 78, "stmt": "bears_marker(small_cell_lung_cancer,chromogranin)."}
+{"sid": 78, "stmt": "bears_marker(small_cell_lung_cancer,synaptophysin)."}
+{"sid": 78, "stmt": "bears_marker(small_cell_lung_cancer,cd56)."}
+{"sid": 78, "stmt": "marker_of(chromogranin,neuroendocrine_cell)."}
+{"sid": 78, "stmt": "marker_of(synaptophysin,neuroendocrine_cell)."}
+{"sid": 78, "stmt": "marker_of(cd56,neuroendocrine_cell)."}
+{"sid": 79, "stmt": "expresses(adenocarcinoma,napsin_a) :- not -expresses(adenocarcinoma,napsin_a)."}
+{"sid": 79, "stmt": "expresses(adenocarcinoma,ttf_1) :- not -expresses(adenocarcinoma,ttf_1)."}
+{"sid": 79, "stmt": "-expresses(squamous_cell_carcinoma,napsin_a)."}
+{"sid": 79, "stmt": "-expresses(squamous_cell_carcinoma,ttf_1)."}
+{"sid": 79, "stmt": "expresses(squamous_cell_carcinoma,p63)."}
+{"sid": 79, "stmt": "expresses(squamous_cell_carcinoma,p40)."}
+{"sid": 79, "stmt": "cancer_specific_isoform(p40,p63)."}
+{"sid": 80, "stmt": "used_to_differentiate(ck7,lung_cancer) :- not -used_to_differentiate(ck7,lung_cancer)."}
+{"sid": 80, "stmt": "used_to_differentiate(ck20,lung_cancer) :- not -used_to_differentiate(ck20,lung_cancer)."}
+{"sid": 81, "stmt": "proportion(cancer,expresses_ck20,several)."}
+{"sid": 81, "stmt": "-expresses(lung_cancer,ck20) :- not expresses(lung_cancer,ck20)."}
+{"sid": 82, "stmt": "proportion(lung_cancer,expresses_ck7,many)."}
+{"sid": 82, "stmt": "-expresses(squamous_cell_carcinoma,ck7)."}
+{"sid": 84, "stmt": "affects(lung_cancer_staging,prognosis)."}
+{"sid": 84, "stmt": "affects(lung_cancer_staging,treatment)."}
+{"sid": 85, "stmt": "staged_with(small_cell_lung_cancer,limited_extensive_system) :- not -staged_with(small_cell_lung_cancer,limited_extensive_system)."}
+{"sid": 85, "stmt": "stage_of(small_cell_lung_cancer,limited_stage)."}
+{"sid": 85, "stmt": "stage_of(small_cell_lung_cancer,extensive_stage)."}
+{"sid": 85, "stmt": "simple(limited_extensive_system,relatively)."}
+{"sid": 86, "stmt": "ratio(small_cell_lung_cancer,limited_stage_at_diagnosis,1,3)."}
+{"sid": 86, "stmt": "definition(limited_stage,within_single_radiotherapy_field)."}
+{"sid": 87, "stmt": "ratio(small_cell_lung_cancer,extensive_stage_at_diagnosis,2,3)."}
+{"sid": 88, "stmt": "{ staged_with(small_cell_lung_cancer,tnm) }."}
+{"sid": 89, "stmt": "scored_in(tnm,tumor_size_extent)."}
+{"sid": 89, "stmt": "scored_in(tnm,regional_lymph_node_spread)."}
+{"sid": 89, "stmt": "scored_in(tnm,distant_metastasis)."}
+{"sid": 89, "stmt": "component_of(t,tnm)."}
+{"sid": 89, "stmt": "component_of(n,tnm)."}
+{"sid": 89, "stmt": "component_of(m,tnm)."}
+{"sid": 89, "stmt": "scored_individually(t)."}
+{"sid": 89, "stmt": "scored_individually(n)."}
+{"sid": 89, "stmt": "scored_individually(m)."}
+{"sid": 89, "stmt": "combined_into(tnm_scores,stage_group)."}
+{"sid": 90, "stmt": "designated(small_tumor,t1)."}
+{"sid": 90, "stmt": "subdivided_by(t1,size)."}
+{"sid": 91, "stmt": "t_category(t1a,tumor_size(at_most,1,cm))."}
+{"sid": 91, "stmt": "t_category(t1b,tumor_size(between,1,2,cm))."}
+{"sid": 91, "stmt": "t_category(t1c,tumor_size(between,2,3,cm))."}
+{"sid": 92, "stmt": "t_category(t2,tumor_size(at_most,5,cm))."}
+{"sid": 92, "stmt": "t_category_if_spread(t2,visceral_pleura)."}
+{"sid": 92, "stmt": "t_category_if_spread(t2,main_bronchus)."}
+{"sid": 92, "stmt": "definition(visceral_pleura,tissue_covering_lung)."}
+{"sid": 93, "stmt": "t_category(t2a,tumor_size(between,3,4,cm))."}
+{"sid": 93, "stmt": "t_category(t2b,tumor_size(between,4,5,cm))."}
+{"sid": 94, "stmt": "t_category(t3,tumor_size(at_most,7,cm))."}
+{"sid": 94, "stmt": "t_category_if_feature(t3,multiple_nodules_same_lobe)."}
+{"sid": 94, "stmt": "t_category_if_invades(t3,chest_wall)."}
+{"sid": 94, "stmt": "t_category_if_invades(t3,diaphragm)."}
+{"sid": 94, "stmt": "t_category_if_invades(t3,diaphragm_nerve)."}
+{"sid": 94, "stmt": "t_category_if_invades(t3,area_around_heart)."}
+{"sid": 95, "stmt": "t_category(t4,tumor_size(above,7,cm))."}
+{"sid": 95, "stmt": "t_category_if_feature(t4,nodules_in_different_lobes)."}
+{"sid": 95, "stmt": "t_category_if_invades(t4,mediastinum)."}
+{"sid": 95, "stmt": "t_category_if_invades(t4,heart)."}
+{"sid": 95, "stmt": "t_category_if_invades(t4,great_vessel)."}
+{"sid": 95, "stmt": "t_category_if_invades(t4,trachea)."}
+{"sid": 95, "stmt": "t_category_if_invades(t4,esophagus)."}
+{"sid": 95, "stmt": "t_category_if_invades(t4,spine)."}
+{"sid": 95, "stmt": "definition(mediastinum,center_of_chest_cavity)."}
+{"sid": 96, "stmt": "n_category(n0,no_lymph_nodes)."}
+{"sid": 96, "stmt": "n_category(n2,mediastinal_or_subcarinal_nodes)."}
+{"sid": 96, "stmt": "n_category(n3,lymph_nodes_opposite_side)."}
+{"sid": 96, "stmt": "definition(hilar_node,along_bronchi)."}
+{"sid": 96, "stmt": "definition(subcarinal_node,middle_of_lungs)."}
+{"sid": 97, "stmt": "m_category(m0,no_metastasis)."}
+{"sid": 97, "stmt": "m_category(m1a,nearby_metastasis)."}
+{"sid": 97, "stmt": "m_category(m1b,single_distant_metastasis)."}
+{"sid": 97, "stmt": "m_category(m1c,multiple_metastases)."}
+{"sid": 97, "stmt": "location(m1a,space_around_lung)."}
+{"sid": 97, "stmt": "location(m1a,space_around_heart)."}
+{"sid": 97, "stmt": "location(m1a,opposite_lung)."}
+{"sid": 98, "stmt": "combined_into(tnm_scores,stage_grouping)."}
+{"sid": 102, "stmt": "stage_of(metastasized_lung_cancer,stage_iv)."}
+{"sid": 103, "stmt": "subdivided_by(lung_cancer_stage,tnm_score_combination)."}
+{"sid": 104, "stmt": "proportion(country,recommends_screening_high_risk,some)."}
+{"sid": 104, "stmt": "recommends_screening(country,high_risk_people,low_dose_ct)."}
+{"sid": 104, "stmt": "screening_interval_differs(country)."}
+{"sid": 105, "stmt": "{ result_of(early_detection,lung_cancer_screening) }."}
+{"sid": 105, "stmt": "applies_to(early_detection,asymptomatic_people)."}
+{"sid": 105, "stmt": "ideal(decreased_mortality)."}
+{"sid": 106, "stmt": "evidence_that(reduces(low_dose_ct_screening,lung_cancer_deaths,at_most,20,percent))."}
+{"sid": 106, "stmt": "applies_to(low_dose_ct_screening,high_risk_people)."}
+{"sid": 107, "stmt": "{ harm(lung_cancer_screening,false_positive) }."}
+{"sid": 107, "stmt": "{ leads_to(false_positive,unnecessary_testing) }."}
+{"sid": 107, "stmt": "{ leads_to(false_positive,invasive_procedure) }."}
+{"sid": 107, "stmt": "{ leads_to(false_positive,distress) }."}
+{"sid": 107, "stmt": "evidence_of_benefit(lung_cancer_screening)."}
+{"sid": 108, "stmt": "{ risk(low_dose_ct_screening,radiation_induced_cancer) }."}
+{"sid": 109, "stmt": "recommends(uspstf,low_dose_ct_screening,people,age(between,55,80,years),smoking_history(at_least,30,pack_years),daily_interval_yearly)."}
+{"sid": 110, "stmt": "applies_to(low_dose_ct_screening,current_smoker)."}
+{"sid": 110, "stmt": "applies_to(low_dose_ct_screening,former_smoker)."}
+{"sid": 111, "stmt": "recommends(canadian_task_force,lung_cancer_screening,people,age(between,55,74,years),smoking_history(above,30,pack_years))."}
+{"sid": 111, "stmt": "applies_to(canadian_recommendation,current_smoker)."}
+{"sid": 111, "stmt": "applies_to(canadian_recommendation,former_smoker)."}
+{"sid": 112, "stmt": "depends_on(lung_cancer_treatment,cell_type)."}
+{"sid": 112, "stmt": "depends_on(lung_cancer_treatment,spread_extent)."}
+{"sid": 112, "stmt": "depends_on(lung_cancer_treatment,patient_health)."}
+{"sid": 113, "stmt": "common_treatment(early_stage_lung_cancer,surgery)."}
+{"sid": 113, "stmt": "common_treatment(early_stage_lung_cancer,chemotherapy)."}
+{"sid": 113, "stmt": "common_treatment(early_stage_lung_cancer,radiation_therapy)."}
+{"sid": 114, "stmt": "treatment(later_stage_lung_cancer,chemotherapy)."}
+{"sid": 114, "stmt": "treatment(later_stage_lung_cancer,radiation_therapy)."}
+{"sid": 114, "stmt": "treatment(later_stage_lung_cancer,targeted_molecular_therapy)."}
+{"sid": 114, "stmt": "treatment(later_stage_lung_cancer,immune_checkpoint_inhibitor)."}
+{"sid": 115, "stmt": "combined_with(lung_cancer_treatment,lifestyle_change)."}
+{"sid": 115, "stmt": "combined_with(lung_cancer_treatment,palliative_care)."}
+{"sid": 115, "stmt": "used_to(lifestyle_change,improve_quality_of_life)."}
+{"sid": 115, "stmt": "used_to(palliative_care,improve_quality_of_life)."}
+{"sid": 116, "stmt": "treated_with(limited_stage_sclc,chemotherapy) :- not -treated_with(limited_stage_sclc,chemotherapy)."}
+{"sid": 116, "stmt": "treated_with(limited_stage_sclc,radiotherapy) :- not -treated_with(limited_stage_sclc,radiotherapy)."}
+{"sid": 116, "stmt": "combined(limited_stage_sclc_treatments)."}
+{"sid": 117, "stmt": "recommends(nccn,chemotherapy_cycles(between,4,6,cycles))."}
+{"sid": 117, "stmt": "recommends(accp,chemotherapy_cycles(between,4,6,cycles))."}
+{"sid": 117, "stmt": "chemotherapy_agent(limited_stage_sclc,platinum_based)."}
+{"sid": 117, "stmt": "platinum_based(cisplatin)."}
+{"sid": 117, "stmt": "platinum_based(carboplatin)."}
+{"sid": 117, "stmt": "combined_with(platinum_based,etoposide)."}
+{"sid": 117, "stmt": "combined_with(platinum_based,irinotecan)."}
+{"sid": 118, "stmt": "combined_with(limited_stage_sclc_chemotherapy,thoracic_radiation_therapy) :- not -combined_with(limited_stage_sclc_chemotherapy,thoracic_radiation_therapy)."}
+{"sid": 118, "stmt": "dose(thoracic_radiation_therapy,45,gy,twice_daily)."}
+{"sid": 119, "stmt": "remission_rate(first_line_therapy,limited_stage_sclc,at_most,80,percent)."}
+{"sid": 119, "stmt": "proportion(limited_stage_sclc_patient,relapse_with_resistant_disease,most)."}
+{"sid": 120, "stmt": "given(second_line_chemotherapy,relapsed_patient)."}
+{"sid": 121, "stmt": "approved_by(topotecan,us_fda,second_line_chemotherapy)."}
+{"sid": 121, "stmt": "approved_by(lurbinectedin,us_fda,second_line_chemotherapy)."}
+{"sid": 122, "stmt": "{ used_as(irinotecan,second_line_chemotherapy) }."}
+{"sid": 122, "stmt": "{ used_as(paclitaxel,second_line_chemotherapy) }."}
+{"sid": 122, "stmt": "{ used_as(docetaxel,second_line_chemotherapy) }."}
+{"sid": 122, "stmt": "{ used_as(vinorelbine,second_line_chemotherapy) }."}
+{"sid": 122, "stmt": "{ used_as(etoposide,second_line_chemotherapy) }."}
+{"sid": 122, "stmt": "{ used_as(gemcitabine,second_line_chemotherapy) }."}
+{"sid": 122, "stmt": "similar_efficacy(second_line_chemotherapy_options)."}
+{"sid": 123, "stmt": "{ reduces_risk(prophylactic_cranial_irradiation,brain_metastasis) }."}
+{"sid": 123, "stmt": "{ improves(prophylactic_cranial_irradiation,survival) }."}
+{"sid": 123, "stmt": "applies_to(prophylactic_cranial_irradiation,limited_stage_sclc)."}
+{"sid": 124, "stmt": "first_treatment(extensive_stage_sclc,etoposide)."}
+{"sid": 124, "stmt": "combined_with(etoposide,cisplatin)."}
+{"sid": 124, "stmt": "combined_with(etoposide,carboplatin)."}
+{"sid": 126, "stmt": "proportion(extensive_stage_sclc_patient,survival_improved,few)."}
+{"sid": 127, "stmt": "first_line_treatment(stage_i_nsclc,lobectomy) :- not -first_line_treatment(stage_i_nsclc,lobectomy)."}
+{"sid": 127, "stmt": "first_line_treatment(stage_ii_nsclc,lobectomy) :- not -first_line_treatment(stage_ii_nsclc,lobectomy)."}
+{"sid": 67, "stmt": "differs(tumor,progression,cell_origin)."}
+{"sid": 67, "stmt": "differs(tumor,treatment_response,cell_origin)."}
+{"sid": 68, "stmt": "main_type(lung_cancer,nsclc)."}
+{"sid": 68, "stmt": "share_of_cases(nsclc,lung_cancer,85,percent)."}
+{"sid": 70, "stmt": "has_many(sclc_cell,mitochondrion,many)."}
+{"sid": 70, "stmt": "has_feature(sclc_cell,distinctive_nucleus)."}
+{"sid": 70, "stmt": "has_feature(sclc_cell,granular_chromatin)."}
+{"sid": 70, "stmt": "-has_feature(sclc_cell,visible_nucleolus)."}
+{"sid": 71, "stmt": "comprises(nsclc,adenocarcinoma)."}
+{"sid": 71, "stmt": "comprises(nsclc,squamous_cell_carcinoma)."}
+{"sid": 71, "stmt": "comprises(nsclc,large_cell_carcinoma)."}
+{"sid": 71, "stmt": "number_of_types(nsclc,3)."}
+{"sid": 83, "stmt": "definition(lung_cancer_staging,spread_degree)."}
+{"sid": 83, "stmt": "spread_from(cancer,original_source)."}
+{"sid": 86, "stmt": "confined_to(limited_stage,one_side_of_chest)."}
+{"sid": 87, "stmt": "spread_to(extensive_stage,both_sides_of_chest)."}
+{"sid": 87, "stmt": "spread_to(extensive_stage,other_body_part)."}
+{"sid": 88, "stmt": "staged_with(nsclc,tnm) :- not -staged_with(nsclc,tnm)."}
+{"sid": 88, "stmt": "developed_by(tnm,ajcc)."}
+{"sid": 96, "stmt": "depends_on(lymph_node_staging,local_spread_extent)."}
+{"sid": 96, "stmt": "n_category(n1,pulmonary_node,same_side_as_tumor)."}
+{"sid": 96, "stmt": "n_category(n1,hilar_node,same_side_as_tumor)."}
+{"sid": 99, "stmt": "stage_of(lung_cancer,stage_i,smaller_tumor)."}
+{"sid": 100, "stmt": "stage_of(lung_cancer,stage_ii,larger_tumor)."}
+{"sid": 100, "stmt": "stage_of(lung_cancer,stage_ii,nearest_lymph_node_spread)."}
+{"sid": 101, "stmt": "stage_of(lung_cancer,stage_iii,largest_tumor)."}
+{"sid": 101, "stmt": "stage_of(lung_cancer,stage_iii,extensive_lymph_node_spread)."}
+{"sid": 105, "stmt": "ideal(early_detection,successful_treatment)."}
+{"sid": 108, "stmt": "rare(radiation_induced_cancer,low_dose_ct_screening)."}
+{"sid": 110, "stmt": "recommends(european_commission,extend_screening,european_union)."}
+{"sid": 114, "stmt": "combined(chemotherapy,radiation_therapy,later_stage_lung_cancer)."}
+{"sid": 114, "stmt": "combined(targeted_molecular_therapy,immune_checkpoint_inhibitor,later_stage_lung_cancer)."}
+{"sid": 118, "stmt": "timing(thoracic_radiation_therapy,with_chemotherapy_cycle,first_two)."}
+{"sid": 125, "stmt": "used_only_for(radiotherapy,extensive_stage_sclc,shrink_tumor)."}
+{"sid": 125, "stmt": "condition(tumor,causes_symptom,severe)."}
+{"sid": 126, "stmt": "{ improves(chemo_with_icpi,survival) }."}
+{"sid": 126, "stmt": "extends_lifespan(chemo_with_icpi,2,months)."}
+{"sid": 110, "stmt": "is_a(low_dose_ct_screening,lung_scan)."}
+{"sid": 110, "stmt": "uses_method(low_dose_ct_screening,ct_scan,low_dose)."}
+{"sid": 110, "stmt": "extended_to(cancer_screening_program,low_dose_ct_screening)."}

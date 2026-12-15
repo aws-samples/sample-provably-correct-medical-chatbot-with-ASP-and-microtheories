@@ -1,0 +1,8 @@
+{
+ "above_threshold/4": "blood_pressure_above",
+ "defined_as/2": "definition",
+ "description/2": "definition",
+ "high_threshold/5": "threshold_at_or_above",
+ "recommended_for/2": "recommended",
+ "review_year/2": "published_in_year"
+}

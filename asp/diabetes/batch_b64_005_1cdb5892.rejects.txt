@@ -1,0 +1,2 @@
+s322	constant has 5 words, at most 4 allowed; split it into arguments or statements: particularly_likely_to_develop_diabetes	proportion(small_dog_breeds,particularly_likely_to_develop_diabetes,some).
+s328	constant has 5 words, at most 4 allowed; split it into arguments or statements: long_term_complications_in_animals	rarer_than(long_term_complications_in_animals,long_term_complications_in_humans,much).

@@ -1,0 +1,13 @@
+s256	constant has 5 words, at most 4 allowed; split it into arguments or statements: salt_acid_mixture_loses_sharpness	consequence(salt_acid_mixture_loses_sharpness,urine_not_salt).
+s283	constant has 5 words, at most 4 allowed; split it into arguments or statements: adults_30_plus_with_diabetes	proportion(adults_30_plus_with_diabetes,not_taking_medication,majority).
+s284	constant has 5 words, at most 4 allowed; split it into arguments or statements: low_lower_middle_income_facilities	available_in(essential_diabetes_medicines,low_lower_middle_income_facilities,half).
+s290	constant has 6 words, at most 4 allowed; split it into arguments or statements: report_diabetes_or_high_blood_sugar	likelihood_ratio(first_nations_adults,non_indigenous_adults,"2.8",report_diabetes_or_high_blood_sugar).
+s290	constant has 5 words, at most 4 allowed; split it into arguments or statements: diabetes_or_high_blood_sugar	prevalence(first_nations_adults,diabetes_or_high_blood_sugar,17,percent).
+s290	constant has 5 words, at most 4 allowed; split it into arguments or statements: diabetes_or_high_blood_sugar	prevalence(non_indigenous_adults,diabetes_or_high_blood_sugar,"6.1",percent).
+s292	constant has 5 words, at most 4 allowed; split it into arguments or statements: higher_incidence_type_2_diabetes	associated_with(lower_education,higher_incidence_type_2_diabetes).
+s292	constant has 5 words, at most 4 allowed; split it into arguments or statements: higher_incidence_type_2_diabetes	associated_with(lower_occupation,higher_incidence_type_2_diabetes).
+s292	constant has 5 words, at most 4 allowed; split it into arguments or statements: higher_incidence_type_2_diabetes	associated_with(lower_income,higher_incidence_type_2_diabetes).
+s293	constant has 7 words, at most 4 allowed; split it into arguments or statements: some_rapidly_developing_low_middle_income_countries	found_opposite_pattern(some_rapidly_developing_low_middle_income_countries).
+s295	constant has 5 words, at most 4 allowed; split it into arguments or statements: most_high_income_western_countries	higher_prevalence(men,most_high_income_western_countries).
+s295	constant has 5 words, at most 4 allowed; split it into arguments or statements: most_high_income_western_countries	higher_coverage(women,most_high_income_western_countries).
+s313	constant has 6 words, at most 4 allowed; split it into arguments or statements: beyond_type_1_and_type_2	-agreed_standard_nomenclature(beyond_type_1_and_type_2).

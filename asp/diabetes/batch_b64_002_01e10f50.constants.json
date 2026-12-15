@@ -1,0 +1,24 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "physical_inactivity": "sedentary_lifestyle",
+  "infections": "infection",
+  "high_blood_pressure": "hypertension",
+  "all_cause_death_risk": "all_cause_mortality"
+ },
+ "refused": [
+  "healthy_lifestyle_practices -> healthy_lifestyle: not both constants of these statements, or one is also a predicate name",
+  "smoking -> tobacco_use: the check did not confirm they are the same thing (smoking is one form of tobacco use; tobacco use is broader)",
+  "tobacco_use -> tobacco_smoking: the check did not confirm they are the same thing (tobacco use is broader than smoking)",
+  "respiratory_infection -> infection: the check did not confirm they are the same thing (respiratory infection is a subtype of infection)",
+  "excess_weight -> obesity: the check did not confirm they are the same thing (excess weight is broader than obesity)",
+  "reduced_carbohydrate_intake -> low_carbohydrate_diet: the check did not confirm they are the same thing (reduced intake is not the same as a low-carbohydrate diet)",
+  "education -> diabetes_education: the check did not confirm they are the same thing (general education differs from diabetes education)",
+  "very_low -> very_low_certainty: the check did not confirm they are the same thing (a certainty level versus a proportion of studies with that certainty)",
+  "who_range -> impaired_fasting_glucose_definition: the check did not confirm they are the same thing (WHO range is not the same as the IFG definition)",
+  "fasting_test -> fasting_glucose_measurement: the check did not confirm they are the same thing (a fasting test versus a fasting glucose measurement, and the original statement is about the test's advantage)",
+  "treatment -> diabetes_treatment: the check did not confirm they are the same thing (general treatment versus diabetes treatment)",
+  "family_integration -> health_care_team_integration: the check did not confirm they are the same thing (family and health care team are distinct parties)",
+  "other_health_problems -> accelerating_diabetes_effects: the check did not confirm they are the same thing (other health problems versus their accelerating effects)"
+ ]
+}

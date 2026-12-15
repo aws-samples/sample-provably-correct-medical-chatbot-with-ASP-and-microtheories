@@ -1,0 +1,27 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "aaem": "american_academy_emergency_medicine",
+  "lowering_homocysteine": "folic_acid_homocysteine_lowering"
+ },
+ "refused": [
+  "rtpa -> tpa: the check did not confirm they are the same thing (rtPA is a specific form of tPA; statements differ in scope)",
+  "nursing_staff -> nurse: the check did not confirm they are the same thing (nursing staff (group) vs nurse (individual role); different contexts)",
+  "stroke_patients -> people: the check did not confirm they are the same thing (stroke patients vs people in general)",
+  "large_stroke -> large_stroke_patients: the check did not confirm they are the same thing (large stroke (condition) vs large stroke patients (people))",
+  "middle_cerebral_artery_stroke -> large_stroke: the check did not confirm they are the same thing (middle cerebral artery stroke is a subtype of large stroke)",
+  "malignant_cerebral_infarction_patient -> large_stroke_patients: the check did not confirm they are the same thing (malignant infarction patients vs large stroke patients)",
+  "tpa_ischemic_stroke -> acute_stroke: the check did not confirm they are the same thing (tPA in ischemic stroke vs acute stroke condition)",
+  "acute_ischemic_stroke_outcome -> stroke_outcome: the check did not confirm they are the same thing (acute ischemic stroke outcome is narrower than stroke outcome)",
+  "atrial_fibrillation -> nonvalvular_atrial_fibrillation: the check did not confirm they are the same thing (nonvalvular AF is a subtype of atrial fibrillation)",
+  "blood_pressure_control -> early_blood_pressure_control: the check did not confirm they are the same thing (early blood pressure control is a narrower, timed measure)",
+  "person -> people: the check did not confirm they are the same thing (a single person and people in general differ in number and context)",
+  "temporary -> hemicraniectomy_survivor: the check did not confirm they are the same thing (a duration descriptor and a survivor group are unrelated)",
+  "disabling_stroke_patient -> stroke_patients: the check did not confirm they are the same thing (disabling stroke patients are a subgroup of all stroke patients)",
+  "embolic_stroke -> thromboembolic_stroke: the check did not confirm they are the same thing (embolic and thromboembolic stroke are not clearly identical)",
+  "glucose_management -> blood_sugar: the check did not confirm they are the same thing (managing glucose is an action and blood sugar is the measure)",
+  "lowering_blood_pressure -> blood_pressure: the check did not confirm they are the same thing (lowering blood pressure is an action and blood pressure is the measure)",
+  "rapid_stroke_intervention_premise -> time_since_onset: the check did not confirm they are the same thing (a premise and time since onset are different ideas)",
+  "death_risk -> mortality: the check did not confirm they are the same thing (death risk and mortality are not clearly the same measure)"
+ ]
+}

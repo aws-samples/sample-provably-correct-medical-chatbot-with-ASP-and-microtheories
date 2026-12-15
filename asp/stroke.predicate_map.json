@@ -1,0 +1,6 @@
+{
+ "alias/2": "also_called",
+ "caused_by/2": "due_to",
+ "synonym/2": "synonym_of",
+ "useful/2": "useful_for"
+}

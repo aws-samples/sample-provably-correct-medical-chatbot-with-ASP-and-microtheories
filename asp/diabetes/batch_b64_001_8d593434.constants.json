@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "gd_women": "women_with_gestational_diabetes"
+ },
+ "refused": [
+  "malnutrition_related_diabetes -> type_5_diabetes: the names differ in a number",
+  "reduced_insulin_production -> reduced_insulin_secretion: the check did not confirm they are the same thing (production vs secretion; 'relative' degree on KEEP only)",
+  "absorb_glucose_from_blood -> glucose_uptake_from_blood: the check did not confirm they are the same thing (cellular absorption action vs hormone-regulated uptake; not clearly identical)",
+  "alzheimers_insulin_resistance -> insulin_resistance_in_brain: the check did not confirm they are the same thing (DROP names Alzheimer's-specific insulin resistance, KEEP is general brain resistance whose cause is stated separately)",
+  "macrosomia_injury_risk -> injury_from_macrosomia: the check did not confirm they are the same thing (increased risk of injury vs injury itself; shoulder dystocia example would change)"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "key": "a0da9ebbef01",
+ "findings": [
+  {
+   "sid": 0,
+   "stmt": "proportion(endocrine_disease,diabetes_mellitus,many).",
+   "verdict": "none",
+   "sentence_counts": "endocrine diseases (diabetes is one of a group of common endocrine diseases; 'common' is not a count of diseases within a group)",
+   "statement_counts": "endocrine diseases (the group counted is endocrine_disease, with many having the property diabetes_mellitus)"
+  }
+ ]
+}

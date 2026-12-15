@@ -1,0 +1,72 @@
+{
+ "id": "chronic_obstructive_pulmonary_disease",
+ "title": "Chronic obstructive pulmonary disease",
+ "topic": "Chronic obstructive pulmonary disease",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Chronic_obstructive_pulmonary_disease",
+ "wikiproject": "Template:WikiProject Medicine",
+ "stages": [
+  {
+   "stage": "decontext",
+   "completed_at": "2026-12-09T01:45:10.916296+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 6.08334,
+   "kiro_usd": 0.243334,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "qa",
+   "completed_at": "2026-12-09T01:55:18.192161+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 9.160398,
+   "kiro_usd": 0.366416,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "formalize",
+   "completed_at": "2026-12-09T02:10:05.678453+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 14.571083,
+   "kiro_usd": 0.582843,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "roles",
+   "completed_at": "2026-12-09T02:13:50.117934+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 4.341537,
+   "kiro_usd": 0.173661,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:47:35.728402+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ],
+ "costs": {
+  "kiro_credits": 34.156358,
+  "kiro_usd": 1.366254,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ }
+}

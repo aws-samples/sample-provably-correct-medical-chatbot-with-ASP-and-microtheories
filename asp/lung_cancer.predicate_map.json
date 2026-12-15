@@ -1,0 +1,5 @@
+{
+ "proportion_of_cases/4": "share_of_cases",
+ "spread_to/2": "spreads_to",
+ "spreads_within/2": "spread_within"
+}

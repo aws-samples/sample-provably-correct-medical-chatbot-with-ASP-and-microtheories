@@ -1,0 +1,110 @@
+{"sid": 160, "stmt": "prevalence(celiac_disease,\"2%-16%\",\"people with type 1 diabetes\")."}
+{"sid": 161, "stmt": "concentrates_on(diabetes_management,keeping_blood_sugar_close_to_normal)."}
+{"sid": 161, "stmt": "concentrates_on(diabetes_management,avoiding_low_blood_sugar_while_keeping_blood_sugar_close_to_normal)."}
+{"sid": 162, "stmt": "accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,dietary_changes) :- not -accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,dietary_changes)."}
+{"sid": 162, "stmt": "accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,exercise) :- not -accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,exercise)."}
+{"sid": 162, "stmt": "accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,weight_loss) :- not -accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,weight_loss)."}
+{"sid": 162, "stmt": "accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,appropriate_medications) :- not -accomplished_with(keeping_blood_sugar_close_to_normal_without_low_blood_sugar,appropriate_medications)."}
+{"sid": 162, "stmt": "example_of(insulin,appropriate_medications)."}
+{"sid": 162, "stmt": "example_of(oral_medications,appropriate_medications)."}
+{"sid": 163, "stmt": "important_because(learning_about_diabetes,complications_far_less_common_and_less_severe_with_well_managed_blood_sugar)."}
+{"sid": 163, "stmt": "important_because(active_participation_in_diabetes_treatment,complications_far_less_common_and_less_severe_with_well_managed_blood_sugar)."}
+{"sid": 163, "stmt": "more_likely_in(complications,people_with_poorly_managed_blood_sugar)."}
+{"sid": 164, "stmt": "primary_goal_of(hba1c_below_7_percent,diabetes_treatment)."}
+{"sid": 164, "stmt": "defined_by(hba1c_goal,\"below 7%\")."}
+{"sid": 165, "stmt": "{ accelerates(other_health_problems,negative_effects_of_diabetes) }."}
+{"sid": 165, "stmt": "attention_paid_to(other_health_problems_that_accelerate_diabetes_effects)."}
+{"sid": 166, "stmt": "{ accelerates(smoking,negative_effects_of_diabetes) }."}
+{"sid": 166, "stmt": "{ accelerates(high_blood_pressure,negative_effects_of_diabetes) }."}
+{"sid": 166, "stmt": "{ accelerates(metabolic_syndrome,negative_effects_of_diabetes) }."}
+{"sid": 166, "stmt": "{ accelerates(obesity,negative_effects_of_diabetes) }."}
+{"sid": 166, "stmt": "{ accelerates(lack_of_regular_exercise,negative_effects_of_diabetes) }."}
+{"sid": 167, "stmt": "used_to(specialized_footwear,reduce_risk_of_diabetic_foot_ulcers)."}
+{"sid": 167, "stmt": "used_to(specialized_footwear,relieve_pressure_on_foot)."}
+{"sid": 167, "stmt": "proportion(specialized_footwear,used_to_reduce_risk_of_diabetic_foot_ulcers,\"widely\")."}
+{"sid": 168, "stmt": "recommended_visit_frequency(patients_with_diabetes,foot_examination,\"annually\")."}
+{"sid": 168, "stmt": "includes(foot_examination,sensation_testing)."}
+{"sid": 168, "stmt": "includes(foot_examination,foot_biomechanics)."}
+{"sid": 168, "stmt": "includes(foot_examination,vascular_integrity)."}
+{"sid": 168, "stmt": "includes(foot_examination,foot_structure)."}
+{"sid": 169, "stmt": "poorly_explored(efficacy_of_type_2_diabetes_self_management_interventions,severe_mental_illness)."}
+{"sid": 169, "stmt": "-evidence_for(sufficient_scientific_evidence,similar_results_of_self_management_interventions_in_severe_mental_illness_and_general_population)."}
+{"sid": 170, "stmt": "{ benefits_from(people_with_diabetes,education_about_diabetes_and_its_treatment) }."}
+{"sid": 170, "stmt": "{ benefits_from(people_with_diabetes,dietary_changes) }."}
+{"sid": 170, "stmt": "{ benefits_from(people_with_diabetes,exercise) }."}
+{"sid": 170, "stmt": "used_to(education_dietary_changes_and_exercise,keep_short_term_and_long_term_blood_glucose_within_acceptable_bounds)."}
+{"sid": 171, "stmt": "recommended_because(lifestyle_modifications_to_control_blood_pressure,higher_risks_of_cardiovascular_disease_associated_with_diabetes)."}
+{"sid": 172, "stmt": "{ preventable_or_delayable_by(progression_from_prediabetes_to_type_2_diabetes,weight_loss) }."}
+{"sid": 172, "stmt": "{ decreases_risk_of(weight_loss,cardiovascular_disease) }."}
+{"sid": 172, "stmt": "{ causes(weight_loss,partial_remission_in_people_with_diabetes) }."}
+{"sid": 173, "stmt": "-best_for(single_dietary_pattern,all_people_with_diabetes)."}
+{"sid": 174, "stmt": "recommended_for(healthy_dietary_patterns,people_with_diabetes) :- not -recommended_for(healthy_dietary_patterns,people_with_diabetes)."}
+{"sid": 174, "stmt": "example_of(mediterranean_diet,healthy_dietary_pattern)."}
+{"sid": 174, "stmt": "example_of(low_carbohydrate_diet,healthy_dietary_pattern)."}
+{"sid": 174, "stmt": "example_of(dash_diet,healthy_dietary_pattern)."}
+{"sid": 174, "stmt": "-evidence_for(evidence,one_dietary_pattern_over_others)."}
+{"sid": 175, "stmt": "demonstrated(reducing_overall_carbohydrate_intake_has_most_evidence_for_improving_glycemia)."}
+{"sid": 175, "stmt": "stated_by(reducing_overall_carbohydrate_intake_has_most_evidence_for_improving_glycemia,ada)."}
+{"sid": 175, "stmt": "viable_approach_for(low_or_very_low_carbohydrate_diets,individuals_with_type_2_diabetes_who_cannot_meet_glycemic_targets)."}
+{"sid": 175, "stmt": "viable_approach_for(low_or_very_low_carbohydrate_diets,individuals_with_type_2_diabetes_where_reducing_anti_glycemic_medications_is_priority)."}
+{"sid": 176, "stmt": "effective_for(any_diet_achieving_weight_loss,overweight_people_with_type_2_diabetes)."}
+{"sid": 177, "stmt": "compared(cochrane_systematic_review_2020,non_nutritive_sweeteners,sugar)."}
+{"sid": 177, "stmt": "compared(cochrane_systematic_review_2020,non_nutritive_sweeteners,placebo)."}
+{"sid": 177, "stmt": "compared(cochrane_systematic_review_2020,non_nutritive_sweeteners,tagatose)."}
+{"sid": 177, "stmt": "is_a(tagatose,nutritive_low_calorie_sweetener)."}
+{"sid": 177, "stmt": "unclear_results(cochrane_systematic_review_2020,hba1c)."}
+{"sid": 177, "stmt": "unclear_results(cochrane_systematic_review_2020,body_weight)."}
+{"sid": 177, "stmt": "unclear_results(cochrane_systematic_review_2020,adverse_events)."}
+{"sid": 177, "stmt": "proportion(non_nutritive_sweeteners_compared,several,\"several\")."}
+{"sid": 178, "stmt": "certainty_of_studies(cochrane_systematic_review_2020,\"mainly very low\")."}
+{"sid": 178, "stmt": "-reported(cochrane_systematic_review_2020,health_related_quality_of_life)."}
+{"sid": 178, "stmt": "-reported(cochrane_systematic_review_2020,diabetes_complications)."}
+{"sid": 178, "stmt": "-reported(cochrane_systematic_review_2020,all_cause_mortality)."}
+{"sid": 178, "stmt": "-reported(cochrane_systematic_review_2020,socioeconomic_effects)."}
+{"sid": 179, "stmt": "more_prevalent_in(type_1_diabetes,pediatric_diabetes)."}
+{"sid": 179, "stmt": "increasing(prevalence_of_type_2_diabetes_in_pediatric_diabetes)."}
+{"sid": 179, "stmt": "proportion_of_cases(type_2_diabetes_in_new_pediatric_diagnoses,\"some 33%\")."}
+{"sid": 180, "stmt": "risk_factor_for(ethnicity,type_2_diabetes)."}
+{"sid": 180, "stmt": "risk_factor_for(family_history,type_2_diabetes)."}
+{"sid": 180, "stmt": "risk_factor_for(sedentary_lifestyle,type_2_diabetes)."}
+{"sid": 180, "stmt": "risk_factor_for(unhealthy_diet,type_2_diabetes)."}
+{"sid": 180, "stmt": "risk_factor_for(mother_with_gestational_diabetes,type_2_diabetes)."}
+{"sid": 180, "stmt": "risk_factor_for(female_gender,type_2_diabetes)."}
+{"sid": 180, "stmt": "risk_factor_for(obesity,type_2_diabetes)."}
+{"sid": 181, "stmt": "increases_risk(children_with_type_2_diabetes,complications,\"increased\")."}
+{"sid": 181, "stmt": "complication_of(insulin_resistance,type_2_diabetes_in_children)."}
+{"sid": 181, "stmt": "complication_of(hyperglycemia,type_2_diabetes_in_children)."}
+{"sid": 181, "stmt": "complication_of(polyuria,type_2_diabetes_in_children)."}
+{"sid": 181, "stmt": "complication_of(ketosis,type_2_diabetes_in_children)."}
+{"sid": 181, "stmt": "complication_of(dehydration,type_2_diabetes_in_children)."}
+{"sid": 182, "stmt": "used_to(early_recognition,prevent_long_term_diabetes_complications)."}
+{"sid": 182, "stmt": "used_to(screening,prevent_long_term_diabetes_complications)."}
+{"sid": 182, "stmt": "used_to(treatment,prevent_long_term_diabetes_complications)."}
+{"sid": 182, "stmt": "used_to(education,prevent_long_term_diabetes_complications)."}
+{"sid": 183, "stmt": "starts_at(screening_for_type_2_diabetes,\"10 years old\") :- not -starts_at(screening_for_type_2_diabetes,\"10 years old\")."}
+{"sid": 183, "stmt": "applies_to(screening_for_type_2_diabetes,obese_children)."}
+{"sid": 183, "stmt": "applies_to(screening_for_type_2_diabetes,children_with_at_least_two_risk_factors)."}
+{"sid": 184, "stmt": "diagnostic_for(plasma_blood_glucose,type_2_diabetes_in_children,\"more than 200 mg/dL\")."}
+{"sid": 184, "stmt": "diagnostic_for(fasting_blood_glucose,type_2_diabetes_in_children,\"above 126 mg/dL in children with overt symptoms\")."}
+{"sid": 185, "stmt": "{ involves(differentiating_type_1_from_type_2_diabetes,assessment_of_fasting_blood_insulin) }."}
+{"sid": 185, "stmt": "{ involves(differentiating_type_1_from_type_2_diabetes,assessment_of_c_peptide) }."}
+{"sid": 185, "stmt": "{ involves(differentiating_type_1_from_type_2_diabetes,determination_of_autoantibodies_for_type_1_diabetes) }."}
+{"sid": 186, "stmt": "recommended_for(healthy_lifestyle_practices,initial_treatment_of_children_with_type_2_diabetes)."}
+{"sid": 186, "stmt": "recommended_for(metformin,initial_treatment_of_children_with_type_2_diabetes)."}
+{"sid": 187, "stmt": "includes(healthy_lifestyle_changes_for_children_with_type_2_diabetes,daily_exercise)."}
+{"sid": 187, "stmt": "duration(daily_exercise,\"at least 60 minutes\")."}
+{"sid": 187, "stmt": "includes(healthy_lifestyle_changes_for_children_with_type_2_diabetes,reduced_screen_time)."}
+{"sid": 187, "stmt": "includes(healthy_lifestyle_changes_for_children_with_type_2_diabetes,dietary_education)."}
+{"sid": 188, "stmt": "used_in(metformin,children_with_type_2_diabetes_upon_diagnosis)."}
+{"sid": 188, "stmt": "dose(metformin,\"500 mg per day\")."}
+{"sid": 189, "stmt": "used_in(insulin,children_with_blood_glucose_more_than_250_mg_per_dl)."}
+{"sid": 189, "stmt": "used_in(insulin,children_with_hba1c_greater_than_8_5_percent)."}
+{"sid": 190, "stmt": "requires(diabetes_management_for_children,integration_of_family_and_health_care_team)."}
+{"sid": 190, "stmt": "requires(diabetes_management_for_children,committed_and_continuous_involvement)."}
+{"sid": 190, "stmt": "used_to(integration_of_family_and_health_care_team,promote_self_management)."}
+{"sid": 191, "stmt": "{ part_of(pediatric_endocrinologist_or_physician_trained_in_pediatric_diabetes,health_care_team_for_childrens_diabetes_management) }."}
+{"sid": 191, "stmt": "{ part_of(diabetes_specialist_nurse,health_care_team_for_childrens_diabetes_management) }."}
+{"sid": 191, "stmt": "{ part_of(registered_dietitian,health_care_team_for_childrens_diabetes_management) }."}
+{"sid": 191, "stmt": "{ part_of(psychologist,health_care_team_for_childrens_diabetes_management) }."}
+{"sid": 191, "stmt": "{ part_of(social_worker,health_care_team_for_childrens_diabetes_management) }."}
+{"sid": 191, "stmt": "{ part_of(child_life_specialist,health_care_team_for_childrens_diabetes_management) }."}

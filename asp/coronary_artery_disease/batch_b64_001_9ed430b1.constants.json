@@ -1,0 +1,29 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "cto": "chronic_total_occlusion",
+  "scad": "stable_coronary_artery_disease",
+  "sihd": "stable_ischemic_heart_disease",
+  "electrocardiogram": "ecg",
+  "electrocardiography": "ecg",
+  "atherosclerotic_plaque": "atheromatous_plaque",
+  "stress_test": "exercise_ecg",
+  "oxygen_supply_to_myocardium": "myocardial_oxygen_supply",
+  "lack_of_oxygen": "oxygen_lack"
+ },
+ "refused": [
+  "hydroxyapatite -> calcium_phosphate: the check did not confirm they are the same thing (Hydroxyapatite is a crystalline form of calcium phosphate, not the same as calcium phosphate in general. Merging would also leave same_as(X,X).)",
+  "sequential_ecg -> ecg: the check did not confirm they are the same thing (Sequential ECG is a repeated-use variant of ECG, not the ECG itself)",
+  "bmpr1b -> bmp_receptor_1b: the check did not confirm they are the same thing (The BMPR1B abbreviation (gene or RNA) is stated through is_a. Merging would give a self-referential is_a.)",
+  "nstemi_patient -> nstemi: the check did not confirm they are the same thing (A patient who had an NSTEMI is a person, while NSTEMI is the condition)",
+  "heart_attack -> acute_myocardial_infarction: the check did not confirm they are the same thing (heart attack is the lay term for MI generally; 'acute' MI is narrower in context, so not clearly identical)",
+  "unstable_angina_patient -> unstable_angina: the check did not confirm they are the same thing (a patient versus the condition)",
+  "physical_exertion -> exertion: the check did not confirm they are the same thing (physical exertion is a specific kind; exertion is general)",
+  "heart_muscle_damage -> ongoing_heart_muscle_damage: the check did not confirm they are the same thing (ongoing damage is narrower than damage in general)",
+  "urgent_coronary_angiography -> angiography: the check did not confirm they are the same thing (urgent angiography is a narrower use of angiography)",
+  "microtubule_protein -> microtubule: the check did not confirm they are the same thing (the protein class and the microtubule structure are different things)",
+  "ischemic_heart_disease -> stable_ischemic_heart_disease: the check did not confirm they are the same thing (stable IHD is a subtype of IHD)",
+  "risk_profile_pre_assessment -> risk_assessment: the check did not confirm they are the same thing (Pre-assessment of the risk profile in stable CAD differs from the general risk assessment used after NSTEMI or unstable angina.)",
+  "asymptomatic_low_risk_individual -> asymptomatic_aortic_stenosis_patient: the check did not confirm they are the same thing (Asymptomatic low-risk individuals and asymptomatic aortic stenosis patients are different populations.)"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "associated_with_risk/3": "associated_with",
+ "complication_of/2": "complication",
+ "disappears_after_delivery/1": "transient",
+ "due_to/2": "caused_by",
+ "example/2": "example_of",
+ "identified_in_year/2": "discovered_in_year",
+ "increased_risk/2": "increases_risk",
+ "meaning/2": "literal_meaning",
+ "percentage_of_cases/4": "prevalence",
+ "prediabetic_state/1": "healthy_dietary_pattern",
+ "proportion_of_cases/4": "prevalence",
+ "recommended_initial_treatment/2": "recommended",
+ "recorded_in_year/2": "recorded_in",
+ "resolves_after/2": "resolved_after",
+ "result_in/2": "results_in",
+ "similar_to_species/2": "similar_to"
+}

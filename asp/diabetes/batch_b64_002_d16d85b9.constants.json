@@ -1,0 +1,18 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "poor_response_of_cells": "insulin_resistance",
+  "increased_urine_production": "polyuria",
+  "increased_thirst": "polydipsia",
+  "excessive_food_intake": "polyphagia",
+  "glucose_in_urine": "glycosuria",
+  "high_fiber_diet": "diet_rich_in_fiber",
+  "smoking": "tobacco_smoking"
+ },
+ "refused": [
+  "hba1c -> glycated_hemoglobin: the names differ in a number",
+  "lack_of_regular_exercise -> physical_inactivity: the check did not confirm they are the same thing (lack of exercise is not the same as physical inactivity in the source sentences; the names are only related)",
+  "tobacco_use -> tobacco_smoking: the check did not confirm they are the same thing (tobacco use is broader than smoking)",
+  "physical_activity -> exercise: the check did not confirm they are the same thing (physical activity is the general concept; exercise is one form of it)"
+ ]
+}

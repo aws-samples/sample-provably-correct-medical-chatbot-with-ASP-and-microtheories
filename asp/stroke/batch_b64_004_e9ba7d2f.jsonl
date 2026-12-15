@@ -1,0 +1,211 @@
+{"sid": 256, "stmt": "potential_effect(mediterranean_diet,stroke,decrease_risk)."}
+{"sid": 256, "stmt": "risk_reduction(mediterranean_diet,stroke,above,50,percent)."}
+{"sid": 256, "stmt": "is_a(mediterranean_diet,nutrition)."}
+{"sid": 257, "stmt": "-affects(folic_acid_homocysteine_lowering,stroke_risk)."}
+{"sid": 257, "stmt": "-affects(lowering_homocysteine,stroke_risk)."}
+{"sid": 258, "stmt": "has_many(women,specific_recommendation,many)."}
+{"sid": 258, "stmt": "recommended(aspirin,women,pregnancy_week(above,11,weeks))."}
+{"sid": 258, "stmt": "recommended_when(aspirin,women,history_of(chronic_hypertension))."}
+{"sid": 258, "stmt": "recommended_when(blood_pressure_medication,pregnant_women,systolic_blood_pressure(above,150,mmhg))."}
+{"sid": 258, "stmt": "recommended_when(blood_pressure_medication,pregnant_women,diastolic_blood_pressure(above,100,mmhg))."}
+{"sid": 259, "stmt": "treat_more_aggressively(stroke_risk_factor,W) :- history_of(W,preeclampsia); woman(W)."}
+{"sid": 260, "stmt": "recommended_target(blood_pressure(below,140,90,mmhg),people)."}
+{"sid": 261, "stmt": "prevents(anticoagulation,recurrent_ischemic_stroke)."}
+{"sid": 261, "stmt": "{ prevents(anticoagulation,recurrent_ischemic_stroke) }."}
+{"sid": 262, "stmt": "{ reduces(anticoagulation,stroke,nonvalvular_atrial_fibrillation) }."}
+{"sid": 262, "stmt": "reduction(anticoagulation,stroke,nonvalvular_atrial_fibrillation,60,percent)."}
+{"sid": 262, "stmt": "{ reduces(antiplatelet,stroke,nonvalvular_atrial_fibrillation) }."}
+{"sid": 262, "stmt": "reduction(antiplatelet,stroke,nonvalvular_atrial_fibrillation,20,percent)."}
+{"sid": 263, "stmt": "identified_in_year(meta_analysis,2007)."}
+{"sid": 264, "stmt": "determined_by(stroke_prevention_treatment,cha2ds2_vasc_score,atrial_fibrillation)."}
+{"sid": 265, "stmt": "most_widely_used(warfarin,anticoagulant)."}
+{"sid": 265, "stmt": "route(warfarin,oral)."}
+{"sid": 265, "stmt": "used_to_prevent(warfarin,thromboembolic_stroke,nonvalvular_atrial_fibrillation)."}
+{"sid": 265, "stmt": "has_many(newer_anticoagulant,agent,many)."}
+{"sid": 265, "stmt": "alternative_to(newer_anticoagulant,warfarin)."}
+{"sid": 265, "stmt": "alternative_to(dabigatran,warfarin)."}
+{"sid": 265, "stmt": "is_a(dabigatran,newer_anticoagulant)."}
+{"sid": 265, "stmt": "-requires(newer_anticoagulant,prothrombin_time_monitoring)."}
+{"sid": 266, "stmt": "-stopped_for(anticoagulant,dental_procedure) :- used_following(anticoagulant,stroke)."}
+{"sid": 267, "stmt": "{ decreases_risk(carotid_endarterectomy,stroke_recurrence) } :- finding(carotid_artery_stenosis), residual_function(person,affected_side), performed_rapidly_after_stroke."}
+{"sid": 267, "stmt": "is_a(carotid_endarterectomy,surgical_removal_of_stenosis)."}
+{"sid": 268, "stmt": "is_a(stroke,emergency)."}
+{"sid": 268, "stmt": "warrants(stroke,immediate_medical_attention)."}
+{"sid": 268, "stmt": "type_of(ischemic_stroke,stroke)."}
+{"sid": 268, "stmt": "type_of(hemorrhagic_stroke,stroke)."}
+{"sid": 269, "stmt": "depends_on(stroke_treatment,stroke_type)."}
+{"sid": 269, "stmt": "depends_on(stroke_treatment,time_since_onset)."}
+{"sid": 269, "stmt": "depends_on(stroke_treatment,underlying_cause)."}
+{"sid": 269, "stmt": "depends_on(stroke_treatment,comorbidity)."}
+{"sid": 270, "stmt": "reduction(aspirin,stroke_recurrence,13,percent)."}
+{"sid": 270, "stmt": "greater_benefit(aspirin,early)."}
+{"sid": 271, "stmt": "aimed_at(definitive_stroke_therapy,remove_blockage)."}
+{"sid": 271, "stmt": "time_window(definitive_stroke_therapy,first_few_hours)."}
+{"sid": 271, "stmt": "method(remove_blockage,thrombolysis)."}
+{"sid": 271, "stmt": "method(remove_blockage,thrombectomy)."}
+{"sid": 271, "stmt": "defined_as(thrombolysis,breaking_clot_down)."}
+{"sid": 271, "stmt": "defined_as(thrombectomy,removing_clot_mechanically)."}
+{"sid": 272, "stmt": "summed_up_as(rapid_stroke_intervention_premise,time_is_brain)."}
+{"sid": 272, "stmt": "identified_in_year(time_is_brain,1990)."}
+{"sid": 272, "stmt": "decade(time_is_brain,early_1990s)."}
+{"sid": 273, "stmt": "proved(time_is_brain)."}
+{"sid": 273, "stmt": "quantified(time_is_brain)."}
+{"sid": 274, "stmt": "-improves(tight_blood_sugar_control,stroke_outcome)."}
+{"sid": 274, "stmt": "time_window(tight_blood_sugar_control,first_few_hours)."}
+{"sid": 274, "stmt": "{ causes_harm(tight_blood_sugar_control,stroke_patient) }."}
+{"sid": 275, "stmt": "-lowered(high_blood_pressure,stroke) :- not lowered(high_blood_pressure,stroke)."}
+{"sid": 275, "stmt": "-found_helpful(lowering_blood_pressure,stroke)."}
+{"sid": 276, "stmt": "is_a(cerebrolysin,mixture_of_neurotrophic_factors)."}
+{"sid": 276, "stmt": "derived_from(cerebrolysin,pig_brain)."}
+{"sid": 276, "stmt": "widely_used_to_treat(cerebrolysin,acute_ischemic_stroke)."}
+{"sid": 276, "stmt": "used_in(cerebrolysin,china)."}
+{"sid": 276, "stmt": "used_in(cerebrolysin,eastern_europe)."}
+{"sid": 276, "stmt": "used_in(cerebrolysin,russia)."}
+{"sid": 276, "stmt": "used_in(cerebrolysin,post_soviet_countries)."}
+{"sid": 276, "stmt": "used_in(cerebrolysin,other_asian_countries)."}
+{"sid": 276, "stmt": "-improves(cerebrolysin,outcome)."}
+{"sid": 276, "stmt": "-prevents(cerebrolysin,death)."}
+{"sid": 276, "stmt": "{ increases_risk(cerebrolysin,severe_adverse_event) }."}
+{"sid": 277, "stmt": "-evidence_helpful(cerebrolysin_like_peptide_mixture,acute_ischemic_stroke)."}
+{"sid": 277, "stmt": "extracted_from(cerebrolysin_like_peptide_mixture,cattle_brain)."}
+{"sid": 278, "stmt": "example_of(rtpa,thrombolysis)."}
+{"sid": 278, "stmt": "benefit(thrombolysis,acute_ischemic_stroke,living_without_disability,10,percent)."}
+{"sid": 278, "stmt": "condition_time(thrombolysis,given_within(3,hours))."}
+{"sid": 279, "stmt": "-improves(thrombolysis,survival)."}
+{"sid": 280, "stmt": "greater_benefit(thrombolysis,earlier_use)."}
+{"sid": 281, "stmt": "effect_clarity(thrombolysis,time_since_onset(between,3,45,hours_tenths),less_clear)."}
+{"sid": 282, "stmt": "recommends(aha_asa,thrombolysis,certain_people,time_since_onset(between,3,45,hours_tenths))."}
+{"sid": 283, "stmt": "identified_in_year(review,2014)."}
+{"sid": 283, "stmt": "increase(thrombolysis,people_living_without_disability,5,percent,between_months,3,6)."}
+{"sid": 283, "stmt": "increased_risk(thrombolysis,death,2,percent,short_term)."}
+{"sid": 284, "stmt": "worsens(thrombolysis,outcome,time_since_onset(above,45,hours_tenths))."}
+{"sid": 285, "stmt": "-depends_on(thrombolysis_effect,age)."}
+{"sid": 286, "stmt": "-reliable_way(determine,intracranial_bleed_post_treatment)."}
+{"sid": 287, "stmt": "some_benefit(alteplase,savable_tissue_patients,time_since_onset(between,45,90,hours_tenths))."}
+{"sid": 287, "stmt": "some_benefit(alteplase,wake_up_stroke_patients,none)."}
+{"sid": 288, "stmt": "endorsed_by(alteplase,american_heart_association)."}
+{"sid": 288, "stmt": "endorsed_by(alteplase,american_college_emergency_physicians)."}
+{"sid": 288, "stmt": "endorsed_by(alteplase,american_academy_neurology)."}
+{"sid": 288, "stmt": "recommended_treatment(alteplase,acute_stroke,time_since_onset(below,3,hours))."}
+{"sid": 288, "stmt": "condition(alteplase,no_contraindication)."}
+{"sid": 288, "stmt": "example_of(abnormal_lab_values,contraindication)."}
+{"sid": 288, "stmt": "example_of(high_blood_pressure,contraindication)."}
+{"sid": 288, "stmt": "example_of(recent_surgery,contraindication)."}
+{"sid": 289, "stmt": "based_on(position_on_tpa,two_studies)."}
+{"sid": 289, "stmt": "held_by(position_on_tpa,american_heart_association)."}
+{"sid": 289, "stmt": "held_by(position_on_tpa,american_college_emergency_physicians)."}
+{"sid": 289, "stmt": "held_by(position_on_tpa,american_academy_neurology)."}
+{"sid": 289, "stmt": "conducted_by(two_studies,one_group)."}
+{"sid": 289, "stmt": "improves(tpa,good_neurological_outcome_chance)."}
+{"sid": 290, "stmt": "improves(thrombolysis_tpa,functional_outcome)."}
+{"sid": 290, "stmt": "-affects(thrombolysis_tpa,mortality)."}
+{"sid": 291, "stmt": "proportion_percent(large_stroke_patients,brain_bleeding_from_tpa,64,tenth_percent)."}
+{"sid": 291, "stmt": "reason_for(brain_bleeding_from_tpa,increased_short_term_mortality)."}
+{"sid": 292, "stmt": "stated_previously(american_academy_emergency_medicine,tpa_evidence_insufficient)."}
+{"sid": 293, "stmt": "identified_in_year(refutation,2013)."}
+{"sid": 293, "stmt": "acknowledged(american_college_emergency_medicine,evidence_for_tpa)."}
+{"sid": 293, "stmt": "debate_continues(tpa_ischemic_stroke)."}
+{"sid": 294, "stmt": "improves(intra_arterial_fibrinolysis,acute_ischemic_stroke_outcome)."}
+{"sid": 295, "stmt": "{ treats(mechanical_thrombectomy,large_artery_occlusion) }."}
+{"sid": 295, "stmt": "example_of(middle_cerebral_artery,large_artery)."}
+{"sid": 295, "stmt": "removes(mechanical_thrombectomy,blood_clot)."}
+{"sid": 296, "stmt": "identified_in_year(review,2015)."}
+{"sid": 296, "stmt": "demonstrated(review,safety_and_efficacy,mechanical_thrombectomy,time_since_onset(below,12,hours))."}
+{"sid": 297, "stmt": "-affects(mechanical_thrombectomy,death_risk)."}
+{"sid": 297, "stmt": "reduces(mechanical_thrombectomy,disability)."}
+{"sid": 297, "stmt": "compared_with(mechanical_thrombectomy,intravenous_thrombolysis)."}
+{"sid": 297, "stmt": "used_in(intravenous_thrombolysis,thrombectomy_evaluated_patient) :- not -used_in(intravenous_thrombolysis,thrombectomy_evaluated_patient)."}
+{"sid": 298, "stmt": "{ benefits(certain_stroke_case,thrombectomy,time_since_onset(at_most,24,hours)) }."}
+{"sid": 299, "stmt": "{ causes(large_stroke,brain_swelling) }."}
+{"sid": 299, "stmt": "{ causes(brain_swelling,secondary_brain_injury) }."}
+{"sid": 300, "stmt": "mainly_encountered_in(brain_swelling,middle_cerebral_artery_stroke)."}
+{"sid": 300, "stmt": "also_called(brain_swelling,malignant_cerebral_infarction)."}
+{"sid": 300, "stmt": "carries(malignant_cerebral_infarction,dismal_prognosis)."}
+{"sid": 301, "stmt": "{ attempted(medication,pressure_relief) }."}
+{"sid": 301, "stmt": "proportion(malignant_cerebral_infarction_patient,require_hemicraniectomy,some)."}
+{"sid": 302, "stmt": "decreases_risk(hemicraniectomy,death)."}
+{"sid": 302, "stmt": "proportion(hemicraniectomy_survivor,survive_with_disability,some)."}
+{"sid": 303, "stmt": "requires(intracerebral_hemorrhage,supportive_care)."}
+{"sid": 303, "stmt": "requires_if_needed(intracerebral_hemorrhage,blood_pressure_control)."}
+{"sid": 304, "stmt": "monitored(intracerebral_hemorrhage,consciousness_level)."}
+{"sid": 304, "stmt": "kept_optimal(intracerebral_hemorrhage,blood_sugar)."}
+{"sid": 304, "stmt": "kept_optimal(intracerebral_hemorrhage,oxygenation)."}
+{"sid": 305, "stmt": "{ worsens(anticoagulant,bleeding) }."}
+{"sid": 305, "stmt": "{ worsens(antithrombotic,bleeding) }."}
+{"sid": 305, "stmt": "discontinued(anticoagulant,intracerebral_hemorrhage) :- not -discontinued(anticoagulant,intracerebral_hemorrhage)."}
+{"sid": 305, "stmt": "discontinued(antithrombotic,intracerebral_hemorrhage) :- not -discontinued(antithrombotic,intracerebral_hemorrhage)."}
+{"sid": 305, "stmt": "{ reversed(anticoagulant,intracerebral_hemorrhage) }."}
+{"sid": 306, "stmt": "improves(bundled_supportive_measures,functional_outcome,intracerebral_hemorrhage)."}
+{"sid": 306, "stmt": "part_of(early_blood_pressure_control,bundled_supportive_measures)."}
+{"sid": 306, "stmt": "part_of(glucose_management,bundled_supportive_measures)."}
+{"sid": 306, "stmt": "part_of(temperature_management,bundled_supportive_measures)."}
+{"sid": 306, "stmt": "part_of(anticoagulation_reversal,bundled_supportive_measures)."}
+{"sid": 306, "stmt": "shown_in(bundled_supportive_measures,randomised_trial)."}
+{"sid": 307, "stmt": "proportion(intracerebral_hemorrhage_patient,benefit_from_neurosurgery,some)."}
+{"sid": 307, "stmt": "purpose(neurosurgery,remove_blood)."}
+{"sid": 307, "stmt": "purpose(neurosurgery,treat_underlying_cause)."}
+{"sid": 307, "stmt": "depends_on(neurosurgery_benefit,hemorrhage_location)."}
+{"sid": 307, "stmt": "depends_on(neurosurgery_benefit,hemorrhage_size)."}
+{"sid": 307, "stmt": "depends_on(neurosurgery_benefit,patient_factor)."}
+{"sid": 307, "stmt": "ongoing_research(neurosurgery_benefit)."}
+{"sid": 308, "stmt": "{ reduces_risk(early_aneurysm_treatment,further_hemorrhage,subarachnoid_hemorrhage) }."}
+{"sid": 309, "stmt": "depends_on(aneurysm_treatment_method,aneurysm_site)."}
+{"sid": 309, "stmt": "{ method(early_aneurysm_treatment,open_skull_surgery) }."}
+{"sid": 309, "stmt": "{ method(early_aneurysm_treatment,endovascular) }."}
+{"sid": 310, "stmt": "ideally_admitted(stroke_patient,stroke_unit)."}
+{"sid": 310, "stmt": "is_a(stroke_unit,ward)."}
+{"sid": 310, "stmt": "staffed_by(stroke_unit,nurse)."}
+{"sid": 310, "stmt": "staffed_by(stroke_unit,therapist)."}
+{"sid": 310, "stmt": "experienced_in(stroke_unit_staff,stroke_treatment)."}
+{"sid": 311, "stmt": "higher_chance_survival(stroke_unit,other_hospital_ward)."}
+{"sid": 311, "stmt": "shown(higher_chance_survival)."}
+{"sid": 311, "stmt": "holds_even_if(higher_chance_survival,doctors_without_stroke_experience)."}
+{"sid": 312, "stmt": "fundamental_in(nursing_care,skin_care)."}
+{"sid": 312, "stmt": "fundamental_in(nursing_care,feeding)."}
+{"sid": 312, "stmt": "fundamental_in(nursing_care,hydration)."}
+{"sid": 312, "stmt": "fundamental_in(nursing_care,positioning)."}
+{"sid": 312, "stmt": "fundamental_in(nursing_care,vital_signs_monitoring)."}
+{"sid": 312, "stmt": "example_of(temperature,vital_sign)."}
+{"sid": 312, "stmt": "example_of(pulse,vital_sign)."}
+{"sid": 312, "stmt": "example_of(blood_pressure,vital_sign)."}
+{"sid": 313, "stmt": "process_for(stroke_rehabilitation,disabling_stroke_patient)."}
+{"sid": 313, "stmt": "aims_to(stroke_rehabilitation,return_to_normal_life)."}
+{"sid": 313, "stmt": "method(stroke_rehabilitation,regain_skills)."}
+{"sid": 313, "stmt": "method(stroke_rehabilitation,relearn_skills)."}
+{"sid": 314, "stmt": "aims_to(stroke_rehabilitation,help_survivor_understand_difficulties)."}
+{"sid": 314, "stmt": "aims_to(stroke_rehabilitation,help_survivor_adapt)."}
+{"sid": 314, "stmt": "aims_to(stroke_rehabilitation,prevent_secondary_complications)."}
+{"sid": 314, "stmt": "aims_to(stroke_rehabilitation,educate_family_supporting_role)."}
+{"sid": 315, "stmt": "should_begin(stroke_rehabilitation,almost_immediately)."}
+{"sid": 315, "stmt": "approach(stroke_rehabilitation,multidisciplinary)."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,rehabilitation_physician) }."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,neurologist) }."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,clinical_pharmacist) }."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,nursing_staff) }."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,physiotherapist) }."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,occupational_therapist) }."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,speech_language_pathologist) }."}
+{"sid": 316, "stmt": "{ team_member(stroke_rehabilitation,orthotist) }."}
+{"sid": 317, "stmt": "{ team_member(stroke_rehabilitation,psychologist) }."}
+{"sid": 317, "stmt": "{ team_member(stroke_rehabilitation,social_worker) }."}
+{"sid": 317, "stmt": "proportion_ratio(stroke_patients,post_stroke_depression,at_least,1,3)."}
+{"sid": 318, "stmt": "{ used_to_assess(barthel_scale,home_management_after_discharge) }."}
+{"sid": 318, "stmt": "is_a(barthel_scale,validated_instrument)."}
+{"sid": 319, "stmt": "should_start(stroke_rehabilitation,as_quickly_as_possible)."}
+{"sid": 319, "stmt": "{ duration(stroke_rehabilitation,between,few_days,over_year) }."}
+{"sid": 263, "stmt": "suggested_harm(meta_analysis,anticoagulation)."}
+{"sid": 263, "stmt": "harm_timing(anticoagulation,early,embolic_stroke)."}
+{"sid": 273, "stmt": "results_in(cerebral_blood_flow_restoration,brain_cell_death,fewer)."}
+{"sid": 273, "stmt": "speed(cerebral_blood_flow_restoration,rapid)."}
+{"sid": 290, "stmt": "time_window(thrombolysis_tpa,within,3,hours)."}
+{"sid": 293, "stmt": "refuted(american_college_emergency_medicine,aaem_position)."}
+{"sid": 293, "stmt": "position(aaem,tpa_evidence_insufficient)."}
+{"sid": 294, "stmt": "method(intra_arterial_fibrinolysis,catheter_injection)."}
+{"sid": 294, "stmt": "injection_site(intra_arterial_fibrinolysis,thrombosis_site)."}
+{"sid": 301, "stmt": "defined_as(hemicraniectomy,skull_removal)."}
+{"sid": 301, "stmt": "duration(hemicraniectomy,temporary)."}
+{"sid": 301, "stmt": "extent(hemicraniectomy,one_side_of_head)."}
+{"sid": 306, "stmt": "shown_in(bundled_supportive_measures,real_world_data)."}
+{"sid": 306, "stmt": "source_type(real_world_data,population_based)."}
+{"sid": 317, "stmt": "reason_for(post_stroke_depression,psychologist)."}
+{"sid": 317, "stmt": "reason_for(post_stroke_depression,social_worker)."}

@@ -1,0 +1,10 @@
+{
+ "also_known_as/2": "alias",
+ "also_termed/2": "alias",
+ "cause_of/2": "causes",
+ "classified_as/2": "is_a",
+ "more_common/2": "more_common_in",
+ "occasions_required/3": "occasions",
+ "result_from/2": "result_of",
+ "results_from/2": "result_of"
+}

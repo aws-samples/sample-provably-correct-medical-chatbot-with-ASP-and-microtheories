@@ -1,0 +1,37 @@
+{
+ "within_batch": {
+  "0": {
+   "lrti": "lower_respiratory_tract_infection",
+   "increased_dyspnoea": "increased_dyspnea",
+   "guiding_antibiotic_duration": "guide_antibiotic_duration"
+  }
+ },
+ "across_batches": {
+  "lrti": "lower_respiratory_tract_infection"
+ },
+ "refused": [
+  "batch 0: increased_sputum_purulence -> purulence: the check did not confirm they are the same thing (increased sputum purulence is more specific than bare purulence; the KEEP name also covers the unspecified 'purulence' symptom)",
+  "across batches: deaths_1990 -> deaths_2015: the names differ in a number",
+  "across batches: lower_respiratory_infection -> lower_respiratory_tract_infection: the check did not confirm they are the same thing (The WHO and antibiotic sentences use 'lower respiratory infections' in general. The KEEP name's own statements define LRTI as a term used for pneumonia, so the scope may differ.)",
+  "across batches: antibiotic_treatment -> antibiotics: the check did not confirm they are the same thing (Antibiotic treatment is an action. Antibiotics are the substance.)",
+  "across batches: antibiotic_therapy -> antibiotics: the check did not confirm they are the same thing (Antibiotic therapy is the treatment. Antibiotics are the drugs.)",
+  "across batches: acute -> acute_bronchitis: the check did not confirm they are the same thing ('acute' is a modifier. Acute bronchitis is a disease.)",
+  "across batches: viral -> viral_infection: the check did not confirm they are the same thing ('viral' is an adjective for the infection type. Viral infection is the entity.)",
+  "across batches: viral_cause -> viral_infection: the check did not confirm they are the same thing (A viral cause is a reason. A viral infection is the infection itself.)",
+  "across batches: no_procalcitonin -> no_antibiotic_therapy: the check did not confirm they are the same thing (Absence of procalcitonin is unrelated to absence of antibiotic therapy.)",
+  "across batches: procalcitonin_guided_antibiotics -> procalcitonin_guided_therapy: the check did not confirm they are the same thing (Guided antibiotics and guided therapy are close, but the sentences compare procalcitonin guidance with no procalcitonin. The KEEP name's statements are about effects such as reduced duration. Not clearly the same.)",
+  "across batches: aecb_patient -> aecb: the check did not confirm they are the same thing (A patient with AECB is a person. AECB is the condition.)",
+  "across batches: increased_dyspnea -> increased_sputum_volume: the check did not confirm they are the same thing (dyspnea and sputum volume are separate symptoms)",
+  "across batches: lower_respiratory_infection_viral -> viral_infection: the check did not confirm they are the same thing (LRTI subset of viral infection; more specific)",
+  "across batches: lower_respiratory_infection_parasitic -> parasitic_infection: the check did not confirm they are the same thing (LRTI subset of parasitic infection; more specific)",
+  "across batches: parasite -> parasitic_infection: the check did not confirm they are the same thing (organism vs infection it causes)",
+  "across batches: virus -> viral_infection: the check did not confirm they are the same thing (organism vs infection it causes)",
+  "across batches: caused_by_virus -> viral_infection: the check did not confirm they are the same thing (property of infections vs infection type)",
+  "across batches: caused_by_parasite -> parasitic_infection: the check did not confirm they are the same thing (property of infections vs infection type)",
+  "across batches: supplemental_oxygen -> oxygen: the check did not confirm they are the same thing (supplemental oxygen is a specific use of oxygen)",
+  "across batches: oxygen_supplementation -> oxygen: the check did not confirm they are the same thing (supplementation is an action; oxygen is a substance)",
+  "across batches: pneumonia_severity -> pneumonia_patient: the check did not confirm they are the same thing (severity is an attribute, not the patient)",
+  "across batches: hospital_acquired -> hospital: the check did not confirm they are the same thing (hospital-acquired classification vs hospital as a treatment location)",
+  "across batches: new_studies_needed -> new_studies: the check did not confirm they are the same thing ('new_studies_needed' is a claim about the studies, while 'new_studies' names the studies themselves. The merge would change the meaning of both statements.)"
+ ]
+}

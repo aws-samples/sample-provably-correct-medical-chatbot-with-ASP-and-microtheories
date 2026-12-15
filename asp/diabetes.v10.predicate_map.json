@@ -1,0 +1,15 @@
+{
+ "because/2": "caused_by",
+ "cause_of/2": "causes",
+ "complication_of/2": "complication",
+ "decreases_risk_of/2": "decreases_risk",
+ "developed_until/2": "developed_in_decade",
+ "due_to/2": "caused_by",
+ "higher_risk/3": "greater_risk",
+ "increases_risk/2": "increased_risk_of",
+ "lead_to/2": "leads_to",
+ "means/2": "meaning",
+ "result_in/2": "results_in",
+ "sign_of/2": "sign",
+ "symptom_of/2": "symptom"
+}

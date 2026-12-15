@@ -1,0 +1,226 @@
+{"sid": 192, "stmt": "is_a(hiv_associated_neurocognitive_disorder,neurocognitive_disorder)."}
+{"sid": 192, "stmt": "characterised_by(cognitive_impairment,mental_slowness,hiv_associated_neurocognitive_disorder)."}
+{"sid": 192, "stmt": "characterised_by(cognitive_impairment,memory_trouble,hiv_associated_neurocognitive_disorder)."}
+{"sid": 192, "stmt": "characterised_by(cognitive_impairment,poor_concentration,hiv_associated_neurocognitive_disorder)."}
+{"sid": 193, "stmt": "motor_symptom(hiv_associated_neurocognitive_disorder,poor_balance)."}
+{"sid": 193, "stmt": "motor_symptom(hiv_associated_neurocognitive_disorder,tremor)."}
+{"sid": 194, "stmt": "{ behavioral_change(dementia,apathy) }."}
+{"sid": 194, "stmt": "{ behavioral_change(dementia,lethargy) }."}
+{"sid": 194, "stmt": "{ behavioral_change(dementia,diminished_emotional_response) }."}
+{"sid": 194, "stmt": "{ behavioral_change(dementia,diminished_spontaneity) }."}
+{"sid": 195, "stmt": "predominant_form(hand,hiv_associated_neurocognitive_disorder)."}
+{"sid": 195, "stmt": "rare(hiv_associated_dementia)."}
+{"sid": 196, "stmt": "causes(prion_disease,dementia) :- not -causes(prion_disease,dementia)."}
+{"sid": 196, "stmt": "course(dementia,prion_disease,worsens,between,1,3,months)."}
+{"sid": 197, "stmt": "rare(prion_disease,very)."}
+{"sid": 197, "stmt": "includes(prion_disease,creutzfeldt_jakob_disease)."}
+{"sid": 197, "stmt": "includes(prion_disease,gerstmann_straussler_scheinker_syndrome)."}
+{"sid": 197, "stmt": "includes(prion_disease,fatal_familial_insomnia)."}
+{"sid": 198, "stmt": "is_a(prion,misfolded_protein)."}
+{"sid": 198, "stmt": "causes(prion,misfolding_of_other_proteins)."}
+{"sid": 198, "stmt": "builds_up_in(prion,brain)."}
+{"sid": 199, "stmt": "result_of(alcohol_related_dementia,alcohol_related_brain_damage)."}
+{"sid": 199, "stmt": "due_to(alcohol_related_brain_damage,alcoholism)."}
+{"sid": 200, "stmt": "{ involved_in_development(thiamine_deficiency,alcohol_related_dementia) }."}
+{"sid": 200, "stmt": "{ involved_in_development(age_vulnerability,alcohol_related_dementia) }."}
+{"sid": 201, "stmt": "seen_in(brain_damage,alcoholism,above,70,percent)."}
+{"sid": 202, "stmt": "similar_regions(alcohol_related_brain_damage,aging)."}
+{"sid": 202, "stmt": "similar_regions(alcohol_related_brain_damage,alzheimers_disease)."}
+{"sid": 203, "stmt": "volume_loss_region(alcohol_related_brain_damage,frontal_lobe)."}
+{"sid": 203, "stmt": "volume_loss_region(alcohol_related_brain_damage,temporal_lobe)."}
+{"sid": 203, "stmt": "volume_loss_region(alcohol_related_brain_damage,parietal_lobe)."}
+{"sid": 203, "stmt": "volume_loss_region(alcohol_related_brain_damage,cerebellum)."}
+{"sid": 203, "stmt": "volume_loss_region(alcohol_related_brain_damage,thalamus)."}
+{"sid": 203, "stmt": "volume_loss_region(alcohol_related_brain_damage,hippocampus)."}
+{"sid": 204, "stmt": "more_notable(volume_loss,people,age(at_least,65,years))."}
+{"sid": 204, "stmt": "greater_impairment(cognitive_impairment,people,age(at_least,65,years))."}
+{"sid": 205, "stmt": "{ mimics(autoimmune_dementia,dementia_subtype) }."}
+{"sid": 205, "stmt": "origin(autoimmune_dementia,autoimmune_disorder)."}
+{"sid": 206, "stmt": "potentially_treatable(autoimmune_dementia)."}
+{"sid": 206, "stmt": "treatable_if(autoimmune_dementia,recognized)."}
+{"sid": 206, "stmt": "{ good_response(autoimmune_dementia,immunotherapy) }."}
+{"sid": 207, "stmt": "easily_reversible_cause(dementia,hormone_deficiency)."}
+{"sid": 207, "stmt": "easily_reversible_cause(dementia,vitamin_deficiency)."}
+{"sid": 207, "stmt": "easily_reversible_cause(dementia,lyme_disease)."}
+{"sid": 207, "stmt": "easily_reversible_cause(dementia,neurosyphilis)."}
+{"sid": 207, "stmt": "is_a(lyme_disease,infection)."}
+{"sid": 207, "stmt": "is_a(neurosyphilis,infection)."}
+{"sid": 208, "stmt": "{ causes(congenital_genetic_disorder,dementia_symptom) }."}
+{"sid": 208, "stmt": "known_as(congenital_genetic_disorder,inborn_error_of_metabolism)."}
+{"sid": 209, "stmt": "{ varies_with(dementia_symptom,subtype) }."}
+{"sid": 209, "stmt": "{ varies_with(dementia_symptom,individual) }."}
+{"sid": 209, "stmt": "particularly_varies_in(dementia_symptom,early_stage)."}
+{"sid": 209, "stmt": "similar(dementia_symptom,end_stage,all_dementia_types)."}
+{"sid": 210, "stmt": "difficult(diagnosis,dementia,symptoms_alone)."}
+{"sid": 210, "stmt": "more_difficult_when(diagnosis,multiple_dementia_types)."}
+{"sid": 211, "stmt": "part_of_diagnosis(dementia,medical_history)."}
+{"sid": 211, "stmt": "part_of_diagnosis(dementia,cognitive_testing)."}
+{"sid": 212, "stmt": "{ rules_out(blood_test,treatable_cause) }."}
+{"sid": 212, "stmt": "treatable_cause_example(dementia,vitamin_deficiency)."}
+{"sid": 212, "stmt": "treatable_cause_example(dementia,hormone_imbalance)."}
+{"sid": 212, "stmt": "{ rules_in(blood_test,alzheimers_disease) }."}
+{"sid": 213, "stmt": "{ needed_for_diagnosis(scan,dementia) }."}
+{"sid": 213, "stmt": "number_of_types_needed(scan,at_least,1)."}
+{"sid": 214, "stmt": "published_by(dsm5,american_psychiatric_association)."}
+{"sid": 214, "stmt": "identified_in_year(dsm5,2013)."}
+{"sid": 214, "stmt": "-exclusive_to(cognitive_deficit,delirium)."}
+{"sid": 214, "stmt": "-explained_by(cognitive_deficit,mental_disorder)."}
+{"sid": 214, "stmt": "example(mental_disorder,schizophrenia)."}
+{"sid": 214, "stmt": "example(mental_disorder,major_depressive_disorder)."}
+{"sid": 215, "stmt": "duration(brief_cognitive_test,between,5,15,minutes)."}
+{"sid": 215, "stmt": "reasonably_reliable(brief_cognitive_test)."}
+{"sid": 215, "stmt": "must_consider(brief_cognitive_test_result,educational_level)."}
+{"sid": 216, "stmt": "best_studied(mmse,cognitive_test)."}
+{"sid": 216, "stmt": "most_commonly_used(mmse,cognitive_test)."}
+{"sid": 217, "stmt": "useful_in_diagnosis_if(mmse,interpreted_with_personality_assessment)."}
+{"sid": 217, "stmt": "useful_in_diagnosis_if(mmse,interpreted_with_behavior)."}
+{"sid": 218, "stmt": "is_a(amts,cognitive_test)."}
+{"sid": 218, "stmt": "is_a(casi,cognitive_test)."}
+{"sid": 218, "stmt": "is_a(trail_making_test,cognitive_test)."}
+{"sid": 218, "stmt": "is_a(clock_drawing_test,cognitive_test)."}
+{"sid": 219, "stmt": "reliable(moca,screening_test)."}
+{"sid": 219, "stmt": "available_online(moca,freely)."}
+{"sid": 219, "stmt": "available_in_many_languages(moca)."}
+{"sid": 220, "stmt": "better_at_detecting(moca,mmse,mild_cognitive_impairment,somewhat)."}
+{"sid": 221, "stmt": "adapted_version(moca,hearing_loss)."}
+{"sid": 221, "stmt": "avoids(adapted_moca,listening_and_responding)."}
+{"sid": 222, "stmt": "is_a(rudas,dementia_screening_test)."}
+{"sid": 222, "stmt": "short(rudas)."}
+{"sid": 222, "stmt": "designed_for(rudas,diverse_multi_ethnic_communities)."}
+{"sid": 222, "stmt": "designed_to_overcome(rudas,language_difference)."}
+{"sid": 222, "stmt": "designed_to_overcome(rudas,cultural_difference)."}
+{"sid": 223, "stmt": "full_name(cognica,integrated_cognitive_assessment)."}
+{"sid": 223, "stmt": "duration(cognica,5,minutes)."}
+{"sid": 223, "stmt": "sensitive_to(cognica,early_dementia,highly)."}
+{"sid": 223, "stmt": "uses(cognica,mobile_app)."}
+{"sid": 223, "stmt": "delivered_on(cognica,ipad)."}
+{"sid": 224, "stmt": "previously_used_in(cognica,uk)."}
+{"sid": 224, "stmt": "fda_approved(cognica,medical_device,commercial_use)."}
+{"sid": 224, "stmt": "identified_in_year(cognica_fda_approval,2021)."}
+{"sid": 225, "stmt": "widely_used_in(informant_questionnaire,dementia_assessment)."}
+{"sid": 225, "stmt": "used_to(informant_questionnaire,understand_cognitive_decline_type)."}
+{"sid": 225, "stmt": "used_to(informant_questionnaire,understand_cognitive_decline_severity)."}
+{"sid": 225, "stmt": "used_to(informant_questionnaire,understand_behavioral_change)."}
+{"sid": 227, "stmt": "well_established(npi,behavioral_change_questionnaire)."}
+{"sid": 227, "stmt": "full_name(npi,neuropsychiatric_inventory)."}
+{"sid": 228, "stmt": "similar_to(cambridge_behavioural_inventory,npi)."}
+{"sid": 228, "stmt": "based_on(cambridge_behavioural_inventory,npi)."}
+{"sid": 228, "stmt": "can_differentiate(cambridge_behavioural_inventory,neurodegenerative_disorder)."}
+{"sid": 228, "stmt": "differentiates_by(cambridge_behavioural_inventory,grouping_common_behavioral_symptoms)."}
+{"sid": 229, "stmt": "combines(gpcog,patient_assessment)."}
+{"sid": 229, "stmt": "combines(gpcog,informant_interview)."}
+{"sid": 229, "stmt": "designed_for(gpcog,primary_care)."}
+{"sid": 230, "stmt": "is_a(ad_8,informant_assessment)."}
+{"sid": 230, "stmt": "number_of_items(ad_8,8)."}
+{"sid": 230, "stmt": "potentially_useful(ad_8)."}
+{"sid": 230, "stmt": "-diagnostic(ad_8)."}
+{"sid": 230, "stmt": "variable(ad_8)."}
+{"sid": 230, "stmt": "has_risk_of_bias(ad_8)."}
+{"sid": 231, "stmt": "previously_known_as(depressive_cognitive_disorder,pseudodementia)."}
+{"sid": 231, "stmt": "includes_symptom(depressive_cognitive_disorder,depression)."}
+{"sid": 231, "stmt": "found_in(depression,dementia) :- not -found_in(depression,dementia)."}
+{"sid": 231, "stmt": "found_in(depression,delirium) :- not -found_in(depression,delirium)."}
+{"sid": 232, "stmt": "onset(cognitive_dysfunction,delirium,sudden)."}
+{"sid": 232, "stmt": "duration(cognitive_dysfunction,delirium,much_shorter)."}
+{"sid": 232, "stmt": "contrast_with(delirium,dementia)."}
+{"sid": 233, "stmt": "{ enhances(machine_learning,dementia_assessment) }."}
+{"sid": 233, "stmt": "{ enhances(artificial_intelligence,dementia_assessment) }."}
+{"sid": 234, "stmt": "{ elevated_risk(dementia_patient,suicide) }."}
+{"sid": 234, "stmt": "particularly_in(elevated_risk,early_stage)."}
+{"sid": 235, "stmt": "risk(suicide,dementia_patient,higher,first_three_months)."}
+{"sid": 235, "stmt": "risk(suicide,dementia_patient,higher,up_to_one_year)."}
+{"sid": 235, "stmt": "especially_higher(suicide,dementia_diagnosed,age(below,65,years))."}
+{"sid": 236, "stmt": "used_to_rule_out(neuroimaging,reversible_cause) :- not -used_to_rule_out(neuroimaging,reversible_cause)."}
+{"sid": 236, "stmt": "example(reversible_cause,normal_pressure_hydrocephalus)."}
+{"sid": 237, "stmt": "{ shows(neuroimaging,tumor) }."}
+{"sid": 237, "stmt": "{ shows(neuroimaging,stroke) }."}
+{"sid": 237, "stmt": "indicates(stroke,vascular_dementia)."}
+{"sid": 238, "stmt": "useful_in_differentiating(pet_ct,dementia_type)."}
+{"sid": 238, "stmt": "functioning_scan(pet)."}
+{"sid": 238, "stmt": "structural_scan(ct)."}
+{"sid": 239, "stmt": "uses(pet_scan,radiotracer)."}
+{"sid": 239, "stmt": "radiotracer_used(pet_scan,fdg) :- not -radiotracer_used(pet_scan,fdg)."}
+{"sid": 239, "stmt": "can_highlight(pet_scan,low_glucose_metabolism,brain)."}
+{"sid": 240, "stmt": "particular_pattern(ftd)."}
+{"sid": 240, "stmt": "particular_pattern(lbd)."}
+{"sid": 241, "stmt": "uses(amyloid_pet,radiotracer)."}
+{"sid": 241, "stmt": "binds_to(radiotracer,amyloid_plaque)."}
+{"sid": 241, "stmt": "used_to(amyloid_pet,image_amyloid_distribution)."}
+{"sid": 241, "stmt": "hallmark_feature(alzheimers_disease,amyloid_plaque)."}
+{"sid": 242, "stmt": "{ shows_before_symptoms(amyloid_pet,years) }."}
+{"sid": 242, "stmt": "{ shows_before_symptoms(amyloid_pet,decades) }."}
+{"sid": 243, "stmt": "spread_order(amyloid_beta_deposit,1,anterior_temporal_area)."}
+{"sid": 243, "stmt": "spread_order(amyloid_beta_deposit,2,frontal_region)."}
+{"sid": 243, "stmt": "spread_order(amyloid_beta_deposit,2,medial_parietal_region)."}
+{"sid": 243, "stmt": "spread_order(amyloid_beta_deposit,2,associative_neocortex)."}
+{"sid": 243, "stmt": "spread_order(amyloid_beta_deposit,3,primary_sensorimotor_area)."}
+{"sid": 243, "stmt": "spread_order(amyloid_beta_deposit,3,subcortical_region)."}
+{"sid": 244, "stmt": "recognized_in_year(dementia_risk_factor,2017)."}
+{"sid": 244, "stmt": "number_of_risk_factors(dementia,9,2017)."}
+{"sid": 245, "stmt": "risk_factor(dementia,education,lower)."}
+{"sid": 245, "stmt": "risk_factor(dementia,blood_pressure,high)."}
+{"sid": 245, "stmt": "risk_factor(dementia,hearing_impairment)."}
+{"sid": 245, "stmt": "risk_factor(dementia,smoking)."}
+{"sid": 245, "stmt": "risk_factor(dementia,obesity)."}
+{"sid": 245, "stmt": "risk_factor(dementia,depression)."}
+{"sid": 245, "stmt": "risk_factor(dementia,physical_inactivity)."}
+{"sid": 245, "stmt": "risk_factor(dementia,diabetes)."}
+{"sid": 245, "stmt": "risk_factor(dementia,social_contact,low)."}
+{"sid": 246, "stmt": "added_in_year(excessive_alcohol_use,2020)."}
+{"sid": 246, "stmt": "added_in_year(traumatic_brain_injury,2020)."}
+{"sid": 246, "stmt": "added_in_year(air_pollution,2020)."}
+{"sid": 246, "stmt": "number_added(dementia_risk_factor,3,2020)."}
+{"sid": 246, "stmt": "risk_factor(dementia,alcohol_use,excessive)."}
+{"sid": 246, "stmt": "risk_factor(dementia,traumatic_brain_injury)."}
+{"sid": 246, "stmt": "risk_factor(dementia,air_pollution)."}
+{"sid": 247, "stmt": "added_in_year(untreated_visual_impairment,2024)."}
+{"sid": 247, "stmt": "added_in_year(high_ldl_cholesterol,2024)."}
+{"sid": 247, "stmt": "number_added(dementia_risk_factor,2,2024)."}
+{"sid": 247, "stmt": "risk_factor(dementia,visual_impairment,untreated)."}
+{"sid": 247, "stmt": "risk_factor(dementia,ldl_cholesterol,high)."}
+{"sid": 248, "stmt": "risk_factor(dementia,neuroticism,high)."}
+{"sid": 248, "stmt": "risk_factor(dementia,conscientiousness,low)."}
+{"sid": 248, "stmt": "risk_factor(dementia,purpose_in_life,low)."}
+{"sid": 248, "stmt": "risk_factor(dementia,loneliness)."}
+{"sid": 248, "stmt": "is_a(personality_trait,psychological_feature)."}
+{"sid": 249, "stmt": "based_on(research,elsa)."}
+{"sid": 249, "stmt": "{ increases_risk(loneliness,dementia,older_people) }."}
+{"sid": 249, "stmt": "increase_amount(loneliness,dementia,1,3,fraction)."}
+{"sid": 249, "stmt": "-increases_risk(social_isolation,dementia)."}
+{"sid": 250, "stmt": "{ increases_risk(living_alone,dementia) }."}
+{"sid": 250, "stmt": "increase_amount(living_alone,dementia,2,times)."}
+{"sid": 250, "stmt": "{ reduces_risk(close_relationship,living_alone_risk) }."}
+{"sid": 250, "stmt": "number_of_relationships(close_relationship,at_least,2)."}
+{"sid": 251, "stmt": "risk_factor_burden(lower_income_countries,higher)."}
+{"sid": 251, "stmt": "risk_factor_burden(lower_socioeconomic_groups,higher)."}
+{"sid": 251, "stmt": "leads_to(multi_risk_factor_burden,earlier_dementia_development)."}
+{"sid": 252, "stmt": "proportion(dementia_risk_factor,present_as_comorbidity,some)."}
+{"sid": 252, "stmt": "{ comorbidity(diabetes,dementia) }."}
+{"sid": 252, "stmt": "{ comorbidity(high_blood_pressure,dementia) }."}
+{"sid": 253, "stmt": "proportion(dementia_risk_factor,potentially_modifiable,many)."}
+{"sid": 254, "stmt": "proportion(modifiable_risk_factor,partially_causal,some)."}
+{"sid": 254, "stmt": "preventable_fraction(dementia,nearly_half)."}
+{"sid": 255, "stmt": "{ decreased_risk(dementia,genetic_risk_group) }."}
+{"sid": 193, "stmt": "motor_symptom(hiv_associated_neurocognitive_disorder,fine_motor_control_loss)."}
+{"sid": 193, "stmt": "leads_to(fine_motor_control_loss,clumsiness)."}
+{"sid": 214, "stmt": "diagnostic_criterion(primary_dementia,cognitive_decline)."}
+{"sid": 214, "stmt": "degree(cognitive_decline,significant)."}
+{"sid": 214, "stmt": "affects_domains(cognitive_decline,at_least,1,cognitive_domain)."}
+{"sid": 214, "stmt": "interferes_with(cognitive_decline,everyday_activities)."}
+{"sid": 217, "stmt": "useful_in_diagnosis_if(mmse,interpreted_with_daily_activities)."}
+{"sid": 218, "stmt": "is_a(modified_mmse,cognitive_test)."}
+{"sid": 218, "stmt": "abbreviation(modified_mmse,three_ms)."}
+{"sid": 222, "stmt": "full_name(rudas,rowland_dementia_scale)."}
+{"sid": 222, "stmt": "named_universal(rudas,rowland_dementia_scale)."}
+{"sid": 226, "stmt": "possibly_best_known(iqcode,informant_questionnaire)."}
+{"sid": 226, "stmt": "full_name(iqcode,informant_cognitive_decline_questionnaire)."}
+{"sid": 230, "stmt": "used_to_assess(ad_8,function_change)."}
+{"sid": 230, "stmt": "related_to(function_change,cognitive_decline)."}
+{"sid": 236, "stmt": "definition(normal_pressure_hydrocephalus,csf_buildup)."}
+{"sid": 236, "stmt": "location(csf_buildup,ventricles)."}
+{"sid": 236, "stmt": "is_a(csf,cerebrospinal_fluid)."}
+{"sid": 240, "stmt": "indicative_of(glucose_metabolism_pattern,alzheimers_disease)."}
+{"sid": 240, "stmt": "glucose_metabolism(glucose_metabolism_pattern,reduced)."}
+{"sid": 240, "stmt": "location(glucose_metabolism_pattern,temporal_lobe)."}
+{"sid": 240, "stmt": "location(glucose_metabolism_pattern,parietal_lobe)."}
+{"sid": 254, "stmt": "{ preventable(dementia_case,all_risk_factors_addressed) }."}

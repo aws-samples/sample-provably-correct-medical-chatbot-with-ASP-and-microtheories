@@ -1,0 +1,12 @@
+{
+ "key": "aa18e8e16f25",
+ "findings": [
+  {
+   "sid": 86,
+   "stmt": "{ needs_assistance(late_stage_dementia_patient,getting_out_of_bed,some) }.",
+   "verdict": "none",
+   "sentence_counts": "no quantity word; 'may' expresses possibility, not a count",
+   "statement_counts": "some instances of needing assistance in getting out of bed"
+  }
+ ]
+}

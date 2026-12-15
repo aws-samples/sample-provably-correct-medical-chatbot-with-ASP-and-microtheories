@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "ambulatory_monitoring": "ambulatory_blood_pressure_monitoring",
+  "pulse_pressure_high": "pulse_pressure_increased",
+  "hyperuricemia": "elevated_uric_acid"
+ },
+ "refused": [
+  "home_blood_pressure_monitoring -> home_monitoring: the check did not confirm they are the same thing (home monitoring over 7 days vs generic home monitoring; the names may cover other durations or settings)"
+ ]
+}

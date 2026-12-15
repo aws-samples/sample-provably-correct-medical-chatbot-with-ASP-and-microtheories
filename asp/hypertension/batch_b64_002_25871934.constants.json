@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "clinic_blood_pressure": "office_blood_pressure",
+  "hypertension_patients": "people_with_hypertension"
+ },
+ "refused": [
+  "individual_antihypertensive_medication -> single_medication: the check did not confirm they are the same thing (single_medication is generic, not specifically antihypertensive; sentence scope differs)"
+ ]
+}

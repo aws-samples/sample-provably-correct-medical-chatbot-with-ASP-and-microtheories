@@ -1,0 +1,25 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "high_blood_pressure": "hypertension",
+  "pseudoresistant_hypertension": "apparent_resistant_hypertension",
+  "lowering_blood_pressure": "reduce_blood_pressure"
+ },
+ "refused": [
+  "secondary_cause -> secondary_hypertension: not both constants of these statements, or one is also a predicate name",
+  "home_blood_pressure_monitoring -> home_bp_monitoring: not both constants of these statements, or one is also a predicate name",
+  "who_ish_guidelines_definition -> who_ish_guidelines: the check did not confirm they are the same thing (a definition of the guidelines is not the guidelines themselves)",
+  "hypertension_rate -> hypertension: the check did not confirm they are the same thing (a rate of hypertension is not the condition itself)",
+  "systolic_hypertension_definition -> systolic_hypertension: the check did not confirm they are the same thing (a definition of the condition is not the condition)",
+  "sodium_thiocyanate_use -> sodium_thiocyanate: the check did not confirm they are the same thing (the use of a drug is not the drug)",
+  "richard_bright_description -> richard_bright: the check did not confirm they are the same thing (a person's description is not the person)",
+  "refractory_hypertension_definition -> refractory_hypertension: the check did not confirm they are the same thing (a definition of the condition is not the condition)",
+  "hypertension_clinical_entity -> hypertension: the check did not confirm they are the same thing (the clinical entity concept is not the same as the condition in general)",
+  "hypertensive_population_unaware -> hypertensive_population: the check did not confirm they are the same thing (the unaware subset is not the whole hypertensive population)",
+  "true_resistant_hypertension -> resistant_hypertension: the check did not confirm they are the same thing (true resistant hypertension is a confirmed subset of resistant hypertension)",
+  "sphygmomanometer_invention -> cuff_sphygmomanometer: the check did not confirm they are the same thing (the invention (an event) is not the device itself)",
+  "severe_cardiovascular_disease -> cardiovascular_disease: the check did not confirm they are the same thing (severe cardiovascular disease is a narrower category than cardiovascular disease)",
+  "chronic_kidney_disease -> kidney_disease: the check did not confirm they are the same thing (chronic kidney disease is a subtype of kidney disease)",
+  "stroke -> hemorrhagic_stroke: the check did not confirm they are the same thing (hemorrhagic stroke is a subtype of stroke)"
+ ]
+}

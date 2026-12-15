@@ -1,0 +1,12 @@
+{
+ "key": "de1775a2c527",
+ "findings": [
+  {
+   "sid": 193,
+   "stmt": "has_many(diabetes_medication,mechanism,many).",
+   "verdict": "none",
+   "sentence_counts": "medications (most medications); mechanisms are described as different but not quantified",
+   "statement_counts": "mechanisms of diabetes medication"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "prehypertension": "borderline_hypertension",
+  "antihypertensive_drug": "antihypertensive_drugs",
+  "primary_hypertension": "essential_hypertension",
+  "syndrome_x": "metabolic_syndrome",
+  "high_pulse_pressure": "increased_pulse_pressure"
+ },
+ "refused": [
+  "proper_blood_pressure_measurement -> proper_measurement_technique: the check did not confirm they are the same thing (specific sitting/cuff requirements vs general technique; the general one risks adding or losing scope)",
+  "correct_measurement_technique -> proper_measurement_technique: the check did not confirm they are the same thing ('correct' technique with several steps vs 'proper' technique required for diagnosis; not clearly identical)"
+ ]
+}

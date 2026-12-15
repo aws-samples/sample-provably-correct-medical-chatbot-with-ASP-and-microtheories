@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "screening_carotid_narrowing": "screening_carotid_artery_stenosis",
+  "intravenous_tpa_start": "start_intravenous_tpa",
+  "delay_for_additional_testing": "over_delaying_for_testing",
+  "unnecessary_thrombolytic": "thrombolytic_in_non_stroke",
+  "people_without_stroke": "non_stroke_patient"
+ },
+ "refused": [
+  "high_cholesterol -> high_blood_cholesterol: the check did not confirm they are the same thing (high cholesterol vs high blood cholesterol appear synonymous, but the statements differ (ischemic stroke association vs stroke risk factor); kept cautious)",
+  "hypertensive_disorders -> hypertensive_disorders_of_pregnancy: the check did not confirm they are the same thing (general hypertensive disorders vs the pregnancy-specific subset)"
+ ]
+}

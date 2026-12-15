@@ -1,0 +1,208 @@
+{"sid": 384, "stmt": "{ reduces(quitting_smoking,worsening_rate,lung_function) }."}
+{"sid": 384, "stmt": "{ delays(quitting_smoking,onset,disability) }."}
+{"sid": 384, "stmt": "{ delays(quitting_smoking,onset,death) }."}
+{"sid": 384, "stmt": "applies_at_stage(quitting_smoking,chronic_obstructive_pulmonary_disease,late)."}
+{"sid": 385, "stmt": "greater_benefit(quitting_smoking,earlier_in_life)."}
+{"sid": 385, "stmt": "greater_benefit(not_smoking,longer_periods)."}
+{"sid": 385, "stmt": "duration(not_smoking,above,10,years)."}
+{"sid": 386, "stmt": "required(several_attempts,quitting_smoking,long_term_abstinence) :- not -required(several_attempts,quitting_smoking,long_term_abstinence)."}
+{"sid": 387, "stmt": "success_rate(quitting_smoking_attempts,people,at_least,40,percent)."}
+{"sid": 387, "stmt": "attempt_period(quitting_smoking,above,5,years)."}
+{"sid": 388, "stmt": "{ achieves(smokers,long_term_cessation,willpower_alone) }."}
+{"sid": 388, "stmt": "proportion(smokers,achieve_cessation_by_willpower,some)."}
+{"sid": 389, "stmt": "addictive(smoking,highly)."}
+{"sid": 389, "stmt": "proportion(smokers,need_further_support,many)."}
+{"sid": 390, "stmt": "improves(social_support,quitting_chance)."}
+{"sid": 390, "stmt": "improves(smoking_cessation_program,quitting_chance)."}
+{"sid": 390, "stmt": "improves(medication,quitting_chance)."}
+{"sid": 390, "stmt": "example_of(nicotine_replacement_therapy,medication)."}
+{"sid": 390, "stmt": "example_of(bupropion,medication)."}
+{"sid": 390, "stmt": "example_of(varenicline,medication)."}
+{"sid": 391, "stmt": "more_effective(medication_with_behavioral_therapy,behavioral_therapy_alone,smoking_cessation,copd_patients)."}
+{"sid": 391, "stmt": "likelihood_ratio(medication_with_behavioral_therapy,behavioral_therapy_alone,above,2,times)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,public_policy_and_regulation)."}
+{"sid": 392, "stmt": "purpose(public_policy_and_regulation,support_healthy_workplaces)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,identifying_risky_work_settings)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,identifying_risky_exposures)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,worker_education)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,management_education)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,medical_professional_education)."}
+{"sid": 392, "stmt": "education_topic(risks)."}
+{"sid": 392, "stmt": "education_topic(diagnosis)."}
+{"sid": 392, "stmt": "education_topic(management)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,promoting_smoking_cessation)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,respirators)."}
+{"sid": 392, "stmt": "purpose(respirators,control_dust_and_gases)."}
+{"sid": 393, "stmt": "must_provide(employers,safe_working_environment)."}
+{"sid": 393, "stmt": "safeguard_through(employers,ventilation)."}
+{"sid": 393, "stmt": "safeguard_through(employers,personal_protection_equipment)."}
+{"sid": 393, "stmt": "safeguard_through(employers,air_quality_monitoring_regular)."}
+{"sid": 394, "stmt": "{ reduces(improving_ventilation,respirable_dust) }."}
+{"sid": 394, "stmt": "{ reduces(water_spraying,respirable_dust) }."}
+{"sid": 394, "stmt": "{ reduces(dust_suppressant_techniques,respirable_dust) }."}
+{"sid": 395, "stmt": "important(education_and_training)."}
+{"sid": 396, "stmt": "{ improvable(indoor_air_quality) }."}
+{"sid": 396, "stmt": "{ improvable(outdoor_air_quality) }."}
+{"sid": 396, "stmt": "{ prevents(improved_air_quality,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 396, "stmt": "{ slows(improved_air_quality,worsening_of_copd) }."}
+{"sid": 397, "stmt": "{ achieves(public_policy_efforts,improved_air_quality) }."}
+{"sid": 397, "stmt": "{ achieves(cultural_changes,improved_air_quality) }."}
+{"sid": 397, "stmt": "{ achieves(personal_involvement,improved_air_quality) }."}
+{"sid": 398, "stmt": "proportion(countries,improved_outdoor_air_quality,some)."}
+{"sid": 398, "stmt": "improved_by(outdoor_air_quality,regulations)."}
+{"sid": 398, "stmt": "results_in(regulations,improved_lung_function,country_populations)."}
+{"sid": 399, "stmt": "{ monitors(cities,air_quality) }."}
+{"sid": 399, "stmt": "{ monitors(organizations,air_quality) }."}
+{"sid": 399, "stmt": "{ shares_data(cities,public,air_quality_indices) }."}
+{"sid": 399, "stmt": "{ shares_data(cities,public,alerts) }."}
+{"sid": 400, "stmt": "advised(individuals,avoid_irritant_exposure) :- not -advised(individuals,avoid_irritant_exposure)."}
+{"sid": 400, "stmt": "advised(individuals,reduce_irritant_exposure) :- not -advised(individuals,reduce_irritant_exposure)."}
+{"sid": 400, "stmt": "advised_through(smoking_cessation)."}
+{"sid": 400, "stmt": "advised_through(protective_gear)."}
+{"sid": 400, "stmt": "example_of(n95_mask,protective_gear)."}
+{"sid": 400, "stmt": "example_of(air_filtration,protective_gear)."}
+{"sid": 401, "stmt": "increasingly_possible(monitor_individual_exposure,air_pollution)."}
+{"sid": 401, "stmt": "increasingly_possible(adapt_behavior,air_pollution)."}
+{"sid": 402, "stmt": "key_effort(developing_countries,reduce_smoke_exposure)."}
+{"sid": 402, "stmt": "achieved_through(reduce_smoke_exposure,improved_home_ventilation)."}
+{"sid": 402, "stmt": "achieved_through(reduce_smoke_exposure,cleaner_fuels)."}
+{"sid": 402, "stmt": "achieved_through(reduce_smoke_exposure,cleaner_stoves)."}
+{"sid": 402, "stmt": "achieved_through(reduce_smoke_exposure,chimneys)."}
+{"sid": 403, "stmt": "{ improves(proper_stoves,indoor_air_quality,85,percent) }."}
+{"sid": 404, "stmt": "effective(solar_cooking,reduce_smoke_exposure)."}
+{"sid": 404, "stmt": "effective(electrical_heating,reduce_smoke_exposure)."}
+{"sid": 405, "stmt": "barrier(poverty,adoption_of_better_fuels) :- not -barrier(poverty,adoption_of_better_fuels)."}
+{"sid": 406, "stmt": "{ uses(higher_income_families,modern_fuels) }."}
+{"sid": 406, "stmt": "example_of(natural_gas,modern_fuel)."}
+{"sid": 406, "stmt": "example_of(electricity,modern_fuel)."}
+{"sid": 406, "stmt": "pollution(modern_fuel,less)."}
+{"sid": 406, "stmt": "{ leads_to(modern_fuel,better_health_outcomes) }."}
+{"sid": 407, "stmt": "insufficient(electricity_supply,family_heating_needs) :- not -insufficient(electricity_supply,family_heating_needs)."}
+{"sid": 408, "stmt": "increases(indoor_air_pollution,supplemented_electricity_with_biofuels)."}
+{"sid": 408, "stmt": "increases(indoor_air_pollution,low_quality_biofuels) :- supplemented(electricity,low_quality_biofuels)."}
+{"sid": 408, "stmt": "negative_effect(health_outcomes) :- supplemented(electricity,low_quality_biofuels)."}
+{"sid": 409, "stmt": "-cure(chronic_obstructive_pulmonary_disease)."}
+{"sid": 409, "stmt": "treatable(symptoms,chronic_obstructive_pulmonary_disease)."}
+{"sid": 409, "stmt": "{ delayed(progression,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 409, "stmt": "particularly_by(delayed_progression,stopping_smoking)."}
+{"sid": 410, "stmt": "greater_effect(interventions,prevent_lung_function_decline) :- detected_early(chronic_obstructive_pulmonary_disease); symptoms_mild(chronic_obstructive_pulmonary_disease)."}
+{"sid": 411, "stmt": "recommended(early_diagnosis,chronic_obstructive_pulmonary_disease)."}
+{"sid": 411, "stmt": "recommended(early_intervention,chronic_obstructive_pulmonary_disease)."}
+{"sid": 411, "stmt": "applies_to(early_diagnosis,individual_treatment)."}
+{"sid": 411, "stmt": "applies_to(early_diagnosis,public_health)."}
+{"sid": 412, "stmt": "{ improves(early_prevention_and_treatment,quality_of_life) }."}
+{"sid": 412, "stmt": "{ reduces(early_prevention_and_treatment,flare_ups) }."}
+{"sid": 412, "stmt": "synonym(flare_ups,exacerbations)."}
+{"sid": 413, "stmt": "{ improves(pulmonary_rehabilitation,exercise_capacity) } :- early_mild(chronic_obstructive_pulmonary_disease)."}
+{"sid": 413, "stmt": "{ improves(pulmonary_rehabilitation,quality_of_life) } :- early_mild(chronic_obstructive_pulmonary_disease)."}
+{"sid": 414, "stmt": "includes(copd_management,non_pharmacological_treatments)."}
+{"sid": 414, "stmt": "example_of(help_stopping_smoking,non_pharmacological_treatments)."}
+{"sid": 415, "stmt": "{ reduces(stopping_smoking,lung_function_decline_rate) }."}
+{"sid": 415, "stmt": "{ reduces(stopping_smoking,mortality_lung_cancer) }."}
+{"sid": 415, "stmt": "{ reduces(stopping_smoking,mortality_cardiovascular_disease) }."}
+{"sid": 416, "stmt": "recommended(pneumococcal_vaccination,chronic_obstructive_pulmonary_disease)."}
+{"sid": 416, "stmt": "recommended(yearly_influenza_vaccination,chronic_obstructive_pulmonary_disease)."}
+{"sid": 416, "stmt": "purpose(pneumococcal_vaccination,reduce_flare_up_risk)."}
+{"sid": 416, "stmt": "purpose(yearly_influenza_vaccination,reduce_flare_up_risk)."}
+{"sid": 416, "stmt": "recommends(cdc,rsv_vaccine,individuals,age(above,60,years),2024)."}
+{"sid": 416, "stmt": "recommends(gold,rsv_vaccine,individuals,age(above,60,years),2024)."}
+{"sid": 417, "stmt": "recommended(covid_19_vaccination,national_guidelines)."}
+{"sid": 418, "stmt": "needs_management(multiple_illnesses,chronic_obstructive_pulmonary_disease) :- not -needs_management(multiple_illnesses,chronic_obstructive_pulmonary_disease)."}
+{"sid": 419, "stmt": "important_approach(action_plan,managing_multiple_illnesses)."}
+{"sid": 419, "stmt": "drawn_up_with(action_plan,patient)."}
+{"sid": 419, "stmt": "drawn_up_with(action_plan,caregivers)."}
+{"sid": 419, "stmt": "reviewed_with(action_plan,patient)."}
+{"sid": 419, "stmt": "reviewed_with(action_plan,caregivers)."}
+{"sid": 420, "stmt": "{ reduces(personalized_action_plan,hospital_visits) }."}
+{"sid": 420, "stmt": "{ encourages(personalized_action_plan,early_treatment_of_exacerbations) }."}
+{"sid": 420, "stmt": "component(personalized_action_plan,education)."}
+{"sid": 420, "stmt": "component(personalized_action_plan,support_for_use)."}
+{"sid": 421, "stmt": "example_of(taking_corticosteroids,self_management_intervention)."}
+{"sid": 421, "stmt": "example_of(supplemental_oxygen,self_management_intervention)."}
+{"sid": 422, "stmt": "proportion(medical_treatments,used_for_copd,several)."}
+{"sid": 423, "stmt": "includes(copd_treatments,bronchodilators)."}
+{"sid": 423, "stmt": "includes(copd_treatments,corticosteroids)."}
+{"sid": 423, "stmt": "includes(copd_treatments,antibiotics)."}
+{"sid": 424, "stmt": "{ used_to(non_invasive_ventilation,support_breathing) }."}
+{"sid": 424, "stmt": "{ reduces(non_invasive_ventilation,daytime_breathlessness) }."}
+{"sid": 425, "stmt": "{ displays(copd_exacerbation_patients,acute_hypercapnic_respiratory_failure) }."}
+{"sid": 425, "stmt": "definition(acute_hypercapnic_respiratory_failure,acutely_raised_carbon_dioxide)."}
+{"sid": 428, "stmt": "{ improves(morphine,exercise_tolerance) }."}
+{"sid": 429, "stmt": "primary_medication(inhaled_short_acting_bronchodilators,chronic_obstructive_pulmonary_disease)."}
+{"sid": 429, "stmt": "used_as_needed(inhaled_short_acting_bronchodilators)."}
+{"sid": 429, "stmt": "-recommended(regular_use,inhaled_short_acting_bronchodilators)."}
+{"sid": 430, "stmt": "major_type(beta2_adrenergic_agonists,bronchodilator)."}
+{"sid": 430, "stmt": "major_type(anticholinergics,bronchodilator)."}
+{"sid": 430, "stmt": "form(bronchodilator,long_acting)."}
+{"sid": 430, "stmt": "form(bronchodilator,short_acting)."}
+{"sid": 431, "stmt": "heterogeneous(chronic_obstructive_pulmonary_disease)."}
+{"sid": 431, "stmt": "must_be(individualized,treatment,chronic_obstructive_pulmonary_disease)."}
+{"sid": 432, "stmt": "targets(beta2_adrenergic_agonists,bronchiole_smooth_muscle_receptors)."}
+{"sid": 432, "stmt": "causes(beta2_adrenergic_agonists,smooth_muscle_relaxation)."}
+{"sid": 432, "stmt": "causes(smooth_muscle_relaxation,improved_airflow)."}
+{"sid": 433, "stmt": "reduces(beta2_adrenergic_agonists,shortness_of_breath)."}
+{"sid": 433, "stmt": "reduces(beta2_adrenergic_agonists,dynamic_hyperinflation) :- not -reduces(beta2_adrenergic_agonists,dynamic_hyperinflation)."}
+{"sid": 433, "stmt": "improves(beta2_adrenergic_agonists,exercise_tolerance)."}
+{"sid": 434, "stmt": "effect_duration(short_acting_bronchodilators,4,hours)."}
+{"sid": 434, "stmt": "effect_duration(long_acting_bronchodilators,above,12,hours)."}
+{"sid": 434, "stmt": "used_for(long_acting_bronchodilators,maintenance_therapy)."}
+{"sid": 435, "stmt": "{ used_in_combination(short_acting_agent) } :- symptoms_severe(copd)."}
+{"sid": 436, "stmt": "more_effective(inhaled_corticosteroid_with_laba,inhaled_corticosteroid_alone)."}
+{"sid": 436, "stmt": "more_effective(inhaled_corticosteroid_with_laba,laba_alone)."}
+{"sid": 437, "stmt": "recommends(nice_2018,dual_long_acting_bronchodilators)."}
+{"sid": 438, "stmt": "recommends(gold_2022,lama,initial_monotherapy)."}
+{"sid": 438, "stmt": "recommends(gold_2022,laba,initial_monotherapy)."}
+{"sid": 438, "stmt": "example_of(tiotropium,lama)."}
+{"sid": 438, "stmt": "proportion(patients,initial_monotherapy_recommended,most)."}
+{"sid": 439, "stmt": "recommended(dual_bronchodilator_therapy,more_severe_symptoms)."}
+{"sid": 439, "stmt": "composition(dual_bronchodilator_therapy,laba)."}
+{"sid": 439, "stmt": "composition(dual_bronchodilator_therapy,lama)."}
+{"sid": 441, "stmt": "suggests(gold_2023,lama_or_laba,class_a)."}
+{"sid": 441, "stmt": "suggests(gold_2023,lama_plus_laba,group_b)."}
+{"sid": 441, "stmt": "suggests(gold_2023,lama_plus_laba,group_e)."}
+{"sid": 442, "stmt": "strongly_recommends(american_thoracic_society,laba_lama_combination,over_monotherapy)."}
+{"sid": 443, "stmt": "{ reduces(laba_lama_combination,copd_exacerbations) }."}
+{"sid": 443, "stmt": "{ improves(laba_lama_combination,quality_of_life) }."}
+{"sid": 443, "stmt": "compared_with(laba_lama_combination,long_acting_bronchodilators_alone)."}
+{"sid": 444, "stmt": "available_for(short_acting_beta2_agonists,chronic_obstructive_pulmonary_disease)."}
+{"sid": 444, "stmt": "proportion(short_acting_beta2_agonists,available,several)."}
+{"sid": 444, "stmt": "example_of(salbutamol,short_acting_beta2_agonists)."}
+{"sid": 444, "stmt": "example_of(albuterol,salbutamol)."}
+{"sid": 444, "stmt": "example_of(terbutaline,short_acting_beta2_agonists)."}
+{"sid": 445, "stmt": "symptom_relief_duration(short_acting_beta2_agonists,between,4,6,hours)."}
+{"sid": 446, "stmt": "used_for(laba,maintenance_therapy) :- not -used_for(laba,maintenance_therapy)."}
+{"sid": 446, "stmt": "example_of(salmeterol,laba)."}
+{"sid": 446, "stmt": "example_of(formoterol,laba)."}
+{"sid": 446, "stmt": "example_of(indacaterol,laba)."}
+{"sid": 446, "stmt": "action_duration(laba,between,12,24,hours)."}
+{"sid": 447, "stmt": "dosing(indacaterol,1,daily)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,exposure_reduction_steps)."}
+{"sid": 392, "stmt": "purpose(exposure_reduction_steps,reduce_exposure,risk_factors)."}
+{"sid": 392, "stmt": "purpose(exposure_reduction_steps,reduce_exposure,flare_up_triggers)."}
+{"sid": 392, "stmt": "reduces_exposure_measure(occupational_exposure,worker_checking)."}
+{"sid": 392, "stmt": "purpose(worker_checking,detect,early_copd_signs)."}
+{"sid": 395, "stmt": "purpose(education_and_training,ensure_proper_use,exposure_reduction_methods)."}
+{"sid": 395, "stmt": "applies_to(exposure_reduction_methods,dust)."}
+{"sid": 395, "stmt": "applies_to(exposure_reduction_methods,gases)."}
+{"sid": 400, "stmt": "advised_through(lower_exposure_activities)."}
+{"sid": 400, "stmt": "timing(lower_exposure_activities,lower_pollutant_exposure)."}
+{"sid": 400, "stmt": "location(lower_exposure_activities,lower_pollutant_exposure)."}
+{"sid": 414, "stmt": "major_goal(copd_management,reduce_exposure)."}
+{"sid": 414, "stmt": "target_of(reduce_exposure,risk_factors)."}
+{"sid": 426, "stmt": "preferred_over(bipap,cpap,cardiogenic_pulmonary_edema)."}
+{"sid": 426, "stmt": "condition_of(cardiogenic_pulmonary_edema,hypercapnia)."}
+{"sid": 427, "stmt": "focus(palliative_care,relieving_symptoms,end_stage_copd)."}
+{"sid": 427, "stmt": "is_a(end_stage_copd,chronic_obstructive_pulmonary_disease)."}
+{"sid": 437, "stmt": "preferable(dual_long_acting_bronchodilators,sequential_addition)."}
+{"sid": 437, "stmt": "basis(economic_modelling,dual_bronchodilator_preference)."}
+{"sid": 440, "stmt": "varies(guidelines,first_choice)."}
+{"sid": 440, "stmt": "option(first_choice,laba)."}
+{"sid": 440, "stmt": "option(first_choice,lama)."}
+{"sid": 441, "stmt": "suggests(gold_2023,lama_laba_ics,group_e)."}
+{"sid": 441, "stmt": "condition_of(group_e,high_eosinophil_count)."}
+{"sid": 442, "stmt": "applies_to(laba_lama_combination,copd)."}
+{"sid": 442, "stmt": "applies_to(laba_lama_combination,dyspnea)."}
+{"sid": 442, "stmt": "applies_to(laba_lama_combination,exercise_intolerance)."}
+{"sid": 447, "stmt": "dosing(other_laba_drugs,2,daily)."}
+{"sid": 447, "stmt": "as_effective(indacaterol,other_laba_drugs,stable_copd)."}
+{"sid": 421, "stmt": "improved_compared_to(self_management_intervention,quality_of_life,health_related,usual_care) :- combined_with(self_management_intervention,action_plan)."}

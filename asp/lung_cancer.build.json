@@ -1,0 +1,72 @@
+{
+ "id": "lung_cancer",
+ "title": "Lung cancer",
+ "topic": "Lung cancer",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Lung_cancer",
+ "wikiproject": "Template:WikiProject Medicine",
+ "stages": [
+  {
+   "stage": "decontext",
+   "completed_at": "2026-12-09T01:56:01.378289+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 3.327709,
+   "kiro_usd": 0.133108,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "qa",
+   "completed_at": "2026-12-09T02:02:05.713925+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 5.549503,
+   "kiro_usd": 0.22198,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "formalize",
+   "completed_at": "2026-12-09T02:10:10.484950+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 7.817784,
+   "kiro_usd": 0.312711,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "roles",
+   "completed_at": "2026-12-09T02:12:28.859663+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 2.616307,
+   "kiro_usd": 0.104652,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:52:52.113491+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ],
+ "costs": {
+  "kiro_credits": 19.311303,
+  "kiro_usd": 0.772451,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ }
+}

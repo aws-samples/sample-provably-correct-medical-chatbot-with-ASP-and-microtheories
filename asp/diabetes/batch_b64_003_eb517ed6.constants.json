@@ -1,0 +1,18 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "adults_with_type_2_diabetes -> adults_with_diabetes: the names differ in a number",
+  "adults_with_type_2_diabetes -> adults_with_diabetes: the names differ in a number",
+  "adults_with_type_2_diabetes -> adults_with_diabetes: the names differ in a number",
+  "glp_1_agonist -> glp_1: the check did not confirm they are the same thing (GLP-1 hormone vs GLP-1 agonist drug)",
+  "lowers_blood_sugar -> lowering_blood_sugar: the check did not confirm they are the same thing (Claim 'lowers blood sugar' vs the act of lowering; the two names sit in different predicate roles)",
+  "kidney_failure -> kidney_problems: the check did not confirm they are the same thing (Kidney failure is a specific kind of kidney problem)",
+  "diabetes_patients -> diabetes: the check did not confirm they are the same thing (Patients with diabetes vs the disease)",
+  "obesity_type_2_diabetes_patient -> obesity_with_type_2_diabetes: the check did not confirm they are the same thing (A patient (person) vs a condition)",
+  "general_practitioner_system_country -> general_practitioner_system: the check did not confirm they are the same thing (Set of countries vs the health system)",
+  "death_certificate_often -> death_certificate: the check did not confirm they are the same thing ('Often' adds frequency; different from the document itself)",
+  "high_blood_glucose -> diabetes: the check did not confirm they are the same thing (High glucose is a cause, diabetes is the disease)",
+  "roman_diet_lifestyle -> roman_empire: the check did not confirm they are the same thing (Diet and lifestyle vs the empire)"
+ ]
+}

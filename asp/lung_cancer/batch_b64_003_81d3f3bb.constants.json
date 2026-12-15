@@ -1,0 +1,17 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "smoker_with_asbestos_exposure": "smoker_with_asbestos",
+  "ceramics_makers": "ceramics_workers"
+ },
+ "refused": [
+  "underground_miners -> miners: the check did not confirm they are the same thing (underground miners are a subgroup of miners)",
+  "cigarettes -> cigarette_smoke: the check did not confirm they are the same thing (cigarettes vs the smoke they produce)",
+  "asbestos_exposure -> asbestos: the check did not confirm they are the same thing (asbestos is the substance, asbestos_exposure is the exposure)",
+  "welders -> welding: the check did not confirm they are the same thing (welders are people, welding is the activity)",
+  "occupational_carcinogen_exposure -> occupational_exposure: the check did not confirm they are the same thing (occupational carcinogen exposure is narrower than occupational exposure)",
+  "smoking_habit -> smoker: the check did not confirm they are the same thing (smoking habit is the behavior, smoker is the person)",
+  "occupational_chemical -> toxic_chemical: the check did not confirm they are the same thing (chemicals in general vs those associated with lung cancer)",
+  "toxic_chemical_exposure -> toxic_chemical: the check did not confirm they are the same thing (exposure to a chemical vs the chemical itself)"
+ ]
+}

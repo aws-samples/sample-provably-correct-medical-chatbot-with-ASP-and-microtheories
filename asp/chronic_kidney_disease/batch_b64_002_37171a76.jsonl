@@ -1,0 +1,115 @@
+{"sid": 128, "stmt": "longer_survival(chronic_kidney_disease,dialysis,conservative_kidney_management) :- not -longer_survival(chronic_kidney_disease,dialysis,conservative_kidney_management)."}
+{"sid": 128, "stmt": "defined_as(conservative_kidney_management,only_conservative_care)."}
+{"sid": 129, "stmt": "-difference(survival,dialysis,conservative_kidney_management,age(at_least,80,years))."}
+{"sid": 129, "stmt": "-difference(survival,dialysis,conservative_kidney_management,elderly_patients_with_comorbidities)."}
+{"sid": 130, "stmt": "{ better(quality_of_life,people_without_dialysis,people_with_dialysis) }."}
+{"sid": 131, "stmt": "{ experience_improvement(people_declining_dialysis,mental_well_being) }."}
+{"sid": 131, "stmt": "{ sustained(people_declining_dialysis,physical_well_being) }."}
+{"sid": 131, "stmt": "{ sustained(people_declining_dialysis,quality_of_life) }."}
+{"sid": 131, "stmt": "duration_of_benefit(people_declining_dialysis,until_late_illness_course)."}
+{"sid": 132, "stmt": "common(acute_care_use,people_declining_dialysis)."}
+{"sid": 133, "stmt": "ratio(chronic_kidney_disease,people,1,10)."}
+{"sid": 134, "stmt": "estimated_cases(chronic_kidney_disease,canada,between,19,23,tenth_million)."}
+{"sid": 134, "stmt": "estimated_in_year(chronic_kidney_disease,canada,2008)."}
+{"sid": 135, "stmt": "prevalence(chronic_kidney_disease,us_adults,age(at_least,18,years),139,tenth_percent)."}
+{"sid": 135, "stmt": "estimated_in_period(chronic_kidney_disease,us_adults,2017,2020)."}
+{"sid": 136, "stmt": "prevalence_in_year(symptomatic_chronic_kidney_disease,2007)."}
+{"sid": 137, "stmt": "deaths(chronic_kidney_disease,globally,956000,2013)."}
+{"sid": 137, "stmt": "deaths(chronic_kidney_disease,globally,409000,1990)."}
+{"sid": 137, "stmt": "higher_than(deaths(chronic_kidney_disease,2013),deaths(chronic_kidney_disease,1990))."}
+{"sid": 138, "stmt": "{ unknown_cause(chronic_kidney_disease) }."}
+{"sid": 139, "stmt": "progression(mesoamerican_nephropathy,rapid)."}
+{"sid": 139, "stmt": "-explained_by(mesoamerican_nephropathy,diabetes_mellitus)."}
+{"sid": 139, "stmt": "-explained_by(mesoamerican_nephropathy,hypertension)."}
+{"sid": 139, "stmt": "prevalence_trend(mesoamerican_nephropathy,central_america_and_mexico,increased_dramatically,2020)."}
+{"sid": 140, "stmt": "premature_deaths(mesoamerican_nephropathy,men_central_america_mexico,at_least,20000,2013)."}
+{"sid": 140, "stmt": "{ age_of_death(mesoamerican_nephropathy,twenties_and_thirties) }."}
+{"sid": 140, "stmt": "proportion(men_deaths_mesoamerican_nephropathy,age_twenties_thirties,some)."}
+{"sid": 140, "stmt": "estimated_deaths_per_year(mesoamerican_nephropathy,40000,2020)."}
+{"sid": 141, "stmt": "mortality_multiple(chronic_kidney_disease,mesoamerican_nephropathy_areas,national_rate,5,times)."}
+{"sid": 141, "stmt": "proportion(mesoamerican_nephropathy_areas,high_mortality,some)."}
+{"sid": 142, "stmt": "primarily_affects(mesoamerican_nephropathy,sugarcane_labourers)."}
+{"sid": 142, "stmt": "primarily_affects(mesoamerican_nephropathy,men)."}
+{"sid": 145, "stmt": "high_risk(african_populations,chronic_kidney_disease)."}
+{"sid": 145, "stmt": "high_risk(hispanic_populations,chronic_kidney_disease)."}
+{"sid": 145, "stmt": "high_risk(south_asian_populations,chronic_kidney_disease)."}
+{"sid": 145, "stmt": "particularly(south_asian_populations,pakistan)."}
+{"sid": 145, "stmt": "particularly(south_asian_populations,sri_lanka)."}
+{"sid": 145, "stmt": "particularly(south_asian_populations,bangladesh)."}
+{"sid": 145, "stmt": "particularly(south_asian_populations,india)."}
+{"sid": 146, "stmt": "greater_risk(africans,chronic_kidney_disease)."}
+{"sid": 146, "stmt": "caused_by(greater_risk_africans,hypertension_prevalence_among_africans)."}
+{"sid": 147, "stmt": "attributable_to(end_stage_kidney_disease,african_americans,high_blood_pressure,37,percent)."}
+{"sid": 147, "stmt": "attributable_to(end_stage_kidney_disease,caucasians,high_blood_pressure,19,percent)."}
+{"sid": 147, "stmt": "higher_than(attributable_to_african_americans,attributable_to_caucasians)."}
+{"sid": 148, "stmt": "differs(treatment_efficacy,chronic_kidney_disease,racial_groups)."}
+{"sid": 149, "stmt": "halts_progression(antihypertensive_drugs,chronic_kidney_disease,white_populations) :- not -halts_progression(antihypertensive_drugs,chronic_kidney_disease,white_populations)."}
+{"sid": 149, "stmt": "effect(antihypertensive_drugs,slowing_kidney_disease,black_people,little)."}
+{"sid": 149, "stmt": "often_required(bicarbonate_therapy,black_people)."}
+{"sid": 150, "stmt": "contributes_to(lower_socioeconomic_status,chronic_kidney_disease_prevalence)."}
+{"sid": 150, "stmt": "differs_when_controlled(chronic_kidney_disease_prevalence,africans,whites,environmental_factors)."}
+{"sid": 151, "stmt": "{ affected(chronic_kidney_disease,plantation_laborers,since_1600s) }."}
+{"sid": 151, "stmt": "introduced_in_year(sugar_cane_farming,caribbean,1600)."}
+{"sid": 152, "stmt": "higher_than(death_records(slaves_sugar_plantations,colonial_times),death_records(slaves_other_labor,colonial_times))."}
+{"sid": 153, "stmt": "is_a(international_society_of_nephrology,international_body)."}
+{"sid": 153, "stmt": "represents(international_society_of_nephrology,kidney_disease_specialists)."}
+{"sid": 154, "stmt": "cost_per_year(chronic_kidney_disease,national_health_service,15,tenth_billion_gbp,2020)."}
+{"sid": 154, "stmt": "reported_as(cost_per_year,said)."}
+{"sid": 156, "stmt": "represents(renal_association,kidney_physicians)."}
+{"sid": 157, "stmt": "incidence_rate(chronic_kidney_disease,dogs,158,tenth_cases,10000,dog_years)."}
+{"sid": 158, "stmt": "mortality_rate(chronic_kidney_disease,dogs,97,tenth_deaths,10000,dog_years)."}
+{"sid": 159, "stmt": "derived_from(incidence_rate_dogs,insured_swedish_dogs,600000)."}
+{"sid": 159, "stmt": "derived_from(mortality_rate_dogs,insured_swedish_dogs,600000)."}
+{"sid": 160, "stmt": "highest_rate(chronic_kidney_disease,bernese_mountain_dog)."}
+{"sid": 160, "stmt": "highest_rate(chronic_kidney_disease,miniature_schnauzer)."}
+{"sid": 160, "stmt": "highest_rate(chronic_kidney_disease,boxer)."}
+{"sid": 161, "stmt": "lowest_rate(chronic_kidney_disease,swedish_elkhound)."}
+{"sid": 161, "stmt": "lowest_rate(chronic_kidney_disease,siberian_husky)."}
+{"sid": 161, "stmt": "lowest_rate(chronic_kidney_disease,finnish_spitz)."}
+{"sid": 162, "stmt": "removed_by(waste_products,kidneys) :- not -removed_by(waste_products,kidneys)."}
+{"sid": 164, "stmt": "{ prevents(chronic_kidney_disease,urine_concentration) }."}
+{"sid": 164, "stmt": "{ causes(chronic_kidney_disease,increased_urination_in_cats) }."}
+{"sid": 164, "stmt": "{ causes(chronic_kidney_disease,increased_drinking_in_cats) }."}
+{"sid": 164, "stmt": "used_to(increased_drinking,compensate_urine_concentration_loss)."}
+{"sid": 166, "stmt": "{ results_in(acid_buildup_in_blood,acidosis) }."}
+{"sid": 166, "stmt": "{ leads_to(acidosis,anemia) }."}
+{"sid": 166, "stmt": "{ leads_to(acidosis,lethargy) }."}
+{"sid": 166, "stmt": "{ indicated_by(anemia,pink_or_whitish_gums) }."}
+{"sid": 166, "stmt": "-guarantees(normal_gum_color,absence_of_anemia)."}
+{"sid": 131, "stmt": "{ survive(people_declining_dialysis,several,years) }."}
+{"sid": 131, "stmt": "has_condition(people_declining_dialysis,end_stage_ckd)."}
+{"sid": 131, "stmt": "decided_against(people_declining_dialysis,dialysis)."}
+{"sid": 132, "stmt": "variability(end_of_life_care,people_declining_dialysis,high)."}
+{"sid": 136, "stmt": "prevalence(symptomatic_ckd,population,88,tenth_percent)."}
+{"sid": 136, "stmt": "location(population,great_britain)."}
+{"sid": 136, "stmt": "location(population,northern_ireland)."}
+{"sid": 138, "stmt": "is_a(ckdu,chronic_kidney_disease)."}
+{"sid": 138, "stmt": "defined_as(ckdu,chronic_kidney_disease,unknown_cause)."}
+{"sid": 139, "stmt": "is_a(mesoamerican_nephropathy,ckdu)."}
+{"sid": 139, "stmt": "proportion(regions,prevalence_increase_men,several)."}
+{"sid": 139, "stmt": "located_in(regions,central_america)."}
+{"sid": 139, "stmt": "located_in(regions,mexico)."}
+{"sid": 143, "stmt": "unknown_cause(ckdu)."}
+{"sid": 143, "stmt": "clearer_connection(heavy_labour,ckdu,2020)."}
+{"sid": 143, "stmt": "condition(heavy_labour,high_temperatures)."}
+{"sid": 143, "stmt": "{ decreases(regular_water_access,incidence,ckdu) }."}
+{"sid": 143, "stmt": "{ decreases(rest,incidence,ckdu) }."}
+{"sid": 143, "stmt": "{ decreases(shade,incidence,ckdu) }."}
+{"sid": 144, "stmt": "affects(ckdu,people,sri_lanka)."}
+{"sid": 144, "stmt": "rank_cause(ckdu,in_hospital_mortality,sri_lanka,8)."}
+{"sid": 151, "stmt": "unknown_cause(chronic_kidney_disease,sugar_cane_workers,costa_rica)."}
+{"sid": 151, "stmt": "documented_in_decade(chronic_kidney_disease,sugar_cane_workers,costa_rica,1970)."}
+{"sid": 155, "stmt": "represents(kidney_care_uk,ckd_patients)."}
+{"sid": 155, "stmt": "represents(uk_national_kidney_federation,ckd_patients)."}
+{"sid": 155, "stmt": "has_condition(ckd_patients,chronic_kidney_disease)."}
+{"sid": 156, "stmt": "works_closely_with(renal_association,nsf,kidney_disease)."}
+{"sid": 159, "stmt": "defined_as(dog_year_at_risk,dog,at_risk,1,years)."}
+{"sid": 162, "stmt": "{ buildup(cats,waste_products,chronic_kidney_disease) }."}
+{"sid": 163, "stmt": "{ appearance(cats,lethargic,chronic_kidney_disease) }."}
+{"sid": 163, "stmt": "{ appearance(cats,unkempt,chronic_kidney_disease) }."}
+{"sid": 163, "stmt": "{ weight_loss(cats,chronic_kidney_disease) }."}
+{"sid": 163, "stmt": "{ has(cats,hypertension,chronic_kidney_disease) }."}
+{"sid": 165, "stmt": "{ causes(urinary_protein_loss,abnormal_metabolism,cats) }."}
+{"sid": 165, "stmt": "{ causes(urinary_protein_loss,appetite_loss,cats) }."}
+{"sid": 165, "stmt": "{ causes(urinary_vitamin_loss,abnormal_metabolism,cats) }."}
+{"sid": 165, "stmt": "{ causes(urinary_vitamin_loss,appetite_loss,cats) }."}

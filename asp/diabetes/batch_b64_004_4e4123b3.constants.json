@@ -1,0 +1,9 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "poor_lifestyle -> poor_lifestyle_idea: the check did not confirm they are the same thing (poor lifestyle is the cause; poor_lifestyle_idea is the belief about it)",
+  "fixed -> fixed_salt: the check did not confirm they are the same thing (a kind (fixed) versus the salt of that kind; merging would turn salt_kind(fixed_salt,fixed_salt) into a self-reference)",
+  "volatile -> volatile_salt: the check did not confirm they are the same thing (a kind (volatile) versus the salt of that kind; merging would turn salt_kind(volatile_salt,volatile_salt) into a self-reference)"
+ ]
+}

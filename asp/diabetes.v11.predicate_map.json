@@ -1,0 +1,11 @@
+{
+ "cause/2": "causes",
+ "caused_by/2": "causes",
+ "effect/2": "causes",
+ "example/2": "example_of",
+ "helps_prevent/2": "effective_for_prevention",
+ "increased_risk/2": "increases_risk",
+ "percentage_of_cases_range/5": "proportion_range",
+ "released_by/2": "release_source",
+ "similar_rate/3": "similar"
+}

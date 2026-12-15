@@ -1,0 +1,12 @@
+{
+ "key": "4b968b8ff520",
+ "findings": [
+  {
+   "sid": 219,
+   "stmt": "source(data,hypertension_rate,some).",
+   "verdict": "different",
+   "sentence_counts": "data (some data shows)",
+   "statement_counts": "hypertension rate (source of hypertension_rate is counted as some)"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{"sid": 128, "stmt": "recommends(guideline_2019,testing(ova_and_parasites),only_in,high_risk_people)."}
+{"sid": 128, "stmt": "published_in_year(guideline_2019,2019)."}
+{"sid": 128, "stmt": "recommends(guideline_2019,routine_testing,giardia)."}
+{"sid": 129, "stmt": "-recommended(erythrocyte_sedimentation_rate,diarrhea_workup)."}
+{"sid": 129, "stmt": "-recommended(c_reactive_protein,diarrhea_workup)."}
+{"sid": 130, "stmt": "shown_by(numerous_studies,decreases_risk(water_sanitation_hygiene,diarrhea))."}
+{"sid": 130, "stmt": "decreases_risk(water_sanitation_hygiene,diarrhea)."}
+{"sid": 130, "stmt": "abbreviation(wash,water_sanitation_hygiene)."}
+{"sid": 130, "stmt": "has_many(water_sanitation_hygiene,study,many)."}
+{"sid": 131, "stmt": "{ includes(water_sanitation_hygiene,water_filter_use) }."}
+{"sid": 131, "stmt": "{ includes(water_sanitation_hygiene,high_quality_piped_water) }."}
+{"sid": 131, "stmt": "{ includes(water_sanitation_hygiene,sewer_connection) }."}
+{"sid": 133, "stmt": "reduces_incidence(open_defecation_prevention,diarrhea,significant)."}
+{"sid": 133, "stmt": "applies_in(open_defecation_prevention,community_wide)."}
+{"sid": 133, "stmt": "reduces_incidence(improved_sanitation_access,diarrhea,significant)."}
+{"sid": 134, "stmt": "includes(improved_sanitation_access,toilet_use)."}
+{"sid": 134, "stmt": "includes(improved_sanitation_access,sanitation_chain)."}
+{"sid": 134, "stmt": "includes(sanitation_chain,excreta_collection)."}
+{"sid": 134, "stmt": "includes(sanitation_chain,excreta_transport)."}
+{"sid": 134, "stmt": "includes(sanitation_chain,excreta_disposal)."}
+{"sid": 134, "stmt": "includes(sanitation_chain,excreta_reuse)."}
+{"sid": 134, "stmt": "connected_to(sanitation_chain,toilet)."}
+{"sid": 135, "stmt": "evidence_level(safe_feces_disposal,prevents_diarrhea,limited)."}
+{"sid": 135, "stmt": "applies_to(safe_feces_disposal,child_feces)."}
+{"sid": 135, "stmt": "applies_to(safe_feces_disposal,adult_feces)."}
+{"sid": 136, "stmt": "{ effect_on(basic_sanitation,diarrhea_transmission,profound) }."}
+{"sid": 138, "stmt": "compromised_by(hand_washing,poverty,developing_countries)."}
+{"sid": 138, "stmt": "acknowledged_by(cdc,compromised_by(hand_washing,poverty))."}
+{"sid": 139, "stmt": "integral_to(hand_washing,disease_prevention,all_world)."}
+{"sid": 139, "stmt": "limited_access(soap_and_water,less_developed_countries)."}
+{"sid": 140, "stmt": "lack_of_access(soap_and_water,less_developed_countries)."}
+{"sid": 141, "stmt": "requires(solution_to_limited_access,educational_program)."}
+{"sid": 141, "stmt": "encourages(educational_program,sanitary_behaviour)."}
+{"sid": 142, "stmt": "major_means_of_transmission(water_contamination,diarrhea)."}
+{"sid": 142, "stmt": "{ reduces_incidence(clean_water_supply,diarrhea,dramatic) }."}
+{"sid": 142, "stmt": "{ reduces_incidence(improved_sanitation,diarrhea,dramatic) }."}
+{"sid": 143, "stmt": "proposed(reduction(child_mortality_from_diarrhea,88,percent,improved_wash))."}
+{"sid": 143, "stmt": "{ expected_reduction(child_mortality_from_diarrhea,improved_wash,88,percent) }."}
+{"sid": 145, "stmt": "shown(chlorine_water_treatment,reduces_risk,diarrhea)."}
+{"sid": 146, "stmt": "viable_prevention_strategy(immunization,diarrhea)."}
+{"sid": 146, "stmt": "requires(immunization,targeting_certain_pathogens)."}
+{"sid": 147, "stmt": "responsible_for(rotavirus,diarrheal_episodes,6,percent,developing_country_children)."}
+{"sid": 147, "stmt": "responsible_for(rotavirus,diarrheal_deaths,20,percent,developing_country_children)."}
+{"sid": 147, "stmt": "trial_year(rotavirus_vaccine,1985)."}
+{"sid": 147, "stmt": "reduces_incidence(rotavirus_vaccine,diarrhea,between,2,3,percent)."}
+{"sid": 147, "stmt": "reduces_mortality(rotavirus_vaccine,diarrhea,between,6,10,percent)."}
+{"sid": 148, "stmt": "reduces(cholera_vaccine,morbidity,strong)."}
+{"sid": 148, "stmt": "reduces(cholera_vaccine,mortality,strong)."}
+{"sid": 148, "stmt": "impact(cholera_vaccination,overall,minimal)."}
+{"sid": 148, "stmt": "-major_cause(cholera,diarrhea)."}
+{"sid": 149, "stmt": "more_effective(newer_vaccine,earlier_vaccine)."}
+{"sid": 149, "stmt": "{ saves_lives(newer_vaccine,developing_nations,many_thousands) }."}
+{"sid": 149, "stmt": "reduces(newer_vaccine,treatment_cost,overall)."}
+{"sid": 149, "stmt": "reduces(newer_vaccine,societal_cost,overall)."}
+{"sid": 150, "stmt": "decreases_rate(rotavirus_vaccine,diarrhea,population)."}
+{"sid": 151, "stmt": "under_development(vaccine,rotavirus)."}
+{"sid": 151, "stmt": "under_development(vaccine,shigella)."}
+{"sid": 151, "stmt": "under_development(vaccine,etec)."}
+{"sid": 151, "stmt": "under_development(vaccine,cholera)."}
+{"sid": 151, "stmt": "under_development(vaccine,other_infectious_diarrhea_cause)."}
+{"sid": 152, "stmt": "{ combats(better_eating_practice_promotion,dietary_deficiency,developing_countries) }."}
+{"sid": 153, "stmt": "successful(zinc_supplementation,diarrhea)."}
+{"sid": 153, "stmt": "decreases_incidence(zinc_supplementation,diarrhea,significant)."}
+{"sid": 153, "stmt": "compared_with(zinc_supplementation,control_group)."}
+{"sid": 154, "stmt": "proportion(literature,vitamin_a_supplementation_advantageous,majority)."}
+{"sid": 154, "stmt": "advantageous_for(vitamin_a_supplementation,reducing_diarrhea_incidence)."}
+{"sid": 155, "stmt": "should_consider(supplementation_strategy_development,relative_effectiveness_and_cost)."}
+{"sid": 156, "stmt": "effect_on_incidence(breastfeeding_practice,diarrhea,dramatic)."}
+{"sid": 156, "stmt": "applies_in(breastfeeding_practice,poor_population)."}
+{"sid": 157, "stmt": "better_protected(exclusive_breastfeeding,diarrhea,age(below,6,months))."}
+{"sid": 158, "stmt": "study_location(brazil)."}
+{"sid": 158, "stmt": "more_likely_to_die(non_breastfed_infant,exclusively_breastfed_infant,diarrhea,14,times)."}
+{"sid": 159, "stmt": "recommends(who,exclusive_breastfeeding,age(below,6,months))."}
+{"sid": 159, "stmt": "recommends(who,continued_breastfeeding,age(at_least,2,years))."}
+{"sid": 160, "stmt": "decreases_risk(probiotic,diarrhea,antibiotic_users)."}
+{"sid": 161, "stmt": "{ reduces(insecticide_spraying,fly_number) }."}
+{"sid": 161, "stmt": "{ reduces_risk(insecticide_spraying,diarrhea,children) }."}
+{"sid": 161, "stmt": "condition(insecticide_spraying,seasonal_fly_variation)."}
+{"sid": 163, "stmt": "route(rehydration,oral) :- not -route(rehydration,oral)."}
+{"sid": 163, "stmt": "{ route(rehydration,intravenous) } :- severe(diarrhea)."}
+{"sid": 163, "stmt": "is_a(oral_rehydration_therapy,rehydration)."}
+{"sid": 164, "stmt": "-recommended(diet_restriction,diarrhea)."}
+{"sid": 164, "stmt": "-recommended(brat_diet,diarrhea)."}
+{"sid": 164, "stmt": "formerly_recommended(brat_diet,diarrhea)."}
+{"sid": 165, "stmt": "-supported_by_research(milk_limitation,children_with_diarrhea)."}
+{"sid": 165, "stmt": "-effect(milk_limitation,diarrhea_duration)."}
+{"sid": 166, "stmt": "recommends(who,continued_eating,children_with_diarrhea)."}
+{"sid": 166, "stmt": "absorbed(sufficient_nutrients,children_with_diarrhea) :- not -absorbed(sufficient_nutrients,children_with_diarrhea)."}
+{"sid": 166, "stmt": "supports(nutrient_absorption,growth_and_weight_gain)."}
+{"sid": 166, "stmt": "speeds_up(continued_eating,intestinal_function_recovery)."}
+{"sid": 167, "stmt": "recommends(cdc,continued_eating,cholera_patients)."}
+{"sid": 168, "stmt": "-evidence(early_refeeding,causes_increase,inappropriate_intravenous_fluid_use)."}
+{"sid": 168, "stmt": "-evidence(early_refeeding,causes_increase,vomiting_episode)."}
+{"sid": 168, "stmt": "-evidence(early_refeeding,causes_increase,persistent_diarrhea_risk)."}
+{"sid": 169, "stmt": "{ beneficial_for(loperamide,diarrhea) }."}
+{"sid": 169, "stmt": "{ beneficial_for(bismuth_subsalicylate,diarrhea) }."}
+{"sid": 169, "stmt": "{ contraindicated(loperamide,certain_situations) }."}
+{"sid": 169, "stmt": "{ contraindicated(bismuth_subsalicylate,certain_situations) }."}
+{"sid": 170, "stmt": "{ prevents(oral_rehydration_solution,dehydration_from_diarrhea) }."}
+{"sid": 170, "stmt": "is_a(oral_rehydration_solution,slightly_sweetened_salty_water)."}
+{"sid": 171, "stmt": "{ given(salted_rice_water,home_solution) }."}
+{"sid": 171, "stmt": "{ given(salted_yogurt_drink,home_solution) }."}
+{"sid": 171, "stmt": "{ given(salted_vegetable_soup,home_solution) }."}
+{"sid": 171, "stmt": "{ given(salted_chicken_soup,home_solution) }."}
+{"sid": 172, "stmt": "{ salt_added(home_solution,between,half,1,teaspoon,per_liter) }."}
+{"sid": 172, "stmt": "{ salt_added_grams(home_solution,between,15,30,tenth_g,per_liter) }."}
+{"sid": 172, "stmt": "is_a(cereal_cooking_water,home_solution)."}
+{"sid": 172, "stmt": "is_a(unsalted_soup,home_solution)."}
+{"sid": 172, "stmt": "is_a(green_coconut_water,home_solution)."}
+{"sid": 172, "stmt": "is_a(weak_unsweetened_tea,home_solution)."}
+{"sid": 172, "stmt": "is_a(unsweetened_fresh_fruit_juice,home_solution)."}
+{"sid": 173, "stmt": "{ given(clean_plain_water,fluid) }."}
+{"sid": 173, "stmt": "proportion(fluid,clean_plain_water,several)."}
+{"sid": 174, "stmt": "exists(commercial_solution,pedialyte)."}
+{"sid": 174, "stmt": "distributes_widely(unicef,salt_and_sugar_packet)."}
+{"sid": 175, "stmt": "recommends(who_publication,homemade_ors,physician)."}
+{"sid": 175, "stmt": "composition(homemade_ors,water,1,liter)."}
+{"sid": 175, "stmt": "composition(homemade_ors,salt,3,g)."}
+{"sid": 175, "stmt": "composition(homemade_ors,salt,1,teaspoon)."}
+{"sid": 175, "stmt": "composition(homemade_ors,sugar,18,g)."}
+{"sid": 175, "stmt": "composition(homemade_ors,sugar,2,tablespoon)."}
+{"sid": 175, "stmt": "approximately(homemade_ors,taste_of_tears)."}
+{"sid": 176, "stmt": "recommends(rehydration_project,homemade_ors_sugar_amount,same_as_who)."}
+{"sid": 176, "stmt": "recommends(rehydration_project,salt,1,half_teaspoon)."}
+{"sid": 176, "stmt": "less_risky(dilute_homemade_ors,standard_homemade_ors)."}
+{"sid": 176, "stmt": "loss_of_effectiveness(dilute_homemade_ors,very_little)."}
+{"sid": 178, "stmt": "should_add(zinc,homemade_ors,appropriate_amount)."}
+{"sid": 178, "stmt": "should_add(potassium,homemade_ors,appropriate_amount)."}
+{"sid": 178, "stmt": "condition(supplement_addition,availability)."}
+{"sid": 179, "stmt": "-should_delay(rehydration,supplement_availability)."}
+{"sid": 180, "stmt": "points_out(who,most_important,prevent_dehydration_early)."}
+{"sid": 181, "stmt": "recommends(cdc,continued_ors,cholera,during_travel_to_treatment)."}
+{"sid": 181, "stmt": "example_of(continued_ors_for_cholera,prompt_ors_preventing_dehydration)."}
+{"sid": 182, "stmt": "occurs(vomiting,first_hour_or_two,ors_treatment) :- not -occurs(vomiting,first_hour_or_two,ors_treatment)."}
+{"sid": 182, "stmt": "more_likely(vomiting,drinking_too_quickly,child)."}
+{"sid": 182, "stmt": "seldom_prevents(vomiting,successful_rehydration)."}
+{"sid": 182, "stmt": "reason(seldom_prevents_rehydration,most_fluid_absorbed)."}
+{"sid": 183, "stmt": "recommends(who,wait,5,10,minutes,child_vomits)."}
+{"sid": 183, "stmt": "recommends(who,resume_ors_more_slowly,child_vomits)."}
+{"sid": 184, "stmt": "-recommended(high_sugar_drink,children,age(below,5,years))."}
+{"sid": 184, "stmt": "is_a(soft_drink,high_sugar_drink)."}
+{"sid": 184, "stmt": "is_a(fruit_juice,high_sugar_drink)."}
+{"sid": 184, "stmt": "{ increases(high_sugar_drink,dehydration) }."}
+{"sid": 185, "stmt": "draws_water_from_body(overly_rich_solution,gut)."}
+{"sid": 185, "stmt": "similar_to(overly_rich_solution,sea_water_drinking)."}
+{"sid": 186, "stmt": "{ used(plain_water) } :- unavailable(ort_preparation)."}
+{"sid": 186, "stmt": "{ used(plain_water) } :- not_palatable(ort_preparation)."}
+{"sid": 188, "stmt": "{ used(nasogastric_tube,young_children,administer_fluids) }."}
+{"sid": 188, "stmt": "condition(nasogastric_tube,warranted)."}
+{"sid": 189, "stmt": "recommends(who,continued_feeding,child_with_diarrhea)."}
+{"sid": 190, "stmt": "speeds_up(continued_feeding,intestinal_function_recovery)."}
+{"sid": 191, "stmt": "longer_duration(diarrhea,food_restricted_children,continued_feeding_children)."}
+{"sid": 191, "stmt": "slower_recovery(intestinal_function,food_restricted_children,continued_feeding_children)."}
+{"sid": 132, "stmt": "intervention(hand_washing_promotion)."}
+{"sid": 132, "stmt": "uses(hand_washing_promotion,soap)."}
+{"sid": 132, "stmt": "reduces_incidence(hand_washing_promotion,diarrhea,significant)."}
+{"sid": 132, "stmt": "applies_in(hand_washing_promotion,institution)."}
+{"sid": 132, "stmt": "applies_in(hand_washing_promotion,community)."}
+{"sid": 132, "stmt": "applies_in(hand_washing_promotion,household)."}
+{"sid": 137, "stmt": "uses(hand_washing,soap)."}
+{"sid": 137, "stmt": "uses(hand_washing,water)."}
+{"sid": 137, "stmt": "shown_experimentally(hand_washing,reduces_incidence,diarrhea)."}
+{"sid": 137, "stmt": "reduces_incidence(hand_washing,diarrhea,between,30,48,percent)."}
+{"sid": 139, "stmt": "limited_access(less_developed_countries,soap,water)."}
+{"sid": 139, "stmt": "proportion(less_developed_countries,limited_access_soap_water,many)."}
+{"sid": 140, "stmt": "is_a(lack_of_access,challenge_to_hygiene)."}
+{"sid": 140, "stmt": "subject_of(lack_of_access,soap_and_water)."}
+{"sid": 140, "stmt": "has_many(hygiene_in_ldc,challenge,many)."}
+{"sid": 140, "stmt": "applies_in(hygiene_in_ldc,less_developed_countries)."}
+{"sid": 142, "stmt": "reason(clean_water_effort,water_contamination_transmits_diarrhea)."}
+{"sid": 142, "stmt": "reason(sanitation_effort,water_contamination_transmits_diarrhea)."}
+{"sid": 144, "stmt": "meta_analysis_shows(water_supply_improvement,reduces_incidence,diarrhea,between,22,27,percent)."}
+{"sid": 144, "stmt": "meta_analysis_shows(sanitation_improvement,reduces_incidence,diarrhea,between,22,27,percent)."}
+{"sid": 144, "stmt": "meta_analysis_shows(water_supply_improvement,reduces_mortality,diarrhea,between,21,30,percent)."}
+{"sid": 144, "stmt": "meta_analysis_shows(sanitation_improvement,reduces_mortality,diarrhea,between,21,30,percent)."}
+{"sid": 145, "stmt": "shown(chlorine_water_treatment,reduces_contamination,stored_water)."}
+{"sid": 145, "stmt": "contaminant_of(diarrheal_pathogen,stored_water)."}
+{"sid": 148, "stmt": "reason(cholera_vaccination,cholera_not_major_cause)."}
+{"sid": 155, "stmt": "less_effective(vitamin_a,vitamin_a_zinc,diarrhea_incidence)."}
+{"sid": 155, "stmt": "more_cost_effective(vitamin_a_zinc,vitamin_a,significant)."}
+{"sid": 157, "stmt": "shown_in(exclusive_breastfeeding,developing_nations)."}
+{"sid": 157, "stmt": "better_protected(exclusive_breastfeeding,diarrheal_disease)."}
+{"sid": 162, "stmt": "proportion(diarrhea_cases,only_treatment_fluid_salt,many)."}
+{"sid": 177, "stmt": "agrees(who_publication,sugar_salt_worsens_dehydration)."}
+{"sid": 177, "stmt": "agrees(rehydration_project,sugar_salt_worsens_dehydration)."}
+{"sid": 177, "stmt": "{ worsens(drink_excess_sugar,dehydration) }."}
+{"sid": 177, "stmt": "{ worsens(drink_excess_salt,dehydration) }."}
+{"sid": 187, "stmt": "{ given(plain_water,same_person) }."}
+{"sid": 187, "stmt": "{ given(rich_drink,same_person) }."}
+{"sid": 187, "stmt": "goal(plain_water,medium_sodium_overall)."}
+{"sid": 187, "stmt": "goal(rich_drink,medium_sodium_overall)."}

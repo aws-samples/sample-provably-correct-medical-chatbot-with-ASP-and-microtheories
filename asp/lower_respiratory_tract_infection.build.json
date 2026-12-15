@@ -1,0 +1,72 @@
+{
+ "id": "lower_respiratory_tract_infection",
+ "title": "Lower respiratory tract infection",
+ "topic": "Lower respiratory tract infection",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Lower_respiratory_tract_infection",
+ "wikiproject": "Template:WikiProject Medicine",
+ "stages": [
+  {
+   "stage": "decontext",
+   "completed_at": "2026-12-09T01:39:29.341511+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 0.606064,
+   "kiro_usd": 0.024243,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "qa",
+   "completed_at": "2026-12-09T01:40:27.722056+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 0.904697,
+   "kiro_usd": 0.036188,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "formalize",
+   "completed_at": "2026-12-09T01:42:35.214898+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 1.747483,
+   "kiro_usd": 0.069899,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "roles",
+   "completed_at": "2026-12-09T01:43:05.959787+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 0.587367,
+   "kiro_usd": 0.023495,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:47:57.190820+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ],
+ "costs": {
+  "kiro_credits": 3.845611,
+  "kiro_usd": 0.153825,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ }
+}

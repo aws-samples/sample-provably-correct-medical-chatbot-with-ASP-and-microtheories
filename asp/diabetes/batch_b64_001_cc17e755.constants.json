@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "tissue_receptor_nonresponse": "receptor_nonresponse",
+  "high_birth_weight": "macrosomia"
+ },
+ "refused": [
+  "type_1_diabetes_in_adults -> lada: the names differ in a number",
+  "defective_responsiveness -> tissue_responsiveness: the check did not confirm they are the same thing (defective responsiveness is a state of tissue responsiveness, not the same concept)",
+  "inadequate_insulin_secretion -> reduced_insulin_secretion: the check did not confirm they are the same thing (inadequate vs reduced secretion, different contexts (gestational vs type 2))"
+ ]
+}

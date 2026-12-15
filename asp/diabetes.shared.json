@@ -1,0 +1,14 @@
+{
+ "22": [
+  {
+   "stmt": "{ asymptomatic(diabetes_patient) }.",
+   "stored_under": 21
+  }
+ ],
+ "73": [
+  {
+   "stmt": "most_common_type(type_2_diabetes,diabetes_mellitus).",
+   "stored_under": 5
+  }
+ ]
+}

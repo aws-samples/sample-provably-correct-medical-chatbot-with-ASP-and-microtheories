@@ -1,0 +1,19 @@
+{
+ "key": "7f9e78ce293b",
+ "findings": [
+  {
+   "sid": 129,
+   "stmt": "proportion(glucose_regulation_process,controlled_by_glucagon,most).",
+   "verdict": "different",
+   "sentence_counts": "the degree to which the process is controlled by glucagon (control of the process, mainly by glucagon)",
+   "statement_counts": "glucose regulation processes (the group, of which most are controlled by glucagon)"
+  },
+  {
+   "sid": 179,
+   "stmt": "proportion(pediatric_new_diagnoses,type_2_diabetes,some).",
+   "verdict": "none",
+   "sentence_counts": "nothing of this kind: \"some\" before 33% means \"about\"",
+   "statement_counts": "pediatric new diagnoses (some of them are type 2 diabetes)"
+  }
+ ]
+}

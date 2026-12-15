@@ -1,0 +1,72 @@
+{
+ "id": "coronary_artery_disease",
+ "title": "Coronary artery disease",
+ "topic": "Coronary artery disease",
+ "wikipedia_url": "https://en.wikipedia.org/wiki/Coronary_artery_disease",
+ "wikiproject": "Template:WikiProject Medicine",
+ "stages": [
+  {
+   "stage": "decontext",
+   "completed_at": "2026-12-09T01:40:59.669042+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 2.118344,
+   "kiro_usd": 0.084734,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "qa",
+   "completed_at": "2026-12-09T01:44:35.855552+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 3.293648,
+   "kiro_usd": 0.131746,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "formalize",
+   "completed_at": "2026-12-09T01:51:07.281695+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 5.91318,
+   "kiro_usd": 0.236527,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "roles",
+   "completed_at": "2026-12-09T01:52:43.752934+00:00",
+   "success": true,
+   "backend": "kiro",
+   "kiro_credits": 1.839589,
+   "kiro_usd": 0.073584,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  },
+  {
+   "stage": "fetch",
+   "completed_at": "2026-12-09T14:43:27.507411+00:00",
+   "success": true,
+   "backend": "none",
+   "kiro_credits": 0.0,
+   "kiro_usd": 0.0,
+   "bedrock_input_tokens": 0,
+   "bedrock_output_tokens": 0,
+   "bedrock_estimated_usd": 0.0
+  }
+ ],
+ "costs": {
+  "kiro_credits": 13.164761,
+  "kiro_usd": 0.526591,
+  "bedrock_input_tokens": 0,
+  "bedrock_output_tokens": 0,
+  "bedrock_estimated_usd": 0.0,
+  "bedrock_cost_note": "Estimated from recorded tokens; rates are configurable in ASPMED_BEDROCK_*_USD_PER_MILLION."
+ }
+}

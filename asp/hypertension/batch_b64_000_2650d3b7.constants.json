@@ -1,0 +1,26 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "physical_exercise": "exercise_training",
+  "reduced_dietary_salt": "decreased_salt_intake"
+ },
+ "refused": [
+  "blood_pressure -> resting_blood_pressure: not both constants of these statements, or one is also a predicate name",
+  "stage_2 -> stage_1: the names differ in a number",
+  "lower_blood_pressure -> lower_blood_pressure_gradually: not both constants of these statements, or one is also a predicate name",
+  "reduced_alcohol_intake -> increasing_alcohol_intake: the check did not confirm they are the same thing",
+  "excess_dietary_salt -> decreased_salt_intake: the check did not confirm they are the same thing",
+  "reports_headache -> headache: the check did not confirm they are the same thing",
+  "reports_vertigo -> vertigo: the check did not confirm they are the same thing",
+  "reports_tinnitus -> tinnitus: the check did not confirm they are the same thing",
+  "reports_altered_vision -> altered_vision: the check did not confirm they are the same thing",
+  "reports_fainting -> fainting: the check did not confirm they are the same thing",
+  "reports_lightheadedness -> lightheadedness: the check did not confirm they are the same thing",
+  "unexplained_irritability -> irritability: the check did not confirm they are the same thing",
+  "stomach_pain -> chest_pain: the check did not confirm they are the same thing",
+  "pregnancy -> pregnancies: the check did not confirm they are the same thing",
+  "vascular_function -> vascular_or_renal_function: the check did not confirm they are the same thing",
+  "increased_blood_pressure -> higher_blood_pressure: the check did not confirm they are the same thing",
+  "population_globally -> worldwide: the check did not confirm they are the same thing"
+ ]
+}

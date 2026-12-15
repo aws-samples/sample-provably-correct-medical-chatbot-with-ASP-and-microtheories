@@ -1,0 +1,12 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "high_birth_weight": "macrosomia"
+ },
+ "refused": [
+  "malnutrition_related_diabetes -> type_5_diabetes: the names differ in a number",
+  "type_1_diabetes_in_adults -> lada_adults: the names differ in a number",
+  "pregnancy -> pregnancies: the check did not confirm they are the same thing (a particular pregnancy's duration vs. pregnancies as a population in a prevalence statistic)",
+  "macrosomia_injury_risk -> injury_from_macrosomia: the check did not confirm they are the same thing (one is an increased risk of injury and the other is the injury itself, and shoulder dystocia is an example of the injury)"
+ ]
+}

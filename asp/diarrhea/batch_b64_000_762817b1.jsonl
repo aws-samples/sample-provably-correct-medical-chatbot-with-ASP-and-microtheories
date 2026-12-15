@@ -1,0 +1,231 @@
+{"sid": 0, "stmt": "spelling(diarrhea,american_english)."}
+{"sid": 0, "stmt": "spelling(diarrhoea,british_english)."}
+{"sid": 0, "stmt": "variant_spelling(diarrhea,diarrhoea)."}
+{"sid": 0, "stmt": "defined_as(diarrhea,bowel_movements(at_least,3,daily))."}
+{"sid": 0, "stmt": "characteristic(diarrhea,bowel_movement,loose)."}
+{"sid": 0, "stmt": "characteristic(diarrhea,bowel_movement,liquid)."}
+{"sid": 0, "stmt": "characteristic(diarrhea,bowel_movement,watery)."}
+{"sid": 1, "stmt": "duration(diarrhea,few_days) :- not -duration(diarrhea,few_days)."}
+{"sid": 1, "stmt": "{ causes(diarrhea,dehydration) }."}
+{"sid": 1, "stmt": "caused_by(dehydration,fluid_loss)."}
+{"sid": 2, "stmt": "early_sign(dehydration,loss_of_skin_stretchiness) :- not -early_sign(dehydration,loss_of_skin_stretchiness)."}
+{"sid": 2, "stmt": "early_sign(dehydration,irritable_behavior) :- not -early_sign(dehydration,irritable_behavior)."}
+{"sid": 2, "stmt": "caused_by(dehydration,diarrhea)."}
+{"sid": 3, "stmt": "{ progresses_to(dehydration,decreased_urination) }."}
+{"sid": 3, "stmt": "{ progresses_to(dehydration,loss_of_skin_color) }."}
+{"sid": 3, "stmt": "{ progresses_to(dehydration,fast_heart_rate) }."}
+{"sid": 3, "stmt": "{ progresses_to(dehydration,decreased_responsiveness) }."}
+{"sid": 3, "stmt": "occurs_when(progression_of_dehydration,dehydration_severity,more_severe)."}
+{"sid": 4, "stmt": "normal(loose_nonwatery_stool,exclusively_breastfed_babies)."}
+{"sid": 4, "stmt": "-symptom(diarrhea,loose_nonwatery_stool)."}
+{"sid": 5, "stmt": "most_common_cause(diarrhea,intestinal_infection)."}
+{"sid": 5, "stmt": "caused_by(intestinal_infection,virus)."}
+{"sid": 5, "stmt": "caused_by(intestinal_infection,bacterium)."}
+{"sid": 5, "stmt": "caused_by(intestinal_infection,parasite)."}
+{"sid": 5, "stmt": "also_known_as(intestinal_infection,gastroenteritis)."}
+{"sid": 6, "stmt": "acquired_from(intestinal_infection,contaminated_food) :- not -acquired_from(intestinal_infection,contaminated_food)."}
+{"sid": 6, "stmt": "acquired_from(intestinal_infection,contaminated_water) :- not -acquired_from(intestinal_infection,contaminated_water)."}
+{"sid": 6, "stmt": "contaminated_by(food,feces)."}
+{"sid": 6, "stmt": "contaminated_by(water,feces)."}
+{"sid": 6, "stmt": "acquired_from(intestinal_infection,infected_person) :- not -acquired_from(intestinal_infection,infected_person)."}
+{"sid": 7, "stmt": "type_of(short_duration_watery_diarrhea,diarrhea)."}
+{"sid": 7, "stmt": "type_of(short_duration_bloody_diarrhea,diarrhea)."}
+{"sid": 7, "stmt": "type_of(persistent_diarrhea,diarrhea)."}
+{"sid": 7, "stmt": "has_many(diarrhea,type,3)."}
+{"sid": 7, "stmt": "duration(persistent_diarrhea,above,2,weeks)."}
+{"sid": 7, "stmt": "{ is_a(persistent_diarrhea,watery_diarrhea) }."}
+{"sid": 7, "stmt": "{ is_a(persistent_diarrhea,bloody_diarrhea) }."}
+{"sid": 8, "stmt": "{ caused_by(short_duration_watery_diarrhea,cholera) }."}
+{"sid": 8, "stmt": "rare(cholera,developed_world)."}
+{"sid": 9, "stmt": "defined_as(dysentery,blood_in_diarrhea)."}
+{"sid": 9, "stmt": "also_known_as(diarrhea_with_blood,dysentery)."}
+{"sid": 10, "stmt": "has_many(diarrhea,non_infectious_cause,many)."}
+{"sid": 10, "stmt": "{ causes(non_infectious_cause,diarrhea) }."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,lactose_intolerance)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,drug_withdrawal_side_effect)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,irritable_bowel_syndrome)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,non_celiac_gluten_sensitivity)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,celiac_disease)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,inflammatory_bowel_disease)."}
+{"sid": 11, "stmt": "is_a(ulcerative_colitis,inflammatory_bowel_disease)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,hyperthyroidism)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,bile_acid_diarrhea)."}
+{"sid": 11, "stmt": "non_infectious_cause(diarrhea,medication)."}
+{"sid": 11, "stmt": "has_many(medication,causing_diarrhea,many)."}
+{"sid": 12, "stmt": "proportion(diarrhea_cases,stool_culture_not_required,most)."}
+{"sid": 12, "stmt": "-required(stool_culture,diarrhea_cases)."}
+{"sid": 12, "stmt": "used_to(stool_culture,confirm_exact_cause)."}
+{"sid": 13, "stmt": "{ prevented_by(diarrhea,improved_sanitation) }."}
+{"sid": 13, "stmt": "{ prevented_by(diarrhea,clean_drinking_water) }."}
+{"sid": 13, "stmt": "{ prevented_by(diarrhea,hand_washing_with_soap) }."}
+{"sid": 14, "stmt": "recommended_to_prevent(breastfeeding,diarrhea)."}
+{"sid": 14, "stmt": "duration(breastfeeding,at_least,6,months)."}
+{"sid": 14, "stmt": "recommended_to_prevent(rotavirus_vaccination,diarrhea)."}
+{"sid": 15, "stmt": "treatment_of_choice(oral_rehydration_solution,diarrhea)."}
+{"sid": 15, "stmt": "abbreviation(ors,oral_rehydration_solution)."}
+{"sid": 15, "stmt": "composed_of(oral_rehydration_solution,clean_water)."}
+{"sid": 15, "stmt": "composed_of(oral_rehydration_solution,salt)."}
+{"sid": 15, "stmt": "composed_of(oral_rehydration_solution,sugar)."}
+{"sid": 15, "stmt": "amount(salt,oral_rehydration_solution,modest)."}
+{"sid": 15, "stmt": "amount(sugar,oral_rehydration_solution,modest)."}
+{"sid": 16, "stmt": "recommended_for(zinc_tablet,diarrhea)."}
+{"sid": 17, "stmt": "saved_lives(treatment,children,50,million,25,years)."}
+{"sid": 17, "stmt": "estimated(saved_lives(treatment,children))."}
+{"sid": 18, "stmt": "recommended_when(continue_eating_healthy_food,people,diarrhea)."}
+{"sid": 18, "stmt": "recommended_when(continue_breastfeeding,babies,diarrhea)."}
+{"sid": 19, "stmt": "{ used_when(homemade_solution,commercial_ors_unavailable) }."}
+{"sid": 20, "stmt": "{ required_when(intravenous_fluid,severe_dehydration_from_diarrhea) }."}
+{"sid": 21, "stmt": "proportion(diarrhea_cases,managed_with_oral_fluids,most)."}
+{"sid": 21, "stmt": "manageable_with(diarrhea,oral_fluid)."}
+{"sid": 22, "stmt": "rarely_used(antibiotic,diarrhea)."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,severe_diarrhea_after_travel) }."}
+{"sid": 22, "stmt": "proportion(diarrhea_cases,antibiotic_recommended,few)."}
+{"sid": 23, "stmt": "{ decreases(loperamide,bowel_movement_number) }."}
+{"sid": 23, "stmt": "-recommended_for(loperamide,severe_diarrhea)."}
+{"sid": 24, "stmt": "cases_per_year(diarrhea,between,17,50,tenth_billion)."}
+{"sid": 25, "stmt": "most_common_in(diarrhea,developing_countries)."}
+{"sid": 25, "stmt": "episodes_per_year(young_children,diarrhea,3,average)."}
+{"sid": 25, "stmt": "located_in(young_children,developing_countries)."}
+{"sid": 26, "stmt": "deaths(diarrhea,total,2019,153,hundredth_million)."}
+{"sid": 26, "stmt": "deaths(diarrhea,total,1990,29,tenth_million)."}
+{"sid": 26, "stmt": "lower_than(deaths_2019,deaths_1990)."}
+{"sid": 26, "stmt": "estimated(deaths_2019)."}
+{"sid": 27, "stmt": "second_most_common_cause_of_death(diarrhea,children,age(below,5,years),2012)."}
+{"sid": 27, "stmt": "deaths(diarrhea,children,2012,76,hundredth_million)."}
+{"sid": 27, "stmt": "share_of_deaths(diarrhea,children,2012,11,percent)."}
+{"sid": 28, "stmt": "common_cause(diarrhea,malnutrition)."}
+{"sid": 28, "stmt": "most_common_cause(diarrhea,malnutrition,age(below,5,years))."}
+{"sid": 29, "stmt": "{ causes(frequent_diarrhea,stunted_growth) }."}
+{"sid": 29, "stmt": "{ causes(frequent_diarrhea,poor_intellectual_development) }."}
+{"sid": 29, "stmt": "long_term_problem(stunted_growth)."}
+{"sid": 29, "stmt": "long_term_problem(poor_intellectual_development)."}
+{"sid": 30, "stmt": "etymology(diarrhea,ancient_greek,diarroia)."}
+{"sid": 30, "stmt": "derived_from(diarroia,dia)."}
+{"sid": 30, "stmt": "derived_from(diarroia,rheo)."}
+{"sid": 30, "stmt": "meaning(dia,through)."}
+{"sid": 30, "stmt": "meaning(rheo,flow)."}
+{"sid": 31, "stmt": "spelling_in(diarrhea,american_english)."}
+{"sid": 31, "stmt": "spelling_in(diarrhoea,british_english)."}
+{"sid": 32, "stmt": "spelling_in(diarrhea,canadian_english)."}
+{"sid": 32, "stmt": "spelling_in(diarrhoea,canadian_english)."}
+{"sid": 33, "stmt": "slang_term(diarrhea,the_runs)."}
+{"sid": 33, "stmt": "slang_term(diarrhea,the_squirts)."}
+{"sid": 33, "stmt": "slang_term_in(squits,britain)."}
+{"sid": 33, "stmt": "variant_of(squits,the_squirts)."}
+{"sid": 33, "stmt": "slang_term(diarrhea,hershey_squirts)."}
+{"sid": 33, "stmt": "slang_term(diarrhea,montezumas_revenge)."}
+{"sid": 33, "stmt": "slang_term(diarrhea,the_trots)."}
+{"sid": 34, "stmt": "defined_by(diarrhea,who,stools(at_least,3,daily))."}
+{"sid": 34, "stmt": "characteristic(diarrhea,stool,loose)."}
+{"sid": 34, "stmt": "characteristic(diarrhea,stool,liquid)."}
+{"sid": 35, "stmt": "defined_by(acute_diarrhea,world_gastroenterology_organization,abnormally_frequent_discharge)."}
+{"sid": 35, "stmt": "characteristic(acute_diarrhea,discharge,semisolid)."}
+{"sid": 35, "stmt": "characteristic(acute_diarrhea,discharge,fluid)."}
+{"sid": 35, "stmt": "duration(acute_diarrhea,below,14,days)."}
+{"sid": 36, "stmt": "{ known_as(watery_acute_diarrhea,awd) }."}
+{"sid": 36, "stmt": "is_a(watery_acute_diarrhea,acute_diarrhea)."}
+{"sid": 37, "stmt": "mechanism(secretory_diarrhea,increased_active_secretion)."}
+{"sid": 37, "stmt": "mechanism(secretory_diarrhea,inhibited_absorption)."}
+{"sid": 38, "stmt": "structural_damage(secretory_diarrhea,little)."}
+{"sid": 39, "stmt": "most_common_cause(secretory_diarrhea,cholera_toxin)."}
+{"sid": 39, "stmt": "stimulates(cholera_toxin,anion_secretion)."}
+{"sid": 39, "stmt": "especially_stimulates(cholera_toxin,chloride_secretion)."}
+{"sid": 40, "stmt": "carried_with(sodium,anion)."}
+{"sid": 40, "stmt": "carried_with(water,anion)."}
+{"sid": 40, "stmt": "occurs_to(sodium_carriage,maintain_charge_balance)."}
+{"sid": 41, "stmt": "isotonic_with(intestinal_fluid_secretion,plasma,secretory_diarrhea)."}
+{"sid": 41, "stmt": "occurs_during(intestinal_fluid_secretion,fasting)."}
+{"sid": 42, "stmt": "continues_without(intestinal_fluid_secretion,oral_food_intake,secretory_diarrhea)."}
+{"sid": 44, "stmt": "causes(excessive_sugar_solution,osmotic_diarrhea)."}
+{"sid": 44, "stmt": "causes(excessive_salt_solution,osmotic_diarrhea)."}
+{"sid": 44, "stmt": "draws_water(excessive_sugar_solution,body,bowel)."}
+{"sid": 44, "stmt": "draws_water(excessive_salt_solution,body,bowel)."}
+{"sid": 45, "stmt": "{ caused_by(osmotic_diarrhea,maldigestion) }."}
+{"sid": 45, "stmt": "example_of(pancreatic_disease,maldigestion)."}
+{"sid": 45, "stmt": "example_of(celiac_disease,maldigestion)."}
+{"sid": 45, "stmt": "leaves_in_lumen(maldigestion,nutrient)."}
+{"sid": 45, "stmt": "pulls_in(nutrient,water)."}
+{"sid": 46, "stmt": "{ caused_by(osmotic_diarrhea,osmotic_laxative) }."}
+{"sid": 46, "stmt": "used_to(osmotic_laxative,alleviate_constipation)."}
+{"sid": 46, "stmt": "works_by(osmotic_laxative,drawing_water_into_bowel)."}
+{"sid": 47, "stmt": "{ causes(excess_magnesium,osmotic_diarrhea) }."}
+{"sid": 47, "stmt": "{ causes(excess_vitamin_c,osmotic_diarrhea) }."}
+{"sid": 47, "stmt": "{ causes(undigested_lactose,osmotic_diarrhea) }."}
+{"sid": 47, "stmt": "{ causes(excess_magnesium,bowel_distention) }."}
+{"sid": 47, "stmt": "{ causes(excess_vitamin_c,bowel_distention) }."}
+{"sid": 47, "stmt": "{ causes(undigested_lactose,bowel_distention) }."}
+{"sid": 47, "stmt": "applies_to(healthy_individuals)."}
+{"sid": 48, "stmt": "{ difficulty_absorbing(lactose_intolerance_patient,lactose) }."}
+{"sid": 48, "stmt": "occurs_after(difficulty_absorbing_lactose,dairy_intake,extraordinarily_high)."}
+{"sid": 49, "stmt": "{ causes(excess_fructose_intake,diarrhea) }."}
+{"sid": 49, "stmt": "applies_to_group(fructose_malabsorption_patient)."}
+{"sid": 51, "stmt": "is_a(sorbitol,sugar_alcohol)."}
+{"sid": 51, "stmt": "found_in(sorbitol,sugar_free_food) :- not -found_in(sorbitol,sugar_free_food)."}
+{"sid": 51, "stmt": "absorption(sugar_alcohol,body,difficult)."}
+{"sid": 51, "stmt": "{ causes(large_amount_sugar_alcohol,osmotic_diarrhea) }."}
+{"sid": 52, "stmt": "proportion(osmotic_diarrhea_cases,stops_when_agent_stopped,most)."}
+{"sid": 52, "stmt": "example_of(milk,offending_agent)."}
+{"sid": 52, "stmt": "example_of(sorbitol,offending_agent)."}
+{"sid": 53, "stmt": "occurs_with(exudative_diarrhea,blood_in_stool)."}
+{"sid": 53, "stmt": "occurs_with(exudative_diarrhea,pus_in_stool)."}
+{"sid": 54, "stmt": "occurs_with(exudative_diarrhea,inflammatory_bowel_disease)."}
+{"sid": 54, "stmt": "example_of(crohns_disease,inflammatory_bowel_disease)."}
+{"sid": 54, "stmt": "example_of(ulcerative_colitis,inflammatory_bowel_disease)."}
+{"sid": 54, "stmt": "occurs_with(exudative_diarrhea,severe_infection)."}
+{"sid": 54, "stmt": "example_of(e_coli_infection,severe_infection)."}
+{"sid": 54, "stmt": "example_of(food_poisoning,severe_infection)."}
+{"sid": 55, "stmt": "occurs_when(inflammatory_diarrhea,mucosal_lining_damage)."}
+{"sid": 55, "stmt": "occurs_when(inflammatory_diarrhea,brush_border_damage)."}
+{"sid": 55, "stmt": "leads_to(mucosal_lining_damage,decreased_fluid_absorption)."}
+{"sid": 55, "stmt": "leads_to(brush_border_damage,decreased_fluid_absorption)."}
+{"sid": 56, "stmt": "has_features_of(inflammatory_diarrhea,secretory_diarrhea)."}
+{"sid": 56, "stmt": "has_features_of(inflammatory_diarrhea,osmotic_diarrhea)."}
+{"sid": 56, "stmt": "has_features_of(inflammatory_diarrhea,exudative_diarrhea)."}
+{"sid": 57, "stmt": "{ caused_by(inflammatory_diarrhea,bacterial_infection) }."}
+{"sid": 57, "stmt": "{ caused_by(inflammatory_diarrhea,viral_infection) }."}
+{"sid": 57, "stmt": "{ caused_by(inflammatory_diarrhea,parasitic_infection) }."}
+{"sid": 57, "stmt": "{ caused_by(inflammatory_diarrhea,autoimmune_problem) }."}
+{"sid": 57, "stmt": "example_of(inflammatory_bowel_disease,autoimmune_problem)."}
+{"sid": 58, "stmt": "{ caused_by(inflammatory_diarrhea,tuberculosis) }."}
+{"sid": 58, "stmt": "{ caused_by(inflammatory_diarrhea,colon_cancer) }."}
+{"sid": 58, "stmt": "{ caused_by(inflammatory_diarrhea,enteritis) }."}
+{"sid": 59, "stmt": "occurs_when(dysentery,visible_blood_in_stool)."}
+{"sid": 60, "stmt": "sign_of(blood_in_stool,bowel_tissue_invasion)."}
+{"sid": 61, "stmt": "symptom_of(dysentery,shigella)."}
+{"sid": 61, "stmt": "symptom_of(dysentery,entamoeba_histolytica)."}
+{"sid": 61, "stmt": "symptom_of(dysentery,salmonella)."}
+{"sid": 62, "stmt": "{ negative_impact(diarrheal_disease,development) }."}
+{"sid": 62, "stmt": "has_many(development,aspect,many)."}
+{"sid": 63, "stmt": "cause_of(any_cause,childhood_malnutrition)."}
+{"sid": 63, "stmt": "primary_cause(diarrhea,childhood_malnutrition)."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,bloody_diarrhea) }."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,diarrhea_with_high_fever) }."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,stool_bacteria) }."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,stool_parasite) }."}
+{"sid": 34, "stmt": "defined_by(diarrhea,who,more_stools_than_normal)."}
+{"sid": 34, "stmt": "comparison_basis(diarrhea,more_stools_than_normal,same_person)."}
+{"sid": 50, "stmt": "absorbability(high_fructose_food,more_absorbable)."}
+{"sid": 50, "stmt": "content(high_fructose_food,glucose,high)."}
+{"sid": 50, "stmt": "likelihood_of_diarrhea(high_fructose_food,less_likely)."}
+{"sid": 55, "stmt": "leads_to(mucosal_lining_damage,passive_loss,protein_rich_fluid)."}
+{"sid": 55, "stmt": "leads_to(brush_border_damage,passive_loss,protein_rich_fluid)."}
+{"sid": 59, "stmt": "also_known_as(inflammatory_diarrhea,dysentery)."}
+{"sid": 59, "stmt": "also_known_as(inflammatory_diarrhea,dysentery) :- visible_blood_in_stool."}
+{"sid": 63, "stmt": "notes(disease_control_priorities_project,reduces(early_childhood_malnutrition,physical_fitness,adults))."}
+{"sid": 63, "stmt": "notes(disease_control_priorities_project,reduces(early_childhood_malnutrition,work_productivity,adults))."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,bloody_diarrhea) }."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,diarrhea_with_high_fever) }."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,stool_bacteria) }."}
+{"sid": 22, "stmt": "{ recommended_for(antibiotic,stool_parasite) }."}
+{"sid": 34, "stmt": "defined_by(diarrhea,who,more_stools_than_normal)."}
+{"sid": 34, "stmt": "comparison_basis(diarrhea,more_stools_than_normal,same_person)."}
+{"sid": 50, "stmt": "absorbability(high_fructose_food,more_absorbable)."}
+{"sid": 50, "stmt": "content(high_fructose_food,glucose,high)."}
+{"sid": 50, "stmt": "likelihood_of_diarrhea(high_fructose_food,less_likely)."}
+{"sid": 55, "stmt": "leads_to(mucosal_lining_damage,passive_loss,protein_rich_fluid)."}
+{"sid": 55, "stmt": "leads_to(brush_border_damage,passive_loss,protein_rich_fluid)."}
+{"sid": 59, "stmt": "also_known_as(inflammatory_diarrhea,dysentery) :- visible_blood_in_stool."}
+{"sid": 63, "stmt": "notes(disease_control_priorities_project,early_childhood_malnutrition,reduces,physical_fitness,adults)."}
+{"sid": 63, "stmt": "notes(disease_control_priorities_project,early_childhood_malnutrition,reduces,work_productivity,adults)."}
+{"sid": 43, "stmt": "drawn_into(water,bowel,excessive)."}
+{"sid": 43, "stmt": "occurs(osmotic_diarrhea) :- drawn_into(water,bowel,excessive)."}

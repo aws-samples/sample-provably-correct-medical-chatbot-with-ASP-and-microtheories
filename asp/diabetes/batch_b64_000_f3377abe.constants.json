@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diabetes": "diabetes_mellitus",
+  "people_without_diabetes": "individuals_without_diabetes",
+  "individuals_with_diabetes": "people_with_diabetes"
+ },
+ "refused": [
+  "cardiovascular_disorder -> cardiovascular_disease: the check did not confirm they are the same thing (disorders of the cardiovascular system vs cardiovascular disease; the statements differ (complication vs risk multiplier))",
+  "medical_emergency -> emergency: the check did not confirm they are the same thing (medical emergency is a specific kind of emergency; the names are not interchangeable)",
+  "genetic_risk -> inherited_risk: the check did not confirm they are the same thing (genetic risk of diabetes vs inherited risk shown in twin studies; the sources differ in scope)"
+ ]
+}

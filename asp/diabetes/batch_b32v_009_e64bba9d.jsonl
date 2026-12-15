@@ -1,0 +1,100 @@
+{"sid": 288, "stmt": "diagnosed_earlier_in(high_genetic_risk_of_insulin_deficiency_and_unfavourable_fat_distribution,type_2_diabetes,\"about 8 years earlier\")."}
+{"sid": 288, "stmt": "diagnosed_at_lower_bmi(high_genetic_risk_of_insulin_deficiency_and_unfavourable_fat_distribution,type_2_diabetes,\"about 3 kg/m\u00b2 lower\")."}
+{"sid": 288, "stmt": "compared(high_genetic_risk_of_insulin_deficiency_and_unfavourable_fat_distribution,low_genetic_risk,type_2_diabetes_diagnosis)."}
+{"sid": 288, "stmt": "applies_to(study_of_british_pakistani_and_british_bangladeshi_participants,high_genetic_risk_of_insulin_deficiency_and_unfavourable_fat_distribution)."}
+{"sid": 289, "stmt": "differs_between(type_2_diabetes_risk,indigenous_peoples)."}
+{"sid": 290, "stmt": "date_of(australian_survey_data,\"2018-19\")."}
+{"sid": 290, "stmt": "age_standardised(australian_survey_data)."}
+{"sid": 290, "stmt": "likelihood_ratio(first_nations_adults,non_indigenous_adults,reporting_diabetes_or_high_blood_sugar,\"2.8 times\")."}
+{"sid": 290, "stmt": "prevalence(diabetes_or_high_blood_sugar,\"17%\",\"first_nations_adults_in_australia\")."}
+{"sid": 290, "stmt": "prevalence(diabetes_or_high_blood_sugar,\"6.1%\",\"non_indigenous_adults_in_australia\")."}
+{"sid": 290, "stmt": "more_likely_in(diabetes_or_high_blood_sugar,remote_areas)."}
+{"sid": 291, "stmt": "associated_with(socioeconomic_disadvantage,higher_diabetes_risk)."}
+{"sid": 291, "stmt": "proportion(settings,socioeconomic_disadvantage_associated_with_higher_risk,\"many\")."}
+{"sid": 292, "stmt": "found(meta_analysis_2011,lower_education_associated_with_higher_incidence_of_type_2_diabetes)."}
+{"sid": 292, "stmt": "found(meta_analysis_2011,lower_occupation_associated_with_higher_incidence_of_type_2_diabetes)."}
+{"sid": 292, "stmt": "found(meta_analysis_2011,lower_income_associated_with_higher_incidence_of_type_2_diabetes)."}
+{"sid": 292, "stmt": "date_of(meta_analysis,\"2011\")."}
+{"sid": 292, "stmt": "study_count(meta_analysis_2011,\"23 studies\")."}
+{"sid": 292, "stmt": "relative_risk(socioeconomic_disadvantage_indicators,type_2_diabetes,\"roughly 1.3 to 1.4\")."}
+{"sid": 292, "stmt": "evidence_level(data_from_low_and_middle_income_countries,\"limited\")."}
+{"sid": 293, "stmt": "{ consistent_relationship(socioeconomic_disadvantage,diabetes_risk) }."}
+{"sid": 293, "stmt": "-consistent_relationship(socioeconomic_disadvantage,diabetes_risk)."}
+{"sid": 293, "stmt": "found(systematic_review_china,lower_education_associated_with_higher_diabetes_prevalence)."}
+{"sid": 293, "stmt": "associated_with(lower_education,higher_diabetes_prevalence) :- not -associated_with(lower_education,higher_diabetes_prevalence)."}
+{"sid": 293, "stmt": "unclear_results(systematic_review_china,income)."}
+{"sid": 293, "stmt": "unclear_results(systematic_review_china,occupation)."}
+{"sid": 293, "stmt": "noted_by(systematic_review_china_authors,opposite_pattern_found_in_some_rapidly_developing_low_and_middle_income_countries)."}
+{"sid": 293, "stmt": "proportion(rapidly_developing_low_and_middle_income_countries,opposite_pattern_found,\"some\")."}
+{"sid": 294, "stmt": "differs_between(diabetes_patterns,men_and_women)."}
+{"sid": 294, "stmt": "differs_between(diabetes_patterns,regions)."}
+{"sid": 295, "stmt": "date_of(prevalence_data,\"2022\")."}
+{"sid": 295, "stmt": "similar_rates(diabetes_mellitus,women,men)."}
+{"sid": 295, "stmt": "prevalence(diabetes_mellitus,\"13.9%\",\"women_worldwide\")."}
+{"sid": 295, "stmt": "prevalence(diabetes_mellitus,\"14.3%\",\"men_worldwide\")."}
+{"sid": 295, "stmt": "proportion(high_income_western_countries,diabetes_prevalence_higher_in_men,\"most\")."}
+{"sid": 295, "stmt": "proportion(sub_saharan_africa_and_latin_america_and_caribbean,diabetes_prevalence_higher_in_women,\"most\")."}
+{"sid": 295, "stmt": "proportion(high_income_western_countries_and_latin_america_and_caribbean,treatment_coverage_higher_in_women,\"most\")."}
+{"sid": 295, "stmt": "proportion(sub_saharan_africa,treatment_coverage_higher_in_men,\"most\")."}
+{"sid": 296, "stmt": "found(review_2023,men_tend_to_be_diagnosed_with_type_2_diabetes_at_younger_age)."}
+{"sid": 296, "stmt": "found(review_2023,men_tend_to_be_diagnosed_with_type_2_diabetes_at_lower_bmi)."}
+{"sid": 296, "stmt": "diagnosed_younger_and_at_lower_bmi(men,type_2_diabetes) :- not -diagnosed_younger_and_at_lower_bmi(men,type_2_diabetes)."}
+{"sid": 296, "stmt": "date_of(review,\"2023\")."}
+{"sid": 296, "stmt": "greater_risk_than(women_with_type_2_diabetes_cardiovascular_disease_and_death_relative_risk,men_with_type_2_diabetes)."}
+{"sid": 296, "stmt": "greater_risk_than(men_absolute_cardiovascular_mortality,women_absolute_cardiovascular_mortality)."}
+{"sid": 296, "stmt": "less_likely_to_receive(women,guideline_recommended_cardiovascular_risk_reduction) :- not -less_likely_to_receive(women,guideline_recommended_cardiovascular_risk_reduction)."}
+{"sid": 296, "stmt": "less_likely_to_receive(younger_women,guideline_recommended_cardiovascular_risk_reduction) :- not -less_likely_to_receive(younger_women,guideline_recommended_cardiovascular_risk_reduction)."}
+{"sid": 296, "stmt": "strongest_effect(younger_women,less_likely_to_receive_guideline_recommended_cardiovascular_risk_reduction)."}
+{"sid": 297, "stmt": "prevalence_higher_in(diabetes_mellitus,racial_and_ethnic_minorities)."}
+{"sid": 297, "stmt": "compared(racial_and_ethnic_minorities,non_minority_individuals,diabetes_prevalence)."}
+{"sid": 298, "stmt": "chance_of_developing(type_2_diabetes,\"40%\",\"us_adults_overall\")."}
+{"sid": 298, "stmt": "chance_of_developing(type_2_diabetes,\"more than 50%\",\"hispanic_latino_adults\")."}
+{"sid": 299, "stmt": "more_likely_in(diabetes_diagnosis,african_americans)."}
+{"sid": 299, "stmt": "compared(african_americans,white_americans,diabetes_diagnosis)."}
+{"sid": 299, "stmt": "likelihood_ratio(african_americans,white_americans,diabetes_diagnosis,\"much more likely\")."}
+{"sid": 300, "stmt": "increased_risk_in(diabetes_mellitus,asians)."}
+{"sid": 300, "stmt": "develops_at_lower_bmi(asians,diabetes_mellitus)."}
+{"sid": 300, "stmt": "caused_by(diabetes_at_lower_bmi_in_asians,differences_in_visceral_fat_compared_to_other_races)."}
+{"sid": 301, "stmt": "{ develops_at_younger_age(asians,diabetes_mellitus) }."}
+{"sid": 301, "stmt": "{ develops_at_lower_body_fat(asians,diabetes_mellitus) }."}
+{"sid": 302, "stmt": "underreported_in(diabetes_mellitus,asian_american_people)."}
+{"sid": 302, "stmt": "undiagnosed_proportion(diabetes_mellitus,\"1 in 3\",\"asian_american_people\")."}
+{"sid": 302, "stmt": "undiagnosed_proportion(diabetes_mellitus,\"1 in 5\",\"national_average\")."}
+{"sid": 303, "stmt": "likelihood_ratio(people_with_diabetes_and_neuropathic_symptoms,people_with_diabetes_without_neuropathic_symptoms,unemployed,\"twice\")."}
+{"sid": 303, "stmt": "example_of(numbness_or_tingling_in_feet_or_hands,neuropathic_symptoms)."}
+{"sid": 304, "stmt": "date_of(er_visit_data,\"2010\")."}
+{"sid": 304, "stmt": "er_visit_rate(diabetes_related,\"526 per 10,000 population\",\"lowest_income_communities_us\")."}
+{"sid": 304, "stmt": "er_visit_rate(diabetes_related,\"236 per 10,000 population\",\"highest_income_communities_us\")."}
+{"sid": 304, "stmt": "greater_rate(lowest_income_communities_us,highest_income_communities_us,\"higher diabetes-related er visit rate\")."}
+{"sid": 305, "stmt": "proportion_of_cases(diabetes_related_er_visits_for_uninsured,\"approximately 9.4%\")."}
+{"sid": 306, "stmt": "worse_experience_with(women,diabetes_and_diabetes_care,men)."}
+{"sid": 307, "stmt": "experience_more(women,mental_health_issues_associated_with_diabetes)."}
+{"sid": 307, "stmt": "example_of(eating_disorders,mental_health_issues_associated_with_diabetes)."}
+{"sid": 308, "stmt": "likelihood_ratio(women,men,housebound_with_diabetes,\"three times\")."}
+{"sid": 308, "stmt": "caused_by(housebound_status_of_women_with_diabetes,societal_pressures_on_people_with_diabetes)."}
+{"sid": 309, "stmt": "seeks_more_medical_help(women,men)."}
+{"sid": 309, "stmt": "receives_less_help(women,men_of_same_race_and_economic_class)."}
+{"sid": 310, "stmt": "struggle_with(transgender_people,diabetes_care)."}
+{"sid": 310, "stmt": "reported(transgender_people,less_preferential_treatment_than_non_transgender_people)."}
+{"sid": 311, "stmt": "replaced(type_1_diabetes_term,childhood_onset_diabetes)."}
+{"sid": 311, "stmt": "replaced(type_1_diabetes_term,juvenile_diabetes)."}
+{"sid": 311, "stmt": "replaced(type_1_diabetes_term,insulin_dependent_diabetes_mellitus)."}
+{"sid": 311, "stmt": "proportion(former_terms,replaced_by_type_1_diabetes_term,\"several\")."}
+{"sid": 312, "stmt": "replaced(type_2_diabetes_term,adult_onset_diabetes)."}
+{"sid": 312, "stmt": "replaced(type_2_diabetes_term,obesity_related_diabetes)."}
+{"sid": 312, "stmt": "replaced(type_2_diabetes_term,noninsulin_dependent_diabetes_mellitus)."}
+{"sid": 312, "stmt": "proportion(former_terms,replaced_by_type_2_diabetes_term,\"several\")."}
+{"sid": 313, "stmt": "-agreed_standard_nomenclature(diabetes_types_beyond_type_1_and_type_2)."}
+{"sid": 314, "stmt": "{ known_as(diabetes_mellitus,sugar_diabetes) }."}
+{"sid": 314, "stmt": "used_to(sugar_diabetes,differentiate_diabetes_mellitus_from_diabetes_insipidus)."}
+{"sid": 315, "stmt": "-related(diabetes_insipidus,diabetes_mellitus)."}
+{"sid": 315, "stmt": "is_a(diabetes_insipidus,disease)."}
+{"sid": 315, "stmt": "{ mimics(diabetes_insipidus,diabetes_mellitus) }."}
+{"sid": 316, "stmt": "{ occurs_in(diabetes_mellitus,mammals) }."}
+{"sid": 316, "stmt": "{ occurs_in(diabetes_mellitus,reptiles) }."}
+{"sid": 317, "stmt": "-develops(birds,diabetes_mellitus)."}
+{"sid": 317, "stmt": "caused_by(birds_not_developing_diabetes,unusually_high_tolerance_for_elevated_blood_glucose)."}
+{"sid": 318, "stmt": "{ develops(amphibians,diabetes_mellitus) }."}
+{"sid": 318, "stmt": "evidence_level(amphibians_ability_to_develop_diabetes,\"some indication\")."}
+{"sid": 319, "stmt": "occurs_in(diabetes_mellitus,dogs) :- not -occurs_in(diabetes_mellitus,dogs)."}
+{"sid": 319, "stmt": "occurs_in(diabetes_mellitus,cats) :- not -occurs_in(diabetes_mellitus,cats)."}

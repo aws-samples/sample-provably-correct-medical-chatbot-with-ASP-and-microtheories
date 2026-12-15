@@ -1,0 +1,212 @@
+{"sid": 0, "stmt": "is_a(chronic_obstructive_pulmonary_disease,lung_condition)."}
+{"sid": 0, "stmt": "duration_type(chronic_obstructive_pulmonary_disease,long_term)."}
+{"sid": 0, "stmt": "makes_harder(chronic_obstructive_pulmonary_disease,breathing,progressively)."}
+{"sid": 0, "stmt": "abbreviation(copd,chronic_obstructive_pulmonary_disease)."}
+{"sid": 1, "stmt": "occurs_when(chronic_obstructive_pulmonary_disease,damaged,airways)."}
+{"sid": 1, "stmt": "occurs_when(chronic_obstructive_pulmonary_disease,damaged,lung_tissue)."}
+{"sid": 1, "stmt": "leads_to(damage_to_lungs,airflow,reduced)."}
+{"sid": 1, "stmt": "leads_to(damage_to_lungs,oxygen_exchange_efficiency,reduced)."}
+{"sid": 2, "stmt": "develops(chronic_obstructive_pulmonary_disease,gradually)."}
+{"sid": 2, "stmt": "-curable(chronic_obstructive_pulmonary_disease,currently)."}
+{"sid": 2, "stmt": "{ helps_control(treatment,symptom) }."}
+{"sid": 2, "stmt": "{ helps_control(lifestyle_change,symptom) }."}
+{"sid": 2, "stmt": "{ slows(treatment,disease_progression) }."}
+{"sid": 2, "stmt": "{ slows(lifestyle_change,disease_progression) }."}
+{"sid": 3, "stmt": "recommended(early_diagnosis,chronic_obstructive_pulmonary_disease)."}
+{"sid": 3, "stmt": "recommended(prompt_treatment,chronic_obstructive_pulmonary_disease)."}
+{"sid": 4, "stmt": "includes(chronic_obstructive_pulmonary_disease,chronic_bronchitis)."}
+{"sid": 4, "stmt": "includes(chronic_obstructive_pulmonary_disease,emphysema)."}
+{"sid": 4, "stmt": "related(chronic_bronchitis,emphysema)."}
+{"sid": 5, "stmt": "involves(chronic_bronchitis,inflammation,airways)."}
+{"sid": 5, "stmt": "duration_type(inflammation,ongoing)."}
+{"sid": 5, "stmt": "causes(chronic_bronchitis,mucus_production,excess)."}
+{"sid": 5, "stmt": "causes(chronic_bronchitis,cough,present)."}
+{"sid": 5, "stmt": "causes(chronic_bronchitis,chest_discomfort,present)."}
+{"sid": 6, "stmt": "involves(emphysema,damage,air_sacs)."}
+{"sid": 6, "stmt": "size(air_sacs,small)."}
+{"sid": 6, "stmt": "reduces(emphysema,oxygen_transfer_to_bloodstream,lungs)."}
+{"sid": 8, "stmt": "{ triggers(viral_infection,acute_flare_up) }."}
+{"sid": 8, "stmt": "{ triggers(bacterial_infection,acute_flare_up) }."}
+{"sid": 8, "stmt": "{ triggers(irritant_exposure,acute_flare_up) }."}
+{"sid": 10, "stmt": "{ develops_due_to(chronic_obstructive_pulmonary_disease,multiple_factors) }."}
+{"sid": 10, "stmt": "develops_due_to(chronic_obstructive_pulmonary_disease,long_term_irritant_exposure) :- not -develops_due_to(chronic_obstructive_pulmonary_disease,long_term_irritant_exposure)."}
+{"sid": 11, "stmt": "strongest_risk_factor(tobacco_smoke,chronic_obstructive_pulmonary_disease)."}
+{"sid": 11, "stmt": "strongest_risk_factor(air_pollution,chronic_obstructive_pulmonary_disease)."}
+{"sid": 11, "stmt": "strongest_risk_factor(workplace_dust,chronic_obstructive_pulmonary_disease)."}
+{"sid": 11, "stmt": "strongest_risk_factor(workplace_chemical_fumes,chronic_obstructive_pulmonary_disease)."}
+{"sid": 12, "stmt": "primary_risk_factor(fuel_smoke,chronic_obstructive_pulmonary_disease,some_places)."}
+{"sid": 12, "stmt": "used_for(fuel_smoke_source,cooking)."}
+{"sid": 12, "stmt": "used_for(fuel_smoke_source,heating)."}
+{"sid": 12, "stmt": "particularly_affects(fuel_smoke,women)."}
+{"sid": 12, "stmt": "particularly_affects(fuel_smoke,young_children)."}
+{"sid": 13, "stmt": "{ increases_risk_later(respiratory_infection_early_life,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 13, "stmt": "{ increases_risk_later(poor_nutrition_early_life,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 13, "stmt": "{ increases_risk_later(physical_inactivity_early_life,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 13, "stmt": "affects(early_life_factor,lung_development)."}
+{"sid": 14, "stmt": "{ plays_role(genetics,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 15, "stmt": "confirms_diagnosis(lung_function_test,chronic_obstructive_pulmonary_disease) :- not -confirms_diagnosis(lung_function_test,chronic_obstructive_pulmonary_disease)."}
+{"sid": 16, "stmt": "-curable(chronic_obstructive_pulmonary_disease,currently)."}
+{"sid": 17, "stmt": "common_treatment(inhaled_medication,chronic_obstructive_pulmonary_disease)."}
+{"sid": 17, "stmt": "common_treatment(pulmonary_rehabilitation,chronic_obstructive_pulmonary_disease)."}
+{"sid": 17, "stmt": "common_treatment(oxygen_therapy,chronic_obstructive_pulmonary_disease)."}
+{"sid": 17, "stmt": "used_to(inhaled_medication,open_airways)."}
+{"sid": 17, "stmt": "used_to(pulmonary_rehabilitation,improve_fitness)."}
+{"sid": 17, "stmt": "used_to(pulmonary_rehabilitation,improve_breathing_control)."}
+{"sid": 19, "stmt": "affected_count(chronic_obstructive_pulmonary_disease,worldwide,213,million,2021)."}
+{"sid": 19, "stmt": "approximately(affected_count_2021)."}
+{"sid": 20, "stmt": "occurs_in(chronic_obstructive_pulmonary_disease,people,age(above,35,years)) :- not -occurs_in(chronic_obstructive_pulmonary_disease,people,age(above,35,years))."}
+{"sid": 20, "stmt": "occurs_in(chronic_obstructive_pulmonary_disease,people,age(at_least,40,years)) :- not -occurs_in(chronic_obstructive_pulmonary_disease,people,age(at_least,40,years))."}
+{"sid": 20, "stmt": "increases_with(risk,chronic_obstructive_pulmonary_disease,age)."}
+{"sid": 21, "stmt": "cause_of_death_rank(chronic_obstructive_pulmonary_disease,4,2021)."}
+{"sid": 21, "stmt": "share_of_deaths(chronic_obstructive_pulmonary_disease,5,percent,2021)."}
+{"sid": 21, "stmt": "approximately(share_of_deaths_2021)."}
+{"sid": 24, "stmt": "defines(gold,chronic_obstructive_pulmonary_disease,lung_condition)."}
+{"sid": 24, "stmt": "has_cause(chronic_obstructive_pulmonary_disease,multiple_causes)."}
+{"sid": 24, "stmt": "characterized_by(chronic_obstructive_pulmonary_disease,shortness_of_breath)."}
+{"sid": 24, "stmt": "characterized_by(chronic_obstructive_pulmonary_disease,cough)."}
+{"sid": 24, "stmt": "characterized_by(chronic_obstructive_pulmonary_disease,mucus)."}
+{"sid": 24, "stmt": "duration_type(respiratory_symptom,long_lasting)."}
+{"sid": 24, "stmt": "{ flares_up(respiratory_symptom,intermittently) }."}
+{"sid": 25, "stmt": "example_of(bronchitis,airway_impairment)."}
+{"sid": 25, "stmt": "example_of(bronchiolitis,airway_impairment)."}
+{"sid": 25, "stmt": "example_of(emphysema,air_sac_impairment)."}
+{"sid": 25, "stmt": "causes(airway_impairment,airflow_obstruction,persistent)."}
+{"sid": 25, "stmt": "progressive(airflow_obstruction) :- not -progressive(airflow_obstruction)."}
+{"sid": 26, "stmt": "cardinal_symptom(shortness_of_breath,chronic_obstructive_pulmonary_disease)."}
+{"sid": 26, "stmt": "duration_type(shortness_of_breath,chronic)."}
+{"sid": 26, "stmt": "progressive(shortness_of_breath)."}
+{"sid": 27, "stmt": "most_distressing_symptom(breathlessness,chronic_obstructive_pulmonary_disease) :- not -most_distressing_symptom(breathlessness,chronic_obstructive_pulmonary_disease)."}
+{"sid": 27, "stmt": "causes(breathlessness,anxiety)."}
+{"sid": 27, "stmt": "causes(breathlessness,disability_level)."}
+{"sid": 28, "stmt": "associated_with(wheezing,breathlessness,chronic_obstructive_pulmonary_disease)."}
+{"sid": 28, "stmt": "associated_with(chest_tightness,breathlessness,chronic_obstructive_pulmonary_disease)."}
+{"sid": 28, "stmt": "{ varies(wheezing,during_day) }."}
+{"sid": 28, "stmt": "{ varies(wheezing,between_days) }."}
+{"sid": 28, "stmt": "{ varies(chest_tightness,during_day) }."}
+{"sid": 28, "stmt": "{ varies(chest_tightness,between_days) }."}
+{"sid": 28, "stmt": "-always_present(wheezing)."}
+{"sid": 28, "stmt": "-always_present(chest_tightness)."}
+{"sid": 29, "stmt": "follows(chest_tightness,exertion) :- not -follows(chest_tightness,exertion)."}
+{"sid": 30, "stmt": "{ adopts_posture(person_in_distress,tripod_position) }."}
+{"sid": 31, "stmt": "{ decreases(tripod_position,breathlessness) }."}
+{"sid": 31, "stmt": "mechanism(tripod_position,stabilizing_shoulder_girdle)."}
+{"sid": 31, "stmt": "mechanism(tripod_position,lifting_shoulder_girdle)."}
+{"sid": 32, "stmt": "{ improves(pursed_lip_breathing,shortness_of_breath) }."}
+{"sid": 33, "stmt": "causes(shortness_of_breath,reduced_physical_activity) :- not -causes(shortness_of_breath,reduced_physical_activity)."}
+{"sid": 33, "stmt": "associated_with(low_physical_activity,worse_outcomes)."}
+{"sid": 36, "stmt": "first_symptom(chronic_cough,chronic_obstructive_pulmonary_disease) :- not -first_symptom(chronic_cough,chronic_obstructive_pulmonary_disease)."}
+{"sid": 36, "stmt": "{ brings_up(chronic_cough,sputum) }."}
+{"sid": 36, "stmt": "synonym(sputum,mucus)."}
+{"sid": 36, "stmt": "synonym(sputum,phlegm)."}
+{"sid": 36, "stmt": "description(sputum,thick_slippery_fluid)."}
+{"sid": 37, "stmt": "{ intermittent(coughing_up_mucus) }."}
+{"sid": 37, "stmt": "{ difficult_to_evaluate(coughing_up_mucus) }."}
+{"sid": 38, "stmt": "proportion_of_cases(productive_cough,chronic_obstructive_pulmonary_disease,below,30,percent)."}
+{"sid": 39, "stmt": "{ develops_without(limited_airflow,cough,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 40, "stmt": "worse_in(symptom,morning) :- not -worse_in(symptom,morning)."}
+{"sid": 41, "stmt": "{ swallowed(mucus) }."}
+{"sid": 41, "stmt": "{ spat_out(mucus) }."}
+{"sid": 41, "stmt": "depends_on(mucus_handling,social_factor)."}
+{"sid": 41, "stmt": "depends_on(mucus_handling,cultural_factor)."}
+{"sid": 42, "stmt": "{ results_from(chronic_productive_cough,excess_mucus_release) }."}
+{"sid": 43, "stmt": "defined_as(chronic_bronchitis,chronic_productive_cough_duration(above,3,months,yearly,at_least,2,years))."}
+{"sid": 44, "stmt": "{ occurs_before(chronic_bronchitis,restricted_airflow_diagnosis) }."}
+{"sid": 47, "stmt": "is_a(acute_exacerbation,flare_up)."}
+{"sid": 47, "stmt": "duration(acute_exacerbation,between,several_days,2,weeks)."}
+{"sid": 48, "stmt": "involves(symptom_worsening,increased_breathlessness)."}
+{"sid": 48, "stmt": "involves(symptom_worsening,increased_mucus_volume)."}
+{"sid": 48, "stmt": "involves(symptom_worsening,changed_mucus_character)."}
+{"sid": 48, "stmt": "involves(symptom_worsening,changed_cough)."}
+{"sid": 48, "stmt": "involves(symptom_worsening,changed_wheeze)."}
+{"sid": 49, "stmt": "commonly_found(air_trapping,chronic_obstructive_pulmonary_disease)."}
+{"sid": 49, "stmt": "description(air_trapping,difficulty_breathing_out_fully)."}
+{"sid": 50, "stmt": "associated_with(acute_exacerbation,inflammation) :- not -associated_with(acute_exacerbation,inflammation)."}
+{"sid": 50, "stmt": "caused_by(inflammation,viral_infection)."}
+{"sid": 50, "stmt": "caused_by(inflammation,bacterial_infection)."}
+{"sid": 50, "stmt": "caused_by(inflammation,environmental_irritation)."}
+{"sid": 51, "stmt": "share_of_flare_ups(viral_infection,70,percent)."}
+{"sid": 51, "stmt": "example_of(common_cold,viral_infection)."}
+{"sid": 52, "stmt": "occurs_in(cold,winter) :- not -occurs_in(cold,winter)."}
+{"sid": 52, "stmt": "{ occurs_in(cold,any_time) }."}
+{"sid": 53, "stmt": "second_most_frequent_trigger(bacterial_respiratory_infection,flare_up)."}
+{"sid": 53, "stmt": "example_of(haemophilus_influenzae,bacterial_respiratory_infection)."}
+{"sid": 53, "stmt": "example_of(pseudomonas_aeruginosa,bacterial_respiratory_infection)."}
+{"sid": 53, "stmt": "example_of(streptococcus_pneumoniae,bacterial_respiratory_infection)."}
+{"sid": 54, "stmt": "{ occurs_with(bacterial_infection,viral_infection) }."}
+{"sid": 54, "stmt": "{ secondary_to(bacterial_infection,viral_infection) }."}
+{"sid": 55, "stmt": "{ triggers(smoking_exposure,acute_flare_up) }."}
+{"sid": 55, "stmt": "{ triggers(solid_fuel_use,acute_flare_up) }."}
+{"sid": 55, "stmt": "{ triggers(air_pollution,acute_flare_up) }."}
+{"sid": 56, "stmt": "{ exposure_type(tobacco_smoke,active) }."}
+{"sid": 56, "stmt": "{ exposure_type(tobacco_smoke,passive) }."}
+{"sid": 57, "stmt": "increasing_risk(wildfire_smoke,many_parts_of_world)."}
+{"sid": 57, "stmt": "caused_by(increase_in_wildfire_smoke,climate_change)."}
+{"sid": 58, "stmt": "more_effective_protection(particulate_mask,dust_mask)."}
+{"sid": 58, "stmt": "used_against(particulate_mask,wildfire_fine_particles)."}
+{"sid": 59, "stmt": "recommends(government_of_canada,well_fitting_particulate_mask)."}
+{"sid": 59, "stmt": "recommends(government_of_australia,well_fitting_particulate_mask)."}
+{"sid": 59, "stmt": "regarding(recommendation,forest_fire)."}
+{"sid": 60, "stmt": "higher_risk(flare_up,women)."}
+{"sid": 60, "stmt": "measured_by(severity,lung_function_test)."}
+{"sid": 60, "stmt": "higher_risk(flare_up,chronic_bronchitis)."}
+{"sid": 60, "stmt": "higher_risk(flare_up,gastroesophageal_reflux)."}
+{"sid": 60, "stmt": "higher_risk(flare_up,pulmonary_hypertension)."}
+{"sid": 60, "stmt": "higher_risk(flare_up,pulmonary_embolism)."}
+{"sid": 61, "stmt": "associated_with(flare_up_frequency(at_least,2,yearly),worse_disease_progression)."}
+{"sid": 61, "stmt": "classed_as(flare_up_frequency(at_least,2,yearly),frequent_exacerbator)."}
+{"sid": 62, "stmt": "associated_with(more_flare_ups,lung_function_decline,more_rapid)."}
+{"sid": 62, "stmt": "associated_with(more_flare_ups,quality_of_life,lower)."}
+{"sid": 62, "stmt": "associated_with(more_flare_ups,morbidity,higher)."}
+{"sid": 62, "stmt": "associated_with(more_flare_ups,mortality,higher)."}
+{"sid": 63, "stmt": "linked_to(frailty,more_flare_ups)."}
+{"sid": 63, "stmt": "linked_to(frailty,hospitalization)."}
+{"sid": 63, "stmt": "context(frailty,ageing)."}
+{"sid": 7, "stmt": "proportion(copd_patient,shortness_of_breath,many)."}
+{"sid": 7, "stmt": "proportion(copd_patient,persistent_cough,many)."}
+{"sid": 7, "stmt": "proportion(copd_patient,wheezing,many)."}
+{"sid": 7, "stmt": "proportion(copd_patient,reduced_exercise_tolerance,many)."}
+{"sid": 8, "stmt": "{ severity(copd_symptom,more_severe,acute_flare_up) }."}
+{"sid": 9, "stmt": "has_symptom_combination(copd_patient) :- not -has_symptom_combination(copd_patient)."}
+{"sid": 9, "stmt": "has_additional_health_issues(copd_patient) :- not -has_additional_health_issues(copd_patient)."}
+{"sid": 15, "stmt": "measures(lung_function_test,air_movement)."}
+{"sid": 15, "stmt": "measures(lung_function_test,air_movement_direction,into_lungs)."}
+{"sid": 15, "stmt": "measures(lung_function_test,air_movement_direction,out_of_lungs)."}
+{"sid": 16, "stmt": "{ improves(copd_treatment,quality_of_life,significantly) }."}
+{"sid": 17, "stmt": "used_for(oxygen_therapy,copd_patient)."}
+{"sid": 17, "stmt": "severity(copd_patient,advanced)."}
+{"sid": 18, "stmt": "strongly_recommended(quitting_smoking,copd_patient)."}
+{"sid": 18, "stmt": "strongly_recommended(reducing_irritant_exposure,copd_patient)."}
+{"sid": 22, "stmt": "share_of_deaths_in(chronic_obstructive_pulmonary_disease,age(below,70,years),low_income_countries,at_least,90,percent)."}
+{"sid": 22, "stmt": "share_of_deaths_in(chronic_obstructive_pulmonary_disease,age(below,70,years),middle_income_countries,at_least,90,percent)."}
+{"sid": 23, "stmt": "projected(copd_deaths,increase,further)."}
+{"sid": 23, "stmt": "projected_because(copd_deaths,continued_risk_factor_exposure)."}
+{"sid": 23, "stmt": "projected_because(copd_deaths,ageing_population)."}
+{"sid": 25, "stmt": "caused_by(copd_symptom,airway_impairment)."}
+{"sid": 25, "stmt": "caused_by(copd_symptom,air_sac_impairment)."}
+{"sid": 30, "stmt": "posture_feature(tripod_position,sitting)."}
+{"sid": 30, "stmt": "posture_feature(tripod_position,leaning_forward)."}
+{"sid": 30, "stmt": "posture_feature(tripod_position,hands_on_knees)."}
+{"sid": 32, "stmt": "{ breathes_through(copd_patient,pursed_lips) }."}
+{"sid": 32, "stmt": "severity(copd_patient,advanced)."}
+{"sid": 34, "stmt": "has_before_treatment(copd_patient,increased_breathlessness) :- not -has_before_treatment(copd_patient,increased_breathlessness)."}
+{"sid": 34, "stmt": "has_before_treatment(copd_patient,frequent_colds) :- not -has_before_treatment(copd_patient,frequent_colds)."}
+{"sid": 35, "stmt": "{ symptom(constant_tiredness,copd,severe) }."}
+{"sid": 35, "stmt": "{ symptom(weight_loss,copd,severe) }."}
+{"sid": 35, "stmt": "{ symptom(muscle_loss,copd,severe) }."}
+{"sid": 35, "stmt": "{ symptom(anorexia,copd,severe) }."}
+{"sid": 35, "stmt": "{ symptom(constant_tiredness,copd,very_severe) }."}
+{"sid": 35, "stmt": "{ symptom(weight_loss,copd,very_severe) }."}
+{"sid": 35, "stmt": "{ symptom(muscle_loss,copd,very_severe) }."}
+{"sid": 35, "stmt": "{ symptom(anorexia,copd,very_severe) }."}
+{"sid": 45, "stmt": "under_reports(copd_patient,symptom) :- not -under_reports(copd_patient,symptom)."}
+{"sid": 45, "stmt": "{ assumes(copd_patient,short_term_irritation) }."}
+{"sid": 45, "stmt": "-assumes(copd_patient,lung_function_change)."}
+{"sid": 46, "stmt": "{ leads_to(vigorous_coughing,rib_fracture,severe_copd) }."}
+{"sid": 46, "stmt": "{ leads_to(vigorous_coughing,brief_unconsciousness,severe_copd) }."}
+{"sid": 47, "stmt": "description(acute_exacerbation,sudden_worsening)."}
+{"sid": 47, "stmt": "description(acute_exacerbation,worsening_of_symptoms)."}
+{"sid": 47, "stmt": "description(acute_exacerbation,worsening_of_signs)."}
+{"sid": 58, "stmt": "recommends(us_epa,well_fitting_particulate_mask)."}
+{"sid": 60, "stmt": "higher_risk(flare_up,prior_flare_up_group)."}
+{"sid": 60, "stmt": "prior_flare_ups(prior_flare_up_group,last_year,at_least,1)."}
+{"sid": 60, "stmt": "higher_risk(flare_up,severe_copd)."}

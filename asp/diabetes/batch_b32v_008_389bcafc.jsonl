@@ -1,0 +1,125 @@
+{"sid": 256, "stmt": "evident_from(urine_of_diabetic_patients_is_not_salt,chymists_experiments)."}
+{"sid": 256, "stmt": "causes(mingling_salts_of_different_kind_with_acid,sharpness_of_both_rebated_or_lost)."}
+{"sid": 256, "stmt": "example_of(fixed_salt,salt_of_different_kind)."}
+{"sid": 256, "stmt": "example_of(volatile_salt,salt_of_different_kind)."}
+{"sid": 256, "stmt": "reason_for(urine_deprived_of_salt_taste,mingling_salts_of_different_kind_with_acid)."}
+{"sid": 256, "stmt": "-has_salt_taste(urine,diabetes_mellitus)."}
+{"sid": 256, "stmt": "-reason_to_wonder(urine_of_diabetic_patients_is_not_salt)."}
+{"sid": 257, "stmt": "difficult_to_demonstrate(why_urine_of_diabetic_patients_is_sweet_like_honey)."}
+{"sid": 257, "stmt": "has_sweet_taste(urine,diabetes_mellitus)."}
+{"sid": 257, "stmt": "resembles(urine_sweetness_in_diabetes_mellitus,sugar)."}
+{"sid": 257, "stmt": "resembles(urine_sweetness_in_diabetes_mellitus,honey)."}
+{"sid": 258, "stmt": "stated_by(willis_quotation,thomas_willis)."}
+{"sid": 258, "stmt": "date_of(willis_quotation,\"1684\")."}
+{"sid": 259, "stmt": "earliest_surviving_work_with_detailed_reference_to(aretaeus_of_cappadocia,diabetes_mellitus)."}
+{"sid": 259, "stmt": "date_of(aretaeus_of_cappadocia,\"2nd or early 3rd century CE\")."}
+{"sid": 260, "stmt": "described(aretaeus_of_cappadocia,symptoms_of_diabetes_mellitus)."}
+{"sid": 260, "stmt": "described(aretaeus_of_cappadocia,course_of_diabetes_mellitus)."}
+{"sid": 260, "stmt": "attributed_to(aretaeus_of_cappadocia,diabetes_mellitus,moisture)."}
+{"sid": 260, "stmt": "attributed_to(aretaeus_of_cappadocia,diabetes_mellitus,coldness)."}
+{"sid": 260, "stmt": "reflects_belief_in(aretaeus_of_cappadocia_attribution,pneumatic_school_of_medicine)."}
+{"sid": 261, "stmt": "hypothesized_correlation(aretaeus_of_cappadocia,diabetes_mellitus,other_diseases)."}
+{"sid": 261, "stmt": "discussed(aretaeus_of_cappadocia,differential_diagnosis_from_snakebite)."}
+{"sid": 261, "stmt": "provokes(snakebite,excessive_thirst)."}
+{"sid": 262, "stmt": "remained_unknown_in(work_of_aretaeus_of_cappadocia,the_west)."}
+{"sid": 262, "stmt": "remained_unknown_until(work_of_aretaeus_of_cappadocia,\"1552\")."}
+{"sid": 262, "stmt": "published_in(first_latin_edition_of_work_of_aretaeus_of_cappadocia,venice)."}
+{"sid": 262, "stmt": "date_of(first_latin_edition_of_work_of_aretaeus_of_cappadocia,\"1552\")."}
+{"sid": 263, "stmt": "identified_by(two_types_of_diabetes_as_separate_conditions,indian_physicians_sushruta_and_charaka)."}
+{"sid": 263, "stmt": "date_of(identification_of_two_types_of_diabetes,\"400-500 CE\")."}
+{"sid": 263, "stmt": "first_time(identification_of_two_types_of_diabetes_as_separate_conditions)."}
+{"sid": 263, "stmt": "associated_with(first_type_of_diabetes,youth)."}
+{"sid": 263, "stmt": "associated_with(second_type_of_diabetes,being_overweight)."}
+{"sid": 264, "stmt": "-developed_until(effective_treatment_for_diabetes_mellitus,\"early part of the 20th century\")."}
+{"sid": 264, "stmt": "isolated_and_purified(frederick_banting_and_charles_best,insulin)."}
+{"sid": 264, "stmt": "nationality(frederick_banting_and_charles_best,canadian)."}
+{"sid": 264, "stmt": "date_of(isolation_and_purification_of_insulin,\"1921 and 1922\")."}
+{"sid": 265, "stmt": "followed_by(isolation_and_purification_of_insulin,development_of_npenergy_placeholder)."}
+{"sid": 265, "stmt": "date_of(development_of_npenergy_placeholder,\"1940s\")."}
+{"sid": 265, "stmt": "is_a(npenergy_placeholder,long_acting_insulin)."}
+{"sid": 266, "stmt": "derived_from(word_diabetes,latin_diabetes)."}
+{"sid": 266, "stmt": "derived_from(latin_diabetes,ancient_greek_diabetes)."}
+{"sid": 266, "stmt": "means(ancient_greek_diabetes,\"a passer through; a siphon\")."}
+{"sid": 267, "stmt": "used_term(aretaeus_of_cappadocia,diabetes)."}
+{"sid": 267, "stmt": "means(diabetes_as_used_by_aretaeus_of_cappadocia,excessive_discharge_of_urine)."}
+{"sid": 267, "stmt": "date_of(aretaeus_of_cappadocia,\"2nd century CE\")."}
+{"sid": 268, "stmt": "derived_from(word_diabetes,greek_diabainein)."}
+{"sid": 268, "stmt": "means(greek_diabainein,\"to pass through\")."}
+{"sid": 268, "stmt": "composed_of(greek_diabainein,dia)."}
+{"sid": 268, "stmt": "composed_of(greek_diabainein,bainein)."}
+{"sid": 268, "stmt": "means(dia,\"through\")."}
+{"sid": 268, "stmt": "means(bainein,\"to go\")."}
+{"sid": 269, "stmt": "first_recorded_in(word_diabetes,english_form_diabete)."}
+{"sid": 269, "stmt": "date_of(first_english_record_of_diabetes,\"around 1425\")."}
+{"sid": 269, "stmt": "recorded_in(first_english_record_of_diabetes,medical_text)."}
+{"sid": 270, "stmt": "derived_from(word_mellitus,classical_latin_mellitus)."}
+{"sid": 270, "stmt": "means(classical_latin_mellitus,\"sweetened with honey\")."}
+{"sid": 270, "stmt": "means(classical_latin_mellitus,\"honey-sweet\")."}
+{"sid": 270, "stmt": "root_of(mel,classical_latin_mellitus)."}
+{"sid": 270, "stmt": "means(mel,\"honey\")."}
+{"sid": 270, "stmt": "means(mel,\"sweetness\")."}
+{"sid": 270, "stmt": "means(mel,\"pleasant thing\")."}
+{"sid": 270, "stmt": "suffixed_with(mel,itus)."}
+{"sid": 270, "stmt": "is_a(itus,adjective_forming_suffix)."}
+{"sid": 270, "stmt": "similar_to(itus,english_suffix_ish)."}
+{"sid": 270, "stmt": "similar_to(itus,english_suffix_al)."}
+{"sid": 270, "stmt": "similar_to(itus,english_suffix_ite)."}
+{"sid": 271, "stmt": "added_mellitus_to_diabetes(thomas_willis,\"1675\")."}
+{"sid": 271, "stmt": "noticed(thomas_willis,honey_sweet_taste_of_urine_in_diabetes_mellitus)."}
+{"sid": 271, "stmt": "means(glycosuria,honey_sweet_taste_of_urine)."}
+{"sid": 271, "stmt": "contrasted_with(mellitus,insipidus)."}
+{"sid": 271, "stmt": "means(insipidus,\"tasteless\")."}
+{"sid": 271, "stmt": "noticed_by(honey_sweet_taste_of_diabetic_urine,ancient_greeks)."}
+{"sid": 271, "stmt": "noticed_by(honey_sweet_taste_of_diabetic_urine,ancient_chinese)."}
+{"sid": 271, "stmt": "noticed_by(honey_sweet_taste_of_diabetic_urine,ancient_egyptians)."}
+{"sid": 271, "stmt": "noticed_by(honey_sweet_taste_of_diabetic_urine,ancient_indians)."}
+{"sid": 271, "stmt": "noticed_prior_to(honey_sweet_taste_of_diabetic_urine,\"millennia before Willis\")."}
+{"sid": 272, "stmt": "result_of(st_vincent_declaration,international_efforts_to_improve_care_of_people_with_diabetes)."}
+{"sid": 272, "stmt": "date_of(st_vincent_declaration,\"1989\")."}
+{"sid": 273, "stmt": "important_for(improving_care_of_people_with_diabetes,quality_of_life)."}
+{"sid": 273, "stmt": "important_for(improving_care_of_people_with_diabetes,life_expectancy)."}
+{"sid": 273, "stmt": "important_for(improving_care_of_people_with_diabetes,economic_reasons)."}
+{"sid": 273, "stmt": "major_drain_on(expenses_due_to_diabetes,health_resources)."}
+{"sid": 273, "stmt": "major_drain_on(expenses_due_to_diabetes,productivity_related_resources)."}
+{"sid": 273, "stmt": "affects(expenses_due_to_diabetes,healthcare_systems)."}
+{"sid": 273, "stmt": "affects(expenses_due_to_diabetes,governments)."}
+{"sid": 274, "stmt": "established(several_countries,national_diabetes_programmes)."}
+{"sid": 274, "stmt": "used_to(national_diabetes_programmes,improve_treatment_of_diabetes_mellitus)."}
+{"sid": 274, "stmt": "proportion(national_diabetes_programmes,more_and_less_successful,\"several\")."}
+{"sid": 275, "stmt": "means(diabetes_stigma,negative_attitudes_against_people_with_diabetes)."}
+{"sid": 275, "stmt": "means(diabetes_stigma,judgment_against_people_with_diabetes)."}
+{"sid": 275, "stmt": "means(diabetes_stigma,discrimination_against_people_with_diabetes)."}
+{"sid": 275, "stmt": "means(diabetes_stigma,prejudice_against_people_with_diabetes)."}
+{"sid": 276, "stmt": "caused_by(diabetes_stigma,idea_that_diabetes_resulted_from_poor_lifestyle_and_unhealthy_food_choices) :- not -caused_by(diabetes_stigma,idea_that_diabetes_resulted_from_poor_lifestyle_and_unhealthy_food_choices)."}
+{"sid": 276, "stmt": "applies_to(idea_that_diabetes_resulted_from_poor_lifestyle,type_2_diabetes)."}
+{"sid": 276, "stmt": "-considered(idea_that_diabetes_resulted_from_genetics_and_social_determinants_of_health,diabetes_stigma)."}
+{"sid": 277, "stmt": "seen_in(diabetes_stigma,different_cultures_and_contexts)."}
+{"sid": 278, "stmt": "scenario_of(diabetes_stigma,diabetes_status_affecting_marriage_proposals)."}
+{"sid": 278, "stmt": "scenario_of(diabetes_stigma,diabetes_status_affecting_workplace_employment)."}
+{"sid": 278, "stmt": "scenario_of(diabetes_stigma,diabetes_status_affecting_social_standing_in_communities)."}
+{"sid": 279, "stmt": "seen_internally(diabetes_stigma,people_with_diabetes)."}
+{"sid": 279, "stmt": "{ has_negative_beliefs_about_themselves(people_with_diabetes) }."}
+{"sid": 280, "stmt": "associated_with(self_stigma,higher_diabetes_specific_distress) :- not -associated_with(self_stigma,higher_diabetes_specific_distress)."}
+{"sid": 280, "stmt": "associated_with(self_stigma,lower_self_efficacy) :- not -associated_with(self_stigma,lower_self_efficacy)."}
+{"sid": 280, "stmt": "associated_with(self_stigma,higher_rates_of_depression) :- not -associated_with(self_stigma,higher_rates_of_depression)."}
+{"sid": 280, "stmt": "associated_with(self_stigma,poorer_provider_patient_interactions_during_diabetes_care) :- not -associated_with(self_stigma,poorer_provider_patient_interactions_during_diabetes_care)."}
+{"sid": 281, "stmt": "varies_with(diabetes_burden,country_widely)."}
+{"sid": 281, "stmt": "varies_with(access_to_care,country_widely)."}
+{"sid": 281, "stmt": "varies_within(diabetes_burden,countries_widely)."}
+{"sid": 281, "stmt": "varies_within(access_to_care,countries_widely)."}
+{"sid": 282, "stmt": "greater_rate(diabetes_prevalence_in_low_and_middle_income_countries,high_income_countries,\"rose faster between 1990 and 2022\")."}
+{"sid": 283, "stmt": "proportion(adults_aged_30_and_over_with_diabetes_in_2022,not_taking_medication_for_diabetes,\"more than half\")."}
+{"sid": 283, "stmt": "lowest_treatment_coverage_in(diabetes_mellitus,low_and_middle_income_countries)."}
+{"sid": 284, "stmt": "estimated_by(pooled_analysis_of_1108_population_based_studies,treatment_not_increased_enough_to_keep_pace_with_rising_prevalence)."}
+{"sid": 284, "stmt": "applies_to(treatment_not_increased_enough,most_countries)."}
+{"sid": 284, "stmt": "especially_in(treatment_not_increased_enough,low_and_middle_income_countries)."}
+{"sid": 284, "stmt": "gap_in_treatment_coverage(women,\"56 percentage points in 1990\",\"78 percentage points in 2022\")."}
+{"sid": 284, "stmt": "gap_in_treatment_coverage(men,\"43 percentage points in 1990\",\"71 percentage points in 2022\")."}
+{"sid": 284, "stmt": "reported_by(essential_diabetes_medicines_available_in_about_half_of_facilities_in_low_and_lower_middle_income_countries,who)."}
+{"sid": 284, "stmt": "date_of(who_report_on_essential_diabetes_medicines,\"2021\")."}
+{"sid": 284, "stmt": "compared(who_report_on_essential_diabetes_medicines,\"about 80% of facilities globally\",low_and_lower_middle_income_countries)."}
+{"sid": 285, "stmt": "estimated_by(unaware_of_having_diabetes,international_diabetes_federation)."}
+{"sid": 285, "stmt": "unaware_count(\"252 million\",\"adults aged 20-79\",\"2024\")."}
+{"sid": 286, "stmt": "differs_between(diabetes_risk,ethnic_groups)."}
+{"sid": 287, "stmt": "develops_earlier_in_life(south_asian_people,type_2_diabetes) :- not -develops_earlier_in_life(south_asian_people,type_2_diabetes)."}
+{"sid": 287, "stmt": "develops_at_normal_body_mass_index(south_asian_people,type_2_diabetes) :- not -develops_at_normal_body_mass_index(south_asian_people,type_2_diabetes)."}

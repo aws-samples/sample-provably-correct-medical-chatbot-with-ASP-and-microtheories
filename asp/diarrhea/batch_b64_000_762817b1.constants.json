@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diarrhea_with_blood": "bloody_diarrhea",
+  "ors": "oral_rehydration_solution",
+  "gastroenteritis": "intestinal_infection"
+ },
+ "refused": [
+  "diarrheal_disease -> diarrhea: the check did not confirm they are the same thing (a disease category is not the same as the symptom/condition diarrhea; the merge could change meaning)"
+ ]
+}

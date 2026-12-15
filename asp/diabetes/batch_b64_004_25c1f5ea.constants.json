@@ -1,0 +1,21 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "pass_through -> passer_through: the check did not confirm they are the same thing",
+  "ancient_greeks -> ancient_greek: the check did not confirm they are the same thing",
+  "lower_bmi_development -> lower_bmi: the check did not confirm they are the same thing",
+  "urine_in_diabetes_mellitus -> urine_in_diabetes: the check did not confirm they are the same thing",
+  "not_taking_medication_finding -> not_taking_medication: the check did not confirm they are the same thing",
+  "lower_income -> income: the check did not confirm they are the same thing",
+  "lowest_income_communities -> lower_income: the check did not confirm they are the same thing",
+  "highest_income_communities -> er_visit_highest_income: the check did not confirm they are the same thing",
+  "prevalence_men -> men_with_diabetes: the check did not confirm they are the same thing",
+  "prevalence_women -> women_with_diabetes: the check did not confirm they are the same thing",
+  "racial_ethnic_minorities -> minorities: the check did not confirm they are the same thing",
+  "sharpness_rebated -> rebated: the check did not confirm they are the same thing",
+  "lower_middle_countries -> low_income_countries: the check did not confirm they are the same thing",
+  "global -> who: the check did not confirm they are the same thing",
+  "excessive -> excessive_discharge_of_urine: the check did not confirm they are the same thing"
+ ]
+}

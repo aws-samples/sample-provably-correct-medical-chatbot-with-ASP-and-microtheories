@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "lrti": "lower_respiratory_tract_infection",
+  "increased_dyspnoea": "increased_dyspnea",
+  "guiding_antibiotic_duration": "guide_antibiotic_duration"
+ },
+ "refused": [
+  "increased_sputum_purulence -> purulence: the check did not confirm they are the same thing (increased sputum purulence is more specific than bare purulence; the KEEP name also covers the unspecified 'purulence' symptom)"
+ ]
+}

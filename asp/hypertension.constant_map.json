@@ -1,0 +1,101 @@
+{
+ "within_batch": {
+  "0": {
+   "decreased_salt_intake": "reduced_dietary_salt_intake",
+   "physical_exercise": "exercise_training",
+   "global": "worldwide"
+  },
+  "1": {
+   "borderline_hypertension": "prehypertension",
+   "proper_measurement_technique": "correct_measurement_technique",
+   "blood_pressure_elevated": "elevated_blood_pressure"
+  },
+  "2": {
+   "dash": "dietary_approaches_hypertension_stop",
+   "reducing_sodium_intake": "reducing_dietary_salt_intake",
+   "individual_antihypertensive_medication": "single_medication",
+   "clinic_blood_pressure": "office_blood_pressure"
+  },
+  "3": {
+   "high_blood_pressure": "hypertension",
+   "essential_hypertension": "primary_hypertension",
+   "pseudoresistant_hypertension": "apparent_resistant_hypertension"
+  },
+  "4": {
+   "high_blood_pressure": "hypertension"
+  }
+ },
+ "across_batches": {
+  "high_blood_pressure": "hypertension",
+  "essential_hypertension": "primary_hypertension",
+  "clinic_blood_pressure": "office_blood_pressure",
+  "whl": "world_hypertension_league",
+  "borderline_hypertension": "prehypertension",
+  "persons_with_hypertension": "people_with_hypertension",
+  "unaware_of_condition": "unaware_of_hypertension",
+  "identify_comorbidities": "identify_comorbidity",
+  "low_birthweight": "low_birth_weight",
+  "physical_exercise": "exercise",
+  "lower_blood_pressure": "lowering_blood_pressure",
+  "decreased_salt_intake": "reducing_dietary_salt",
+  "cats": "cat",
+  "increased_dietary_potassium": "increasing_dietary_potassium",
+  "cushings_syndrome": "cushing_syndrome",
+  "ambulatory_bp_monitoring": "ambulatory_blood_pressure_monitoring",
+  "hypertension_patients": "people_with_hypertension",
+  "conns_syndrome": "primary_aldosteronism",
+  "lifestyle_changes": "lifestyle_change",
+  "reduced_dietary_salt_intake": "reducing_dietary_salt_intake",
+  "increased_pulse_pressure": "high_pulse_pressure",
+  "dietary_approaches_hypertension_stop": "dash",
+  "increased_dietary_potassium_intake": "increasing_dietary_potassium",
+  "ambulatory_monitoring": "ambulatory_blood_pressure_monitoring"
+ },
+ "refused": [
+  "batch 0: normal_blood_pressure -> normal: the check did not confirm they are the same thing (defined BP category vs a generic 'normal' value label)",
+  "batch 0: people_with_hypertension -> people: the check did not confirm they are the same thing (people with hypertension is a subgroup of people)",
+  "batch 0: unexplained_irritability -> irritability: the check did not confirm they are the same thing (unexplained irritability is narrower than irritability)",
+  "batch 0: finding_unclear_benefit -> unclear_benefit: the check did not confirm they are the same thing (the finding_ name is a different, wrapped concept from the plain outcome)",
+  "batch 0: finding_no_benefit -> no_benefit: the check did not confirm they are the same thing (the finding_ name is a different, wrapped concept from the plain outcome)",
+  "batch 1: liquorice_eating -> liquorice: the check did not confirm they are the same thing (eating liquorice is an action; liquorice is the substance)",
+  "batch 1: alcohol_drinking -> alcohol: the check did not confirm they are the same thing (drinking alcohol is an action; alcohol is the substance)",
+  "batch 1: ambulatory_blood_pressure_measurement -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (UK sentence names a measurement. The other names monitoring over 12 to 24 hours, so the two may differ)",
+  "batch 2: blood_pressure_medication -> antihypertensive_medication: the check did not confirm they are the same thing (BP medication is broader or differs from the antihypertensive class)",
+  "batch 3: systolic_blood_pressure -> systolic_pressure: not both constants of these statements, or one is also a predicate name",
+  "batch 3: blood_pressure -> lowering_blood_pressure: not both constants of these statements, or one is also a predicate name",
+  "batch 3: hypertensive_population -> hypertension_patient: the check did not confirm they are the same thing (different sources and figures (over 50% vs 44%), population vs patient)",
+  "batch 3: who_ish_guidelines_definition -> who_ish_guidelines: the check did not confirm they are the same thing (a definition made in 1993 vs the guidelines themselves)",
+  "batch 3: unaware_of_condition -> unaware_of_hypertension: the check did not confirm they are the same thing (general condition vs specific hypertension unawareness, different statements)",
+  "batch 3: myopic -> myopic_perspective: the check did not confirm they are the same thing (adjective vs the quoted phrase)",
+  "batch 3: hypertension_cases_in_adolescents -> hypertension_cases_in_children: the check did not confirm they are the same thing (adolescents vs children are different groups)",
+  "batch 3: thomas_young_description -> thomas_young: the check did not confirm they are the same thing (a description vs the person)",
+  "batch 3: blood_pressure_measurement -> measurement: the check did not confirm they are the same thing (blood pressure measurement is specific, while the generic measurement is of systolic pressure by a sphygmomanometer)",
+  "batch 3: hypertension_rate -> hypertension: the check did not confirm they are the same thing (hypertension_rate is a measure (prevalence rate) of hypertension, not the condition itself)",
+  "across batches: ambulatory_blood_pressure_measurement -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (measurement vs monitoring over 24h; the two names are not stated to be equivalent)",
+  "across batches: office_blood_pressure_measurement -> office_blood_pressure: the check did not confirm they are the same thing (a measurement vs the blood pressure value or reading itself)",
+  "across batches: hypertension_in_children -> children_with_hypertension: the check did not confirm they are the same thing (the condition definition vs a group of children with it)",
+  "across batches: cochrane_review -> cochrane_reviews: the check did not confirm they are the same thing (one specific review vs reviews in general)",
+  "across batches: nhbpep_recommendation -> nhbpep: the check did not confirm they are the same thing (a recommendation vs the program that made it)",
+  "across batches: hypertension_patient -> hypertensive_people: the check did not confirm they are the same thing (a patient (singular) vs people (plural), with differing proportion claims)",
+  "across batches: hard_pulse_disease -> fullness_disease: the check did not confirm they are the same thing (hard pulse disease and fullness disease are distinct historical conditions)",
+  "across batches: hypertension_in_pregnancy -> pregnancy_hypertension: the check did not confirm they are the same thing (hypertension in pregnancy is a diagnosis; pregnancy_hypertension is the group that includes pre-eclampsia and others)",
+  "across batches: avoid_potassium_supplements -> potassium_supplement: the check did not confirm they are the same thing (an action or recommendation versus the substance)",
+  "across batches: dietary_approaches_hypertension -> dash_diet: the check did not confirm they are the same thing (the diet and the expansion of its acronym are distinct; the statement expands(dash_diet, ...) would become self-referential)",
+  "across batches: essential_hypertension_patient -> hypertensive_people: the check did not confirm they are the same thing (essential hypertension patients are a subgroup of hypertensive people)",
+  "across batches: blood_pressure_measurements -> blood_pressure_measurement: the check did not confirm they are the same thing (plural is a specific pair of measurements six hours apart, singular is the general procedure)",
+  "across batches: low_sodium_diet -> reducing_dietary_salt: the check did not confirm they are the same thing (a low sodium diet is a diet, reducing salt intake is an action)",
+  "across batches: reduced_alcohol_intake -> alcohol: the check did not confirm they are the same thing (alcohol is the substance, reduced intake is the opposite direction)",
+  "across batches: nikolai_korotkoff -> korotkoff_sounds: the check did not confirm they are the same thing (a person and the sounds he described)",
+  "across batches: resistance_exercise -> isometric_resistance_exercise: the check did not confirm they are the same thing (isometric resistance exercise is a subtype, and the source lists the two separately)",
+  "across batches: home_blood_pressure_monitoring -> home_blood_pressure: the check did not confirm they are the same thing (monitoring method vs. the blood pressure value or measurement type)",
+  "across batches: us_adults -> adults: the check did not confirm they are the same thing (US adults are a subset of adults)",
+  "across batches: cuff_deflated -> cuff_deflation: the check did not confirm they are the same thing (cuff_deflated is a state, cuff_deflation is the process or action)",
+  "across batches: office_bp_measurement -> office_blood_pressure: the check did not confirm they are the same thing (measurement vs the blood pressure value/reading)",
+  "across batches: excessive_sodium_diet -> excessive_intracellular_sodium: the check did not confirm they are the same thing (diet cause vs intracellular sodium effect)",
+  "across batches: hypertension_cases_in_adolescents -> hypertension_cases_in_children: the check did not confirm they are the same thing (adolescents vs children are different groups)",
+  "across batches: dash -> dash_diet: the check did not confirm they are the same thing (dash is the acronym term in the expansion, dash_diet is the diet; the merge would make the expansion fact about the diet and is not clearly identical)",
+  "across batches: myopic -> myopic_perspective: the check did not confirm they are the same thing (myopic is an adjective; myopic_perspective is the claimed perspective)",
+  "across batches: ambulatory_monitor -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (a monitor device is not the monitoring method)",
+  "across batches: autonomic_activity -> neurogenic_hypertension: the check did not confirm they are the same thing (autonomic activity is the cause; neurogenic hypertension is the condition)"
+ ]
+}

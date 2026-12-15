@@ -1,0 +1,28 @@
+{"sid": 320, "stmt": "affected_by(middle_aged_animals,diabetes_mellitus) :- not -affected_by(middle_aged_animals,diabetes_mellitus)."}
+{"sid": 321, "stmt": "more_likely_in(diabetes_mellitus,female_dogs)."}
+{"sid": 321, "stmt": "greater_rate(female_dogs,diabetes_mellitus,\"twice as likely as male dogs\")."}
+{"sid": 321, "stmt": "proportion(sources,male_cats_more_prone_to_diabetes_than_female_cats,\"some\")."}
+{"sid": 321, "stmt": "more_likely_in(diabetes_mellitus,male_cats)."}
+{"sid": 322, "stmt": "{ affected_by(all_dog_breeds,diabetes_mellitus) }."}
+{"sid": 322, "stmt": "{ affected_by(all_cat_breeds,diabetes_mellitus) }."}
+{"sid": 322, "stmt": "proportion(small_dog_breeds,particularly_likely_to_develop_diabetes,\"some\")."}
+{"sid": 322, "stmt": "example_of(miniature_poodle,small_dog_breed_particularly_likely_to_develop_diabetes)."}
+{"sid": 323, "stmt": "similar_to(feline_diabetes,human_type_2_diabetes)."}
+{"sid": 323, "stmt": "similar_rates(feline_diabetes,human_type_2_diabetes,\"strikingly similar\")."}
+{"sid": 324, "stmt": "greater_risk_than(burmese_cats,other_cat_breeds)."}
+{"sid": 324, "stmt": "greater_risk_than(russian_blue_cats,other_cat_breeds)."}
+{"sid": 324, "stmt": "greater_risk_than(abyssinian_cats,other_cat_breeds)."}
+{"sid": 324, "stmt": "greater_risk_than(norwegian_forest_cats,other_cat_breeds)."}
+{"sid": 325, "stmt": "risk_factor_for(overweight,diabetes_mellitus_in_cats)."}
+{"sid": 326, "stmt": "{ symptom(fluid_loss,diabetes_mellitus_in_cats) }."}
+{"sid": 326, "stmt": "{ symptom(polyuria,diabetes_mellitus_in_cats) }."}
+{"sid": 326, "stmt": "{ onset(diabetes_mellitus_in_cats,insidious) }."}
+{"sid": 327, "stmt": "more_likely_in(infection,diabetic_animals)."}
+{"sid": 328, "stmt": "major_long_term_complication_relates_to(diabetes_mellitus,long_term_complications_recognized_in_humans)."}
+{"sid": 328, "stmt": "greater_rate(long_term_complications_in_animals,diabetes_mellitus,\"much rarer than in humans\")."}
+{"sid": 329, "stmt": "similar_to(principles_of_treatment_of_diabetes_in_animals,principles_of_treatment_of_diabetes_in_humans)."}
+{"sid": 329, "stmt": "similar_to(management_of_emergencies_of_diabetes_in_animals,management_of_emergencies_of_diabetes_in_humans)."}
+{"sid": 329, "stmt": "includes(principles_of_treatment_of_diabetes_in_animals,weight_loss)."}
+{"sid": 329, "stmt": "includes(principles_of_treatment_of_diabetes_in_animals,oral_antidiabetics)."}
+{"sid": 329, "stmt": "includes(principles_of_treatment_of_diabetes_in_animals,subcutaneous_insulin)."}
+{"sid": 329, "stmt": "example_of(ketoacidosis,emergency_of_diabetes_in_animals)."}

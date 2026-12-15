@@ -1,0 +1,24 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diabetes": "diabetes_mellitus",
+  "monozygotic_twins": "identical_twins"
+ },
+ "refused": [
+  "cardiovascular_disorder -> cardiovascular_disease: the check did not confirm they are the same thing (disorder of system vs disease; complication vs risk context)",
+  "kidneys -> kidney_disorder: the check did not confirm they are the same thing (organ vs its disorder)",
+  "nerves -> nerve_disorder: the check did not confirm they are the same thing (organ/tissue vs its disorder)",
+  "eyes -> eye_disorder: the check did not confirm they are the same thing (organ vs its disorder)",
+  "immune_mediated -> immune_mediated_diabetes: the check did not confirm they are the same thing (cases proportion term vs subtype; not clearly same)",
+  "autoimmune_condition -> t_cell_autoimmune_attack: the check did not confirm they are the same thing (condition category vs specific attack mechanism)",
+  "elderly -> insulin_treated_elderly: the check did not confirm they are the same thing (elderly broader than insulin-treated elderly)",
+  "medical_emergency -> emergency_of_diabetes: the check did not confirm they are the same thing (general emergency vs diabetes-specific emergency category)",
+  "beta_cell_attack -> t_cell_autoimmune_attack: the check did not confirm they are the same thing (general beta cell attack vs T cell-mediated attack specifically)",
+  "people -> humans: the check did not confirm they are the same thing (genetically susceptible people vs humans in general; statements differ in scope)",
+  "adults -> diagnosed_adults: the check did not confirm they are the same thing (all adults vs diagnosed adults)",
+  "increasing -> increased_sharply: the check did not confirm they are the same thing (trend values for prevalence vs number of diagnosed people; different things)",
+  "blood_sugar_elevation -> blood_sugar: the check did not confirm they are the same thing (elevation event vs the blood sugar measure itself)",
+  "neonatal_diabetes -> mody: the check did not confirm they are the same thing (neonatal diabetes and MODY are distinct syndromes)",
+  "twin_studies -> twin_diabetes_rates: the check did not confirm they are the same thing (twin studies vs the twin diabetes rates they measure)"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "availability/3": "duration",
+ "causal/2": "causes",
+ "cause/2": "causes",
+ "cause_of/2": "causes",
+ "decreases_risk/2": "lowers",
+ "estimated_prevalence/5": "rate",
+ "example_cause/2": "causes",
+ "heard_when/2": "heard_while",
+ "increases_risk/2": "associated_with",
+ "more_common_in/2": "more_common",
+ "more_common_with/2": "more_common",
+ "prevalence/5": "rate"
+}

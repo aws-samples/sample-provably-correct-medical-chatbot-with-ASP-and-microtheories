@@ -1,0 +1,75 @@
+{
+ "within_batch": {
+  "0": {
+   "physical_exercise": "exercise_training",
+   "decreased_salt_intake": "reduced_dietary_salt",
+   "unaware_of_hypertension": "unaware_of_condition",
+   "people_with_hypertension": "hypertensive_people"
+  },
+  "1": {
+   "prehypertension": "borderline_hypertension",
+   "antihypertensive_drug": "antihypertensive_drugs",
+   "primary_hypertension": "essential_hypertension",
+   "syndrome_x": "metabolic_syndrome",
+   "high_pulse_pressure": "increased_pulse_pressure"
+  },
+  "2": {},
+  "3": {
+   "apparent_resistant_hypertension": "pseudoresistant_hypertension",
+   "high_blood_pressure": "hypertension"
+  },
+  "4": {
+   "hypertension_patients": "people_with_hypertension"
+  }
+ },
+ "across_batches": {
+  "high_blood_pressure": "hypertension",
+  "essential_hypertension": "primary_hypertension",
+  "clinic_blood_pressure": "office_blood_pressure",
+  "calcium_channel_blocker": "calcium_channel_blockers",
+  "persons_with_hypertension": "people_with_hypertension",
+  "reduced_dietary_salt": "reducing_dietary_salt",
+  "low_birthweight": "low_birth_weight",
+  "lower_target_finding": "cochrane_lower_target_finding",
+  "randomized_controlled_trial": "randomized_controlled_trials",
+  "lower_blood_pressure": "lowering_blood_pressure",
+  "periodontitis": "periodontal_disease",
+  "blood_pressure_medication": "blood_pressure_medications"
+ },
+ "refused": [
+  "batch 1: proper_blood_pressure_measurement -> proper_measurement_technique: the check did not confirm they are the same thing (specific sitting/cuff requirements vs general technique; the general one risks adding or losing scope)",
+  "batch 1: correct_measurement_technique -> proper_measurement_technique: the check did not confirm they are the same thing ('correct' technique with several steps vs 'proper' technique required for diagnosis; not clearly identical)",
+  "batch 2: office_blood_pressure_measurement -> office_blood_pressure: the check did not confirm they are the same thing (measurement procedure vs the blood pressure value/type; KEEP is also tied to guideline thresholds)",
+  "batch 2: cochrane_lower_target_finding -> lower_target_finding: the check did not confirm they are the same thing (DROP is the finding about applicability to other populations; KEEP is the general finding. Merging would change what each statement says)",
+  "batch 2: lifestyle_modification -> lifestyle_changes: the check did not confirm they are the same thing (DROP is a modification in a specific guideline context; KEEP is a broad set of lifestyle changes with many statements. Not clearly identical)",
+  "batch 2: blood_pressure_medication -> antihypertensive_medication: the check did not confirm they are the same thing (blood pressure medication in general vs the antihypertensive class; the evidence statements about children would transfer)",
+  "batch 2: medication -> antihypertensive_medication: the check did not confirm they are the same thing (generic medication is broader than antihypertensive medication)",
+  "across batches: high_blood_pressure_stage_2 -> hypertension_threshold: the names differ in a number",
+  "across batches: senior -> older_adults: not both constants of these statements, or one is also a predicate name",
+  "across batches: pregnancy_hypertension -> gestational_hypertension: the check did not confirm they are the same thing (pregnancy hypertension is the general category; gestational is one subtype)",
+  "across batches: ambulatory_monitoring -> ambulatory_blood_pressure_monitoring: the check did not confirm they are the same thing (the 24-hour duration conflicts with the 12 to 24 hour range, and the claims differ)",
+  "across batches: cuff_sphygmomanometer_invention -> cuff_sphygmomanometer: the check did not confirm they are the same thing (the invention event differs from the device)",
+  "across batches: cochrane_review -> cochrane_review_walking: the check did not confirm they are the same thing (different Cochrane reviews (beta-blockers vs walking))",
+  "across batches: home_blood_pressure_monitoring -> home_blood_pressure: the check did not confirm they are the same thing (monitoring is a procedure; home blood pressure is the measure)",
+  "across batches: hypertensive_crisis_like_symptoms -> fullness_disease: the check did not confirm they are the same thing (symptoms resembling a crisis differ from the disease named fullness disease)",
+  "across batches: hard_pulse_disease -> fullness_disease: the check did not confirm they are the same thing (hard pulse disease and fullness disease are different named conditions, with no stated equivalence)",
+  "across batches: antihypertensive_drugs -> antihypertensive_medication: the check did not confirm they are the same thing (drugs vs medication, the statements use them in different ways and the match is not exact)",
+  "across batches: antihypertensive_agents -> antihypertensive_agent: the check did not confirm they are the same thing (plural agents (many) vs the category 'antihypertensive agent')",
+  "across batches: unaware_of_hypertension -> unaware_of_condition: the check did not confirm they are the same thing (hypertension-specific vs generic condition name)",
+  "across batches: hypertension_in_children -> children_with_hypertension: the check did not confirm they are the same thing (the condition vs the group of children who have it)",
+  "across batches: neurogenic_hypertension -> resistant_hypertension: the check did not confirm they are the same thing (neurogenic is a cause-specific subtype of resistant hypertension)",
+  "across batches: sodium_intake -> reducing_dietary_salt: the check did not confirm they are the same thing (sodium intake is the quantity, reducing it is an action)",
+  "across batches: low_sodium_diet -> reducing_dietary_salt: the check did not confirm they are the same thing (a diet is not the same as the act of reducing salt)",
+  "across batches: dna_methylation_cpg_sites -> dna_methylation: the check did not confirm they are the same thing (CpG-site methylation vs methylation in general; also predicate differs and KEEP has extra statements)",
+  "across batches: sympathetic_nervous_system -> sympathetic_nervous_abnormality: the check did not confirm they are the same thing (the system itself vs abnormalities of it)",
+  "across batches: kidney_salt_water_handling -> kidney_salt_water_disturbance: the check did not confirm they are the same thing (normal handling vs disturbance of handling)",
+  "across batches: medications -> blood_pressure_medications: the check did not confirm they are the same thing (medications in general vs blood pressure medications)",
+  "across batches: sleep_apnea -> obstructive_sleep_apnea: the check did not confirm they are the same thing (sleep apnea is broader than obstructive sleep apnea)",
+  "across batches: hypertension_diagnosis_increase -> hypertension_diagnosis: the check did not confirm they are the same thing (the increase in diagnoses differs from the diagnosis itself)",
+  "across batches: us_adults -> united_states: the check did not confirm they are the same thing (US adults are a population group; United States is a country)",
+  "across batches: autonomic_nervous_system_activity -> autonomic_nervous_system: the check did not confirm they are the same thing (the system and its activity are different things)",
+  "across batches: hyperkinetic_pattern -> hyperkinetic_borderline_hypertension: the check did not confirm they are the same thing (a pattern differs from the borderline hypertension condition)",
+  "across batches: alcohol_use -> alcohol_drinking: the check did not confirm they are the same thing (use and excessive drinking differ in amount)",
+  "across batches: reduced_alcohol_intake -> alcohol: the check did not confirm they are the same thing (reduced intake differs from alcohol itself)"
+ ]
+}

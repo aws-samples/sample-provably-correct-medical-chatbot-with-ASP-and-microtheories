@@ -1,0 +1,35 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "office_bp_measurement": "office_blood_pressure_measurement",
+  "clinic_blood_pressure": "office_blood_pressure",
+  "disease_burden": "disease_burden_high_bp"
+ },
+ "refused": [
+  "elderly -> older_adults_60_to_80: the names differ in a number",
+  "children_aged_3_plus -> children: the names differ in a number",
+  "clinical_guideline -> aha_2025: the names differ in a number",
+  "cochrane_walking_review -> cochrane_review: the check did not confirm they are the same thing",
+  "dash -> dash_diet: the check did not confirm they are the same thing",
+  "dietary_approaches_hypertension -> dash_diet: the check did not confirm they are the same thing",
+  "medication -> antihypertensive_medication: the check did not confirm they are the same thing",
+  "individual_antihypertensive_medication -> single_medication: the check did not confirm they are the same thing",
+  "effective_lifestyle_modification -> lifestyle_changes: the check did not confirm they are the same thing",
+  "lower_blood_pressure -> lowers_blood_pressure: the check did not confirm they are the same thing",
+  "cardiovascular_disease -> reduces_cardiovascular_disease: the check did not confirm they are the same thing",
+  "reduces_mortality -> mortality: the check did not confirm they are the same thing",
+  "potassium_under_consumed -> potassium: the check did not confirm they are the same thing",
+  "cochrane_finding_lower_target -> lower_target_outweighed: the check did not confirm they are the same thing",
+  "newborns -> healthy_newborns: the check did not confirm they are the same thing",
+  "blood_pressure_medication -> antihypertensive_medication: the check did not confirm they are the same thing",
+  "other_antihypertensives -> antihypertensive_medication: the check did not confirm they are the same thing",
+  "risk_of_high_potassium -> potassium_avoidance: the check did not confirm they are the same thing",
+  "periodontitis_cvd_association -> periodontitis: the check did not confirm they are the same thing",
+  "hypertension_treatment -> hypertension: the check did not confirm they are the same thing",
+  "child_hypertension -> hypertension: the check did not confirm they are the same thing",
+  "hypertension_diagnosis -> hypertension: the check did not confirm they are the same thing",
+  "experts_in_these_groups -> experts: the check did not confirm they are the same thing",
+  "high_average_bp -> average_blood_pressure: the check did not confirm they are the same thing",
+  "poor_cardiovascular_health -> cardiovascular_health: the check did not confirm they are the same thing"
+ ]
+}

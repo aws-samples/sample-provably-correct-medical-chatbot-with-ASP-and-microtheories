@@ -1,0 +1,30 @@
+{
+ "note": "Statements whose quantity word may count something other than its sentence does (different), or whose sentence gives no such quantity (none). The check reports only: no statement is changed or removed because of it.",
+ "batches_not_checked": [],
+ "findings": [
+  {
+   "sid": 86,
+   "sentence": "They may not want to get out of bed, or may need assistance doing so.",
+   "statement": "{ needs_assistance(late_stage_dementia_patient,getting_out_of_bed,some) }.",
+   "verdict": "none",
+   "sentence_counts": "no quantity word; 'may' expresses possibility, not a count",
+   "statement_counts": "some instances of needing assistance in getting out of bed"
+  },
+  {
+   "sid": 470,
+   "sentence": "The Cabinet approved a Basic Plan for the Promotion of Policies on Dementia on December 3, 2024; the plan sets out measures under the Basic Act on Dementia to Promote an Inclusive Society and four priority goals for the plan's first phase.",
+   "statement": "has_many(basic_plan,priority_goal,4).",
+   "verdict": "none",
+   "sentence_counts": "No quantity word is present. The sentence gives a number, four priority goals, which is not one of the listed quantity words.",
+   "statement_counts": "priority goals of the basic plan, with the number 4 in the quantity slot"
+  },
+  {
+   "sid": 558,
+   "sentence": "Many celebrities have used their platforms to champion awareness for Alzheimer's disease including actor Samuel L. Jackson, and editor-in-chief of ELLE Magazine Nina Garcia.",
+   "statement": "has_many(celebrity,platform_use,many).",
+   "verdict": "different",
+   "sentence_counts": "celebrities (many celebrities have used their platforms)",
+   "statement_counts": "platform_use (the Thing owned by celebrity)"
+  }
+ ]
+}

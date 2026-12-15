@@ -1,0 +1,230 @@
+{"sid": 512, "stmt": "is_a(pulmonary_rehabilitation,program)."}
+{"sid": 512, "stmt": "component(pulmonary_rehabilitation,exercise)."}
+{"sid": 512, "stmt": "component(pulmonary_rehabilitation,disease_management)."}
+{"sid": 512, "stmt": "component(pulmonary_rehabilitation,counseling)."}
+{"sid": 512, "stmt": "coordinated_to(pulmonary_rehabilitation,benefit_individual)."}
+{"sid": 513, "stmt": "leads_to(severe_exacerbation,chronic_obstructive_pulmonary_disease,hospital_admission)."}
+{"sid": 513, "stmt": "leads_to(severe_exacerbation,chronic_obstructive_pulmonary_disease,mortality)."}
+{"sid": 513, "stmt": "mortality(severe_exacerbation,high)."}
+{"sid": 513, "stmt": "leads_to(severe_exacerbation,chronic_obstructive_pulmonary_disease,decline_in_daily_activities)."}
+{"sid": 513, "stmt": "ability(daily_activities,decreased)."}
+{"sid": 514, "stmt": "reduces(pulmonary_rehabilitation,future_hospital_admission)."}
+{"sid": 514, "stmt": "reduces(pulmonary_rehabilitation,mortality)."}
+{"sid": 514, "stmt": "improves(pulmonary_rehabilitation,quality_of_life)."}
+{"sid": 514, "stmt": "condition_of_effect(pulmonary_rehabilitation,following_hospital_admission)."}
+{"sid": 514, "stmt": "shown_effect(pulmonary_rehabilitation,significant)."}
+{"sid": 515, "stmt": "unknown(optimal_exercise_routine,chronic_obstructive_pulmonary_disease)."}
+{"sid": 515, "stmt": "unknown(optimal_exercise_intensity,chronic_obstructive_pulmonary_disease)."}
+{"sid": 516, "stmt": "improves(endurance_arm_exercise,arm_movement,chronic_obstructive_pulmonary_disease)."}
+{"sid": 516, "stmt": "{ improves(endurance_arm_exercise,breathlessness,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 516, "stmt": "improvement_size(endurance_arm_exercise,breathlessness,small)."}
+{"sid": 517, "stmt": "-improves(arm_exercise_alone,quality_of_life,chronic_obstructive_pulmonary_disease)."}
+{"sid": 518, "stmt": "{ useful_for(pursed_lip_breathing,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 519, "stmt": "safe(tai_chi,chronic_obstructive_pulmonary_disease)."}
+{"sid": 519, "stmt": "{ beneficial_for(tai_chi,pulmonary_function) }."}
+{"sid": 519, "stmt": "{ beneficial_for(tai_chi,pulmonary_capacity) }."}
+{"sid": 519, "stmt": "compared_with(tai_chi,regular_treatment_program)."}
+{"sid": 520, "stmt": "-more_effective(tai_chi,other_exercise_program,chronic_obstructive_pulmonary_disease)."}
+{"sid": 521, "stmt": "suggested(inspiratory_muscle_training)."}
+{"sid": 521, "stmt": "suggested(expiratory_muscle_training)."}
+{"sid": 521, "stmt": "{ improves(inspiratory_muscle_training,outcomes,some) }."}
+{"sid": 521, "stmt": "{ improves(expiratory_muscle_training,outcomes,some) }."}
+{"sid": 521, "stmt": "compared_with(inspiratory_muscle_training,no_treatment)."}
+{"sid": 521, "stmt": "compared_with(expiratory_muscle_training,no_treatment)."}
+{"sid": 523, "stmt": "improves(joint_mobilization_with_exercise,lung_function)."}
+{"sid": 523, "stmt": "improves(joint_mobilization_with_exercise,exercise_capacity)."}
+{"sid": 523, "stmt": "type(joint_mobilization,amplitude,low)."}
+{"sid": 523, "stmt": "type(joint_mobilization,velocity,high)."}
+{"sid": 524, "stmt": "goal(spinal_manipulation_therapy,improve_thoracic_mobility)."}
+{"sid": 524, "stmt": "goal(spinal_manipulation_therapy,reduce_work_on_lungs)."}
+{"sid": 524, "stmt": "evidence_strength(manual_therapy,chronic_obstructive_pulmonary_disease,very_weak)."}
+{"sid": 525, "stmt": "is_a(airway_clearance_technique,technique)."}
+{"sid": 525, "stmt": "example_of(postural_drainage,airway_clearance_technique)."}
+{"sid": 525, "stmt": "example_of(percussion_vibration,airway_clearance_technique)."}
+{"sid": 525, "stmt": "example_of(autogenic_drainage,airway_clearance_technique)."}
+{"sid": 525, "stmt": "example_of(hand_held_pep_device,airway_clearance_technique)."}
+{"sid": 525, "stmt": "example_of(other_mechanical_device,airway_clearance_technique)."}
+{"sid": 526, "stmt": "improvement_duration(airway_clearance_technique,short_term)."}
+{"sid": 526, "stmt": "reduction_duration(airway_clearance_technique,long_term)."}
+{"sid": 527, "stmt": "{ affects(underweight,symptoms,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 527, "stmt": "{ affects(underweight,disability_degree,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 527, "stmt": "{ affects(underweight,prognosis,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 527, "stmt": "{ affects(overweight,symptoms,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 527, "stmt": "{ affects(overweight,disability_degree,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 527, "stmt": "{ affects(overweight,prognosis,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 528, "stmt": "{ improves(increased_calorie_intake,breathing_muscle_strength,underweight_patient) }."}
+{"sid": 529, "stmt": "{ improves(increased_calorie_intake,symptoms,chronic_obstructive_pulmonary_disease) } :- combined_with(increased_calorie_intake,regular_exercise)."}
+{"sid": 529, "stmt": "{ improves(increased_calorie_intake,symptoms,chronic_obstructive_pulmonary_disease) } :- combined_with(increased_calorie_intake,pulmonary_rehabilitation)."}
+{"sid": 531, "stmt": "{ improves(vitamin_c_supplement,weight,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(vitamin_c_supplement,respiratory_muscle_strength,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(vitamin_e_supplement,weight,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(vitamin_e_supplement,respiratory_muscle_strength,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(zinc_supplement,weight,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(zinc_supplement,respiratory_muscle_strength,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(selenium_supplement,weight,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(selenium_supplement,respiratory_muscle_strength,malnourished_patient) }."}
+{"sid": 532, "stmt": "common(vitamin_d_deficiency,chronic_obstructive_pulmonary_disease)."}
+{"sid": 532, "stmt": "deficiency_degree(vitamin_d,significant)."}
+{"sid": 532, "stmt": "{ causes(vitamin_d_deficiency,increased_exacerbation) }."}
+{"sid": 533, "stmt": "{ reduces(pulmonary_rehabilitation,anxiety) }."}
+{"sid": 533, "stmt": "{ reduces(pulmonary_rehabilitation,depression) }."}
+{"sid": 533, "stmt": "{ reduces(pulmonary_rehabilitation,fatigue) }."}
+{"sid": 533, "stmt": "{ reduces(cognitive_behavioral_therapy,anxiety) }."}
+{"sid": 533, "stmt": "{ reduces(cognitive_behavioral_therapy,depression) }."}
+{"sid": 533, "stmt": "{ reduces(cognitive_behavioral_therapy,fatigue) }."}
+{"sid": 533, "stmt": "{ reduces(mind_body_intervention,anxiety) }."}
+{"sid": 533, "stmt": "{ reduces(mind_body_intervention,depression) }."}
+{"sid": 533, "stmt": "{ reduces(mind_body_intervention,fatigue) }."}
+{"sid": 533, "stmt": "example_of(mindfulness,mind_body_intervention)."}
+{"sid": 534, "stmt": "efficacy(antidepressant,chronic_obstructive_pulmonary_disease,inconclusive)."}
+{"sid": 535, "stmt": "synonym(exacerbation,flare_up)."}
+{"sid": 535, "stmt": "starts_with(exacerbation,respiratory_tract_infection) :- not -starts_with(exacerbation,respiratory_tract_infection)."}
+{"sid": 536, "stmt": "-specific_to(exacerbation_symptom,chronic_obstructive_pulmonary_disease)."}
+{"sid": 536, "stmt": "needs_consideration(differential_diagnosis,exacerbation)."}
+{"sid": 537, "stmt": "treated_by(acute_exacerbation,increased_short_acting_bronchodilator) :- not -treated_by(acute_exacerbation,increased_short_acting_bronchodilator)."}
+{"sid": 537, "stmt": "includes(short_acting_bronchodilator,short_acting_anticholinergic)."}
+{"sid": 538, "stmt": "{ given_via(short_acting_bronchodilator,nebulizer) }."}
+{"sid": 539, "stmt": "{ easier(nebulization,short_acting_bronchodilator,more_unwell_patient) }."}
+{"sid": 540, "stmt": "{ useful(oxygen_supplementation) }."}
+{"sid": 541, "stmt": "{ causes(excessive_oxygen,increased_co2) }."}
+{"sid": 541, "stmt": "{ causes(excessive_oxygen,decreased_consciousness) }."}
+{"sid": 542, "stmt": "improves(oral_corticosteroid,lung_function)."}
+{"sid": 542, "stmt": "shortens(oral_corticosteroid,hospital_stay)."}
+{"sid": 542, "stmt": "recommended_duration(oral_corticosteroid,between,5,7,days)."}
+{"sid": 542, "stmt": "increases_risk(longer_corticosteroid_course,pneumonia)."}
+{"sid": 542, "stmt": "increases_risk(longer_corticosteroid_course,death)."}
+{"sid": 543, "stmt": "recommends(who,indoor_temperature(between,18,24,celsius))."}
+{"sid": 543, "stmt": "recommends(who,indoor_temperature(between,64,75,fahrenheit))."}
+{"sid": 545, "stmt": "difficult(maintaining_indoor_humidity(between,30,50,percent_rh))."}
+{"sid": 545, "stmt": "difficult_in(maintaining_indoor_humidity,winter)."}
+{"sid": 546, "stmt": "has_many(procedure,lung_volume_reduction,several)."}
+{"sid": 546, "stmt": "used_for(lung_volume_reduction,severe_emphysema_with_hyperinflation)."}
+{"sid": 547, "stmt": "{ option(lung_volume_reduction_surgery,severe_emphysema) }."}
+{"sid": 547, "stmt": "condition_of_option(lung_volume_reduction_surgery,unresponsive_to_other_therapy)."}
+{"sid": 548, "stmt": "involves(lung_volume_reduction_surgery,removal_of_damaged_tissue)."}
+{"sid": 548, "stmt": "improves(removal_of_damaged_tissue,lung_function)."}
+{"sid": 548, "stmt": "mechanism(removal_of_damaged_tissue,rest_of_lung_expands)."}
+{"sid": 549, "stmt": "considered_when(lung_volume_reduction_surgery,emphysema_in_upper_lobes)."}
+{"sid": 549, "stmt": "considered_when(lung_volume_reduction_surgery,no_comorbidity)."}
+{"sid": 550, "stmt": "{ used_to(minimally_invasive_bronchoscopic_procedure,reduce_lung_volume) }."}
+{"sid": 551, "stmt": "includes(minimally_invasive_bronchoscopic_procedure,valve)."}
+{"sid": 551, "stmt": "includes(minimally_invasive_bronchoscopic_procedure,coil)."}
+{"sid": 551, "stmt": "includes(minimally_invasive_bronchoscopic_procedure,thermal_ablation)."}
+{"sid": 552, "stmt": "is_a(endobronchial_valve,one_way_valve)."}
+{"sid": 552, "stmt": "requires(endobronchial_valve_procedure,suitable_target_lobe)."}
+{"sid": 552, "stmt": "requires(endobronchial_valve_procedure,no_collateral_ventilation)."}
+{"sid": 553, "stmt": "induces(endobronchial_valve_placement,partial_lobe_collapse)."}
+{"sid": 553, "stmt": "reduces(partial_lobe_collapse,residual_volume)."}
+{"sid": 553, "stmt": "improves(partial_lobe_collapse,lung_function)."}
+{"sid": 553, "stmt": "improves(partial_lobe_collapse,exercise_capacity)."}
+{"sid": 553, "stmt": "improves(partial_lobe_collapse,quality_of_life)."}
+{"sid": 554, "stmt": "recommended_instead_of(nitinol_coil,endobronchial_valve)."}
+{"sid": 555, "stmt": "is_a(nitinol,biocompatible_alloy)."}
+{"sid": 556, "stmt": "associated_with(endobronchial_valve,persistent_air_leak)."}
+{"sid": 556, "stmt": "associated_with(endobronchial_valve,cardiovascular_complication)."}
+{"sid": 556, "stmt": "associated_with(nitinol_coil,persistent_air_leak)."}
+{"sid": 556, "stmt": "associated_with(nitinol_coil,cardiovascular_complication)."}
+{"sid": 557, "stmt": "profile(thermal_vapor_ablation,improved)."}
+{"sid": 558, "stmt": "uses(thermal_vapor_ablation,heated_water_vapor)."}
+{"sid": 558, "stmt": "targets(heated_water_vapor,lobe_region)."}
+{"sid": 558, "stmt": "leads_to(heated_water_vapor,permanent_fibrosis)."}
+{"sid": 558, "stmt": "leads_to(heated_water_vapor,volume_reduction)."}
+{"sid": 559, "stmt": "can_target(thermal_vapor_ablation,lobe_segment)."}
+{"sid": 559, "stmt": "possible_regardless_of(thermal_vapor_ablation,collateral_ventilation)."}
+{"sid": 559, "stmt": "can_be_repeated(thermal_vapor_ablation,with_emphysema_advance)."}
+{"sid": 560, "stmt": "uses(targeted_lung_denervation,bronchoscopic_approach)."}
+{"sid": 560, "stmt": "uses(targeted_lung_denervation,radio_frequency_ablation)."}
+{"sid": 560, "stmt": "evidence_of_success(targeted_lung_denervation,chronic_obstructive_pulmonary_disease,some)."}
+{"sid": 562, "stmt": "{ useful_for(ct_scan,surgery_consideration) }."}
+{"sid": 563, "stmt": "is_a(ventilation_perfusion_scintigraphy,imaging_method)."}
+{"sid": 563, "stmt": "{ used_to(ventilation_perfusion_scintigraphy,evaluate_surgical_case) }."}
+{"sid": 563, "stmt": "{ used_to(ventilation_perfusion_scintigraphy,evaluate_post_surgery_response) }."}
+{"sid": 564, "stmt": "{ carried_out(bullectomy,giant_bulla_occupying(above,1,third_hemithorax)) }."}
+{"sid": 565, "stmt": "progressive(chronic_obstructive_pulmonary_disease)."}
+{"sid": 565, "stmt": "{ leads_to(chronic_obstructive_pulmonary_disease,premature_death) }."}
+{"sid": 566, "stmt": "estimated_share(disability,chronic_obstructive_pulmonary_disease,3,percent)."}
+{"sid": 567, "stmt": "decreased(disability_proportion,chronic_obstructive_pulmonary_disease,globally)."}
+{"sid": 567, "stmt": "period(disability_proportion,between,1990,2010,year)."}
+{"sid": 567, "stmt": "caused_by(disability_proportion_decrease,improved_indoor_air_quality)."}
+{"sid": 567, "stmt": "location(improved_indoor_air_quality,asia,primarily)."}
+{"sid": 568, "stmt": "increased(years_lived_with_disability,chronic_obstructive_pulmonary_disease)."}
+{"sid": 569, "stmt": "has_many(long_term_outcome,variable,many)."}
+{"sid": 569, "stmt": "affects(variable,long_term_outcome)."}
+{"sid": 570, "stmt": "recommends(gold,bode)."}
+{"sid": 570, "stmt": "composite_test(bode)."}
+{"sid": 570, "stmt": "includes(bode,body_mass_index)."}
+{"sid": 570, "stmt": "includes(bode,airway_obstruction)."}
+{"sid": 570, "stmt": "includes(bode,dyspnea)."}
+{"sid": 570, "stmt": "includes(bode,exercise)."}
+{"sid": 570, "stmt": "recommends_not_only(gold,spirometry)."}
+{"sid": 571, "stmt": "must_consider(nice,exacerbation)."}
+{"sid": 571, "stmt": "must_consider(nice,frailty)."}
+{"sid": 572, "stmt": "contributes_to_poor_outcome(older_age)."}
+{"sid": 572, "stmt": "contributes_to_poor_outcome(comorbidity)."}
+{"sid": 572, "stmt": "example_of(lung_cancer,comorbidity)."}
+{"sid": 572, "stmt": "example_of(cardiovascular_disease,comorbidity)."}
+{"sid": 572, "stmt": "contributes_to_poor_outcome(exacerbation_number)."}
+{"sid": 572, "stmt": "contributes_to_poor_outcome(exacerbation_severity)."}
+{"sid": 572, "stmt": "requires(exacerbation,hospital_admission)."}
+{"sid": 573, "stmt": "varies(prevalence_estimate,chronic_obstructive_pulmonary_disease,considerably)."}
+{"sid": 573, "stmt": "caused_by(prevalence_variation,analytical_approach_difference)."}
+{"sid": 573, "stmt": "caused_by(prevalence_variation,surveying_approach_difference)."}
+{"sid": 573, "stmt": "caused_by(prevalence_variation,diagnostic_criteria_choice)."}
+{"sid": 574, "stmt": "estimated_cases(chronic_obstructive_pulmonary_disease,213,million,2021)."}
+{"sid": 574, "stmt": "prevalence(chronic_obstructive_pulmonary_disease,global,27,tenth_percent,2021)."}
+{"sid": 574, "stmt": "estimated_cases(chronic_obstructive_pulmonary_disease,384,million,2010)."}
+{"sid": 574, "stmt": "prevalence(chronic_obstructive_pulmonary_disease,global,12,percent,2010)."}
+{"sid": 575, "stmt": "affects(chronic_obstructive_pulmonary_disease,men)."}
+{"sid": 575, "stmt": "affects(chronic_obstructive_pulmonary_disease,women)."}
+{"sid": 575, "stmt": "risk_influenced_by(chronic_obstructive_pulmonary_disease,age,heavily)."}
+{"sid": 575, "stmt": "risk_influenced_by(chronic_obstructive_pulmonary_disease,gender,heavily)."}
+{"sid": 575, "stmt": "risk_influenced_by(chronic_obstructive_pulmonary_disease,lifestyle,heavily)."}
+{"sid": 575, "stmt": "risk_influenced_by(chronic_obstructive_pulmonary_disease,socioeconomic_factor,heavily)."}
+{"sid": 575, "stmt": "varies_with(prevalence,country)."}
+{"sid": 575, "stmt": "varies_with(prevalence,region)."}
+{"sid": 515, "stmt": "unknown(noninvasive_ventilation,during_exercise,chronic_obstructive_pulmonary_disease)."}
+{"sid": 522, "stmt": "{ limits(inspiratory_muscle_training,breathlessness,severe_copd_cases) }."}
+{"sid": 522, "stmt": "{ limits(home_walking_exercise,breathlessness,severe_copd_cases) }."}
+{"sid": 522, "stmt": "combined_with(inspiratory_muscle_training,home_walking_exercise)."}
+{"sid": 522, "stmt": "severity(severe_copd_cases,severe)."}
+{"sid": 522, "stmt": "has_condition(severe_copd_cases,chronic_obstructive_pulmonary_disease)."}
+{"sid": 525, "stmt": "{ reduces(airway_clearance_technique,need_for_ventilatory_assistance,acute_copd_patient) }."}
+{"sid": 525, "stmt": "{ reduces(airway_clearance_technique,duration_of_ventilatory_assistance,acute_copd_patient) }."}
+{"sid": 525, "stmt": "{ reduces(airway_clearance_technique,hospital_stay_length,acute_copd_patient) }."}
+{"sid": 525, "stmt": "has_condition(acute_copd_patient,chronic_obstructive_pulmonary_disease)."}
+{"sid": 525, "stmt": "phase(acute_copd_patient,acute)."}
+{"sid": 526, "stmt": "{ improves(airway_clearance_technique,quality_of_life,stable_copd_patient) }."}
+{"sid": 526, "stmt": "{ reduces(airway_clearance_technique,respiratory_hospitalization,stable_copd_patient) }."}
+{"sid": 526, "stmt": "has_condition(stable_copd_patient,chronic_obstructive_pulmonary_disease)."}
+{"sid": 526, "stmt": "phase(stable_copd_patient,stable)."}
+{"sid": 526, "stmt": "quality_of_life_type(quality_of_life,health_related)."}
+{"sid": 530, "stmt": "{ useful_for(supplemental_nutrition,malnourished_copd_patient) }."}
+{"sid": 530, "stmt": "has_condition(malnourished_copd_patient,chronic_obstructive_pulmonary_disease)."}
+{"sid": 530, "stmt": "has_condition(malnourished_copd_patient,malnutrition)."}
+{"sid": 531, "stmt": "{ improves(vitamin_c_supplement,quality_of_life,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(vitamin_e_supplement,quality_of_life,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(zinc_supplement,quality_of_life,malnourished_patient) }."}
+{"sid": 531, "stmt": "{ improves(selenium_supplement,quality_of_life,malnourished_patient) }."}
+{"sid": 531, "stmt": "quality_of_life_type(quality_of_life,health_related)."}
+{"sid": 535, "stmt": "{ experiences(copd_patient,exacerbation) }."}
+{"sid": 535, "stmt": "has_condition(copd_patient,chronic_obstructive_pulmonary_disease)."}
+{"sid": 537, "stmt": "includes(short_acting_bronchodilator,beta_agonist)."}
+{"sid": 537, "stmt": "attribute(beta_agonist,short_acting)."}
+{"sid": 537, "stmt": "attribute(beta_agonist,inhaled)."}
+{"sid": 537, "stmt": "combination_of(beta_agonist,short_acting_anticholinergic)."}
+{"sid": 538, "stmt": "{ given_via(short_acting_bronchodilator,metered_dose_inhaler) }."}
+{"sid": 538, "stmt": "used_with(metered_dose_inhaler,spacer)."}
+{"sid": 538, "stmt": "equally_effective(metered_dose_inhaler,nebulizer)."}
+{"sid": 544, "stmt": "ideal(indoor_humidity(between,30,50,percent_rh),copd_patient)."}
+{"sid": 544, "stmt": "has_condition(copd_patient,chronic_obstructive_pulmonary_disease)."}
+{"sid": 545, "stmt": "especially_difficult_in(maintaining_indoor_humidity,cold_climate)."}
+{"sid": 545, "stmt": "condition(cold_climate,constant_heating)."}
+{"sid": 552, "stmt": "{ used_in(endobronchial_valve,severe_hyperinflation) }."}
+{"sid": 552, "stmt": "result_of(severe_hyperinflation,advanced_emphysema)."}
+{"sid": 554, "stmt": "recommended_when(nitinol_coil,collateral_ventilation)."}
+{"sid": 554, "stmt": "prevents_use(collateral_ventilation,endobronchial_valve)."}
+{"sid": 561, "stmt": "{ considered(lung_transplantation,very_severe_copd_case) }."}
+{"sid": 561, "stmt": "has_condition(very_severe_copd_case,chronic_obstructive_pulmonary_disease)."}
+{"sid": 561, "stmt": "severity(very_severe_copd_case,very_severe)."}
+{"sid": 571, "stmt": "-recommends(nice,bode,prognosis_assessment)."}
+{"sid": 571, "stmt": "applies_to(prognosis_assessment,stable_copd_patient)."}

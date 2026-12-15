@@ -1,0 +1,9 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "deaths_earlier -> deaths_1990: the names differ in a number",
+  "coronary_disease_patient -> coronary_artery_disease_patient: the check did not confirm they are the same thing ('coronary disease' is broader than 'coronary artery disease'. The statements are also from unrelated studies, so I can't confirm they refer to the same population.)",
+  "doctors_should_counsel_exercise -> doctors_counsel_exercise: the check did not confirm they are the same thing ('should counsel' is a normative claim and 'counsel' is a practice. Merging would blur the AHA's recommendation with the uncertainty about whether doctors should do it.)"
+ ]
+}

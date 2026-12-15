@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "associated_complication": "associated_complications",
+  "diarrhea_urinosa": "diarrhea_of_the_urine",
+  "end_stage_renal_disease": "end_stage_kidney_disease"
+ },
+ "refused": [
+  "falls -> fewer_falls: the check did not confirm they are the same thing ('falls' is the outcome; 'fewer_falls' is a reduced amount, and the statement already carries 'fewer' as a separate argument)",
+  "lowers_blood_sugar -> lowering_blood_sugar: the check did not confirm they are the same thing ('lowers_blood_sugar' is a claim about an effect; 'lowering_blood_sugar' is the mechanism, and they play different roles in the statements)",
+  "evidence_decreases_mortality -> decreases_mortality: the check did not confirm they are the same thing ('evidence_decreases_mortality' includes the evidence; 'decreases_mortality' is the effect)"
+ ]
+}

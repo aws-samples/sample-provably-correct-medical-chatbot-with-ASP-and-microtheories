@@ -1,0 +1,126 @@
+{
+ "16": [
+  {
+   "stmt": "-curable(chronic_obstructive_pulmonary_disease,currently).",
+   "stored_under": 2
+  }
+ ],
+ "32": [
+  {
+   "stmt": "severity(copd_patient,advanced).",
+   "stored_under": 17
+  }
+ ],
+ "120": [
+  {
+   "stmt": "is_a(neutrophil,white_blood_cell).",
+   "stored_under": 115
+  }
+ ],
+ "170": [
+  {
+   "stmt": "exposure_type(tobacco_smoke,active).",
+   "stored_under": 149
+  },
+  {
+   "stmt": "exposure_type(tobacco_smoke,passive).",
+   "stored_under": 149
+  },
+  {
+   "stmt": "defined_as(active,smoking_yourself).",
+   "stored_under": 149
+  },
+  {
+   "stmt": "defined_as(passive,living_with_smoker).",
+   "stored_under": 149
+  }
+ ],
+ "190": [
+  {
+   "stmt": "second_most_frequent_smoked_substance(marijuana).",
+   "stored_under": 171
+  }
+ ],
+ "198": [
+  {
+   "stmt": "similar_to(increased_respiratory_symptoms,chronic_bronchitis_symptoms).",
+   "stored_under": 172
+  }
+ ],
+ "279": [
+  {
+   "stmt": "risk_factor_rank(airway_hyperresponsiveness,chronic_obstructive_pulmonary_disease,second,europe).",
+   "stored_under": 163
+  },
+  {
+   "stmt": "ranked_after(airway_hyperresponsiveness,smoking).",
+   "stored_under": 163
+  }
+ ],
+ "287": [
+  {
+   "stmt": "risk_factor(asthma,chronic_obstructive_pulmonary_disease).",
+   "stored_under": 164
+  }
+ ],
+ "288": [
+  {
+   "stmt": "risk_factor(asthma,chronic_obstructive_pulmonary_disease).",
+   "stored_under": 164
+  }
+ ],
+ "311": [
+  {
+   "stmt": "is_a(neutrophil,white_blood_cell).",
+   "stored_under": 115
+  },
+  {
+   "stmt": "is_a(eosinophil,white_blood_cell).",
+   "stored_under": 126
+  }
+ ],
+ "411": [
+  {
+   "stmt": "recommended(early_diagnosis,chronic_obstructive_pulmonary_disease).",
+   "stored_under": 3
+  }
+ ],
+ "467": [
+  {
+   "stmt": "consists_of(triple_inhaled_therapy,laba).",
+   "stored_under": 449
+  },
+  {
+   "stmt": "consists_of(triple_inhaled_therapy,lama).",
+   "stored_under": 449
+  },
+  {
+   "stmt": "consists_of(triple_inhaled_therapy,inhaled_corticosteroid).",
+   "stored_under": 449
+  }
+ ],
+ "484": [
+  {
+   "stmt": "example_of(azithromycin,macrolide).",
+   "stored_under": 476
+  }
+ ],
+ "531": [
+  {
+   "stmt": "quality_of_life_type(quality_of_life,health_related).",
+   "stored_under": 526
+  }
+ ],
+ "544": [
+  {
+   "stmt": "has_condition(copd_patient,chronic_obstructive_pulmonary_disease).",
+   "stored_under": 535
+  }
+ ],
+ "565": [
+  {
+   "stmt": "progressive(chronic_obstructive_pulmonary_disease).",
+   "stored_under": 291
+  }
+ ]
+}

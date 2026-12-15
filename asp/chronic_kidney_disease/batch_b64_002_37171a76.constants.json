@@ -1,0 +1,13 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "symptomatic_chronic_kidney_disease": "symptomatic_ckd",
+  "african_populations": "africans"
+ },
+ "refused": [
+  "white_populations -> whites: the check did not confirm they are the same thing (white populations vs Whites; different statements, doubtful equivalence, keep distinct)",
+  "increased_drinking_in_cats -> increased_drinking: the check did not confirm they are the same thing (cat-specific drinking vs general increased drinking)",
+  "central_america_and_mexico -> central_america: the check did not confirm they are the same thing (Central America and Mexico vs Central America only)",
+  "kidney_care_uk -> uk_national_kidney_federation: the check did not confirm they are the same thing (two distinct organizations)"
+ ]
+}

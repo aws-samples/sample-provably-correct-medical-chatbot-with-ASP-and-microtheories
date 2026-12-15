@@ -1,0 +1,52 @@
+{
+ "22": [
+  {
+   "stmt": "proportion(people_with_hypertension,unaware_of_condition,half).",
+   "stored_under": 19
+  }
+ ],
+ "29": [
+  {
+   "stmt": "due_to(secondary_hypertension,identifiable_cause).",
+   "stored_under": 7
+  }
+ ],
+ "32": [
+  {
+   "stmt": "causes(renal_artery_stenosis,secondary_hypertension).",
+   "stored_under": 7
+  }
+ ],
+ "57": [
+  {
+   "stmt": "synonym(primary_hypertension,essential_hypertension).",
+   "stored_under": 4
+  }
+ ],
+ "62": [
+  {
+   "stmt": "lowers(reduced_dietary_salt,blood_pressure).",
+   "stored_under": 13
+  },
+  {
+   "stmt": "lowers(weight_loss,blood_pressure).",
+   "stored_under": 13
+  },
+  {
+   "stmt": "lowers(exercise_training,blood_pressure).",
+   "stored_under": 13
+  }
+ ],
+ "69": [
+  {
+   "stmt": "exposure_route(arsenic_exposure,drinking_water).",
+   "stored_under": 67
+  }
+ ],
+ "120": [
+  {
+   "stmt": "synonym(primary_hypertension,essential_hypertension).",
+   "stored_under": 4
+  }
+ ]
+}

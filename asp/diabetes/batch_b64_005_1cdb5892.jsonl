@@ -1,0 +1,29 @@
+{"sid": 320, "stmt": "most_affected_age(diabetes_mellitus,middle_aged_animals) :- not -most_affected_age(diabetes_mellitus,middle_aged_animals)."}
+{"sid": 321, "stmt": "likelihood_ratio(female_dogs,male_dogs,diabetes_mellitus,2,1)."}
+{"sid": 321, "stmt": "higher_than(risk(female_dogs,diabetes_mellitus),risk(male_dogs,diabetes_mellitus))."}
+{"sid": 321, "stmt": "according_to_some_sources(more_prone(male_cats,female_cats,diabetes_mellitus))."}
+{"sid": 322, "stmt": "{ affected_by(dog_breeds,diabetes_mellitus) }."}
+{"sid": 322, "stmt": "{ affected_by(cat_breeds,diabetes_mellitus) }."}
+{"sid": 322, "stmt": "particularly_likely(develop(miniature_poodle,diabetes_mellitus))."}
+{"sid": 323, "stmt": "similar(feline_diabetes,type_2_diabetes,strikingly)."}
+{"sid": 323, "stmt": "similar_to_species(feline_diabetes,humans)."}
+{"sid": 324, "stmt": "higher_risk(burmese,diabetes_mellitus)."}
+{"sid": 324, "stmt": "higher_risk(russian_blue,diabetes_mellitus)."}
+{"sid": 324, "stmt": "higher_risk(abyssinian,diabetes_mellitus)."}
+{"sid": 324, "stmt": "higher_risk(norwegian_forest_cat,diabetes_mellitus)."}
+{"sid": 324, "stmt": "higher_than(risk(burmese,diabetes_mellitus),risk(other_cat_breeds,diabetes_mellitus))."}
+{"sid": 324, "stmt": "higher_than(risk(russian_blue,diabetes_mellitus),risk(other_cat_breeds,diabetes_mellitus))."}
+{"sid": 324, "stmt": "higher_than(risk(abyssinian,diabetes_mellitus),risk(other_cat_breeds,diabetes_mellitus))."}
+{"sid": 324, "stmt": "higher_than(risk(norwegian_forest_cat,diabetes_mellitus),risk(other_cat_breeds,diabetes_mellitus))."}
+{"sid": 325, "stmt": "higher_risk(overweight_cats,diabetes_mellitus)."}
+{"sid": 326, "stmt": "{ symptom_related_to(diabetes_mellitus,cats,fluid_loss) }."}
+{"sid": 326, "stmt": "{ symptom_related_to(diabetes_mellitus,cats,polyuria) }."}
+{"sid": 326, "stmt": "{ course(diabetes_mellitus,cats,insidious) }."}
+{"sid": 327, "stmt": "more_prone(diabetic_animals,infections)."}
+{"sid": 328, "stmt": "complication(long_term_complications,diabetes_mellitus,humans)."}
+{"sid": 329, "stmt": "similar(treatment_principles_animals,treatment_principles_humans,diabetes_mellitus)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_mellitus,weight_loss)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_mellitus,oral_antidiabetics)."}
+{"sid": 329, "stmt": "treatment_principle(diabetes_mellitus,subcutaneous_insulin)."}
+{"sid": 329, "stmt": "similar(emergency_management_animals,emergency_management_humans,diabetes_mellitus)."}
+{"sid": 329, "stmt": "emergency(diabetes_mellitus,ketoacidosis)."}

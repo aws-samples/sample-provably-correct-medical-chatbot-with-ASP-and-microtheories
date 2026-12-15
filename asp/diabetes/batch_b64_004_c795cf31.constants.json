@@ -1,0 +1,9 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {},
+ "refused": [
+  "diabetes_type_one -> type_1_diabetes: the names differ in a number",
+  "diabetes_type_other -> type_2_diabetes: the names differ in a number",
+  "two_diabetes_types_identified -> two_diabetes_types: the check did not confirm they are the same thing (DROP is the claim that the types were identified (first time); KEEP names the types themselves, so merging would change what the statements say.)"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "diabetes_rates": "diabetes_rate",
+  "preventing_cvd": "prevent_cardiovascular_disease",
+  "western_style_diet": "nutrition_transition_diet",
+  "lowers_blood_sugar": "lowering_blood_sugar"
+ },
+ "refused": [
+  "severe_type_2_diabetes -> severe_treated_with_insulin: the names differ in a number",
+  "observed_cases -> cases_in_career: not both constants of these statements, or one is also a predicate name",
+  "type_1_diabetes_severe_complications -> severe_complications: the names differ in a number",
+  "adults_with_type_2_diabetes -> type_2_diabetes_patient: the check did not confirm they are the same thing (adults with T2D vs T2D patient; different scope)",
+  "glp_1 -> glp_1_agonist: the check did not confirm they are the same thing (GLP-1 vs GLP-1 agonist drug; example of incretin)",
+  "high_blood_glucose -> blood_glucose: the check did not confirm they are the same thing (high glucose vs blood glucose in general)",
+  "death -> premature_death: the check did not confirm they are the same thing (death vs premature death)",
+  "general_practitioner_system_country -> general_practitioner_system: the check did not confirm they are the same thing (country type vs system)",
+  "adults_with_diabetes -> diabetes_patients: the check did not confirm they are the same thing (adults with diabetes vs diabetes patients; scope differs)",
+  "energy_dense_food_intake -> nutrient_poor_food_intake: the check did not confirm they are the same thing (energy-dense vs nutrient-poor intake)",
+  "prevalence_1980 -> adults_1980: the check did not confirm they are the same thing (a prevalence value/year vs. the adult population group in 1980)",
+  "live_in_asia_africa -> asia_africa: the check did not confirm they are the same thing (living in the region vs. the region itself)",
+  "long_term_mortality -> mortality: the check did not confirm they are the same thing (long-term mortality vs. mortality in general)",
+  "cardiovascular_events -> reduce_cardiovascular_events: the check did not confirm they are the same thing (the events vs. the action of reducing them)",
+  "reduce_death -> death: the check did not confirm they are the same thing (action of reducing death vs. death itself)",
+  "lower_blood_pressure_targets -> blood_pressure: the check did not confirm they are the same thing (BP targets vs. blood pressure)",
+  "decrease_blood_sugar -> lowers_blood_sugar: the check did not confirm they are the same thing (different drug groups' effect vs. diabetes medication's effect; claim vs. proportion)",
+  "diabetes_complications -> severe_complications: the check did not confirm they are the same thing (all complications vs. severe complications)",
+  "kidney_problems -> kidney_failure: the check did not confirm they are the same thing (kidney problems vs. kidney failure, a specific kind)",
+  "obesity_with_type_2_diabetes -> obese_type_2_patients: the check did not confirm they are the same thing (obesity with T2D condition vs patient group; different statements)",
+  "diet -> diet_lifestyle: the check did not confirm they are the same thing (diet alone vs diet and lifestyle)",
+  "high_blood_pressure -> blood_pressure: the check did not confirm they are the same thing (high blood pressure vs blood pressure measure)",
+  "asia_africa -> live_in_asia_africa: the check did not confirm they are the same thing (region vs living in the region)",
+  "reduce_cardiovascular_events -> cardiovascular_events: the check did not confirm they are the same thing (action of reducing events vs the events themselves)"
+ ]
+}

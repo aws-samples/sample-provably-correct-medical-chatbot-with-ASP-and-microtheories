@@ -1,0 +1,42 @@
+{
+ "22": [
+  {
+   "stmt": "proportion(hypertensive_people,unaware_of_condition,half).",
+   "stored_under": 19
+  }
+ ],
+ "29": [
+  {
+   "stmt": "due_to(secondary_hypertension,identifiable_cause).",
+   "stored_under": 7
+  }
+ ],
+ "57": [
+  {
+   "stmt": "alias(primary_hypertension,essential_hypertension).",
+   "stored_under": 4
+  }
+ ],
+ "62": [
+  {
+   "stmt": "lowers(reducing_salt_intake,blood_pressure).",
+   "stored_under": 13
+  },
+  {
+   "stmt": "lowers(weight_loss,blood_pressure).",
+   "stored_under": 13
+  }
+ ],
+ "126": [
+  {
+   "stmt": "example(comorbidity,diabetes).",
+   "stored_under": 118
+  }
+ ],
+ "195": [
+  {
+   "stmt": "duration(ambulatory_blood_pressure_monitoring,24,hours).",
+   "stored_under": 11
+  }
+ ]
+}

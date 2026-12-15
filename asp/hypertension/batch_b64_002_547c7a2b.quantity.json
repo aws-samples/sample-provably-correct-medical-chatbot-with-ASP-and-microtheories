@@ -1,0 +1,12 @@
+{
+ "key": "b548c7d24449",
+ "findings": [
+  {
+   "sid": 137,
+   "stmt": "proportion(people_not_hypertensive_labeled,high_blood_pressure_burden,most).",
+   "verdict": "different",
+   "sentence_counts": "the disease burden of high blood pressure (much of it)",
+   "statement_counts": "people not labeled hypertensive"
+  }
+ ]
+}

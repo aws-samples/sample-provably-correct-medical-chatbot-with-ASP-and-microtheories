@@ -1,0 +1,32 @@
+{
+ "sentences": 330,
+ "judged": 330,
+ "sentences_with_claims": 329,
+ "claims": 855,
+ "claims_covered_yes": 639,
+ "claims_covered_partial": 204,
+ "claims_covered_no": 12,
+ "claim_coverage": 0.747,
+ "sentences_fully_covered": 179,
+ "sentence_full_coverage": 0.544,
+ "miss_types": {
+  "other": 6,
+  "qualifier": 130,
+  "quantity": 13,
+  "relation": 58,
+  "list_item": 8,
+  "negation": 1
+ },
+ "statements": 1174,
+ "unsupported_statements": 184,
+ "statement_soundness": 0.843,
+ "sentences_with_unsupported": 130,
+ "error_kinds": {
+  "wrong_predicate": 17,
+  "overreach": 103,
+  "other": 52,
+  "wrong_arguments": 12
+ },
+ "sentences_with_claims_but_no_statements": 0,
+ "statements_stored_under_earlier_sentence": 2
+}

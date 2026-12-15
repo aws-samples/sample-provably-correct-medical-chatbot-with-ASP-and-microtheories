@@ -1,0 +1,14 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "decreased_salt_intake": "reduced_salt_intake",
+  "hypertension_in_pregnancy": "pregnancy_hypertension",
+  "people_with_hypertension": "hypertensive_people",
+  "worldwide": "globally"
+ },
+ "refused": [
+  "physical_exercise -> exercise_training: the check did not confirm they are the same thing (physical exercise is broader than exercise training)",
+  "genetic_factors -> genes: the check did not confirm they are the same thing (genetic factors vs genes, and the sentence also names lifestyle factors)",
+  "unexplained_irritability -> irritability: the check did not confirm they are the same thing (unexplained irritability is narrower than irritability)"
+ ]
+}

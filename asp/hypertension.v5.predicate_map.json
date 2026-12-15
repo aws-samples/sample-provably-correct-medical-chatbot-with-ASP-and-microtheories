@@ -1,0 +1,9 @@
+{
+ "also_known_as/2": "alias",
+ "associated_with/2": "association",
+ "cause/2": "causes",
+ "caused_by/2": "due_to",
+ "decreases/2": "lowers",
+ "increases_risk/2": "increased_risk",
+ "more_common_in/2": "common_in"
+}

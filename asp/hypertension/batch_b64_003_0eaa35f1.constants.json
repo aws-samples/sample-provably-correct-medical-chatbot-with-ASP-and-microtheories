@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "hypertension_increase": "increase_in_hypertension",
+  "rise_in_older_adults": "older_adults_rise",
+  "unaware_of_condition": "unawareness_of_hypertension"
+ },
+ "refused": [
+  "national_hypertension_societies -> national_societies: the check did not confirm they are the same thing (societies vs societies and leagues; names differ in scope, uncertain)"
+ ]
+}

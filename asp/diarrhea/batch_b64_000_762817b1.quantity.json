@@ -1,0 +1,12 @@
+{
+ "key": "0abec0e050ee",
+ "findings": [
+  {
+   "sid": 11,
+   "stmt": "has_many(medication,causing_diarrhea,many).",
+   "verdict": "different",
+   "sentence_counts": "medications (among the non-infectious causes of diarrhea)",
+   "statement_counts": "instances of medications causing diarrhea (the medications are the owner, and the counted thing is the 'causing_diarrhea' items)"
+  }
+ ]
+}

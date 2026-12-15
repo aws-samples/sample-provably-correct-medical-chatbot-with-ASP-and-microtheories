@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "worsening_rate": "lung_function_decline_rate",
+  "long_term_abstinence": "long_term_cessation"
+ },
+ "refused": [
+  "short_acting_agent -> short_acting_bronchodilators: the check did not confirm they are the same thing (a single agent vs. the class of bronchodilators; the statements carry different meanings)",
+  "copd_exacerbations -> exacerbations: the check did not confirm they are the same thing (COPD exacerbations are a specific kind; the general 'exacerbations' keeps its synonym link to flare_ups, so the merge changes that statement)"
+ ]
+}

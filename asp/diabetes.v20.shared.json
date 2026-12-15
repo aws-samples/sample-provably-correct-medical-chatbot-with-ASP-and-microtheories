@@ -1,0 +1,24 @@
+{
+ "5": [
+  {
+   "stmt": "major_type(type_2_diabetes,diabetes_mellitus).",
+   "stored_under": 4
+  }
+ ],
+ "73": [
+  {
+   "stmt": "major_type(type_2_diabetes,diabetes_mellitus).",
+   "stored_under": 4
+  }
+ ],
+ "264": [
+  {
+   "stmt": "isolated_and_purified(frederick_banting,insulin,1921).",
+   "stored_under": 263
+  },
+  {
+   "stmt": "isolated_and_purified(charles_best,insulin,1922).",
+   "stored_under": 263
+  }
+ ]
+}

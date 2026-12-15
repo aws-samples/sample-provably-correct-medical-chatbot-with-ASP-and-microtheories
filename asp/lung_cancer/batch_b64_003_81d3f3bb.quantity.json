@@ -1,0 +1,12 @@
+{
+ "key": "b5a4e81a87ef",
+ "findings": [
+  {
+   "sid": 237,
+   "stmt": "has_many(lung_cancer_risk_gene,variant,many).",
+   "verdict": "different",
+   "sentence_counts": "genes with variants associated with lung cancer risk",
+   "statement_counts": "variants of lung cancer risk genes"
+  }
+ ]
+}

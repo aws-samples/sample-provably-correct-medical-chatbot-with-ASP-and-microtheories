@@ -1,0 +1,86 @@
+{"sid": 448, "stmt": "increases_risk(age,dying_from_stroke)."}
+{"sid": 449, "stmt": "{ occurs_at_age(stroke,any_age) }."}
+{"sid": 449, "stmt": "{ occurs_in(stroke,childhood) }."}
+{"sid": 450, "stmt": "{ genetic_tendency(family_members,stroke) }."}
+{"sid": 450, "stmt": "{ shares_lifestyle(family_members,stroke_contributing_lifestyle) }."}
+{"sid": 450, "stmt": "contributes_to(stroke_contributing_lifestyle,stroke)."}
+{"sid": 451, "stmt": "higher_level(von_willebrand_factor,first_ischemic_stroke_patients)."}
+{"sid": 451, "stmt": "higher_level(von_willebrand_factor,first_ischemic_stroke_patients) :- not -higher_level(von_willebrand_factor,first_ischemic_stroke_patients)."}
+{"sid": 452, "stmt": "finding(genetic_factors_study,only_significant_genetic_factor,blood_type)."}
+{"sid": 452, "stmt": "significant_genetic_factor(stroke,blood_type)."}
+{"sid": 452, "stmt": "-significant_genetic_factor(stroke,other_genetic_factor)."}
+{"sid": 453, "stmt": "increases_risk(stroke_history,future_stroke,greatly)."}
+{"sid": 454, "stmt": "more_likely(men,women,stroke,25,percent)."}
+{"sid": 454, "stmt": "share_of_deaths(stroke,women,60,percent)."}
+{"sid": 455, "stmt": "lives_longer(women,men)."}
+{"sid": 455, "stmt": "older_on_average(women,stroke_onset)."}
+{"sid": 455, "stmt": "more_often_killed_by(women,stroke)."}
+{"sid": 455, "stmt": "caused_by(more_often_killed_by(women,stroke),older_on_average(women,stroke_onset))."}
+{"sid": 455, "stmt": "caused_by(older_on_average(women,stroke_onset),lives_longer(women,men))."}
+{"sid": 456, "stmt": "proportion(stroke_risk_factor,applies_only_to_women,some)."}
+{"sid": 457, "stmt": "primary_risk_factor(pregnancy,stroke,women_only)."}
+{"sid": 457, "stmt": "primary_risk_factor(childbirth,stroke,women_only)."}
+{"sid": 457, "stmt": "primary_risk_factor(menopause,stroke,women_only)."}
+{"sid": 457, "stmt": "primary_risk_factor(hrt,stroke,women_only)."}
+{"sid": 457, "stmt": "treatment_of(hrt,menopause)."}
+{"sid": 458, "stmt": "reported_from(stroke_episodes,second_millennium_bc,ancient_mesopotamia)."}
+{"sid": 458, "stmt": "reported_from(stroke_episodes,second_millennium_bc,persia)."}
+{"sid": 458, "stmt": "reported_from(familial_stroke,second_millennium_bc,ancient_mesopotamia)."}
+{"sid": 458, "stmt": "reported_from(familial_stroke,second_millennium_bc,persia)."}
+{"sid": 459, "stmt": "first_to_describe(hippocrates,sudden_paralysis)."}
+{"sid": 459, "stmt": "lived(hippocrates,460,370,bc)."}
+{"sid": 459, "stmt": "associated_with(sudden_paralysis,ischemia) :- not -associated_with(sudden_paralysis,ischemia)."}
+{"sid": 460, "stmt": "first_appeared_in(apoplexy,hippocratic_writings)."}
+{"sid": 460, "stmt": "describes(apoplexy,sudden_paralysis)."}
+{"sid": 460, "stmt": "origin_language(apoplexy,greek)."}
+{"sid": 460, "stmt": "meaning(apoplexy,struck_down_with_violence)."}
+{"sid": 460, "stmt": "associated_with(sudden_paralysis,ischemia) :- not -associated_with(sudden_paralysis,ischemia)."}
+{"sid": 461, "stmt": "synonym_of(stroke,apoplectic_seizure)."}
+{"sid": 461, "stmt": "used_since_year(stroke,apoplectic_seizure,1599)."}
+{"sid": 461, "stmt": "translation_of(stroke,apoplexy,fairly_literal)."}
+{"sid": 462, "stmt": "archaic(apoplectic_stroke)."}
+{"sid": 462, "stmt": "nonspecific(apoplectic_stroke)."}
+{"sid": 462, "stmt": "term_for(apoplectic_stroke,cerebrovascular_accident_with_hemorrhage)."}
+{"sid": 462, "stmt": "synonym_of(apoplectic_stroke,hemorrhagic_stroke)."}
+{"sid": 463, "stmt": "described_as_having(martin_luther,apoplectic_stroke)."}
+{"sid": 463, "stmt": "deprived_of(apoplectic_stroke,martin_luther,speech)."}
+{"sid": 463, "stmt": "died_in_year(martin_luther,1546)."}
+{"sid": 464, "stmt": "identified_cause(johann_jacob_wepfer,hemorrhagic_stroke,bleeding_in_brain)."}
+{"sid": 464, "stmt": "identified_in_year(wepfer_apoplexia,1658)."}
+{"sid": 464, "stmt": "lived(johann_jacob_wepfer,1620,1695,ce)."}
+{"sid": 465, "stmt": "identified(johann_jacob_wepfer,vertebral_artery,brain_supply)."}
+{"sid": 465, "stmt": "identified(johann_jacob_wepfer,carotid_artery,brain_supply)."}
+{"sid": 465, "stmt": "identified_cause(johann_jacob_wepfer,cerebral_infarction,vessel_blockage)."}
+{"sid": 465, "stmt": "is_a(cerebral_infarction,ischemic_stroke)."}
+{"sid": 466, "stmt": "first_described(rudolf_virchow,thromboembolism,stroke_mechanism)."}
+{"sid": 466, "stmt": "major_factor(thromboembolism,stroke)."}
+{"sid": 467, "stmt": "introduced_in_year(cerebrovascular_accident,1927)."}
+{"sid": 467, "stmt": "reflects(cerebrovascular_accident,awareness_of_vascular_theories)."}
+{"sid": 468, "stmt": "discouraged_by(cerebrovascular_accident,neurology_textbooks)."}
+{"sid": 468, "stmt": "proportion(neurology_textbooks,discourage_cerebrovascular_accident,several)."}
+{"sid": 468, "stmt": "discouraged_because(cerebrovascular_accident,accident_connotation_fortuitousness)."}
+{"sid": 468, "stmt": "insufficiently_highlights(accident_connotation_fortuitousness,modifiability_of_risk_factors)."}
+{"sid": 469, "stmt": "{ interchangeable(cerebrovascular_insult,cerebrovascular_accident) }."}
+{"sid": 470, "stmt": "used_since_year(american_stroke_association,brain_attack,1990)."}
+{"sid": 470, "stmt": "colloquial_term_for(brain_attack,ischemic_stroke)."}
+{"sid": 470, "stmt": "colloquial_term_for(brain_attack,hemorrhagic_stroke)."}
+{"sid": 471, "stmt": "under_research(angioplasty,preliminary,2017)."}
+{"sid": 471, "stmt": "under_research(stents,preliminary,2017)."}
+{"sid": 471, "stmt": "compared_with(angioplasty,statins)."}
+{"sid": 471, "stmt": "compared_with(angioplasty,antithrombotics)."}
+{"sid": 471, "stmt": "compared_with(angioplasty,antihypertensive_drugs)."}
+{"sid": 471, "stmt": "compared_with(stents,statins)."}
+{"sid": 471, "stmt": "compared_with(stents,antithrombotics)."}
+{"sid": 471, "stmt": "compared_with(stents,antihypertensive_drugs)."}
+{"sid": 472, "stmt": "review_finding(cochrane_review,2014,insufficient_evidence,hyperbaric_oxygen_therapy,acute_ischemic_stroke)."}
+{"sid": 472, "stmt": "-reduces(hyperbaric_oxygen_therapy,case_fatality_significantly,acute_ischemic_stroke)."}
+{"sid": 472, "stmt": "follow_up(case_fatality,6,months)."}
+{"sid": 473, "stmt": "widely_used_in(mailuoning,china)."}
+{"sid": 473, "stmt": "-good_evidence_effective(mailuoning,stroke)."}
+{"sid": 464, "stmt": "suggested(johann_jacob_wepfer,apoplexy_death,brain_bleeding)."}
+{"sid": 465, "stmt": "suggested(johann_jacob_wepfer,apoplexy,vessel_blockage)."}
+{"sid": 465, "stmt": "{ caused_by(apoplexy,vessel_blockage) }."}
+{"sid": 467, "stmt": "reflects(cerebrovascular_accident,recognition_of_vascular_theories)."}
+{"sid": 467, "stmt": "reflects(cerebrovascular_accident,recognition_of_disruption_consequences)."}
+{"sid": 467, "stmt": "disruption(vascular_supply_of_brain,sudden)."}
+{"sid": 470, "stmt": "introduced_to_underline(brain_attack,acute_nature,stroke)."}

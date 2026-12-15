@@ -1,0 +1,40 @@
+{
+ "57": [
+  {
+   "stmt": "also_known_as(primary_hypertension,essential_hypertension).",
+   "stored_under": 4
+  }
+ ],
+ "62": [
+  {
+   "stmt": "lowers(reducing_dietary_salt,blood_pressure).",
+   "stored_under": 13
+  },
+  {
+   "stmt": "lowers(weight_loss,blood_pressure).",
+   "stored_under": 13
+  },
+  {
+   "stmt": "lowers(exercise_training,blood_pressure).",
+   "stored_under": 13
+  }
+ ],
+ "126": [
+  {
+   "stmt": "example_of(diabetes,comorbidity).",
+   "stored_under": 118
+  }
+ ],
+ "195": [
+  {
+   "stmt": "duration(ambulatory_blood_pressure_monitoring,24,hours).",
+   "stored_under": 11
+  }
+ ],
+ "228": [
+  {
+   "stmt": "risk_factor(hypertension,dementia).",
+   "stored_under": 2
+  }
+ ]
+}

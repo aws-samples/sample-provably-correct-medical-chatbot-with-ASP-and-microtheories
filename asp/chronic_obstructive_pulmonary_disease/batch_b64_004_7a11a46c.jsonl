@@ -1,0 +1,218 @@
+{"sid": 256, "stmt": "implicated_in(organic_dust,occupational_exposure)."}
+{"sid": 256, "stmt": "example_of(grain_dust,organic_dust)."}
+{"sid": 256, "stmt": "example_of(flour_dust,organic_dust)."}
+{"sid": 256, "stmt": "example_of(paper_making_dust,organic_dust)."}
+{"sid": 256, "stmt": "example_of(textile_making_dust,organic_dust)."}
+{"sid": 256, "stmt": "implicated_in(inorganic_dust,occupational_exposure)."}
+{"sid": 256, "stmt": "example_of(cadmium,inorganic_dust)."}
+{"sid": 256, "stmt": "example_of(silica,inorganic_dust)."}
+{"sid": 256, "stmt": "example_of(coal_dust,inorganic_dust)."}
+{"sid": 256, "stmt": "example_of(asbestos,inorganic_dust)."}
+{"sid": 256, "stmt": "example_of(cement,inorganic_dust)."}
+{"sid": 256, "stmt": "implicated_in(cadmium_fumes,occupational_exposure)."}
+{"sid": 256, "stmt": "implicated_in(welding_fumes,occupational_exposure)."}
+{"sid": 256, "stmt": "implicated_in(irritant_gas,occupational_exposure)."}
+{"sid": 256, "stmt": "used_in(irritant_gas,industrial_production)."}
+{"sid": 256, "stmt": "used_in(irritant_gas,cleaning)."}
+{"sid": 256, "stmt": "example_of(nitrous_fumes,irritant_gas)."}
+{"sid": 256, "stmt": "example_of(sulphur_dioxide,irritant_gas)."}
+{"sid": 256, "stmt": "example_of(chlorine,irritant_gas)."}
+{"sid": 257, "stmt": "interrelated(negative_effects_of_exposure,occupational_exposure,smoking)."}
+{"sid": 257, "stmt": "{ effect_type(occupational_exposure,smoking,additive) }."}
+{"sid": 257, "stmt": "{ effect_type(occupational_exposure,smoking,synergistic) }."}
+{"sid": 258, "stmt": "differ(symptoms)."}
+{"sid": 259, "stmt": "more_likely(never_smoking_copd_patients,asthma_symptoms,smokers_with_copd)."}
+{"sid": 259, "stmt": "more_likely(never_smoking_copd_patients,bronchiectasis_symptoms,smokers_with_copd)."}
+{"sid": 259, "stmt": "more_likely(never_smoking_copd_patients,history_of_pulmonary_tuberculosis,smokers_with_copd)."}
+{"sid": 259, "stmt": "less_likely(never_smoking_copd_patients,emphysema_symptoms,smokers_with_copd)."}
+{"sid": 260, "stmt": "{ underdiagnosed(occupational_exposure) }."}
+{"sid": 260, "stmt": "particularly_underdiagnosed_in(occupational_exposure,never_smokers)."}
+{"sid": 265, "stmt": "most_well_known(alpha_1_antitrypsin_deficiency,genetic_risk_factor)."}
+{"sid": 265, "stmt": "only_genotype_with_specific_treatment(alpha_1_antitrypsin_deficiency)."}
+{"sid": 266, "stmt": "risk_of(alpha_1_antitrypsin_deficiency,chronic_obstructive_pulmonary_disease,particularly_high)."}
+{"sid": 266, "stmt": "condition_for_high_risk(alpha_1_antitrypsin_deficiency,smoking)."}
+{"sid": 267, "stmt": "responsible_for_cases(alpha_1_antitrypsin_deficiency,chronic_obstructive_pulmonary_disease,between,1,5,percent)."}
+{"sid": 267, "stmt": "prevalence(alpha_1_antitrypsin_deficiency,people,between,3,4,per_10000)."}
+{"sid": 268, "stmt": "associated_with(mmp1_gene_mutation,chronic_obstructive_pulmonary_disease)."}
+{"sid": 268, "stmt": "encodes(mmp1_gene,interstitial_collagenase)."}
+{"sid": 269, "stmt": "is_a(copdgene_study,longitudinal_study)."}
+{"sid": 269, "stmt": "ongoing(copdgene_study)."}
+{"sid": 269, "stmt": "investigates(copdgene_study,phenotypes)."}
+{"sid": 270, "stmt": "identified_by(genome_regions,genome_wide_analysis)."}
+{"sid": 270, "stmt": "collaboration(genome_wide_analysis,international_copd_genetics_consortium)."}
+{"sid": 270, "stmt": "associated_with(genome_region(above,80),chronic_obstructive_pulmonary_disease)."}
+{"sid": 271, "stmt": "is_a(whole_genome_sequencing,collaboration)."}
+{"sid": 271, "stmt": "ongoing(whole_genome_sequencing)."}
+{"sid": 271, "stmt": "year(whole_genome_sequencing,2019)."}
+{"sid": 271, "stmt": "collaboration(whole_genome_sequencing,nhlbi)."}
+{"sid": 271, "stmt": "used_to(whole_genome_sequencing,identify_rare_genetic_determinants)."}
+{"sid": 272, "stmt": "increasingly_recognized(role_of_lung_function,chronic_obstructive_pulmonary_disease)."}
+{"sid": 274, "stmt": "can_lead_to(abnormal_lung_development,chronic_obstructive_pulmonary_disease)."}
+{"sid": 274, "stmt": "can_lead_to(accelerated_lung_function_decline,chronic_obstructive_pulmonary_disease)."}
+{"sid": 274, "stmt": "begins_in(abnormal_lung_development,early_life)."}
+{"sid": 274, "stmt": "begins_in(accelerated_lung_function_decline,early_life)."}
+{"sid": 274, "stmt": "manifests_in(chronic_obstructive_pulmonary_disease,late_adulthood)."}
+{"sid": 275, "stmt": "proportion(early_life_factor,preventable,some)."}
+{"sid": 275, "stmt": "contributes_to(early_life_factor,poor_lung_development)."}
+{"sid": 275, "stmt": "{ preventable(poor_nutrition) }."}
+{"sid": 275, "stmt": "{ preventable(low_physical_activity) }."}
+{"sid": 275, "stmt": "{ preventable(early_alcohol_consumption) }."}
+{"sid": 275, "stmt": "{ preventable(smoking_exposure) }."}
+{"sid": 276, "stmt": "described(airway_branching_variation,host_factor)."}
+{"sid": 276, "stmt": "arises_during(airway_branching_variation,development)."}
+{"sid": 277, "stmt": "associated_with(central_airway_branch_variant,increased_susceptibility_to_copd)."}
+{"sid": 278, "stmt": "suggested_association(airway_branch_variant,fgf10)."}
+{"sid": 279, "stmt": "risk_factor_rank(airway_hyperresponsiveness,chronic_obstructive_pulmonary_disease,second,europe)."}
+{"sid": 279, "stmt": "ranked_after(airway_hyperresponsiveness,smoking)."}
+{"sid": 280, "stmt": "sensitivity(airway_smooth_muscle,airway_hyperresponsiveness,increased)."}
+{"sid": 282, "stmt": "drives(airway_smooth_muscle_tightening,eosinophilic_airway_inflammation)."}
+{"sid": 283, "stmt": "{ leads_to(airway_hyperresponsiveness,airway_remodeling) }."}
+{"sid": 283, "stmt": "{ leads_to(airway_hyperresponsiveness,airflow_obstruction) }."}
+{"sid": 284, "stmt": "{ contributes_to(airway_hyperresponsiveness,breathlessness) } :- has(patient,asthma)."}
+{"sid": 284, "stmt": "{ contributes_to(airway_hyperresponsiveness,wheeze) } :- has(patient,asthma)."}
+{"sid": 284, "stmt": "{ contributes_to(airway_hyperresponsiveness,chest_tightness) } :- has(patient,asthma)."}
+{"sid": 285, "stmt": "{ treatable_trait(airway_hyperresponsiveness) }."}
+{"sid": 286, "stmt": "associated_with(childhood_asthma_history,decreased_adult_lung_function)."}
+{"sid": 286, "stmt": "associated_with(childhood_asthma_history,higher_susceptibility_to_copd)."}
+{"sid": 287, "stmt": "risk_factor(asthma,chronic_obstructive_pulmonary_disease)."}
+{"sid": 287, "stmt": "recognized(risk_factor(asthma,chronic_obstructive_pulmonary_disease))."}
+{"sid": 288, "stmt": "risk_factor(asthma,chronic_obstructive_pulmonary_disease)."}
+{"sid": 288, "stmt": "comorbidity_ratio(chronic_obstructive_pulmonary_disease,asthma_patients,12,times)."}
+{"sid": 288, "stmt": "adjusted_for(comorbidity_ratio,smoking_history)."}
+{"sid": 289, "stmt": "starts_in(asthma,childhood) :- not -starts_in(asthma,childhood)."}
+{"sid": 289, "stmt": "symptom(asthma,breathlessness,variable)."}
+{"sid": 289, "stmt": "symptom(asthma,chest_tightness,variable)."}
+{"sid": 289, "stmt": "symptom(asthma,cough,variable)."}
+{"sid": 289, "stmt": "symptom(asthma,wheeze,variable)."}
+{"sid": 290, "stmt": "{ relates_to(asthma_symptom_onset,time_of_day) }."}
+{"sid": 290, "stmt": "{ relates_to(asthma_symptom_onset,trigger) }."}
+{"sid": 290, "stmt": "example_of(dust,trigger)."}
+{"sid": 290, "stmt": "example_of(pollen,trigger)."}
+{"sid": 290, "stmt": "example_of(grass,trigger)."}
+{"sid": 291, "stmt": "onset(chronic_obstructive_pulmonary_disease,later_than_asthma)."}
+{"sid": 291, "stmt": "progressive(chronic_obstructive_pulmonary_disease)."}
+{"sid": 291, "stmt": "reversibility(airflow_limitation,chronic_obstructive_pulmonary_disease,poor)."}
+{"sid": 291, "stmt": "persistent(respiratory_symptoms,chronic_obstructive_pulmonary_disease)."}
+{"sid": 292, "stmt": "predominantly_involves(asthma,eosinophilic_airway_inflammation)."}
+{"sid": 293, "stmt": "suggested(associated_with(childhood_asthma_diagnosis,poor_adult_lung_function))."}
+{"sid": 294, "stmt": "also_called(asthma_copd_overlap,aco)."}
+{"sid": 294, "stmt": "associated_with(aco,increased_respiratory_symptom_severity)."}
+{"sid": 294, "stmt": "associated_with(aco,increased_hospital_admission)."}
+{"sid": 294, "stmt": "associated_with(aco,worse_quality_of_life)."}
+{"sid": 294, "stmt": "compared_to(aco,asthma_alone)."}
+{"sid": 294, "stmt": "compared_to(aco,copd_alone)."}
+{"sid": 296, "stmt": "related_to(aco_incidence,specific_industries)."}
+{"sid": 296, "stmt": "related_to(aco_incidence,specific_occupations)."}
+{"sid": 296, "stmt": "indicates_importance(aco_incidence,workplace_exposure,respiratory_health)."}
+{"sid": 297, "stmt": "associated_with(childhood_respiratory_infection_history,decreased_adult_lung_function)."}
+{"sid": 297, "stmt": "associated_with(childhood_respiratory_infection_history,higher_susceptibility_to_copd)."}
+{"sid": 298, "stmt": "risk_factor(childhood_tuberculosis,chronic_obstructive_pulmonary_disease)."}
+{"sid": 298, "stmt": "risk_factor(childhood_pneumonia,chronic_obstructive_pulmonary_disease)."}
+{"sid": 298, "stmt": "measured_by(lung_function,spirometry)."}
+{"sid": 299, "stmt": "is_a(chronic_obstructive_pulmonary_disease,progressive_lung_disease)."}
+{"sid": 299, "stmt": "characterized_by(chronic_obstructive_pulmonary_disease,narrowed_airways)."}
+{"sid": 299, "stmt": "prevents(narrowed_airways,free_air_movement)."}
+{"sid": 299, "stmt": "characterized_by(chronic_obstructive_pulmonary_disease,excess_mucus)."}
+{"sid": 299, "stmt": "clogs(excess_mucus,air_passages)."}
+{"sid": 299, "stmt": "characterized_by(chronic_obstructive_pulmonary_disease,lung_tissue_breakdown)."}
+{"sid": 299, "stmt": "located_in(lung_tissue_breakdown,air_sacs)."}
+{"sid": 299, "stmt": "causes(lung_tissue_breakdown,inefficient_oxygen_transfer)."}
+{"sid": 300, "stmt": "caused_by(airflow_limitation,lung_damage)."}
+{"sid": 300, "stmt": "chronic(airflow_limitation) :- not -chronic(airflow_limitation)."}
+{"sid": 300, "stmt": "incompletely_reversible(airflow_limitation) :- not -incompletely_reversible(airflow_limitation)."}
+{"sid": 301, "stmt": "main_driver_of(small_airway_disease,airflow_limitation)."}
+{"sid": 301, "stmt": "mechanism(small_airway_disease,narrowing)."}
+{"sid": 301, "stmt": "mechanism(small_airway_disease,chronic_inflammation)."}
+{"sid": 301, "stmt": "mechanism(small_airway_disease,airway_remodeling)."}
+{"sid": 301, "stmt": "destroys(emphysema,air_sacs)."}
+{"sid": 301, "stmt": "limits(emphysema,oxygen_transfer)."}
+{"sid": 302, "stmt": "{ difficulty(chronic_obstructive_pulmonary_disease,breathing_out_fully) }."}
+{"sid": 302, "stmt": "also_called(difficulty_breathing_out_fully,air_trapping)."}
+{"sid": 303, "stmt": "{ expands_past_normal_size(lungs) } :- cannot_fully_escape(air,lungs)."}
+{"sid": 303, "stmt": "increases(hyperinflation,breathing_difficulty)."}
+{"sid": 304, "stmt": "varies_between_persons(contribution_of_emphysema,airflow_limitation)."}
+{"sid": 305, "stmt": "differs_between(respiratory_system_anatomy,men,women)."}
+{"sid": 306, "stmt": "has(women,smaller_airway_lumens) :- not -has(women,smaller_airway_lumens)."}
+{"sid": 306, "stmt": "has(women,thicker_airway_walls) :- not -has(women,thicker_airway_walls)."}
+{"sid": 306, "stmt": "{ contributes_to(smaller_airway_lumens,increased_copd_symptom_severity) }."}
+{"sid": 306, "stmt": "{ contributes_to(thicker_airway_walls,increased_copd_symptom_severity) }."}
+{"sid": 307, "stmt": "response_to(chronic_obstructive_pulmonary_disease,inhaled_irritants,inflammatory)."}
+{"sid": 307, "stmt": "significance(inflammatory_response,significant)."}
+{"sid": 307, "stmt": "chronic(inflammatory_response)."}
+{"sid": 307, "stmt": "leads_to(inflammatory_response,bronchial_alveolar_remodelling)."}
+{"sid": 307, "stmt": "known_as(bronchial_alveolar_remodelling,small_airway_disease)."}
+{"sid": 308, "stmt": "also_called(small_airway_disease,chronic_bronchiolitis)."}
+{"sid": 308, "stmt": "precursor_of(small_airway_disease,emphysema)."}
+{"sid": 309, "stmt": "responsible_for(airway_remodelling,lung_function_alteration)."}
+{"sid": 309, "stmt": "responsible_for(emphysema,lung_function_alteration)."}
+{"sid": 309, "stmt": "involves(airway_remodelling,peripheral_airway_narrowing)."}
+{"sid": 310, "stmt": "altered_in(mucus_clearance,chronic_obstructive_pulmonary_disease)."}
+{"sid": 310, "stmt": "dysregulation(cilia,chronic_obstructive_pulmonary_disease)."}
+{"sid": 310, "stmt": "dysregulation(mucus_production,chronic_obstructive_pulmonary_disease)."}
+{"sid": 311, "stmt": "{ involved_in(neutrophil,inflammatory_response) }."}
+{"sid": 311, "stmt": "{ involved_in(eosinophil,inflammatory_response) }."}
+{"sid": 311, "stmt": "{ involved_in(macrophage,inflammatory_response) }."}
+{"sid": 311, "stmt": "is_a(neutrophil,white_blood_cell)."}
+{"sid": 311, "stmt": "is_a(eosinophil,white_blood_cell)."}
+{"sid": 311, "stmt": "is_a(macrophage,white_blood_cell)."}
+{"sid": 312, "stmt": "involved_in(cytotoxic_t_cell,inflammatory_response) :- smokes(P); has(P,chronic_obstructive_pulmonary_disease)."}
+{"sid": 313, "stmt": "brought_on_by(cell_response,inflammatory_mediator)."}
+{"sid": 313, "stmt": "example_of(chemotactic_factor,inflammatory_mediator)."}
+{"sid": 314, "stmt": "involved_in(oxidative_stress,lung_damage)."}
+{"sid": 314, "stmt": "produced_by(oxidative_stress,free_radicals)."}
+{"sid": 314, "stmt": "concentration(free_radicals,tobacco_smoke,high)."}
+{"sid": 314, "stmt": "released_by(free_radicals,inflammatory_cells)."}
+{"sid": 314, "stmt": "involved_in(connective_tissue_breakdown,lung_damage)."}
+{"sid": 314, "stmt": "caused_by(connective_tissue_breakdown,protease)."}
+{"sid": 314, "stmt": "example_of(elastase,protease)."}
+{"sid": 314, "stmt": "insufficiently_inhibited_by(protease,protease_inhibitor)."}
+{"sid": 315, "stmt": "leads_to(lung_connective_tissue_destruction,emphysema)."}
+{"sid": 315, "stmt": "contributes_to(emphysema,poor_airflow)."}
+{"sid": 316, "stmt": "occurs_in(general_muscle_wasting,chronic_obstructive_pulmonary_disease) :- not -occurs_in(general_muscle_wasting,chronic_obstructive_pulmonary_disease)."}
+{"sid": 316, "stmt": "released_into(inflammatory_mediators,bloodstream)."}
+{"sid": 317, "stmt": "caused_by(airway_narrowing,inflammation)."}
+{"sid": 317, "stmt": "caused_by(airway_narrowing,scarring)."}
+{"sid": 319, "stmt": "greatest_reduction_in(airflow,breathing_out)."}
+{"sid": 319, "stmt": "caused_by(airflow_reduction_during_exhalation,chest_pressure)."}
+{"sid": 319, "stmt": "compresses(chest_pressure,airways)."}
+{"sid": 261, "stmt": "important_for(detailed_occupational_history,intervention,chronic_obstructive_pulmonary_disease)."}
+{"sid": 261, "stmt": "important_for(detailed_occupational_history,management,chronic_obstructive_pulmonary_disease)."}
+{"sid": 261, "stmt": "important_for(identifying_occupational_causes,intervention,chronic_obstructive_pulmonary_disease)."}
+{"sid": 261, "stmt": "important_for(identifying_occupational_causes,management,chronic_obstructive_pulmonary_disease)."}
+{"sid": 262, "stmt": "{ reducible(workplace_dust_exposure) }."}
+{"sid": 262, "stmt": "{ reducible(workplace_gas_exposure) }."}
+{"sid": 262, "stmt": "reducible_through(workplace_dust_exposure,regulation)."}
+{"sid": 262, "stmt": "reducible_through(workplace_dust_exposure,education)."}
+{"sid": 262, "stmt": "reducible_through(workplace_dust_exposure,training)."}
+{"sid": 262, "stmt": "reducible_through(workplace_dust_exposure,safety_measures)."}
+{"sid": 262, "stmt": "reducible_through(workplace_dust_exposure,protective_equipment)."}
+{"sid": 262, "stmt": "reducible_through(workplace_gas_exposure,regulation)."}
+{"sid": 262, "stmt": "reducible_through(workplace_gas_exposure,education)."}
+{"sid": 262, "stmt": "reducible_through(workplace_gas_exposure,training)."}
+{"sid": 262, "stmt": "reducible_through(workplace_gas_exposure,safety_measures)."}
+{"sid": 262, "stmt": "reducible_through(workplace_gas_exposure,protective_equipment)."}
+{"sid": 263, "stmt": "plays_role_in(genetics,development,chronic_obstructive_pulmonary_disease)."}
+{"sid": 264, "stmt": "more_common(chronic_obstructive_pulmonary_disease,copd_relatives_who_smoke,unrelated_smokers)."}
+{"sid": 269, "stmt": "investigates(copdgene_study,epidemiology,chronic_obstructive_pulmonary_disease)."}
+{"sid": 269, "stmt": "investigates(copdgene_study,association,phenotypes,susceptible_genes)."}
+{"sid": 273, "stmt": "suggested(airway_size,relative_to,lung_size)."}
+{"sid": 273, "stmt": "{ indicator_of(smaller_airways,likely_to_develop,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 281, "stmt": "more_likely(airway_smooth_muscle,tighten_to_stimuli,direct_ahr)."}
+{"sid": 281, "stmt": "more_likely(airway_smooth_muscle,tighten_to_messengers,indirect_ahr)."}
+{"sid": 281, "stmt": "released_by(chemical_messengers,mast_cells)."}
+{"sid": 282, "stmt": "drives(airway_smooth_muscle_tightening,type_2_helper_t_inflammation)."}
+{"sid": 292, "stmt": "predominantly_involves(asthma,type_2_helper_t_inflammation)."}
+{"sid": 295, "stmt": "more_likely(asthma_patients_air_pollution,develop_aco,ratio,3,times)."}
+{"sid": 298, "stmt": "symptoms(adult_copd_patients_infected,worse)."}
+{"sid": 298, "stmt": "lung_function(adult_copd_patients_infected,poorer)."}
+{"sid": 303, "stmt": "also_called(lung_overexpansion,hyperinflation)."}
+{"sid": 306, "stmt": "{ contributes_to(smaller_airway_lumens,copd_flare_up_frequency,increased) }."}
+{"sid": 306, "stmt": "{ contributes_to(thicker_airway_walls,copd_flare_up_frequency,increased) }."}
+{"sid": 315, "stmt": "contributes_to(emphysema,gas_absorption,poor)."}
+{"sid": 315, "stmt": "contributes_to(emphysema,gas_release,poor)."}
+{"sid": 316, "stmt": "{ partly_due_to(general_muscle_wasting,inflammatory_mediators) }."}
+{"sid": 316, "stmt": "released_by(inflammatory_mediators,lungs)."}
+{"sid": 318, "stmt": "contributes_to(airway_narrowing,breathing_out_inability,full)."}
+{"sid": 304, "stmt": "varies_between_persons(contribution,airflow_limitation)."}
+{"sid": 304, "stmt": "contributes_to(small_airway_disease,airflow_limitation)."}
+{"sid": 304, "stmt": "occurs_in(airflow_limitation,chronic_obstructive_pulmonary_disease)."}

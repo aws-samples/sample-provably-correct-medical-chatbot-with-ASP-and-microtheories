@@ -1,0 +1,215 @@
+{"sid": 192, "stmt": "empowers(health_care_team,child,informed_decisions)."}
+{"sid": 192, "stmt": "purpose(informed_decisions,health_promoting_lifestyle_choices)."}
+{"sid": 193, "stmt": "proportion(diabetes_medication,lower_blood_sugar,most)."}
+{"sid": 193, "stmt": "mechanism_differs(diabetes_medication,lowering_blood_sugar)."}
+{"sid": 194, "stmt": "fewer_complications(people_with_diabetes,tight_glucose_control)."}
+{"sid": 194, "stmt": "definition(tight_glucose_control,glucose_within_normal_range)."}
+{"sid": 194, "stmt": "complication(kidney_problems,diabetes_mellitus)."}
+{"sid": 194, "stmt": "complication(eye_problems,diabetes_mellitus)."}
+{"sid": 195, "stmt": "debate(tight_glucose_control,appropriate,older_people_with_diabetes)."}
+{"sid": 195, "stmt": "debate(tight_glucose_control,cost_effective,older_people_with_diabetes)."}
+{"sid": 195, "stmt": "{ risk(older_people_with_diabetes,hypoglycemia,more_significant) }."}
+{"sid": 196, "stmt": "proportion(anti_diabetic_medication,different_classes,many)."}
+{"sid": 197, "stmt": "requires(type_1_diabetes,insulin)."}
+{"sid": 197, "stmt": "ideal_regimen(type_1_diabetes,basal_bolus)."}
+{"sid": 197, "stmt": "matches(basal_bolus,normal_insulin_release,most_closely)."}
+{"sid": 197, "stmt": "used_for(long_acting_insulin,basal_rate)."}
+{"sid": 197, "stmt": "used_for(short_acting_insulin,meals)."}
+{"sid": 198, "stmt": "treated_with(type_2_diabetes,oral_medication) :- not -treated_with(type_2_diabetes,oral_medication)."}
+{"sid": 198, "stmt": "example(oral_medication,metformin)."}
+{"sid": 198, "stmt": "proportion(type_2_diabetes_patient,eventually_require_injectable,some)."}
+{"sid": 198, "stmt": "injectable_treatment(insulin)."}
+{"sid": 198, "stmt": "injectable_treatment(glp_1_agonists)."}
+{"sid": 198, "stmt": "eventually_requires(type_2_diabetes_patient,insulin)."}
+{"sid": 198, "stmt": "eventually_requires(type_2_diabetes_patient,glp_1_agonists)."}
+{"sid": 199, "stmt": "recommended_first_line(metformin,type_2_diabetes) :- not -recommended_first_line(metformin,type_2_diabetes)."}
+{"sid": 199, "stmt": "recommended_because(metformin,good_evidence_decreases_mortality)."}
+{"sid": 199, "stmt": "decreases(metformin,mortality)."}
+{"sid": 199, "stmt": "evidence(metformin,decreases_mortality,good)."}
+{"sid": 200, "stmt": "decreases(metformin,liver_glucose_production)."}
+{"sid": 200, "stmt": "increases(metformin,glucose_stored_peripheral_tissue)."}
+{"sid": 201, "stmt": "{ decreases_blood_sugar(other_drug_groups,type_2_diabetes) }."}
+{"sid": 201, "stmt": "proportion(other_drug_groups,several,several)."}
+{"sid": 201, "stmt": "mainly(other_drug_groups,oral_medication)."}
+{"sid": 202, "stmt": "drug_class(sulfonylureas,increase_insulin_release)."}
+{"sid": 202, "stmt": "drug_class(acarbose,decrease_intestinal_sugar_absorption)."}
+{"sid": 202, "stmt": "drug_class(sitagliptin,dpp_4_inhibitor)."}
+{"sid": 202, "stmt": "inhibits(dpp_4_inhibitor,dipeptidyl_peptidase_4)."}
+{"sid": 202, "stmt": "inactivates(dipeptidyl_peptidase_4,incretins)."}
+{"sid": 202, "stmt": "example(incretins,glp_1)."}
+{"sid": 202, "stmt": "example(incretins,gip)."}
+{"sid": 202, "stmt": "drug_class(thiazolidinedione,increase_insulin_sensitivity)."}
+{"sid": 202, "stmt": "drug_class(sglt2_inhibitors,increase_urinary_glucose_excretion)."}
+{"sid": 202, "stmt": "other_drug_group_of(type_2_diabetes,sulfonylureas)."}
+{"sid": 202, "stmt": "other_drug_group_of(type_2_diabetes,acarbose)."}
+{"sid": 202, "stmt": "other_drug_group_of(type_2_diabetes,dpp_4_inhibitor)."}
+{"sid": 202, "stmt": "other_drug_group_of(type_2_diabetes,thiazolidinedione)."}
+{"sid": 202, "stmt": "other_drug_group_of(type_2_diabetes,sglt2_inhibitors)."}
+{"sid": 203, "stmt": "added_initially(long_acting_insulin,type_2_diabetes) :- not -added_initially(long_acting_insulin,type_2_diabetes)."}
+{"sid": 203, "stmt": "continued_with(long_acting_insulin,oral_medications)."}
+{"sid": 204, "stmt": "proportion(severe_type_2_diabetes_cases,treated_with_insulin,some)."}
+{"sid": 204, "stmt": "{ treated_with(severe_type_2_diabetes,insulin) }."}
+{"sid": 204, "stmt": "dose_change(insulin,increased_gradually)."}
+{"sid": 204, "stmt": "until(insulin_increase,glucose_targets_reached)."}
+{"sid": 205, "stmt": "complication(cardiovascular_disease,diabetes_mellitus)."}
+{"sid": 205, "stmt": "severity(cardiovascular_disease,serious)."}
+{"sid": 205, "stmt": "proportion(international_guidelines,recommend_bp_target_below_140_90,many)."}
+{"sid": 205, "stmt": "recommended_bp_target_below(people_with_diabetes,140,90,mmHg)."}
+{"sid": 207, "stmt": "found_in_year(systematic_review_a,2016)."}
+{"sid": 207, "stmt": "{ harm(bp_target_below_140,people_with_diabetes) }."}
+{"sid": 207, "stmt": "found_in_year(systematic_review_b,2019)."}
+{"sid": 207, "stmt": "-benefit(bp_lowering_130_to_140,additional_benefit)."}
+{"sid": 207, "stmt": "range(bp_lowering,130,140,mmHg)."}
+{"sid": 207, "stmt": "increased_risk(bp_lowering_130_to_140,adverse_events)."}
+{"sid": 207, "stmt": "later_than(systematic_review_b,systematic_review_a)."}
+{"sid": 208, "stmt": "purpose(renin_angiotensin_inhibitor,reduce_cardiovascular_events)."}
+{"sid": 208, "stmt": "purpose(renin_angiotensin_inhibitor,reduce_death)."}
+{"sid": 210, "stmt": "more_recent(review_c,earlier_evidence)."}
+{"sid": 211, "stmt": "-benefit(combining_aceis_arbs,people_with_diabetes)."}
+{"sid": 212, "stmt": "controversial(aspirin,cardiovascular_prevention_in_diabetes)."}
+{"sid": 213, "stmt": "-improves(routine_aspirin,outcomes_in_uncomplicated_diabetes)."}
+{"sid": 214, "stmt": "basis(ada_2015_aspirin,expert_consensus)."}
+{"sid": 214, "stmt": "basis(ada_2015_aspirin,clinical_experience)."}
+{"sid": 214, "stmt": "cvd_risk_10_year_range(intermediate,5,10,percent)."}
+{"sid": 215, "stmt": "applies_to(nice,england_and_wales)."}
+{"sid": 215, "stmt": "applies_to(nice_aspirin_recommendation,type_1_diabetes)."}
+{"sid": 215, "stmt": "applies_to(nice_aspirin_recommendation,type_2_diabetes)."}
+{"sid": 216, "stmt": "effective(weight_loss_surgery,obesity_type_2_diabetes) :- not -effective(weight_loss_surgery,obesity_type_2_diabetes)."}
+{"sid": 217, "stmt": "requires_little_or_no_medication(after_weight_loss_surgery)."}
+{"sid": 217, "stmt": "decreases(weight_loss_surgery,long_term_mortality)."}
+{"sid": 218, "stmt": "short_term_mortality_risk_below(weight_loss_surgery,1,percent)."}
+{"sid": 219, "stmt": "-clear(bmi_cutoffs,surgery_appropriate)."}
+{"sid": 221, "stmt": "{ considered(pancreas_transplant,type_1_diabetes_severe_complications) }."}
+{"sid": 221, "stmt": "complication(end_stage_kidney_disease,type_1_diabetes)."}
+{"sid": 221, "stmt": "requires(end_stage_kidney_disease,kidney_transplantation)."}
+{"sid": 222, "stmt": "prevalence(diabetic_peripheral_neuropathy,diabetes_patients,30,percent)."}
+{"sid": 223, "stmt": "{ treatable_with(diabetic_peripheral_neuropathy,multiple_nerve_decompressions) } :- superimposed(diabetic_peripheral_neuropathy,nerve_compression)."}
+{"sid": 224, "stmt": "site(nerve_compression,anatomical_narrowing)."}
+{"sid": 224, "stmt": "proportion(dpn_symptoms,attributable_to_nerve_compression,majority)."}
+{"sid": 224, "stmt": "treatable(nerve_compression)."}
+{"sid": 224, "stmt": "-attributable(dpn_symptoms,diabetic_peripheral_neuropathy_itself)."}
+{"sid": 225, "stmt": "associated(multiple_nerve_decompression,pain_scores,lower)."}
+{"sid": 225, "stmt": "associated(multiple_nerve_decompression,two_point_discrimination,higher)."}
+{"sid": 225, "stmt": "measure_of(two_point_discrimination,sensory_improvement)."}
+{"sid": 225, "stmt": "associated(multiple_nerve_decompression,ulceration_rate,lower)."}
+{"sid": 225, "stmt": "associated(lower_extremity_decompression,falls,fewer)."}
+{"sid": 225, "stmt": "associated(multiple_nerve_decompression,amputations,fewer)."}
+{"sid": 226, "stmt": "{ care_location(diabetes_care,outside_hospitals) } :- health_system(general_practitioner_system)."}
+{"sid": 226, "stmt": "example(general_practitioner_system,united_kingdom)."}
+{"sid": 226, "stmt": "specialist_care_used_only_for(complications)."}
+{"sid": 226, "stmt": "specialist_care_used_only_for(difficult_blood_sugar_control)."}
+{"sid": 226, "stmt": "specialist_care_used_only_for(research_projects)."}
+{"sid": 227, "stmt": "shared_care(general_practitioners,specialists,diabetes_care)."}
+{"sid": 228, "stmt": "improves(social_prescribing,blood_sugar_control,slight)."}
+{"sid": 229, "stmt": "{ effective(home_telehealth_support,diabetes_management) }."}
+{"sid": 230, "stmt": "includes(technology_education_type_2_diabetes,computer_based_self_management)."}
+{"sid": 230, "stmt": "purpose(computer_based_self_management,facilitate_self_management)."}
+{"sid": 230, "stmt": "collects(computer_based_self_management,tailored_responses)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,cholesterol_effect)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,blood_pressure_effect)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,behavioral_change_effect)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,depression_effect)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,weight_effect)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,quality_of_life_effect)."}
+{"sid": 231, "stmt": "example(behavioral_change,physical_activity)."}
+{"sid": 231, "stmt": "example(behavioral_change,diet)."}
+{"sid": 232, "stmt": "estimated_cases(diabetes_mellitus,worldwide,382000000,2013)."}
+{"sid": 232, "stmt": "estimated_cases(diabetes_mellitus,worldwide,108000000,1980)."}
+{"sid": 232, "stmt": "higher_than(cases_2013,cases_1980)."}
+{"sid": 233, "stmt": "prevalence(diabetes_mellitus,adults,\"8.8\",percent)."}
+{"sid": 233, "stmt": "prevalence(diabetes_mellitus,adults_1980,\"4.7\",percent)."}
+{"sid": 233, "stmt": "age_standardized(prevalence,true)."}
+{"sid": 233, "stmt": "nearly_double(prevalence_now,prevalence_1980)."}
+{"sid": 234, "stmt": "proportion_percent(type_2_diabetes,diabetes_cases,90)."}
+{"sid": 235, "stmt": "roughly_equal(diabetes_rate,women,men)."}
+{"sid": 235, "stmt": "male_excess(diabetes,populations_high_type_2_incidence)."}
+{"sid": 235, "stmt": "proportion(populations,male_excess,many)."}
+{"sid": 235, "stmt": "{ cause(sex_differences_insulin_sensitivity,male_excess) }."}
+{"sid": 235, "stmt": "{ cause(obesity_consequences,male_excess) }."}
+{"sid": 235, "stmt": "{ cause(regional_body_fat_deposition,male_excess) }."}
+{"sid": 235, "stmt": "{ cause(high_blood_pressure,male_excess) }."}
+{"sid": 235, "stmt": "{ cause(tobacco_smoking,male_excess) }."}
+{"sid": 235, "stmt": "{ cause(alcohol_intake,male_excess) }."}
+{"sid": 236, "stmt": "estimates(who,diabetes_deaths,1500000,2012)."}
+{"sid": 236, "stmt": "rank(diabetes_mellitus,cause_of_death,8)."}
+{"sid": 237, "stmt": "increased_risk(high_blood_glucose,cardiovascular_disease)."}
+{"sid": 237, "stmt": "example(complication,kidney_failure)."}
+{"sid": 237, "stmt": "lead_to(complications,premature_death) :- not -lead_to(complications,premature_death)."}
+{"sid": 237, "stmt": "listed_as_underlying_cause(complications,death_certificates) :- not -listed_as_underlying_cause(complications,death_certificates)."}
+{"sid": 237, "stmt": "-listed_as_underlying_cause(diabetes_mellitus,death_certificates)."}
+{"sid": 238, "stmt": "estimates(idf,diabetes_deaths,4000000,2017)."}
+{"sid": 238, "stmt": "method(idf_estimate,modeling)."}
+{"sid": 238, "stmt": "includes(idf_estimate,direct_and_indirect_deaths)."}
+{"sid": 239, "stmt": "occurs(diabetes_mellitus,worldwide)."}
+{"sid": 239, "stmt": "more_common(diabetes_mellitus,more_developed_countries)."}
+{"sid": 239, "stmt": "more_common(type_2_diabetes,more_developed_countries)."}
+{"sid": 241, "stmt": "fastest_increase_expected(diabetes_prevalence,asia)."}
+{"sid": 241, "stmt": "fastest_increase_expected(diabetes_prevalence,africa)."}
+{"sid": 241, "stmt": "probably(most_people_with_diabetes_live_in(asia_and_africa,2030))."}
+{"sid": 242, "stmt": "follows(diabetes_increase_developing_countries,urbanization)."}
+{"sid": 242, "stmt": "follows(diabetes_increase_developing_countries,lifestyle_changes)."}
+{"sid": 242, "stmt": "includes(lifestyle_changes,sedentary_lifestyle)."}
+{"sid": 242, "stmt": "includes(lifestyle_changes,less_physically_demanding_work)."}
+{"sid": 242, "stmt": "includes(lifestyle_changes,global_nutrition_transition)."}
+{"sid": 242, "stmt": "high_in(energy_dense_foods,sugar) :- not -high_in(energy_dense_foods,sugar)."}
+{"sid": 242, "stmt": "high_in(energy_dense_foods,saturated_fats) :- not -high_in(energy_dense_foods,saturated_fats)."}
+{"sid": 242, "stmt": "also_called(western_style_diet,nutrition_transition_diet)."}
+{"sid": 243, "stmt": "{ increase_percent(diabetes_cases_global,48,2017,2045) }."}
+{"sid": 244, "stmt": "prevalence(prediabetes,us_adults,38,percent)."}
+{"sid": 244, "stmt": "year(prevalence_prediabetes,2020)."}
+{"sid": 245, "stmt": "early_stage_of(prediabetes,diabetes_mellitus)."}
+{"sid": 246, "stmt": "one_of_first_described(diabetes_mellitus)."}
+{"sid": 246, "stmt": "date_year_bce(egyptian_manuscript,1500)."}
+{"sid": 248, "stmt": "believed(first_described_cases,type_1_diabetes)."}
+{"sid": 249, "stmt": "first_used_term(apollonius_of_memphis,diabetes,230,bce)."}
+{"sid": 249, "stmt": "meaning(diabetes,to_pass_through)."}
+{"sid": 249, "stmt": "nationality(apollonius_of_memphis,greek)."}
+{"sid": 250, "stmt": "considered_rare(diabetes_mellitus,roman_empire)."}
+{"sid": 250, "stmt": "cases_seen(galen,2)."}
+{"sid": 251, "stmt": "{ reason(rare_in_roman_empire,diet_and_lifestyle) }."}
+{"sid": 252, "stmt": "named(galen,diabetes,diarrhea_of_the_urine)."}
+{"sid": 252, "stmt": "latin_name(diarrhea_of_the_urine,diarrhea_urinosa)."}
+{"sid": 253, "stmt": "identified(indian_physicians,diabetes_mellitus,sixth_century_ce)."}
+{"sid": 253, "stmt": "classified_as(diabetes_mellitus,madhumeha)."}
+{"sid": 253, "stmt": "meaning(madhumeha,honey_urine)."}
+{"sid": 253, "stmt": "noted(indian_physicians,urine_attracts_ants)."}
+{"sid": 254, "stmt": "difficult_to_demonstrate(urine_sweet_taste,honey_like)."}
+{"sid": 254, "stmt": "expected(urine_saltish,hypothesis_salts)."}
+{"sid": 255, "stmt": "-salt_taste(urine,present)."}
+{"sid": 255, "stmt": "reason(urine_lacks_salt_taste,different_salts_united)."}
+{"sid": 192, "stmt": "goal(health_care_team,empower,child)."}
+{"sid": 192, "stmt": "goal(child_family,empower,child)."}
+{"sid": 192, "stmt": "purpose_of_empowerment(child,informed_decisions,lifestyle_choices)."}
+{"sid": 194, "stmt": "consensus(broad,tight_glucose_control,reduces_complications)."}
+{"sid": 206, "stmt": "evidence_level(blood_pressure_targets,diabetes_patient,limited)."}
+{"sid": 208, "stmt": "recommends(ada_2015,renin_angiotensin_inhibitor,albuminuria_diabetes_patient)."}
+{"sid": 208, "stmt": "purpose(renin_angiotensin_inhibitor,reduce_progression,end_stage_renal_disease)."}
+{"sid": 209, "stmt": "evidence_level(aceis,superior_to_arbs,some)."}
+{"sid": 209, "stmt": "evidence_level(aceis,superior_to_aliskiren,some)."}
+{"sid": 210, "stmt": "similar_effect(aceis,arbs,major_cardiovascular_outcomes)."}
+{"sid": 210, "stmt": "similar_effect(aceis,arbs,major_renal_outcomes)."}
+{"sid": 213, "stmt": "proportion(clinicians,recommend_aspirin,some)."}
+{"sid": 214, "stmt": "recommends(ada_2015,low_dose_aspirin,intermediate_risk_adults)."}
+{"sid": 214, "stmt": "reasonable(low_dose_aspirin,intermediate_risk_adults)."}
+{"sid": 215, "stmt": "recommends_against(nice,aspirin,diabetes_without_cvd)."}
+{"sid": 217, "stmt": "proportion(obese_type_2_patient,normal_blood_sugar,many)."}
+{"sid": 220, "stmt": "recommended_consider(weight_loss_surgery,uncontrolled_weight_and_sugar)."}
+{"sid": 224, "stmt": "theory(dpn,predisposes_nerves,compression)."}
+{"sid": 228, "stmt": "evidence(social_prescribing,slight_improvement,blood_sugar_control)."}
+{"sid": 228, "stmt": "applies_to(social_prescribing,type_2_diabetes)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,other_biological_effect)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,cognitive_effect)."}
+{"sid": 231, "stmt": "-evidence(computer_based_self_management,emotional_effect)."}
+{"sid": 237, "stmt": "attributable_deaths(high_blood_glucose,2200000,worldwide)."}
+{"sid": 237, "stmt": "attributable_deaths(cardiovascular_complications,2200000,worldwide)."}
+{"sid": 240, "stmt": "greatest_increase(diabetes_rates,low_income_countries)."}
+{"sid": 240, "stmt": "greatest_increase(diabetes_rates,middle_income_countries)."}
+{"sid": 240, "stmt": "proportion_percent_above(diabetic_deaths,low_income_countries,80)."}
+{"sid": 240, "stmt": "proportion_percent_above(diabetic_deaths,middle_income_countries,80)."}
+{"sid": 242, "stmt": "marked_by(global_nutrition_transition,energy_dense_foods)."}
+{"sid": 242, "stmt": "marked_by(global_nutrition_transition,nutrient_poor_foods)."}
+{"sid": 246, "stmt": "mentions(egyptian_manuscript,excessive_urine_emptying)."}
+{"sid": 247, "stmt": "includes(ebers_papyrus,recommended_drink,excessive_urine_emptying)."}
+{"sid": 251, "stmt": "{ reason(rare_in_roman_empire,symptoms_observed_late) }."}
+{"sid": 254, "stmt": "hypothesis(author,blood_dissolution,causes_urine_flow)."}
+{"sid": 254, "stmt": "hypothesis(author,salt_combination,causes_blood_dissolution)."}

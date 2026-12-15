@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "salt_acid_mixture": "salt_acid_mingling",
+  "idea_of_poor_lifestyle": "poor_lifestyle_idea"
+ },
+ "refused": [
+  "honey_sweet -> honey_sweet_taste: the check did not confirm they are the same thing (honey-sweet (adjective/meaning of mellitus) vs honey-sweet taste of urine (glycosuria))",
+  "mental_health -> mental_health_issues: the check did not confirm they are the same thing (mental health in general vs mental health issues (problems))"
+ ]
+}

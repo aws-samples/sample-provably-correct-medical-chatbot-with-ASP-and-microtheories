@@ -1,0 +1,216 @@
+{"sid": 320, "stmt": "closely_followed_by(air_trapping,hyperinflation)."}
+{"sid": 321, "stmt": "linked_to(exercise_hyperinflation,shortness_of_breath,copd_patient)."}
+{"sid": 321, "stmt": "recommended_because(exercise_hyperinflation_linked_dyspnea,breathing_in_less_comfortable)."}
+{"sid": 321, "stmt": "less_comfortable(breathing_in,lungs_partly_filled)."}
+{"sid": 322, "stmt": "{ worsens_during(hyperinflation,copd_exacerbation) }."}
+{"sid": 323, "stmt": "{ has_feature(chronic_obstructive_pulmonary_disease,airway_hyperresponsiveness_to_irritants) }."}
+{"sid": 323, "stmt": "similar_to(airway_hyperresponsiveness_to_irritants,airway_hyperresponsiveness_in_asthma)."}
+{"sid": 324, "stmt": "{ occurs_in(low_blood_oxygen,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 324, "stmt": "{ occurs_in(high_blood_carbon_dioxide,chronic_obstructive_pulmonary_disease) }."}
+{"sid": 324, "stmt": "occurs_eventually(high_blood_carbon_dioxide,chronic_obstructive_pulmonary_disease)."}
+{"sid": 324, "stmt": "caused_by(low_blood_oxygen,poor_gas_exchange)."}
+{"sid": 324, "stmt": "caused_by(high_blood_carbon_dioxide,poor_gas_exchange)."}
+{"sid": 324, "stmt": "caused_by(poor_gas_exchange,decreased_ventilation)."}
+{"sid": 324, "stmt": "caused_by(decreased_ventilation,airway_obstruction)."}
+{"sid": 324, "stmt": "caused_by(decreased_ventilation,hyperinflation)."}
+{"sid": 324, "stmt": "caused_by(decreased_ventilation,reduced_desire_to_breathe)."}
+{"sid": 325, "stmt": "increased(airway_inflammation,during_exacerbation)."}
+{"sid": 325, "stmt": "result_in(increased_airway_inflammation,increased_hyperinflation)."}
+{"sid": 325, "stmt": "result_in(increased_airway_inflammation,reduced_expiratory_airflow)."}
+{"sid": 325, "stmt": "result_in(increased_airway_inflammation,worsening_gas_transfer)."}
+{"sid": 326, "stmt": "{ leads_to(increased_hyperinflation,low_blood_oxygen) }."}
+{"sid": 326, "stmt": "{ leads_to(reduced_expiratory_airflow,low_blood_oxygen) }."}
+{"sid": 326, "stmt": "{ leads_to(worsening_gas_transfer,low_blood_oxygen) }."}
+{"sid": 326, "stmt": "{ leads_to(prolonged_low_blood_oxygen,pulmonary_artery_narrowing) }."}
+{"sid": 326, "stmt": "leads_to(emphysema,lung_capillary_breakdown)."}
+{"sid": 327, "stmt": "{ leads_to(pulmonary_artery_narrowing,pulmonary_heart_disease) }."}
+{"sid": 327, "stmt": "{ leads_to(lung_capillary_breakdown,pulmonary_heart_disease) }."}
+{"sid": 327, "stmt": "classically_known_as(pulmonary_heart_disease,cor_pulmonale)."}
+{"sid": 328, "stmt": "should_consider_diagnosis(chronic_obstructive_pulmonary_disease,person,age(above,35,years))."}
+{"sid": 328, "stmt": "should_consider_diagnosis(chronic_obstructive_pulmonary_disease,person,age(above,40,years))."}
+{"sid": 328, "stmt": "diagnosis_considered_if(chronic_obstructive_pulmonary_disease,shortness_of_breath)."}
+{"sid": 328, "stmt": "diagnosis_considered_if(chronic_obstructive_pulmonary_disease,chronic_cough)."}
+{"sid": 328, "stmt": "diagnosis_considered_if(chronic_obstructive_pulmonary_disease,coughing_up_mucus)."}
+{"sid": 328, "stmt": "diagnosis_considered_if(chronic_obstructive_pulmonary_disease,frequent_winter_colds)."}
+{"sid": 330, "stmt": "classified(gold,chronic_obstructive_pulmonary_disease,four_level_staging)."}
+{"sid": 330, "stmt": "based_on(four_level_staging,functional_impairment_severity)."}
+{"sid": 330, "stmt": "initially(classified(gold,chronic_obstructive_pulmonary_disease,four_level_staging))."}
+{"sid": 331, "stmt": "introduced_in_year(gold_report_new_definition,2023)."}
+{"sid": 331, "stmt": "introduced(gold_report,etiotype_taxonomic_classification)."}
+{"sid": 331, "stmt": "based_on(etiotype_taxonomic_classification,contributory_causes)."}
+{"sid": 331, "stmt": "introduced(gold_report,revised_diagnosis_recommendations)."}
+{"sid": 331, "stmt": "introduced(gold_report,revised_assessment_recommendations)."}
+{"sid": 332, "stmt": "measures(spirometry,airflow_obstruction_degree)."}
+{"sid": 332, "stmt": "carried_out_after(spirometry,bronchodilator) :- not -carried_out_after(spirometry,bronchodilator)."}
+{"sid": 332, "stmt": "is_a(bronchodilator,medication)."}
+{"sid": 332, "stmt": "used_to(bronchodilator,open_airways)."}
+{"sid": 333, "stmt": "measured_in(fev1,spirometry)."}
+{"sid": 333, "stmt": "measured_in(fvc,spirometry)."}
+{"sid": 333, "stmt": "main_component(spirometry,fev1)."}
+{"sid": 333, "stmt": "main_component(spirometry,fvc)."}
+{"sid": 334, "stmt": "fraction_of_fvc_exhaled_first_second(between,75,80,percent) :- not -fraction_of_fvc_exhaled_first_second(between,75,80,percent)."}
+{"sid": 334, "stmt": "defined_as(chronic_obstructive_pulmonary_disease,fev1_fvc_ratio(below,70,percent))."}
+{"sid": 334, "stmt": "condition_for_definition(chronic_obstructive_pulmonary_disease,symptoms)."}
+{"sid": 335, "stmt": "declines_with(pulmonary_function,ageing)."}
+{"sid": 335, "stmt": "leads_to(fixed_fev1_fvc_threshold,over_diagnosis_in_elderly)."}
+{"sid": 336, "stmt": "expressed_as(fev1,percent_of_predicted_normal) :- not -expressed_as(fev1,percent_of_predicted_normal)."}
+{"sid": 336, "stmt": "depends_on(predicted_normal_fev1,age)."}
+{"sid": 336, "stmt": "depends_on(predicted_normal_fev1,gender)."}
+{"sid": 336, "stmt": "depends_on(predicted_normal_fev1,height)."}
+{"sid": 336, "stmt": "depends_on(predicted_normal_fev1,weight)."}
+{"sid": 338, "stmt": "defined_as(peak_expiratory_flow,maximum_speed_of_expiration)."}
+{"sid": 338, "stmt": "commonly_used_in(peak_expiratory_flow,asthma_diagnosis)."}
+{"sid": 339, "stmt": "changed_over_time(diagnosis_definition,chronic_obstructive_pulmonary_disease)."}
+{"sid": 340, "stmt": "required(bts,fev1_fvc_ratio(below,70,hundredth_ratio))."}
+{"sid": 340, "stmt": "required(bts,fev1_predicted(below,80,percent))."}
+{"sid": 340, "stmt": "based_on(bts_criteria,health_survey_for_england)."}
+{"sid": 341, "stmt": "followed(nice,bts_criteria,2010)."}
+{"sid": 342, "stmt": "updated_in_year(nice_guidelines,2019)."}
+{"sid": 343, "stmt": "agree(nice,gold)."}
+{"sid": 343, "stmt": "defined_as(reduced_fev1_fvc_ratio,fev1_fvc_ratio(below,7,tenths))."}
+{"sid": 345, "stmt": "{ helps_assess(pulmonary_function_test,lung_function) }."}
+{"sid": 345, "stmt": "example_of(diffusing_capacity_test,pulmonary_function_test)."}
+{"sid": 345, "stmt": "example_of(airway_resistance_test,pulmonary_function_test)."}
+{"sid": 345, "stmt": "example_of(respiratory_oscillometry,pulmonary_function_test)."}
+{"sid": 345, "stmt": "{ detects(pulmonary_function_test,static_lung_hyperinflation) }."}
+{"sid": 345, "stmt": "{ detects(pulmonary_function_test,airway_obstruction) }."}
+{"sid": 345, "stmt": "{ detects(pulmonary_function_test,small_airway_dysfunction) }."}
+{"sid": 346, "stmt": "-recommended(spirometry_screening,people_without_symptoms) :- not recommended(spirometry_screening,people_without_symptoms)."}
+{"sid": 347, "stmt": "recommended_by(active_case_finding,gold_2024)."}
+{"sid": 347, "stmt": "recommended_by(primary_care_data_use,gold_2024)."}
+{"sid": 347, "stmt": "followed_by(active_case_finding,spirometry)."}
+{"sid": 347, "stmt": "likely_leads_to(active_case_finding,earlier_diagnosis)."}
+{"sid": 348, "stmt": "has_many(chronic_obstructive_pulmonary_disease,assessment_method,several)."}
+{"sid": 349, "stmt": "appropriate_for(screening_questionnaire,screening_in_primary_care)."}
+{"sid": 349, "stmt": "example_of(copd_diagnostic_questionnaire,screening_questionnaire)."}
+{"sid": 350, "stmt": "{ used_to_assess(mrc_breathlessness_scale,severity) }."}
+{"sid": 350, "stmt": "{ used_to_assess(copd_assessment_test,severity) }."}
+{"sid": 350, "stmt": "is_a(mrc_breathlessness_scale,simple_questionnaire)."}
+{"sid": 350, "stmt": "is_a(copd_assessment_test,simple_questionnaire)."}
+{"sid": 351, "stmt": "{ used_to_identify(sgrq,exacerbation_risk) }."}
+{"sid": 351, "stmt": "applies_to(sgrq,chronic_bronchitis_patient)."}
+{"sid": 352, "stmt": "{ helps_determine(spirometry,airflow_limitation_severity) }."}
+{"sid": 353, "stmt": "refers_to(gold,modified_mrc_scale)."}
+{"sid": 353, "stmt": "measures(modified_mrc_scale,breathlessness)."}
+{"sid": 354, "stmt": "score_range(copd_assessment_test,between,0,40,points)."}
+{"sid": 354, "stmt": "higher_score_means(copd_assessment_test,more_severe_disease)."}
+{"sid": 355, "stmt": "updated_in_year(gold_guidelines,2023)."}
+{"sid": 355, "stmt": "revised(gold,assessment_approach)."}
+{"sid": 356, "stmt": "assessment_focus(chronic_obstructive_pulmonary_disease,airflow_limitation_degree)."}
+{"sid": 356, "stmt": "assessment_focus(chronic_obstructive_pulmonary_disease,other_symptoms)."}
+{"sid": 356, "stmt": "assessment_focus(chronic_obstructive_pulmonary_disease,exacerbation_history)."}
+{"sid": 356, "stmt": "assessment_focus(chronic_obstructive_pulmonary_disease,multimorbidity)."}
+{"sid": 356, "stmt": "assessed_after(assessment,spirometry_confirmation)."}
+{"sid": 357, "stmt": "recognizes(gold_2023,exacerbation_independent_risk_factor)."}
+{"sid": 358, "stmt": "classified_as(copd_patient,class_a,gold_2023)."}
+{"sid": 358, "stmt": "classified_as(copd_patient,class_b,gold_2023)."}
+{"sid": 358, "stmt": "classified_as(copd_patient,class_e,gold_2023)."}
+{"sid": 359, "stmt": "class_e_criterion(exacerbation_hospitalization,at_least,1,per_year)."}
+{"sid": 359, "stmt": "class_e_criterion(moderate_exacerbation,at_least,2,per_year)."}
+{"sid": 360, "stmt": "-possible(class_a_or_b,exacerbation_count(above,1,per_year))."}
+{"sid": 361, "stmt": "symptom_burden(class_a,low)."}
+{"sid": 361, "stmt": "exacerbation_risk(class_a,low)."}
+{"sid": 362, "stmt": "symptom_burden(class_b,higher)."}
+{"sid": 363, "stmt": "basis_of(initial_pharmacological_treatment,gold_category)."}
+{"sid": 364, "stmt": "{ used_to_exclude(chest_x_ray,other_condition) }."}
+{"sid": 364, "stmt": "{ used_to_include(chest_x_ray,comorbidity) }."}
+{"sid": 364, "stmt": "example_of(pulmonary_fibrosis,comorbidity)."}
+{"sid": 364, "stmt": "example_of(bronchiectasis,comorbidity)."}
+{"sid": 365, "stmt": "sign_on_xray(chronic_obstructive_pulmonary_disease,hyperinflation)."}
+{"sid": 365, "stmt": "sign_on_xray(chronic_obstructive_pulmonary_disease,lung_hyperlucency)."}
+{"sid": 365, "stmt": "shown_by(hyperinflation,flattened_diaphragm)."}
+{"sid": 365, "stmt": "shown_by(hyperinflation,increased_retrosternal_air_space)."}
+{"sid": 366, "stmt": "is_a(saber_sheath_trachea,tracheal_deformity)."}
+{"sid": 366, "stmt": "indicative_of(saber_sheath_trachea,chronic_obstructive_pulmonary_disease)."}
+{"sid": 367, "stmt": "-routinely_used_in(ct_scan,chronic_obstructive_pulmonary_disease)."}
+{"sid": 367, "stmt": "used_to_exclude(ct_scan,bronchiectasis)."}
+{"sid": 368, "stmt": "recommended_for(pulse_oximetry,respiratory_failure_signs)."}
+{"sid": 368, "stmt": "recommended_for(pulse_oximetry,right_heart_failure_signs)."}
+{"sid": 369, "stmt": "recommended_when(arterial_blood_analysis,oxygen_saturation(at_most,92,percent))."}
+{"sid": 369, "stmt": "used_to(arterial_blood_analysis,determine_blood_oxygen_level)."}
+{"sid": 369, "stmt": "{ has_implication(high_blood_carbon_dioxide,non_invasive_ventilation) }."}
+{"sid": 369, "stmt": "{ has_implication(high_blood_carbon_dioxide,oxygen_supplementation) }."}
+{"sid": 371, "stmt": "{ differentiate_from(chronic_obstructive_pulmonary_disease,congestive_heart_failure) }."}
+{"sid": 371, "stmt": "{ differentiate_from(chronic_obstructive_pulmonary_disease,asthma) }."}
+{"sid": 371, "stmt": "{ differentiate_from(chronic_obstructive_pulmonary_disease,bronchiectasis) }."}
+{"sid": 371, "stmt": "{ differentiate_from(chronic_obstructive_pulmonary_disease,tuberculosis) }."}
+{"sid": 371, "stmt": "{ differentiate_from(chronic_obstructive_pulmonary_disease,obliterative_bronchiolitis) }."}
+{"sid": 371, "stmt": "{ differentiate_from(chronic_obstructive_pulmonary_disease,lung_cancer) }."}
+{"sid": 371, "stmt": "{ differentiate_from(chronic_obstructive_pulmonary_disease,diffuse_panbronchiolitis) }."}
+{"sid": 372, "stmt": "improves_with(lung_function,inhaled_corticosteroid,asthma)."}
+{"sid": 374, "stmt": "-is_a(chronic_bronchitis_normal_airflow,chronic_obstructive_pulmonary_disease)."}
+{"sid": 375, "stmt": "increased_risk(chronic_bronchitis_normal_airflow,chronic_obstructive_pulmonary_disease)."}
+{"sid": 375, "stmt": "increased_risk(chronic_bronchitis_normal_airflow,mortality)."}
+{"sid": 376, "stmt": "proportion(chronic_obstructive_pulmonary_disease,potentially_preventable,many)."}
+{"sid": 376, "stmt": "prevented_by(chronic_obstructive_pulmonary_disease,reduced_tobacco_smoke_exposure)."}
+{"sid": 376, "stmt": "prevented_by(chronic_obstructive_pulmonary_disease,reduced_pollutant_exposure)."}
+{"sid": 377, "stmt": "affects(frequent_respiratory_illness,lung_development)."}
+{"sid": 377, "stmt": "affects(poor_nutrition,lung_development)."}
+{"sid": 377, "stmt": "affects(low_physical_activity,lung_development)."}
+{"sid": 377, "stmt": "affects(early_alcohol_consumption,lung_development)."}
+{"sid": 378, "stmt": "{ reduces(government_policy,smoking_rate) }."}
+{"sid": 378, "stmt": "{ reduces(public_health_agency_policy,smoking_rate) }."}
+{"sid": 378, "stmt": "{ reduces(antismoking_organization_policy,smoking_rate) }."}
+{"sid": 378, "stmt": "method(discouraging_starting_smoking,reduce_smoking_rate)."}
+{"sid": 378, "stmt": "method(encouraging_quitting_smoking,reduce_smoking_rate)."}
+{"sid": 379, "stmt": "important_for(smoking_ban,decrease_secondhand_smoke_exposure)."}
+{"sid": 379, "stmt": "applies_to(smoking_ban,public_areas)."}
+{"sid": 379, "stmt": "applies_to(smoking_ban,workplaces)."}
+{"sid": 379, "stmt": "has_many(place,smoking_ban,many)."}
+{"sid": 379, "stmt": "recommended(more_smoking_bans)."}
+{"sid": 380, "stmt": "crucial_strategy(smoking_cessation,smoker)."}
+{"sid": 381, "stmt": "{ reduces(quitting_smoking,respiratory_symptoms,short_term) }."}
+{"sid": 382, "stmt": "{ improves(quitting_smoking,lung_function,long_term) }."}
+{"sid": 382, "stmt": "{ improves(quitting_smoking,exercise_capacity,long_term) }."}
+{"sid": 382, "stmt": "{ improves(quitting_smoking,quality_of_life,long_term) }."}
+{"sid": 382, "stmt": "{ improves(quitting_smoking,survival,long_term) }."}
+{"sid": 383, "stmt": "{ reduces(quitting_smoking,copd_flare_up) }."}
+{"sid": 383, "stmt": "{ reduces(quitting_smoking,hospitalization) }."}
+{"sid": 320, "stmt": "result_in(greatest_airflow_reduction,air_remaining_in_lungs)."}
+{"sid": 320, "stmt": "{ result_in(greatest_airflow_reduction,air_remaining_in_lungs) }."}
+{"sid": 320, "stmt": "occurs_during(greatest_airflow_reduction,exhalation)."}
+{"sid": 320, "stmt": "source_of(air_remaining_in_lungs,previous_breath)."}
+{"sid": 320, "stmt": "condition_when(air_remaining_in_lungs,next_breath_started)."}
+{"sid": 320, "stmt": "result_in(air_remaining_in_lungs,lung_air_volume_increase)."}
+{"sid": 320, "stmt": "called(lung_air_volume_increase,air_trapping)."}
+{"sid": 320, "stmt": "measured_at(lung_air_volume_increase,any_given_time)."}
+{"sid": 328, "stmt": "diagnosis_considered_if(chronic_obstructive_pulmonary_disease,risk_factor_exposure_history)."}
+{"sid": 329, "stmt": "used_to_confirm(spirometry,copd_diagnosis)."}
+{"sid": 329, "stmt": "diagnosis_of(copd_diagnosis,chronic_obstructive_pulmonary_disease)."}
+{"sid": 331, "stmt": "introduced(gold_report,new_copd_definition)."}
+{"sid": 331, "stmt": "definition_of(new_copd_definition,chronic_obstructive_pulmonary_disease)."}
+{"sid": 333, "stmt": "defined_as(fev1,greatest_exhaled_volume)."}
+{"sid": 333, "stmt": "time_span(fev1,first_second)."}
+{"sid": 333, "stmt": "defined_as(fvc,greatest_exhaled_volume)."}
+{"sid": 333, "stmt": "time_span(fvc,single_large_breath)."}
+{"sid": 333, "stmt": "used_to(fev1,diagnose)."}
+{"sid": 333, "stmt": "used_to(fvc,diagnose)."}
+{"sid": 333, "stmt": "diagnoses(fev1,chronic_obstructive_pulmonary_disease)."}
+{"sid": 333, "stmt": "diagnoses(fvc,chronic_obstructive_pulmonary_disease)."}
+{"sid": 337, "stmt": "{ found_in(irreversible_obstruction,asthma) }."}
+{"sid": 337, "stmt": "{ found_in(irreversible_obstruction,other_disease) }."}
+{"sid": 337, "stmt": "degree(irreversible_obstruction,not_fully_reversible)."}
+{"sid": 338, "stmt": "-sufficient_for(peak_expiratory_flow,copd_diagnosis)."}
+{"sid": 343, "stmt": "requires_only(nice,clinical_symptoms)."}
+{"sid": 343, "stmt": "requires_only(gold,clinical_symptoms)."}
+{"sid": 343, "stmt": "confirmed_by(clinical_symptoms,airflow_obstruction)."}
+{"sid": 343, "stmt": "accompanied_by(airflow_obstruction,reduced_fev1_fvc_ratio)."}
+{"sid": 344, "stmt": "recommends_further_testing(gold,symptom_disproportion)."}
+{"sid": 344, "stmt": "symptom_disproportion_to(symptom_disproportion,airflow_obstruction)."}
+{"sid": 349, "stmt": "appropriate_for(copd_questionnaire,screening_in_primary_care)."}
+{"sid": 349, "stmt": "combined_with(copd_questionnaire,hand_held_flow_meter)."}
+{"sid": 349, "stmt": "appropriate_for(hand_held_flow_meter,screening_in_primary_care)."}
+{"sid": 360, "stmt": "not_requiring(exacerbation,hospital_admission)."}
+{"sid": 360, "stmt": "applies_to(class_a,exacerbation)."}
+{"sid": 360, "stmt": "applies_to(class_b,exacerbation)."}
+{"sid": 364, "stmt": "-useful_for(chest_x_ray,copd_diagnosis)."}
+{"sid": 369, "stmt": "used_to(arterial_blood_analysis,assess_carbon_dioxide)."}
+{"sid": 369, "stmt": "level_of(assess_carbon_dioxide,blood_carbon_dioxide,high)."}
+{"sid": 370, "stmt": "recommends(who,alpha_1_antitrypsin_screening,copd_patient)."}
+{"sid": 370, "stmt": "diagnosis_of(copd_patient,chronic_obstructive_pulmonary_disease)."}
+{"sid": 372, "stmt": "key_distinction(asthma,chronic_obstructive_pulmonary_disease,lung_function_improvement)."}
+{"sid": 372, "stmt": "condition_of(lung_function_improvement,regular_inhaled_corticosteroid)."}
+{"sid": 373, "stmt": "-compatible(reversible_airflow_limitation,copd_diagnosis)."}
+{"sid": 377, "stmt": "{ prevented_by(chronic_obstructive_pulmonary_disease,improving_early_lung_development) }."}
+{"sid": 380, "stmt": "slows(smoking_cessation,copd_worsening)."}
+{"sid": 380, "stmt": "worsening_of(copd_worsening,chronic_obstructive_pulmonary_disease)."}

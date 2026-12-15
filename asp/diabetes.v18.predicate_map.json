@@ -1,0 +1,14 @@
+{
+ "caused_by/2": "cause",
+ "classic_symptom/2": "common_symptom",
+ "complication_of/2": "complication",
+ "develops_at_lower_bmi/2": "develops_at_lower_body_fat",
+ "due_to/2": "cause",
+ "greater_rate/3": "higher_risk",
+ "greater_risk/3": "higher_risk",
+ "increases_risk/2": "increased_risk",
+ "produced_by/2": "released_by",
+ "proportion_of_cases/4": "share_of_cases",
+ "required_property/2": "requires",
+ "reversed_by/2": "slowed_by"
+}

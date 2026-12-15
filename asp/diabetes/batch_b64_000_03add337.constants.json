@@ -1,0 +1,11 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "cardiovascular_disorder": "cardiovascular_disease",
+  "identical_twins": "monozygotic_twins"
+ },
+ "refused": [
+  "emergency -> medical_emergency: the check did not confirm they are the same thing",
+  "genetic_factor -> genetic_component: the check did not confirm they are the same thing"
+ ]
+}

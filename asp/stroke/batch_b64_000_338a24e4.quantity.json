@@ -1,0 +1,12 @@
+{
+ "key": "53fc2c7ec771",
+ "findings": [
+  {
+   "sid": 35,
+   "stmt": "has_many(decreased_blood_supply,reason,4).",
+   "verdict": "none",
+   "sentence_counts": "reasons for decreased blood supply (the number four, not a quantity word like many or some)",
+   "statement_counts": "reasons (the second argument of has_many), with the number 4 in place of a quantity word"
+  }
+ ]
+}

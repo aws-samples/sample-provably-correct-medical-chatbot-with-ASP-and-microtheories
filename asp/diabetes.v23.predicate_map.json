@@ -1,0 +1,10 @@
+{
+ "also_termed/2": "also_called",
+ "decreases_risk/2": "helps_prevent",
+ "greater_rate/3": "higher_risk",
+ "greater_risk/3": "higher_risk",
+ "lead_to/2": "leads_to",
+ "proportion_of_cases/4": "share_of_cases",
+ "proportion_of_cases/6": "share_of_cases",
+ "purified/3": "isolated"
+}

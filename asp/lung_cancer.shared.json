@@ -1,0 +1,68 @@
+{
+ "26": [
+  {
+   "stmt": "has_no_symptoms(early_lung_cancer) :- not -has_no_symptoms(early_lung_cancer).",
+   "stored_under": 5
+  }
+ ],
+ "27": [
+  {
+   "stmt": "symptom(coughing,lung_cancer).",
+   "stored_under": 6
+  },
+  {
+   "stmt": "symptom(shortness_of_breath,lung_cancer).",
+   "stored_under": 6
+  },
+  {
+   "stmt": "symptom(chest_pain,lung_cancer).",
+   "stored_under": 6
+  }
+ ],
+ "56": [
+  {
+   "stmt": "requires(definitive_diagnosis,biopsy).",
+   "stored_under": 9
+  }
+ ],
+ "68": [
+  {
+   "stmt": "share_of_cases(small_cell_lung_cancer,lung_cancer,15,percent).",
+   "stored_under": 11
+  },
+  {
+   "stmt": "share_of_cases(nsclc,lung_cancer,85,percent).",
+   "stored_under": 11
+  }
+ ],
+ "98": [
+  {
+   "stmt": "combined_into(tnm_scores,stage_group).",
+   "stored_under": 89
+  }
+ ],
+ "136": [
+  {
+   "stmt": "{ followed_by(surgery,radiation_therapy) }.",
+   "stored_under": 13
+  }
+ ],
+ "197": [
+  {
+   "stmt": "damage_site(genetic_damage,lung_cell).",
+   "stored_under": 196
+  }
+ ],
+ "275": [
+  {
+   "stmt": "deaths(lung_cancer,2020,18,tenth_million).",
+   "stored_under": 21
+  }
+ ],
+ "311": [
+  {
+   "stmt": "deadliest(lung_cancer,cancer).",
+   "stored_under": 21
+  }
+ ]
+}

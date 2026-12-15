@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "pre_dementia_stage": "prodromal_stage",
+  "dementia_patient": "individual_with_dementia"
+ },
+ "refused": [
+  "memory_impairment -> memory_problem: the check did not confirm they are the same thing (memory impairment (symptom) vs memory problems as part of cognitive decline; not clearly identical)"
+ ]
+}

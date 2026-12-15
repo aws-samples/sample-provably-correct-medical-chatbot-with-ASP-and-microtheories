@@ -1,0 +1,285 @@
+{"sid": 192, "stmt": "causes(polycyclic_aromatic_hydrocarbons,dna_damage)."}
+{"sid": 192, "stmt": "causes(polycyclic_aromatic_hydrocarbons,cell_damage)."}
+{"sid": 192, "stmt": "causes(polycyclic_aromatic_hydrocarbons,tissue_damage)."}
+{"sid": 192, "stmt": "causes(volatile_organic_compounds,dna_damage)."}
+{"sid": 192, "stmt": "causes(volatile_organic_compounds,cell_damage)."}
+{"sid": 192, "stmt": "causes(volatile_organic_compounds,tissue_damage)."}
+{"sid": 192, "stmt": "causes(reactive_oxygen_species,dna_damage)."}
+{"sid": 192, "stmt": "causes(reactive_oxygen_species,cell_damage)."}
+{"sid": 192, "stmt": "causes(reactive_oxygen_species,tissue_damage)."}
+{"sid": 192, "stmt": "mechanism(polycyclic_aromatic_hydrocarbons,damage,oxidative_stress)."}
+{"sid": 192, "stmt": "mechanism(polycyclic_aromatic_hydrocarbons,damage,chronic_inflammation)."}
+{"sid": 192, "stmt": "mechanism(volatile_organic_compounds,damage,oxidative_stress)."}
+{"sid": 192, "stmt": "mechanism(volatile_organic_compounds,damage,chronic_inflammation)."}
+{"sid": 192, "stmt": "mechanism(reactive_oxygen_species,damage,oxidative_stress)."}
+{"sid": 192, "stmt": "mechanism(reactive_oxygen_species,damage,chronic_inflammation)."}
+{"sid": 192, "stmt": "involved_in(oxidative_stress,chronic_obstructive_pulmonary_disease)."}
+{"sid": 192, "stmt": "involved_in(chronic_inflammation,chronic_obstructive_pulmonary_disease)."}
+{"sid": 193, "stmt": "differs(effect,marijuana_use,tobacco_use)."}
+{"sid": 194, "stmt": "has_effect(tobacco_smoke,bronchoconstriction)."}
+{"sid": 194, "stmt": "tightens(tobacco_smoke,lung_smooth_muscle)."}
+{"sid": 194, "stmt": "contributes_to(tobacco_smoke,coughing)."}
+{"sid": 194, "stmt": "contributes_to(tobacco_smoke,wheezing)."}
+{"sid": 194, "stmt": "contributes_to(tobacco_smoke,chest_tightness)."}
+{"sid": 195, "stmt": "has_effect(marijuana_use,bronchodilation)."}
+{"sid": 195, "stmt": "{ counteracts(marijuana_use,airflow_obstruction,temporarily) }."}
+{"sid": 196, "stmt": "{ -causes(cannabis_smoking,structural_damage_small_airways) } :- usage_level(cannabis_smoking,lower)."}
+{"sid": 196, "stmt": "usage_level(cannabis_smoking,lower,few,joints,monthly)."}
+{"sid": 196, "stmt": "causes(tobacco_smoking,structural_damage_small_airways)."}
+{"sid": 196, "stmt": "leads_to(structural_damage_small_airways,airflow_limitation)."}
+{"sid": 196, "stmt": "leads_to(structural_damage_small_airways,severe_shortness_of_breath)."}
+{"sid": 197, "stmt": "leads_to(cannabis_use(above,20,uses,monthly),chronic_inflammation_large_airways)."}
+{"sid": 197, "stmt": "leads_to(cannabis_use(above,20,uses,monthly),impaired_function_large_airways)."}
+{"sid": 197, "stmt": "due_to(chronic_inflammation_large_airways,polycyclic_aromatic_hydrocarbons) :- not -due_to(chronic_inflammation_large_airways,polycyclic_aromatic_hydrocarbons)."}
+{"sid": 197, "stmt": "due_to(chronic_inflammation_large_airways,volatile_organic_compounds) :- not -due_to(chronic_inflammation_large_airways,volatile_organic_compounds)."}
+{"sid": 197, "stmt": "due_to(impaired_function_large_airways,polycyclic_aromatic_hydrocarbons) :- not -due_to(impaired_function_large_airways,polycyclic_aromatic_hydrocarbons)."}
+{"sid": 197, "stmt": "due_to(impaired_function_large_airways,volatile_organic_compounds) :- not -due_to(impaired_function_large_airways,volatile_organic_compounds)."}
+{"sid": 198, "stmt": "associated_with(chronic_cannabis_use,increased_respiratory_symptoms)."}
+{"sid": 198, "stmt": "similar_to(increased_respiratory_symptoms,chronic_bronchitis_symptoms)."}
+{"sid": 198, "stmt": "includes(increased_respiratory_symptoms,cough)."}
+{"sid": 198, "stmt": "includes(increased_respiratory_symptoms,mucus_production)."}
+{"sid": 198, "stmt": "includes(increased_respiratory_symptoms,wheezing)."}
+{"sid": 199, "stmt": "reported_by(study,comparable_damage(cannabis_joint,1,tobacco_cigarettes,between,25,5,tenths))."}
+{"sid": 199, "stmt": "damages(cannabis_joint,large_airway_function)."}
+{"sid": 200, "stmt": "earlier_onset(marijuana_smokers,respiratory_symptoms,tobacco_smokers,10,years) :- not -earlier_onset(marijuana_smokers,respiratory_symptoms,tobacco_smokers,10,years)."}
+{"sid": 201, "stmt": "evidence_of(resolve_on_stopping(cannabis_related_respiratory_symptoms))."}
+{"sid": 201, "stmt": "{ resolve_on_stopping(cannabis_related_respiratory_symptoms) }."}
+{"sid": 201, "stmt": "continues_decline_despite_stopping(tobacco_smokers)."}
+{"sid": 202, "stmt": "increases_risk(dual_use_marijuana_tobacco,more_highly)."}
+{"sid": 202, "stmt": "synergistic_effect(marijuana,tobacco)."}
+{"sid": 203, "stmt": "higher_than(symptom_burden(dual_smokers),symptom_burden(tobacco_only_smokers))."}
+{"sid": 203, "stmt": "higher_than(symptom_burden(dual_smokers),symptom_burden(marijuana_only_smokers))."}
+{"sid": 203, "stmt": "higher_than(copd_risk(dual_smokers),copd_risk(tobacco_only_smokers))."}
+{"sid": 203, "stmt": "higher_than(copd_risk(dual_smokers),copd_risk(marijuana_only_smokers))."}
+{"sid": 203, "stmt": "affects(tobacco_smoking,large_airways)."}
+{"sid": 203, "stmt": "affects(tobacco_smoking,small_airways)."}
+{"sid": 203, "stmt": "affects(marijuana_smoking,large_airway_function)."}
+{"sid": 204, "stmt": "particularly_noticeable(copd_risk_increase,dual_use,cannabis_exposure(above,50,joints,lifetime))."}
+{"sid": 205, "stmt": "cumulative_toxic_effect(dual_use_marijuana_tobacco) :- not -cumulative_toxic_effect(dual_use_marijuana_tobacco)."}
+{"sid": 206, "stmt": "{ increases_risk(dual_use_marijuana_tobacco,bullous_emphysema) }."}
+{"sid": 206, "stmt": "{ increases_risk(dual_use_marijuana_tobacco,spontaneous_pneumothorax) }."}
+{"sid": 206, "stmt": "{ increases_risk(dual_use_marijuana_tobacco,lung_cancer) }."}
+{"sid": 207, "stmt": "major_cause(air_pollution,chronic_obstructive_pulmonary_disease)."}
+{"sid": 207, "stmt": "attributable_risk_share(air_pollution,chronic_obstructive_pulmonary_disease,50,percent,worldwide,estimated)."}
+{"sid": 208, "stmt": "leading_risk_factor(air_pollution,chronic_obstructive_pulmonary_disease,lifelong_nonsmokers)."}
+{"sid": 208, "stmt": "-safe_threshold(air_pollution)."}
+{"sid": 209, "stmt": "{ contains(air,suspended_particles) }."}
+{"sid": 209, "stmt": "{ contains(air,carbon_monoxide) }."}
+{"sid": 209, "stmt": "{ contains(air,heavy_metals) }."}
+{"sid": 209, "stmt": "{ contains(air,lead) }."}
+{"sid": 209, "stmt": "{ contains(air,ozone) }."}
+{"sid": 209, "stmt": "{ contains(air,nitrogen_oxides) }."}
+{"sid": 209, "stmt": "{ contains(air,sulfur_oxides) }."}
+{"sid": 209, "stmt": "{ contains(air,polycyclic_aromatic_hydrocarbons) }."}
+{"sid": 209, "stmt": "{ contains(air,benzene) }."}
+{"sid": 209, "stmt": "{ contains(air,acrolein) }."}
+{"sid": 210, "stmt": "contributes_to(particulate_matter,copd_pathophysiology)."}
+{"sid": 210, "stmt": "contributes_to(air_pollution_gases,copd_pathophysiology)."}
+{"sid": 211, "stmt": "depends_on(harmfulness,particulate_matter,particle_size)."}
+{"sid": 211, "stmt": "depends_on(harmfulness,particulate_matter,particle_structure)."}
+{"sid": 211, "stmt": "depends_on(harmfulness,particulate_matter,particle_composition)."}
+{"sid": 212, "stmt": "{ carries(particulate_matter,toxic_metals) }."}
+{"sid": 212, "stmt": "{ carries(particulate_matter,organic_matter) }."}
+{"sid": 212, "stmt": "{ transports(particulate_matter,toxic_metals,deep_lungs) }."}
+{"sid": 212, "stmt": "{ transports(particulate_matter,organic_matter,deep_lungs) }."}
+{"sid": 212, "stmt": "transport_route(particulate_matter,lower_respiratory_tract)."}
+{"sid": 212, "stmt": "transport_route(particulate_matter,upper_respiratory_tract)."}
+{"sid": 213, "stmt": "{ contributes_to(particulate_exposure,copd_development) }."}
+{"sid": 213, "stmt": "{ triggers(particulate_exposure,copd_flare_up) }."}
+{"sid": 213, "stmt": "mechanism(particulate_exposure,copd_flare_up,direct_irritation)."}
+{"sid": 213, "stmt": "mechanism(particulate_exposure,copd_flare_up,indirect_infection)."}
+{"sid": 214, "stmt": "described_as(air_pollution,ambient_air_pollution) :- not -described_as(air_pollution,ambient_air_pollution)."}
+{"sid": 214, "stmt": "described_as(air_pollution,household_air_pollution) :- not -described_as(air_pollution,household_air_pollution)."}
+{"sid": 214, "stmt": "synonym(ambient_air_pollution,outdoor_air_pollution)."}
+{"sid": 214, "stmt": "synonym(household_air_pollution,indoor_air_pollution)."}
+{"sid": 215, "stmt": "major_source(ambient_air_pollution,suspended_dust)."}
+{"sid": 215, "stmt": "major_source(ambient_air_pollution,fossil_fuel_combustion)."}
+{"sid": 215, "stmt": "major_source(ambient_air_pollution,biofuel_combustion)."}
+{"sid": 215, "stmt": "major_source(ambient_air_pollution,industrial_emissions)."}
+{"sid": 215, "stmt": "major_source(ambient_air_pollution,waste_disposal)."}
+{"sid": 215, "stmt": "major_source(ambient_air_pollution,wildfire_smoke)."}
+{"sid": 216, "stmt": "releases(fossil_fuel_combustion,fine_particulates)."}
+{"sid": 216, "stmt": "releases(fossil_fuel_combustion,ultrafine_particulates)."}
+{"sid": 216, "stmt": "releases(fossil_fuel_combustion,greenhouse_gases)."}
+{"sid": 216, "stmt": "releases(fossil_fuel_combustion,other_pollutants)."}
+{"sid": 216, "stmt": "releases(biofuel_combustion,fine_particulates)."}
+{"sid": 216, "stmt": "releases(biofuel_combustion,ultrafine_particulates)."}
+{"sid": 216, "stmt": "releases(biofuel_combustion,greenhouse_gases)."}
+{"sid": 216, "stmt": "releases(biofuel_combustion,other_pollutants)."}
+{"sid": 217, "stmt": "produces(photochemical_reactions,ozone)."}
+{"sid": 217, "stmt": "reactants(photochemical_reactions,sunlight)."}
+{"sid": 217, "stmt": "reactants(photochemical_reactions,nitrogen_oxides)."}
+{"sid": 217, "stmt": "reactants(photochemical_reactions,volatile_organic_compounds)."}
+{"sid": 217, "stmt": "increases_risk(ozone,death_from_copd)."}
+{"sid": 218, "stmt": "is_a(black_carbon,air_pollutant)."}
+{"sid": 218, "stmt": "synonym(black_carbon,soot)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(particulate_matter)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(volatile_organic_compounds)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(nitrogen_oxides)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(sulfur_dioxide)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(carbon_monoxide)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(ozone)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(radon)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(toxic_metals)."}
+{"sid": 220, "stmt": "main_indoor_pollutant(microorganisms)."}
+{"sid": 221, "stmt": "major_contributor(smoking,indoor_air_pollution)."}
+{"sid": 221, "stmt": "major_contributor(biomass_burning,indoor_air_pollution)."}
+{"sid": 221, "stmt": "used_for(biomass_burning,heating)."}
+{"sid": 221, "stmt": "used_for(biomass_burning,cooking)."}
+{"sid": 222, "stmt": "{ source_of(building_materials,formaldehyde) }."}
+{"sid": 222, "stmt": "{ source_of(building_materials,asbestos) }."}
+{"sid": 222, "stmt": "{ source_of(building_materials,lead_dust) }."}
+{"sid": 222, "stmt": "{ source_of(furnishings,formaldehyde) }."}
+{"sid": 222, "stmt": "{ source_of(furnishings,asbestos) }."}
+{"sid": 222, "stmt": "{ source_of(furnishings,lead_dust) }."}
+{"sid": 223, "stmt": "{ releases(cleaning_products,volatile_organic_compounds) }."}
+{"sid": 223, "stmt": "{ releases(paints,volatile_organic_compounds) }."}
+{"sid": 223, "stmt": "{ releases(varnishes,volatile_organic_compounds) }."}
+{"sid": 223, "stmt": "{ releases(pesticides,volatile_organic_compounds) }."}
+{"sid": 223, "stmt": "{ releases(fragrances,volatile_organic_compounds) }."}
+{"sid": 223, "stmt": "{ releases(air_fresheners,volatile_organic_compounds) }."}
+{"sid": 223, "stmt": "{ releases(office_equipment,volatile_organic_compounds) }."}
+{"sid": 223, "stmt": "{ releases(cleaning_products,aerosols) }."}
+{"sid": 223, "stmt": "{ releases(paints,aerosols) }."}
+{"sid": 223, "stmt": "{ releases(varnishes,aerosols) }."}
+{"sid": 223, "stmt": "{ releases(pesticides,aerosols) }."}
+{"sid": 223, "stmt": "{ releases(fragrances,aerosols) }."}
+{"sid": 223, "stmt": "{ releases(air_fresheners,aerosols) }."}
+{"sid": 223, "stmt": "{ releases(office_equipment,aerosols) }."}
+{"sid": 224, "stmt": "includes(microorganism_pollution,mold)."}
+{"sid": 224, "stmt": "includes(microorganism_pollution,fungi)."}
+{"sid": 224, "stmt": "includes(microorganism_pollution,bacteria)."}
+{"sid": 224, "stmt": "includes(microorganism_pollution,dust_mites)."}
+{"sid": 225, "stmt": "workplace_exposure(farming,grinding_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(farming,blasting_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(farming,sanding_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(farming,grain_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(farming,cleaning_solutions)."}
+{"sid": 225, "stmt": "workplace_exposure(farming,pesticides)."}
+{"sid": 225, "stmt": "workplace_exposure(cleaning,grinding_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(cleaning,blasting_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(cleaning,sanding_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(cleaning,grain_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(cleaning,cleaning_solutions)."}
+{"sid": 225, "stmt": "workplace_exposure(cleaning,pesticides)."}
+{"sid": 225, "stmt": "workplace_exposure(industrial_work,grinding_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(industrial_work,blasting_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(industrial_work,sanding_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(industrial_work,grain_dust)."}
+{"sid": 225, "stmt": "workplace_exposure(industrial_work,cleaning_solutions)."}
+{"sid": 225, "stmt": "workplace_exposure(industrial_work,pesticides)."}
+{"sid": 226, "stmt": "occurs_naturally(radon)."}
+{"sid": 226, "stmt": "{ enters(radon,buildings,foundation_cracks) }."}
+{"sid": 226, "stmt": "{ enters(radon,buildings,wall_cracks) }."}
+{"sid": 227, "stmt": "{ enters(outdoor_air_pollutants,buildings) }."}
+{"sid": 228, "stmt": "{ varies_widely(copd_rate_comparison,cities,rural_areas) }."}
+{"sid": 228, "stmt": "reflects(copd_rate_comparison,gender) :- not -reflects(copd_rate_comparison,gender)."}
+{"sid": 228, "stmt": "reflects(copd_rate_comparison,smoking) :- not -reflects(copd_rate_comparison,smoking)."}
+{"sid": 228, "stmt": "reflects(copd_rate_comparison,workplace_pollutant_exposure) :- not -reflects(copd_rate_comparison,workplace_pollutant_exposure)."}
+{"sid": 228, "stmt": "reflects(copd_rate_comparison,healthcare_access) :- not -reflects(copd_rate_comparison,healthcare_access)."}
+{"sid": 228, "stmt": "{ smokes_more(rural_people) }."}
+{"sid": 228, "stmt": "workplace_exposure(rural_areas,grain_dust)."}
+{"sid": 228, "stmt": "workplace_exposure(rural_areas,pesticides)."}
+{"sid": 228, "stmt": "workplace_exposure(cities,manufacturing)."}
+{"sid": 229, "stmt": "includes(poor_outdoor_air_quality,exhaust_gas)."}
+{"sid": 230, "stmt": "fails_standard(major_cities,who,particulate_matter_ambient_air,97,percent)."}
+{"sid": 231, "stmt": "affects(urban_air_pollution,developing_lung)."}
+{"sid": 231, "stmt": "affects(urban_air_pollution,lung_maturation)."}
+{"sid": 231, "stmt": "severity(urban_air_pollution,effect,significant)."}
+{"sid": 231, "stmt": "{ risk_factor(urban_air_pollution,chronic_obstructive_pulmonary_disease,later_development) }."}
+{"sid": 232, "stmt": "greater_morbidity(copd_patients_rural,copd_patients_urban)."}
+{"sid": 232, "stmt": "greater_obstacles_to_care(copd_patients_rural,copd_patients_urban)."}
+{"sid": 233, "stmt": "greater_risk(racial_ethnic_minorities,forgoing_doctor_visits,cost)."}
+{"sid": 233, "stmt": "greater_risk(low_income_people,forgoing_doctor_visits,cost)."}
+{"sid": 233, "stmt": "particularly(greater_risk,rural_areas)."}
+{"sid": 234, "stmt": "took_measures(some_governments,air_pollution_control)."}
+{"sid": 234, "stmt": "significantly_reduced(air_pollution_measures,pollution)."}
+{"sid": 234, "stmt": "significantly_reduced(air_pollution_measures,copd_incidence)."}
+{"sid": 235, "stmt": "{ reduces_risk(personal_protective_equipment,chronic_obstructive_pulmonary_disease) } :- high_outdoor_pollution."}
+{"sid": 235, "stmt": "example(personal_protective_equipment,n95_mask)."}
+{"sid": 235, "stmt": "{ reduces_risk(reduced_outdoor_activity_time,chronic_obstructive_pulmonary_disease) } :- high_outdoor_pollution."}
+{"sid": 235, "stmt": "{ reduces_risk(reduced_outdoor_activity_intensity,chronic_obstructive_pulmonary_disease) } :- high_outdoor_pollution."}
+{"sid": 236, "stmt": "important_step(quitting_smoking,improve_indoor_air_quality)."}
+{"sid": 236, "stmt": "important_step(clean_fuels,improve_indoor_air_quality)."}
+{"sid": 236, "stmt": "important_step(improved_ventilation,improve_indoor_air_quality)."}
+{"sid": 236, "stmt": "important_step(quitting_smoking,reduce_copd_risk)."}
+{"sid": 236, "stmt": "important_step(clean_fuels,reduce_copd_risk)."}
+{"sid": 236, "stmt": "important_step(improved_ventilation,reduce_copd_risk)."}
+{"sid": 237, "stmt": "uses_solid_biomass_fuel(people,between,2,3,billion)."}
+{"sid": 237, "stmt": "proportion(biomass_fuel_users,in_low_income_countries,most)."}
+{"sid": 237, "stmt": "used_for(solid_biomass_fuel,cooking)."}
+{"sid": 237, "stmt": "used_for(solid_biomass_fuel,heating)."}
+{"sid": 237, "stmt": "used_for(solid_biomass_fuel,lighting)."}
+{"sid": 237, "stmt": "example(solid_biomass_fuel,wood)."}
+{"sid": 237, "stmt": "example(solid_biomass_fuel,crop_wastes)."}
+{"sid": 237, "stmt": "example(solid_biomass_fuel,charcoal)."}
+{"sid": 237, "stmt": "example(solid_biomass_fuel,dry_dung)."}
+{"sid": 238, "stmt": "uses(poorly_ventilated_open_fires,biomass_fuel) :- not -uses(poorly_ventilated_open_fires,biomass_fuel)."}
+{"sid": 238, "stmt": "uses(poorly_ventilated_open_fires,kerosene) :- not -uses(poorly_ventilated_open_fires,kerosene)."}
+{"sid": 238, "stmt": "uses(poorly_ventilated_open_fires,coal) :- not -uses(poorly_ventilated_open_fires,coal)."}
+{"sid": 238, "stmt": "uses(simple_stoves,biomass_fuel) :- not -uses(simple_stoves,biomass_fuel)."}
+{"sid": 238, "stmt": "uses(simple_stoves,kerosene) :- not -uses(simple_stoves,kerosene)."}
+{"sid": 238, "stmt": "uses(simple_stoves,coal) :- not -uses(simple_stoves,coal)."}
+{"sid": 238, "stmt": "generates(poorly_ventilated_open_fires,indoor_air_pollution,very_high)."}
+{"sid": 238, "stmt": "generates(simple_stoves,indoor_air_pollution,very_high)."}
+{"sid": 239, "stmt": "household_share(solid_biomass_fuel_use,all_households,50,percent,globally,estimated)."}
+{"sid": 239, "stmt": "household_share(solid_biomass_fuel_use,rural_households,90,percent,globally,estimated)."}
+{"sid": 240, "stmt": "main_energy_source(solid_biomass_fuel,open_fires_simple_stoves,homes,80,percent)."}
+{"sid": 240, "stmt": "main_energy_source(kerosene,open_fires_simple_stoves,homes,80,percent)."}
+{"sid": 240, "stmt": "main_energy_source(coal,open_fires_simple_stoves,homes,80,percent)."}
+{"sid": 240, "stmt": "applies_in(main_energy_source,india)."}
+{"sid": 240, "stmt": "applies_in(main_energy_source,china)."}
+{"sid": 240, "stmt": "applies_in(main_energy_source,sub_saharan_africa)."}
+{"sid": 241, "stmt": "used_for(wood,household_heating,developed_countries)."}
+{"sid": 241, "stmt": "example(developed_countries,canada)."}
+{"sid": 241, "stmt": "example(developed_countries,australia)."}
+{"sid": 241, "stmt": "example(developed_countries,usa)."}
+{"sid": 241, "stmt": "seasonal(wood_use,developed_countries) :- not -seasonal(wood_use,developed_countries)."}
+{"sid": 241, "stmt": "exposure_level(wood_use,developed_countries,lower) :- not -exposure_level(wood_use,developed_countries,lower)."}
+{"sid": 242, "stmt": "increases(biomass_fuel_use,indoor_air_pollution)."}
+{"sid": 242, "stmt": "common_cause(biomass_fuel_use,chronic_obstructive_pulmonary_disease,developing_countries)."}
+{"sid": 243, "stmt": "does_cooking(women) :- not -does_cooking(women)."}
+{"sid": 243, "stmt": "does_other_tasks(women) :- not -does_other_tasks(women)."}
+{"sid": 244, "stmt": "increases(women_cooking,exposure_indoor_pollutants,women)."}
+{"sid": 244, "stmt": "increases(women_cooking,extent_affected,women)."}
+{"sid": 245, "stmt": "at_home(small_children) :- not -at_home(small_children)."}
+{"sid": 245, "stmt": "developing_lungs(small_children)."}
+{"sid": 245, "stmt": "more_affected_by(small_children,indoor_pollutants)."}
+{"sid": 246, "stmt": "associated_with(indoor_biomass_smoke,acute_lower_respiratory_infection,children,age(below,5,years))."}
+{"sid": 246, "stmt": "associated_with(indoor_biomass_smoke,chronic_obstructive_pulmonary_disease,men_and_women,age(at_least,30,years))."}
+{"sid": 247, "stmt": "risk(chronic_obstructive_pulmonary_disease,indoor_biomass_exposure,women,32,tenths)."}
+{"sid": 247, "stmt": "risk(chronic_obstructive_pulmonary_disease,indoor_biomass_exposure,men,18,tenths)."}
+{"sid": 248, "stmt": "important_step(improved_cookstoves,reduce_indoor_copd_risk)."}
+{"sid": 248, "stmt": "important_step(improved_kitchen_ventilation,reduce_indoor_copd_risk)."}
+{"sid": 248, "stmt": "important_step(clean_fuels,reduce_indoor_copd_risk)."}
+{"sid": 249, "stmt": "reduces_risk(switching_biomass_to_biogas,chronic_obstructive_pulmonary_disease)."}
+{"sid": 250, "stmt": "more_effective(longer_indoor_improvement,countering_lung_function_decline)."}
+{"sid": 251, "stmt": "increases_risk(workplace_dust,chronic_obstructive_pulmonary_disease,smokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_dust,chronic_obstructive_pulmonary_disease,nonsmokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_dust,chronic_obstructive_pulmonary_disease,never_smokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_chemicals,chronic_obstructive_pulmonary_disease,smokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_chemicals,chronic_obstructive_pulmonary_disease,nonsmokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_chemicals,chronic_obstructive_pulmonary_disease,never_smokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_fumes,chronic_obstructive_pulmonary_disease,smokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_fumes,chronic_obstructive_pulmonary_disease,nonsmokers)."}
+{"sid": 251, "stmt": "increases_risk(workplace_fumes,chronic_obstructive_pulmonary_disease,never_smokers)."}
+{"sid": 252, "stmt": "attributable_share(workplace_exposure,chronic_obstructive_pulmonary_disease,never_smokers,311,tenth_percent,united_states,estimated)."}
+{"sid": 252, "stmt": "attributable_share(workplace_exposure,chronic_obstructive_pulmonary_disease,all_cases,192,tenth_percent,united_states,estimated)."}
+{"sid": 253, "stmt": "greater_risk(workplace_exposure,chronic_obstructive_pulmonary_disease,countries_insufficient_regulations) :- not -greater_risk(workplace_exposure,chronic_obstructive_pulmonary_disease,countries_insufficient_regulations)."}
+{"sid": 254, "stmt": "highest_occupational_risk(chronic_obstructive_pulmonary_disease,agriculture,china)."}
+{"sid": 254, "stmt": "includes(agriculture,farming)."}
+{"sid": 254, "stmt": "includes(agriculture,forestry)."}
+{"sid": 254, "stmt": "includes(agriculture,animal_husbandry)."}
+{"sid": 254, "stmt": "includes(agriculture,fishery)."}
+{"sid": 254, "stmt": "followed_by(agriculture,manufacturing,china)."}
+{"sid": 254, "stmt": "followed_by(manufacturing,mining,china)."}
+{"sid": 255, "stmt": "correlated_with(occupational_exposure_level,copd_severity)."}
+{"sid": 255, "stmt": "exposure_level_values(occupational_exposure,low)."}
+{"sid": 255, "stmt": "exposure_level_values(occupational_exposure,medium)."}
+{"sid": 255, "stmt": "exposure_level_values(occupational_exposure,high)."}
+{"sid": 218, "stmt": "increased_risk(black_carbon,hospitalization,copd_flare_up)."}
+{"sid": 219, "stmt": "exposure_duration(black_carbon,long_term)."}
+{"sid": 219, "stmt": "increases(exposure,mortality_rate)."}
+{"sid": 219, "stmt": "exposure_to(exposure,black_carbon)."}
+{"sid": 229, "stmt": "area_air_quality(poor_air_area,poor)."}
+{"sid": 229, "stmt": "higher_rate(poor_air_area,chronic_obstructive_pulmonary_disease) :- not -higher_rate(poor_air_area,chronic_obstructive_pulmonary_disease)."}

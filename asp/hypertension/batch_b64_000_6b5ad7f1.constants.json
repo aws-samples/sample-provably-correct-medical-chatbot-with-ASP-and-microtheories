@@ -1,0 +1,10 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "decreased_salt_intake": "reduced_salt_intake",
+  "physical_exercise": "exercise_training",
+  "people_with_hypertension": "hypertensive_people",
+  "renal_artery_narrowing": "renal_artery_stenosis"
+ },
+ "refused": []
+}

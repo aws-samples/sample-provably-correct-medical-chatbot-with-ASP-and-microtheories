@@ -1,0 +1,48 @@
+{
+ "25": [
+  {
+   "stmt": "has_type(stroke,ischemic_stroke).",
+   "stored_under": 1
+  },
+  {
+   "stmt": "has_type(stroke,hemorrhagic_stroke).",
+   "stored_under": 1
+  }
+ ],
+ "126": [
+  {
+   "stmt": "due_to(ischemic_stroke,blood_supply_loss).",
+   "stored_under": 1
+  }
+ ],
+ "268": [
+  {
+   "stmt": "is_a(stroke,emergency).",
+   "stored_under": 19
+  }
+ ],
+ "436": [
+  {
+   "stmt": "approximately(proportion_percent).",
+   "stored_under": 430
+  }
+ ],
+ "439": [
+  {
+   "stmt": "ratio(stroke,age(above,65,years),2,3).",
+   "stored_under": 24
+  }
+ ],
+ "447": [
+  {
+   "stmt": "ratio(stroke,age(above,65,years),2,3).",
+   "stored_under": 24
+  }
+ ],
+ "460": [
+  {
+   "stmt": "associated_with(sudden_paralysis,ischemia) :- not -associated_with(sudden_paralysis,ischemia).",
+   "stored_under": 459
+  }
+ ]
+}

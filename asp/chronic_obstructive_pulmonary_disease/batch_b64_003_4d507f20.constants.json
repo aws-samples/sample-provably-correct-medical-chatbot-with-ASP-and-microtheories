@@ -1,0 +1,15 @@
+{
+ "prompt": "a5cc3b78",
+ "merges": {
+  "coughing": "cough",
+  "outdoor_air_pollution": "ambient_air_pollution",
+  "soot": "black_carbon",
+  "marijuana_smoking": "marijuana_use"
+ },
+ "refused": [
+  "workplace_exposure -> workplace_pollutant_exposure: not both constants of these statements, or one is also a predicate name",
+  "marijuana -> marijuana_use: the check did not confirm they are the same thing (substance vs. its use)",
+  "tobacco -> tobacco_use: the check did not confirm they are the same thing (substance vs. its use)",
+  "lifelong_nonsmokers -> never_smokers: the check did not confirm they are the same thing (lifelong nonsmokers includes former-never ambiguity; not clearly identical)"
+ ]
+}
